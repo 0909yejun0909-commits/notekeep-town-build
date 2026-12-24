@@ -1008,3 +1008,12 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
 10. **c.** Acetate comes from a weak acid and takes H⁺ from water.
 11. **d.** −TΔS must outweigh ΔH.
 12. **d.** 0.80 − (−0.44) = 1.24. Fe is the anode and loses mass, and electrons go from Fe to Ag.
+=== Unit Review The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
+| [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

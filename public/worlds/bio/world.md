@@ -1029,3 +1029,13 @@ Twelve questions, 18 minutes. Answers and reasons at the end.
 10. **c.** Chance, not fitness: genetic drift.
 11. **d.**
 12. **d.** 12 to 16 and 9 to 13 overlap.
+=== Unit 9 The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
+| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann (talk) at en.wikipedia | Public domain |
+| [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
