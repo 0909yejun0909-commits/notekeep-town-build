@@ -107,6 +107,21 @@ function notice(amount: number, text: string): Notice {
   return { id: nextNoticeId++, amount, text };
 }
 
+// Coins to test with: once per browser, and only under `npm run dev`. A built game never gives them.
+const TEST_COINS = 500;
+const TEST_COINS_KEY = 'notekeep:test-coins';
+
+function testCoins(): number {
+  if (process.env.NODE_ENV !== 'development') return 0;
+  try {
+    if (localStorage.getItem(TEST_COINS_KEY)) return 0;
+    localStorage.setItem(TEST_COINS_KEY, '1');
+    return TEST_COINS;
+  } catch {
+    return 0;
+  }
+}
+
 // `heads` holds each note's text, or only its first HEAD_BYTES for a big vault.
 export function startWallet(vaultName: string, persist: boolean, heads: Map<string, string>, grant = STARTER_GRANT) {
   const key = persist ? `wallet:${vaultName}` : null;
@@ -129,8 +144,11 @@ export function startWallet(vaultName: string, persist: boolean, heads: Map<stri
   const { data, earned, fresh } = settle(key ? load(key) : null, total(session), notes, grant);
   session.data = data;
   if (earned > 0) track('coinsEarned', earned);
+  const extra = key ? testCoins() : 0;
+  if (extra > 0) session.data = { ...session.data, balance: session.data.balance + extra };
   publish(
-    fresh
+    extra > 0 ? notice(extra, 'Coins for testing. Only when the game runs with npm run dev.')
+    : fresh
       ? notice(grant, `Welcome to town! A new note of ${MIN_WORDS}+ words earns ${NOTE_REWARD} coins, and every ${MORE_WORDS} words more another ${NOTE_REWARD}.`)
       : earned > 0
         ? notice(earned, 'You wrote more since your last visit!')

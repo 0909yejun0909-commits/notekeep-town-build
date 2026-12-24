@@ -258,7 +258,7 @@ function MapCanvas({ view, onHover }: { view: MapView; onHover: (house: string |
       const el = canvas.current;
       const bg = backdrop.current;
       if (!source || !el || !bg || bg.width !== el.width) return;
-      const { player, view: seen, peers } = source.frame();
+      const { player, peers } = source.frame();
       // The little map starts at the corner of the player's land.
       const [ox, oy] = big ? [0, 0] : [source.layout.open.x, source.layout.open.y];
       const ctx = el.getContext('2d')!;
@@ -266,15 +266,6 @@ function MapCanvas({ view, onHover }: { view: MapView; onHover: (house: string |
       const dpr = window.devicePixelRatio || 1;
       const zoom = big ? 1.6 : 1;
       ctx.drawImage(bg, 0, 0);
-
-      ctx.strokeStyle = 'rgba(255, 247, 230, 0.85)';
-      ctx.lineWidth = Math.max(1, Math.round(dpr));
-      ctx.strokeRect(
-        Math.round((seen.x - ox) * k) + 0.5 * ctx.lineWidth,
-        Math.round((seen.y - oy) * k) + 0.5 * ctx.lineWidth,
-        Math.round(seen.w * k) - ctx.lineWidth,
-        Math.round(seen.h * k) - ctx.lineWidth,
-      );
 
       const dot = (x: number, y: number, r: number, fill: string) => {
         for (const [radius, color] of [[r, '#1f1418'], [r - 1, fill]] as [number, string][]) {

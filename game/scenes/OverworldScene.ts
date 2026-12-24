@@ -553,7 +553,6 @@ export default class OverworldScene extends Phaser.Scene {
       },
       frame: () => ({
         player: { x: player.x / TILE, y: player.y / TILE - 0.5 },
-        view: { x: cam.worldView.x / TILE, y: cam.worldView.y / TILE, w: cam.worldView.width / TILE, h: cam.worldView.height / TILE },
         peers: currentPresences()
           .filter(([, p]) => p.scene === 'overworld')
           .map(([, p]) => ({ x: p.gx + 0.5, y: p.gy + 0.5 })),

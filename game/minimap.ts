@@ -26,7 +26,6 @@ export type MinimapLayout = {
 // All in tiles; x,y of a body is its centre.
 export type MinimapFrame = {
   player: { x: number; y: number };
-  view: { x: number; y: number; w: number; h: number };
   peers: { x: number; y: number }[];
 };
 
