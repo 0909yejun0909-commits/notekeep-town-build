@@ -154,6 +154,30 @@ Genghis Khan united the steppe peoples (1206). Four khanates: Yuan China, the Go
 - **Zamindar:** Mughal landholder who collected taxes
 - **Divine right:** the idea that God chose the king
 - **Ghazi ideal:** warriors spreading Islam, part of early Ottoman expansion
+=== Unit 3 Land Empires 1450-1750/Practice: Building an Empire
+## Four short answers
+
+> A Mughal court historian writes that Emperor Akbar "invited scholars of every faith to debate before him, and took daughters of Hindu kings as his wives, so that the hearts of all his subjects might be won."
+
+1. What is the historian's **purpose**?
+2. How did Akbar's approach differ from one other Muslim ruler's?
+3. Name one method besides religion that land empires used to control distant regions
+4. Give one long-term effect of a later ruler dropping this tolerance
+
+**Good answers**
+
+1. "To **praise** Akbar and make his rule look wise and loved. As a *court* historian, paid by the emperor, he would leave out complaints." Notice how the author's job is part of the answer.
+2. "Akbar let Hindus keep their faith and ended the tax on them, **whereas** Shah Ismail of the Safavids forced his subjects to become Shi'a."
+3. "The Ottomans trained **Janissaries**, who had no local family or land, *so* their loyalty was only to the sultan."
+4. "**Aurangzeb** brought the tax back and destroyed some temples, *which* helped cause Maratha and Sikh revolts that weakened the empire before the British took over."
+
+## Continuity and change: a ready paragraph
+
+> "From 1450 to 1750 the *tools* of empire changed while the *problem* stayed the same. Gunpowder weapons let the Ottomans take Constantinople in 1453, a city whose walls had held for a thousand years. But conquering a place was still easier than ruling it, so rulers kept using methods from older empires: officials chosen for loyalty, monuments that impressed people, and faith as a reason to obey."
+
+## Compare two buildings
+
+The **Taj Mahal** and **Versailles** were both finished in the 1600s, and both cost fortunes. One's a tomb and the other's a palace. What did each tell a visitor about the ruler's power? *(The Taj: wealth, devotion and Islamic art over a mostly Hindu land. Versailles: nobles had to live near the king, where he could watch them.)*
 === Unit 4 Ocean Empires 1450-1750/Exploration and Exchange
 ## Why Europe, why then?
 
@@ -359,6 +383,34 @@ New transport made it possible to go *and come back*.
 - **Indentured labor:** work contract for years in exchange for passage
 - **Opium Wars:** Britain forced China to open to trade
 - **Export economy:** one that depends on selling a few raw products
+=== Unit 6 Effects of Industry 1750-1900/Reading Sources on Empire
+Documents about empire are some of the exam's favorites, because the writer almost always **wants something**.
+
+## Three voices on the same railway *(written for practice)*
+
+> **A, company report to investors, 1902:** "The line now reaches the interior. Cotton that once took five weeks reaches port in four days. Labor is plentiful and inexpensive."
+>
+> **B, missionary's letter home, 1903:** "The railway brings doctors and Bibles together. Yet I've buried nine men from the work camps since Easter, and the villages have no one to plant."
+>
+> **C, song collected from workers:** "The iron snake eats our sons and carries away the white flower. What does it bring back? A paper that says we owe."
+
+## Source each one (HIPP)
+
+| | Who wants what? | So we should notice |
+|---|---|---|
+| **A** | A company wanting **more investment** | Says nothing of deaths. "Inexpensive" means underpaid. |
+| **B** | A missionary, who believes in the project but **sees harm** | A supporter admitting a cost is powerful evidence |
+| **C** | Workers, singing **to each other** | Shows taxes and debt forced people to work. Not meant for Europeans, so perhaps more honest. |
+
+## Combine them into an argument
+
+> "Railways tied African economies to European factories at a heavy human cost. The company's own report celebrates cotton reaching port 'in four days', but because it was written **to attract investors**, it calls labor 'inexpensive' without saying why. A missionary who supported the line admits burying workers, and the workers' own song calls the train an 'iron snake' that leaves them in debt. **Together** these show that progress for one side was built on loss for the other."
+
+That uses three documents, sources one of them properly, and makes *one* point.
+
+## Your turn
+
+Write four sentences arguing that railways **also** brought changes that some Africans used for their own goals. *(Think: spreading news, meeting people from other regions, traveling to protest.)*
 === Unit 7 Global Conflict 1900-Now/World War I and Between
 ## Old empires fall first
 
@@ -535,6 +587,38 @@ Reggae, Bollywood, K-pop, hip-hop, World Cup, Olympics, social media. *Is it ble
 > **No points:** "Medical advances changed life expectancy and gave people opportunities." (Which ones? When?)
 >
 > **Points:** "The **Green Revolution** introduced high-yield wheat to **India** in the 1960s, *which* ended its dependence on imported grain. **However**, small farmers who couldn't afford fertilizer often lost their land, **so** the change helped some far more than others."
+=== Unit 9 Globalization 1900-Now/Practice and Connections
+## Short answers
+
+1. One way the Green Revolution helped, one way it harmed
+2. Compare how two groups responded to globalization
+3. One continuity between trade in 1450-1750 and trade today
+4. Why did diseases such as cholera remain common in some places while heart disease rose in others?
+
+**Good answers**
+
+1. "High-yield wheat helped **India** grow enough food by the 1970s. **But** the seeds needed fertilizer and irrigation, *so* water tables fell and farmers without money went into debt."
+2. "Business leaders formed the **WTO** to lower trade barriers, **while** unions and environmental groups protested against it in **Seattle in 1999**, saying it hurt workers and nature."
+3. "Wealthier regions still buy **raw materials** from poorer ones and sell finished goods, as with sugar in 1700 and cobalt or coffee now."
+4. "Cholera spreads where people lack **clean water**, which is linked to poverty. Heart disease rises where people **live longer** and move less, which comes with wealth."
+
+## Tie the whole course together
+
+Each row is one long-essay topic. Pick a row and argue *how much really changed*.
+
+| Theme | 1200-1450 | 1450-1750 | 1750-1900 | 1900-now |
+|---|---|---|---|---|
+| **What moves** | Silk, plague | Silver, sugar, enslaved people | Workers, machine-made goods | Everything, plus data |
+| **Who protects trade** | Mongols, Mali | Chartered companies | Colonial empires | WTO, multinationals |
+| **Work** | Serfs, mit'a | Slavery | Wages, indenture | Global factories |
+| **Belief** | Islam and Buddhism spread | Reformation, syncretism | Science, nationalism | Human rights, secular states, revivals |
+| **Resistance** | Peasant revolts | Maroons, Pueblo | Haiti, 1857 | Gandhi, Mandela |
+
+## Thesis practice
+
+> "Although new technology since 1900 made trade faster than ever, it **continued** older patterns more than it changed them, **because** poorer regions still export raw materials to richer ones, as they did in the age of silver and sugar."
+
+Now write the opposite one.
 === Unit Review The Exam/How the Exam Works Now
 Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). Fully digital: you type in the Bluebook app.
 

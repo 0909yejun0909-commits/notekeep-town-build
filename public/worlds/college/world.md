@@ -358,6 +358,55 @@ Usually a chat with a former student. It rarely decides anything, so relax. It c
 | **Questions for me?** | Three: "What surprised you there?" "What would you do again?" |
 
 Be five minutes early, phone away, listen as much as you talk. Send a two-line thank-you that night.
+=== Unit 5 People/Practice Interview and Emails
+## Twenty minutes with a friend
+
+They read these out. You answer aloud, one minute each. Record it.
+
+1. Tell me about yourself.
+2. What's something you've taught yourself?
+3. Which class changed how you think?
+4. What would your friends say about you? What would your brother or sister say?
+5. Tell me about a time something didn't work.
+6. What are you reading, watching or listening to?
+7. What will you add to a dorm hallway?
+8. What do you want to ask me?
+
+**Listen back for:** answers that are only one sentence, answers over two minutes, "like" and "um", and whether you ever *sound interested*.
+
+## Weak and strong
+
+> **"I'm a hard worker and very passionate about science."**
+>
+> **"Last spring I tried to grow mushrooms in my closet. They all died. I'd kept notes, so by July I knew it was the humidity, and by August we were eating them."**
+
+Tell a tiny story, and let *them* decide you're hardworking.
+
+## Emails to copy
+
+**Asking for a recommendation, if you can't ask in person:**
+
+> Dear Mr. Ortiz,
+> I'm applying to colleges this fall, and your chemistry class is where I first liked being wrong. Would you be able to write me a strong recommendation? My first deadline is November 1. If you can, I'll bring a page with my plans and dates this week. If you're too busy, I completely understand.
+> Thank you, Dana Kim
+
+**After an interview:**
+
+> Dear Ms. Abara,
+> Thank you for talking with me today. I keep thinking about what you said about late nights in the print studio. It's made me look at two more classes. I hope our paths cross again.
+> Dana Kim
+
+**To a college, with a real question:**
+
+> Hello,
+> I'm a senior interested in marine biology. I see that the summer field course lists a fee. Is financial aid available for it? I couldn't find this on the course page.
+> Thank you, Dana Kim, Riverside High School
+
+Only ask what isn't already on the website.
+
+## Your email address
+
+Use a plain one with your name, only for college, and **check it every day**, spam folder too. Interview invitations expire.
 === Unit 6 Money/Paying for College
 ![[net-price.svg|Never cross a college off because of the listed price]]
 
@@ -474,3 +523,48 @@ This year can get heavy. Agree on **one evening a week** when nobody in your fam
 - Book: *Who Gets In and Why* (Selingo)
 
 Be careful with videos titled "How I got into Harvard". One person's story isn't a method.
+=== Unit 7 Deciding/Your First Semester
+Nobody tells you this part. Read it the summer before you go.
+
+## The week
+
+A class with 3 hours of lectures expects about **6 more** on your own. Four classes is a full-time job, except nobody checks if you're there.
+
+- Put every deadline from every **syllabus** in one calendar in the first week
+- Study in the daytime gaps. Nine to five on weekdays leaves evenings free.
+- First exam worse than you hoped? Extremely common. Go to office hours **that week**.
+
+## Office hours
+
+A professor sitting in a room hoping someone comes. Go in the first two weeks, with one question from the reading. Later, when you need help or a recommendation, they'll know your name.
+
+## Making friends
+
+Everyone's pretending to know people. The first three weeks are the easiest time in your life to say, "Can I sit here?"
+
+- Leave your door open
+- Join **two** things, one you know and one you don't
+- Eat with someone once a day
+
+## Money
+
+- Rent or buy used textbooks, and wait for the first class to see if you need them. Check the library.
+- A weekly limit is easier than a monthly one
+- Credit card offers on campus come with T-shirts. The T-shirt costs a lot.
+
+## When it's hard
+
+Homesickness usually peaks around **October** and passes for most. Tell someone. Every campus has:
+
+| Need | Ask for |
+|---|---|
+| Falling behind | Tutoring center, your adviser, the **drop date** |
+| Feeling low, anxious | Counseling center (often free) |
+| Money ran out | Financial aid office, emergency fund, food pantry |
+| Disability or illness | Accessibility office, *before* you need it |
+
+**Dropping a class or changing your major isn't failing.** A large share of students change their major at least once.
+
+## Pack less than you think
+
+A fan, a long extension cord, shower shoes, a doctor's note of your medicines, one thing from home. You can buy the rest there.

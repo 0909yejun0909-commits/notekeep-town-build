@@ -275,6 +275,50 @@ Small and **regular** beats big and once. Two hours every Saturday for a year ch
 ## Keep a record
 
 Date, hours, what you did, and **what changed**. "Tutored 6 fourth graders weekly, five moved up a reading level" tells a story that "120 hours" doesn't. You'll want this for applications, and for the next leader.
+=== Unit 4 Service/Leading Volunteers
+Volunteers aren't paid, so they come back for three reasons: **it mattered, it was well run, and someone noticed them**.
+
+## Before they arrive
+
+Send this two days earlier:
+
+> Hi Sam! Saturday, 9 to 11:30, at the river park, by the blue sign. You'll be on the **planting team** with Rosa. Wear old shoes. We bring gloves, tools and snacks. If you can't make it, text me at this number. We planted 60 trees last month, and 54 are alive!
+
+Where, when, what they'll do, who with, what to bring, and proof it works.
+
+## The first ten minutes
+
+1. Say hello by name
+2. **Why, in one minute:** who this helps
+3. Show the job once. Let them do one while you watch.
+4. Safety: gloves, water, where to go if hurt
+5. Pair new people with someone who's been before
+
+## During
+
+- Too many people? Have a **second job** ready. Nothing loses volunteers like standing around.
+- Walk around. Ask, "What would make this easier?"
+- Different people want different things: some to talk, some to work quietly, some to be in charge of something
+
+## Last five minutes
+
+- **Count it together:** "Forty bags. That's a truckload."
+- Thank people for something exact
+- "Our next one's March 8. Who's in?" Ask *now*, while they feel good.
+
+## Safety and trust
+
+- At least **two adults** whenever younger children are involved, and never one person alone with a child
+- Permission slips, a list of allergies, a first aid kit, a phone
+- If a child tells you something worrying: listen, don't promise to keep it secret, and tell the adult in charge the same day
+
+## Numbers worth keeping
+
+| Date | People | Hours | Did | What changed |
+|---|---|---|---|---|
+| Feb 8 | 14 | 35 | 60 trees | 54 alive in March |
+
+Two years of this table gets you grants, sponsors and a principal's yes.
 === Unit 5 Speaking and Elections/Speaking So People Listen
 ## Build it backwards
 
@@ -390,3 +434,29 @@ Loud and quiet both work. Some push, some support, some organize, some ask the o
 - [ ] Give one exact thank-you in public
 - [ ] End one meeting early
 - [ ] Ask someone quiet what they think
+=== Unit 6 Yourself/Situations to Practice
+Read one. Decide what you'd say, **aloud**, before you look below.
+
+1. Your best friend is treasurer and hasn't done the budget for three weeks.
+2. A member posts something mean about another club, from your club's account.
+3. Someone has a better idea than yours, in front of everyone.
+4. You promised the principal an event, and four of six helpers just canceled.
+5. Two people both want to be president next year.
+6. You made a mistake that cost the club $80.
+
+## One way to handle each
+
+1. Privately, today: "I need to talk as president for a minute. The budget's three weeks late, and we can't order without it. What's going on? Can you do it by Thursday, or shall we give it to Mia for now?" Then talk about something else as friends.
+2. Take it down **first**. Apologize to the other club yourself, the same day, without excuses. Then talk to the member, find out why, and change who has the password.
+3. "That's better than mine. Let's do that. Will you lead it?" The room will trust you *more*.
+4. Make it smaller before you make it later. What's the version two people can run well? Tell the principal **before** they find out: "We've changed the plan. Here's what you'll get."
+5. Give each a real project now, with a real deadline. In a month it's usually clear, to them as well. If both are good, try co-presidents with *separate* jobs.
+6. Say it at the next meeting: "I ordered the wrong size. That's $80, and it's my fault. Here's how I'll earn it back, and here's the check we'll do from now on." People forgive mistakes. They don't forgive finding out later.
+
+## The pattern
+
+**Early, private (unless it was public), honest, one clear next step.** Nearly every leadership problem gets worse with waiting.
+
+## A question for the end of each month
+
+*What am I avoiding?* Do that one first tomorrow.

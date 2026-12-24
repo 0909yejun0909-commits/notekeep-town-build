@@ -520,6 +520,51 @@ It just moves the middle down by mg/k. The period's the same.
 3. A block at its middle point catches a lump of clay dropped straight onto it. What happens to T?
 
 **Answers:** 1. T **same**, v_max **×2**, E **×4**. 2. **2.0 s**. 3. More mass, so T **increases**.
+=== Unit 7 Oscillations/Worked Problems and Labs
+## 1. Spring, start to finish
+
+> A 0.40 kg cart on a spring (k = 90 N/m) is pulled 0.12 m and let go. No friction.
+>
+> **Period:** T = 2π√(0.40/90) = **0.42 s**
+> **Energy:** E = ½(90)(0.12)² = **0.65 J**
+> **Top speed:** ½(0.40)v² = 0.65 → v = **1.8 m/s**
+> **Largest acceleration:** a = kA/m = 90(0.12)/0.40 = **27 m/s²**, at the ends
+> **Speed at x = 0.06 m:** U = ½(90)(0.06)² = 0.16 J, so K = 0.49 J → v = **1.6 m/s**
+
+Half way out, and still going **87%** of top speed. Most of the slowing happens near the end.
+
+## 2. Clay dropped on at the wrong moment
+
+> While moving through the middle at top speed, a lump of clay of equal mass falls straight down onto the cart and sticks.
+>
+> - Horizontal **momentum** is kept: v becomes **half**
+> - K = ½(2m)(v/2)² = **half** the old energy
+> - So ½kA² is half: A becomes A/√2, **smaller**
+> - T = 2π√(2m/k): **√2 times longer**
+>
+> **What if it lands when the cart's at the end, not moving?** No kinetic energy is lost. **Amplitude stays the same**, and T still gets longer.
+
+That second question is a favorite on "explain in words" problems.
+
+## 3. Pendulum on another planet
+
+> A 1.0 m pendulum takes 3.3 s on a planet. g = 4π²L/T² = 39.5/10.9 = **3.6 m/s²**. Close to Mars.
+
+## Lab: find a spring's k two ways
+
+**Way 1, still:** hang masses, measure stretch. Plot **force (up) against stretch (across)**. Slope = k.
+
+**Way 2, bouncing:** time **ten** bounces for five masses. Plot **T² against m**. Slope = 4π²/k, so k = 4π²/slope.
+
+**Why ten bounces?** Your reaction time is about 0.2 s. Spread over ten, the error in one period is only 0.02 s.
+
+**The line from way 2 doesn't pass through zero. Why?** The spring itself has mass, and part of it moves too.
+
+## Quick check
+
+1. A swing holds a child, then an adult. Whose period is longer? *(The same, if their centers are at the same height.)*
+2. Where's the *net force* on a pendulum bob zero? *(Nowhere exactly: at the bottom it's still curving, so there's a net force upward.)*
+3. Two identical springs side by side hold one block. New period? *(k doubles, so T/√2.)*
 === Unit 8 Fluids/Pressure and Buoyancy
 **Density ρ = m/V. Pressure P = F/A**, in pascals. Pressure isn't a force.
 

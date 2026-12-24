@@ -302,6 +302,54 @@ Individualism, equality of opportunity, free enterprise, rule of law, limited go
 > Candidate A 48%, B 46%, ±3. **Statistically tied.**
 
 **Why polls miss:** people who won't answer, people unsure, those who say what sounds good, and guesses about who'll vote.
+=== Unit 4 Beliefs/Reading Charts and Polls
+One free response is always about a chart, and a third or more of the multiple choice uses data. This is the easiest place to gain points quickly.
+
+## Four steps
+
+1. **Title and axes.** Percent of *whom*? Which years?
+2. **Biggest and smallest**
+3. **Direction:** up, down, flat, or up then down
+4. **Then** politics: who'd care about this, and what would they do?
+
+## Practice *(numbers made up)*
+
+> | Trust the federal government "most of the time" | 2004 | 2012 | 2020 |
+> |---|---|---|---|
+> | Democrats | 34% | 38% | 18% |
+> | Republicans | 55% | 13% | 36% |
+> | Independents | 31% | 17% | 19% |
+
+a) Which group had the lowest trust in 2012?
+b) Describe the difference in how Democrats and Republicans changed from 2004 to 2020
+c) Draw a conclusion about the cause
+d) Explain how this could affect Congress
+
+**Answers**
+
+a) **Republicans**, 13%.
+b) "Republicans' trust **fell sharply** by 2012 then **rose** by 2020, while Democrats' trust rose slightly and then **fell**. They moved in **opposite** directions."
+c) "People trust government more when **their own party holds the White House**: a Republican was president in 2004 and 2020, and a Democrat in 2012."
+d) "Members of the party out of power represent voters who distrust Washington, *so* they gain by **opposing** the president's bills, which makes gridlock more likely."
+
+## Is this poll any good?
+
+> A TV show asks viewers to text their opinion. 40,000 answer.
+
+**Bad.** Only viewers who cared enough took part (**self-selected**, not random). A random 1,000 beats 40,000 volunteers.
+
+> "Do you support the **wasteful** new tax?" → **Loaded wording**
+>
+> "Do you support the plan? 47% yes, 45% no, margin of error ±4" → **Too close to call**
+
+## Policy cards
+
+- **Fiscal policy:** taxing and spending, by Congress and the president
+- **Monetary policy:** interest rates and the money supply, by the Federal Reserve
+- **Keynesian economics:** government spending lifts demand in a recession
+- **Supply-side economics:** lower taxes encourage business and growth
+- **Tracking poll:** repeated often, to follow change during a campaign
+- **Exit poll:** asks people as they leave after voting
 === Unit 5 Participation/Voting and Elections
 ## Growing the vote
 

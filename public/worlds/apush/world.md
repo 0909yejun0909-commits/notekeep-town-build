@@ -670,6 +670,38 @@ Reagan's arms buildup, Gorbachev's reforms, and unrest in eastern Europe. **Berl
 - **Deregulation:** removing government rules on business
 - **NAFTA:** 1994 trade agreement with Canada and Mexico
 - **Moral Majority:** 1979 religious conservative group active in politics
+=== Unit 9 1980 to Now/Practice and Big Threads
+## Short answers
+
+1. One reason conservatives gained support by 1980, explained
+2. One way the end of the Cold War changed US foreign policy
+3. Compare immigration around 1900 with immigration since 1965
+4. One effect of digital technology on the economy
+
+**Good answers**
+
+1. "**Stagflation** in the 1970s made many voters doubt that government spending could fix the economy, *so* Reagan's promise of lower taxes and less regulation appealed to them."
+2. "With no Soviet rival, the US led international coalitions, as in the **Gulf War of 1991**, *because* there was little risk of starting a war with another superpower."
+3. "**Both** groups came for work and faced nativism. **But** most in 1900 came from southern and eastern Europe, **while** since 1965 most have come from **Latin America and Asia**, partly because the 1965 act ended national quotas."
+4. "It raised productivity and created software jobs, **but** helped companies move factory work overseas, *which* widened the gap between workers with and without college degrees."
+
+## Threads across the whole course
+
+The long essay covers about half the course, so know a few stories from beginning to end.
+
+| Thread | Then | Then | Then | Now |
+|---|---|---|---|---|
+| **Federal power** | Hamilton's bank | Civil War amendments | New Deal | Reagan: shrink it |
+| **Who may vote** | Property owners | White men, 1820s | 15th, 19th | 1965, and new fights over rules |
+| **Role in the world** | "Avoid alliances" | 1898: an empire | 1945: superpower | 2001: war on terror |
+| **Immigration** | Irish, 1840s | Exclusion, 1882; quotas, 1924 | 1965 | Border debates |
+| **Reform movements** | Abolition | Progressives | Civil rights | Marriage equality, 2015 |
+
+## Complexity from a thread
+
+> "Reagan called government 'the problem', yet he left Social Security in place, just as Jefferson had attacked Hamilton's bank and then let it stand. In both cases, a program that people had come to rely on outlived the ideas against it."
+
+Connect **two periods**, say *how* they're alike, and carry it through your argument. That's one honest way to the complexity point.
 === Unit Review The Exam/How the Exam Works Now
 Checked against the College Board's page for the **May 2027** exam (Friday, May 7). It's fully digital, typed in the Bluebook app.
 
