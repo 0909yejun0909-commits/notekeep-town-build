@@ -86,10 +86,14 @@ export default function BiomePicker() {
   // A town that hasn't bought the biome last picked (on this browser, maybe for another vault)
   // opens in the forest.
   const visiting = useSession().role === 'guest';
-  const lockedNow = biome !== null && wallet.active && !visiting && cost(biome) > 0;
+  const opened = wallet.active && !visiting;
   useEffect(() => {
-    if (lockedNow) apply(DEFAULT_TOWN_BIOME);
-  }, [lockedNow]);
+    if (!opened) return;
+    const own = loadTownBiome();
+    setBiome(own);
+    if (cost(own) > 0) apply(DEFAULT_TOWN_BIOME);
+    // Once, as the town opens.
+  }, [opened]);
 
   useEffect(() => {
     if (!note) return;

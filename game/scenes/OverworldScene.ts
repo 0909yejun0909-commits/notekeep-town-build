@@ -16,6 +16,7 @@ import { hash } from '@/lib/types';
 import {
   DEFAULT_MATERIAL, DEFAULT_WALL_COLOR, HOUSE_FOOTPRINT, ROOF_COLORS, STARTER_HOUSE_VARIANT, houseTextureKey,
 } from '@/lib/houseCatalog';
+import { arrangeHouses, decorateTown, ownedRing, regionCells } from '@/game/decorate';
 import { houseFits, treesInTheWay } from '@/game/housePlacement';
 import { key, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
 import { buildGround, GID_WATER, retileRoads, type Ground as GroundTiles } from '@/game/ground';
@@ -35,7 +36,7 @@ import { MINIMAP_LAND, MINIMAP_TILE, getMinimapSource, setMinimapSource, type Mi
 import { askHost, currentPresences, mayBuild, setSelfPresence } from '@/lib/multiplayer/session';
 import { beamIn, beamOut } from '@/game/teleport';
 import {
-  BRUSH, GROUND_PRICE, PLOT, PLOT_MARGIN, PLOT_PRICE, TOWN_PROP_BY_ID, emptyTownEdits, loadTownEdits, parseTownEdits, saveTownEdits,
+  BRUSH, GROUND_PRICE, PLOT, PLOT_MARGIN, PLOT_PRICE, TOWN_PROP_BY_ID, emptyTownEdits, loadTownEdits, parseTownEdits, saveTownEdits, takeUndecorated,
   type TownEdits, type TownProp, type TownTool,
 } from '@/lib/townEdits';
 import {
@@ -203,6 +204,13 @@ export default class OverworldScene extends Phaser.Scene {
     const inset = BORDER + PLOT_MARGIN;
     const worldW = plotCols * PLOT + inset * 2;
     const worldH = plotRows * PLOT + inset * 2;
+    // A ready-made world shown for the first time: its houses are laid out here, and it's
+    // decorated below once the roads are in.
+    const undecorated = !!this.fingerprint && takeUndecorated(this.fingerprint);
+    if (undecorated) {
+      this.town.plots = ownedRing(plotCols, plotRows);
+      this.town.houses = arrangeHouses(world, regionCells(world.regions.length, cols, cellW, cellH, inset, plotCols, plotRows));
+    }
 
     this.add
       .tileSprite(0, 0, worldW * TILE, worldH * TILE, skin(this, biome, 'terrain-grass'))
@@ -321,6 +329,10 @@ export default class OverworldScene extends Phaser.Scene {
     const cut = new Set(this.town.cut);
     cutTrees(grid, cut, true);
     paintRoads(grid, this.town);
+    if (undecorated) {
+      decorateTown(grid, this.town);
+      this.saveTown();
+    }
     this.propObjects = placeProps(this, grid, this.town);
     this.paintObjects = renderTallGrass(this, grid, this.town);
     const underfoot: Ground = biome === 'snow' ? 'snow' : biome === 'desert' ? 'sand' : 'grass';

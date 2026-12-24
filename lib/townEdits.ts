@@ -137,6 +137,28 @@ export function loadTownEdits(fingerprint: string): TownEdits {
   }
 }
 
+// A ready-made world whose town still has to be laid out and decorated, which takes the drawn
+// town (game/decorate.ts): done the first time it's shown.
+const undecoratedKey = (fingerprint: string) => `undecorated:${fingerprint}`;
+
+export function markUndecorated(fingerprint: string): void {
+  try {
+    localStorage.setItem(undecoratedKey(fingerprint), '1');
+  } catch {
+    // Storage unavailable: the town is a plain one.
+  }
+}
+
+export function takeUndecorated(fingerprint: string): boolean {
+  try {
+    const marked = localStorage.getItem(undecoratedKey(fingerprint)) === '1';
+    if (marked) localStorage.removeItem(undecoratedKey(fingerprint));
+    return marked;
+  } catch {
+    return false;
+  }
+}
+
 export function saveTownEdits(fingerprint: string, edits: TownEdits): void {
   try {
     localStorage.setItem(storageKey(fingerprint), JSON.stringify(edits));

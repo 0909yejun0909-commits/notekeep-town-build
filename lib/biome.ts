@@ -4,15 +4,23 @@ export const TOWN_BIOMES: readonly TownBiome[] = ['forest', 'snow', 'desert'];
 export const TOWN_BIOME_LABEL: Record<TownBiome, string> = { forest: 'Forest', snow: 'Snow', desert: 'Desert' };
 export const DEFAULT_TOWN_BIOME: TownBiome = 'forest';
 
-const KEY = 'notekeep-town:biome';
+// A ready-made world keeps a look of its own (lib/vault/open.ts openPreset); every other town
+// shares one.
+let KEY = 'notekeep-town:biome';
+let fallback: TownBiome = DEFAULT_TOWN_BIOME;
+
+export function setBiomeWorld(world: string, first: TownBiome) {
+  KEY = `notekeep-town:biome:${world}`;
+  fallback = first;
+}
 
 export function loadTownBiome(): TownBiome {
   if (typeof window === 'undefined') return DEFAULT_TOWN_BIOME;
   try {
     const raw = window.localStorage.getItem(KEY);
-    return (TOWN_BIOMES as readonly string[]).includes(raw ?? '') ? (raw as TownBiome) : DEFAULT_TOWN_BIOME;
+    return (TOWN_BIOMES as readonly string[]).includes(raw ?? '') ? (raw as TownBiome) : fallback;
   } catch {
-    return DEFAULT_TOWN_BIOME;
+    return fallback;
   }
 }
 

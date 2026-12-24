@@ -123,7 +123,7 @@ function testCoins(): number {
 }
 
 // `heads` holds each note's text, or only its first HEAD_BYTES for a big vault.
-export function startWallet(vaultName: string, persist: boolean, heads: Map<string, string>, grant = STARTER_GRANT) {
+export function startWallet(vaultName: string, persist: boolean, heads: Map<string, string>, grant = STARTER_GRANT, forTesting = true) {
   const key = persist ? `wallet:${vaultName}` : null;
   const units = new Map<string, number>();
   const unsure = new Set<string>();
@@ -144,7 +144,7 @@ export function startWallet(vaultName: string, persist: boolean, heads: Map<stri
   const { data, earned, fresh } = settle(key ? load(key) : null, total(session), notes, grant);
   session.data = data;
   if (earned > 0) track('coinsEarned', earned);
-  const extra = key ? testCoins() : 0;
+  const extra = key && forTesting ? testCoins() : 0;
   if (extra > 0) session.data = { ...session.data, balance: session.data.balance + extra };
   publish(
     extra > 0 ? notice(extra, 'Coins for testing. Only when the game runs with npm run dev.')
@@ -330,6 +330,13 @@ export function buy(item: CatalogItemId): boolean {
 // What an unlock costs right now: 0 when it's free or already bought.
 export function unlockCost(view: WalletView, id: string): number {
   return view.unlocks.includes(id) ? 0 : unlockPrice(id, DEFAULT_APPEARANCE);
+}
+
+// Looks a ready-made world comes with: its player owns them from the start.
+export function giveUnlocks(ids: string[]) {
+  if (session?.mode !== 'own') return;
+  session.data = { ...session.data, unlocks: [...new Set([...(session.data.unlocks ?? []), ...ids])] };
+  publish(session ? view.notice : null);
 }
 
 // Buys every id at once, or none if they cost more than the balance. Without a wallet (the

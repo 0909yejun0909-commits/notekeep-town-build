@@ -6,11 +6,16 @@ import type { InteriorLayout, NoteRef, Room, TownBiome, VaultHandle, WorldModel 
 import { HOUSE_MARKER, isNotePath, makeLinkResolver, parseVault, ROOT_ID } from '@/lib/vault/parse';
 import { foldersOf, movedPath, newHousePath, newNotePath, newRoomPath, renamedNotePath } from '@/lib/vault/paths';
 import { DEMO_FILES, DEMO_VAULT_NAME } from '@/lib/vault/demo';
-import { vaultFingerprint } from '@/lib/interiorStore';
+import { saveLayout, vaultFingerprint } from '@/lib/interiorStore';
 import { loadAppearance } from '@/lib/appearance';
-import { notesAdded, notesMoved, startWallet, stopWallet, walletNow } from '@/lib/walletStore';
+import { giveUnlocks, notesAdded, notesMoved, startWallet, stopWallet, walletNow } from '@/lib/walletStore';
 import { bus } from '@/game/bus';
-import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT } from '@/lib/wallet';
+import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT, biomeUnlockId, unlockId } from '@/lib/wallet';
+import { loadTownBiome, setBiomeWorld } from '@/lib/biome';
+import { saveExteriorOverride } from '@/lib/exteriorStore';
+import { markUndecorated } from '@/lib/townEdits';
+import { splitNotes, type Preset } from '@/lib/presets/worlds';
+import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
 
@@ -40,6 +45,8 @@ export function publishWorld(
       game.registry.remove('sessionLayouts');
       game.registry.remove('sessionTown');
       game.registry.set('vaultFingerprint', fingerprint);
+      const biome = loadTownBiome();
+      if (game.registry.get('townBiome') !== biome) game.registry.set('townBiome', biome);
     }
     // Read fresh (not cached at module load) so a change made in the picker seconds before
     // clicking "Open your vault" / "Tutorial" is never missed.
@@ -203,6 +210,95 @@ export async function openTown(): Promise<VaultHandle | null> {
   return openFolder(dir, { name: TOWN_NAME, key: TOWN_KEY, grant: TOWN_GRANT });
 }
 
+// ---- Ready-made worlds (lib/presets) ----
+
+const presetDir = (preset: Preset) => `world-${preset.id}`;
+const presetKey = (preset: Preset) => `notekeep:world-${preset.id}`;
+// Written last, so a copy cut short (the tab closed) is made again from the start.
+const COPIED = '.notekeep-copied';
+
+// Whether this world has been opened before, so there's a copy with the player's changes.
+export function presetStarted(preset: Preset): boolean {
+  try {
+    return localStorage.getItem(`fingerprint:${presetKey(preset)}`) !== null;
+  } catch {
+    return false;
+  }
+}
+
+// Forgets the player's copy: its notes, looks, coins and achievements. The next open is a new one.
+async function forgetPreset(preset: Preset, root: FileSystemDirectoryHandle) {
+  await root.removeEntry(presetDir(preset), { recursive: true }).catch(() => {});
+  try {
+    const key = presetKey(preset);
+    const fp = localStorage.getItem(`fingerprint:${key}`);
+    for (const k of Object.keys(localStorage)) {
+      const mine = k === `fingerprint:${key}` || k === `wallet:${key}` || k === `achievements:${key}` || k === `notekeep-town:biome:${preset.id}`;
+      if (mine || (fp && (k === `town:${fp}` || k.startsWith(`interior:${fp}:`) || k.startsWith(`exterior:${fp}:`)))) localStorage.removeItem(k);
+    }
+  } catch {
+    // Storage unavailable: nothing was kept.
+  }
+}
+
+// Opens a ready-made world: a copy kept in the browser like "Your town", so notes can be edited
+// and added, and what's built stays. `restart` throws that copy away for a new one.
+export async function openPreset(preset: Preset, restart = false): Promise<VaultHandle | null> {
+  await testReset;
+  const storage = navigator.storage as StorageManager & { getDirectory?: () => Promise<FileSystemDirectoryHandle> };
+  if (!storage?.getDirectory) throw new VaultError("This browser can't keep a town. Try Chrome, Edge or Firefox.");
+  const root = await storage.getDirectory();
+  const copied = async () => {
+    try {
+      await (await root.getDirectoryHandle(presetDir(preset))).getFileHandle(COPIED);
+      return true;
+    } catch {
+      return false;
+    }
+  };
+  const fresh = restart || !(await copied());
+  if (fresh) await forgetPreset(preset, root);
+  const stored = await root.getDirectoryHandle(presetDir(preset), { create: true });
+  const dir = escapedDir(stored, preset.name);
+  if (fresh) {
+    const files = splitNotes((await preset.load()).default);
+    const folder = async (path: string) => {
+      let at = dir;
+      for (const seg of path.split('/')) at = await at.getDirectoryHandle(seg, { create: true });
+      return at;
+    };
+    // The house marker lets a house be renamed, like one built in town.
+    for (const id of Object.keys(preset.houses)) await (await folder(id)).getFileHandle(HOUSE_MARKER, { create: true });
+    await Promise.all(
+      Object.entries(files).map(async ([path, text]) =>
+        writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), text)),
+    );
+    await stored.getFileHandle(COPIED, { create: true });
+  }
+  setBiomeWorld(preset.id, preset.biome);
+  const looks = Object.values(preset.houses).map((h) => h.look);
+  return openFolder(dir, {
+    name: preset.name,
+    key: presetKey(preset),
+    grant: TOWN_GRANT,
+    preset: {
+      fresh,
+      furnish: (fingerprint) => {
+        for (const [id, h] of Object.entries(preset.houses)) {
+          saveExteriorOverride(fingerprint, id, h.look.variant, h.look.material, h.look.wall, h.look.roof);
+          saveLayout(fingerprint, id, themedRoom(h.room));
+          for (const [name, theme] of Object.entries(h.rooms ?? {})) saveLayout(fingerprint, `${id}/${name}`, themedRoom(theme));
+        }
+        markUndecorated(fingerprint);
+      },
+      unlocks: [
+        biomeUnlockId(preset.biome), unlockId('roomSize', 'medium'), unlockId('roomSize', 'large'),
+        ...looks.flatMap((l) => [unlockId('shape', l.variant), unlockId('material', l.material), unlockId('wall', l.wall), unlockId('roof', l.roof)]),
+      ],
+    },
+  });
+}
+
 async function writeFile(handle: FileSystemFileHandle, data: string | Blob) {
   const writable = await handle.createWritable();
   await writable.write(data);
@@ -304,7 +400,7 @@ function stableFingerprint(key: string, houseIds: string[]): string {
 
 async function openFolder(
   dir: FileSystemDirectoryHandle,
-  { name, key, grant }: { name: string; key: string; grant: number },
+  { name, key, grant, preset }: { name: string; key: string; grant: number; preset?: { fresh: boolean; furnish: (fingerprint: string) => void; unlocks: string[] } },
 ): Promise<VaultHandle> {
   const files = new Map<string, FileSystemFileHandle>();
   const folders: string[] = [];
@@ -349,8 +445,13 @@ async function openFolder(
   const reparse = async () => (current = await parseVault(name, paths, async (p) => heads.get(p) ?? '', folders, houses));
   const houseIds = current.regions.flatMap((r) => r.houses.map((h) => h.id));
   startAchievements(key, true);
-  startWallet(key, true, heads, grant);
-  publishWorld(current, stableFingerprint(key, houseIds));
+  startWallet(key, true, heads, grant, !preset);
+  const fingerprint = stableFingerprint(key, houseIds);
+  if (preset?.fresh) {
+    preset.furnish(fingerprint);
+    giveUnlocks(preset.unlocks);
+  }
+  publishWorld(current, fingerprint);
 
   const createHouse = async (regionId: string, houseName: string) => {
     const path = newHousePath(houseRegion(current, regionId), houseName, paths, folders);
