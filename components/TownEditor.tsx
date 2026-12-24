@@ -10,10 +10,11 @@ import {
   BRUSH, GROUND_KINDS, TOWN_PROPS, type TownPropId, type TownPropSpec, type TownTool,
 } from '@/lib/townEdits';
 
-type Tab = 'decorate' | 'ground' | 'houses' | 'remove';
+type Tab = 'decorate' | 'ground' | 'trees' | 'houses' | 'remove';
 const TABS: Array<[Tab, string]> = [
   ['decorate', 'Decorate'],
   ['ground', 'Ground'],
+  ['trees', 'Trees'],
   ['houses', 'Houses'],
   ['remove', 'Pick up'],
 ];
@@ -27,7 +28,7 @@ const sameTool = (a: TownTool | null, b: TownTool) => JSON.stringify(a) === JSON
 const ICONS = {
   axe: {
     rows: ['..WWW....', '.WWWWW...', '.WWWWD...', '..WWD....', '....D....', '....D....', '....D....', '....D....', '....D....'],
-    palette: { W: '#c2cbd6', D: '#91533b' } as Record<string, string>,
+    palette: { W: '#c2cbd6', D: '#e4a672' } as Record<string, string>,
   },
   bag: {
     rows: ['...OOO...', '..O...O..', '.OOOOOOO.', '.OYYYYYO.', '.OYYYYYO.', '.OYYYYYO.', '.OYYYYYO.', '..OOOOO..', '.........'],
@@ -180,9 +181,10 @@ export default function TownEditor() {
 
   const keep = (e: React.MouseEvent) => e.preventDefault();
   const hint =
-    placing ? `Click the town where "${placing.name}" should go. It turns red where something's in the way. Esc to cancel.`
+    placing ? `Click the town where "${placing.name}" should go. It turns red where something's in the way: trees have to be cut down first. Esc to cancel.`
     : tab === 'houses' ? 'Houses are free. Start an empty one to write in, or bring in a folder of notes from your computer.'
     : !tool ? 'Pick something below, then click the town. Walk with the arrow keys to reach other spots.'
+    : tool.kind === 'cut' ? 'Click a tree to cut it down. Houses need the land under them cleared first.'
     : tool.kind === 'prop' ? 'Click the town to place it. Green tiles are free.'
     : tool.kind === 'ground' ? `Click or drag to paint ${BRUSH}x${BRUSH} tiles at a time.`
     : 'Click a decoration you placed to put it back in your bag. Placing it again is free.';
@@ -229,11 +231,15 @@ export default function TownEditor() {
             onClick={() => {
               cancelPlacing();
               setTab(id);
-              if (id === 'remove') pick({ kind: 'remove' });
+              // One tool each, in hand as soon as the tab opens (and still, if clicked again).
+              if (id === 'remove' || id === 'trees') {
+                const only: TownTool = { kind: id === 'trees' ? 'cut' : 'remove' };
+                if (!sameTool(tool, only)) pick(only);
+              }
               // Houses aren't painted or placed like decorations: put the tool down.
               else if (id === 'houses') {
                 if (tool) pick(tool);
-              } else if (tool && tool.kind === 'remove') pick(tool);
+              } else if (tool && (tool.kind === 'remove' || tool.kind === 'cut')) pick(tool);
             }}
           >
             {label}
@@ -285,6 +291,20 @@ export default function TownEditor() {
               </button>
             );
           })}
+
+        {tab === 'trees' && (
+          <button
+            className={`${styles.item} ${tool?.kind === 'cut' ? styles.picked : ''}`}
+            onMouseDown={keep}
+            onClick={() => pick({ kind: 'cut' })}
+          >
+            <span className={styles.art}>
+              <PixelIcon name="axe" />
+            </span>
+            <span className={styles.name}>Axe</span>
+            <span className={styles.price}>Free</span>
+          </button>
+        )}
 
         {tab === 'houses' && (
           <div className={styles.houses}>

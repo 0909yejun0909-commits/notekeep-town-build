@@ -1,5 +1,4 @@
-/* Same dark wood plank as the coin purse (components/CoinPurse.module.css). Top-right, below
-   the Invite button when multiplayer is on. */
+/* Same dark wood plank as the coin purse (components/CoinPurse.module.css). Top-right. */
 .corner {
   position: absolute;
   right: 16px;
@@ -59,4 +58,108 @@
   display: block;
   border: 2px solid #1f1418;
   image-rendering: pixelated;
+}
+
+.enlarge {
+  display: block;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: zoom-in;
+}
+
+.enlarge:hover .map {
+  border-color: #ffe066;
+}
+
+/* ---- Enlarged: in the middle of the screen, the town dimmed behind it ---- */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 310;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(24, 20, 37, 0.5);
+  font-family: var(--pixel-font);
+  animation: fade 0.16s ease-out;
+}
+
+.bigPlank {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 10px 8px;
+  background: rgba(63, 40, 50, 0.96);
+  border: 3px solid #1f1418;
+  box-shadow: inset 0 3px 0 #6d483b, 0 6px 0 rgba(24, 20, 37, 0.45);
+  color: #f4e4c1;
+  /* Grows out of the corner the little map is in. */
+  animation: grow 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.bigHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.close {
+  padding: 0 10px 2px;
+  background: #f4e4c1;
+  border: 3px solid #1f1418;
+  box-shadow: inset 0 -3px 0 #e4a672;
+  color: #3f2832;
+  font: inherit;
+  font-size: 18px;
+  line-height: 22px;
+  cursor: pointer;
+}
+.close:hover {
+  background: #fff7e6;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  color: #e4a672;
+  font-size: 18px;
+  line-height: 22px;
+}
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.legend i {
+  width: 12px;
+  height: 12px;
+  box-sizing: border-box;
+  border: 2px solid #1f1418;
+}
+.legend .sale {
+  background: #3d4a45;
+  border-color: #a89c86;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes grow {
+  from {
+    transform: translate(32vw, -30vh) scale(0.3);
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .backdrop,
+  .bigPlank {
+    animation: none;
+  }
 }

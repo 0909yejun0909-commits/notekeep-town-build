@@ -16,8 +16,8 @@ import { hash } from '@/lib/types';
 import {
   DEFAULT_MATERIAL, DEFAULT_WALL_COLOR, HOUSE_FOOTPRINT, ROOF_COLORS, STARTER_HOUSE_VARIANT, houseTextureKey,
 } from '@/lib/houseCatalog';
-import { houseFits } from '@/game/housePlacement';
-import { key, type WorldGrid } from '@/game/worldGrid';
+import { houseFits, treesInTheWay } from '@/game/housePlacement';
+import { key, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
 import { buildGround, GID_WATER, retileRoads, type Ground as GroundTiles } from '@/game/ground';
 import { placePonds, renderWater } from '@/game/water';
 import { placePlazas, renderPlazas, renderYards } from '@/game/townProps';
@@ -29,9 +29,9 @@ import { BIOME_BACKDROP, skin, skinAnim } from '@/game/biomeArt';
 import { ensureWinterTextures } from '@/game/winterArt';
 import { ensureDesertTextures } from '@/game/desertArt';
 import { setPlace } from '@/game/audio/music';
-import { setGround, type Ground } from '@/game/audio/sfx';
+import { setGround, sfx, type Ground } from '@/game/audio/sfx';
 import { getLabelSource, setLabelSource, type SceneLabel } from '@/game/sceneLabels';
-import { MINIMAP_TILE, getMinimapSource, setMinimapSource, type MinimapSource } from '@/game/minimap';
+import { MINIMAP_LAND, MINIMAP_TILE, getMinimapSource, setMinimapSource, type MinimapSource } from '@/game/minimap';
 import { askHost, currentPresences, mayBuild, setSelfPresence } from '@/lib/multiplayer/session';
 import { beamIn, beamOut } from '@/game/teleport';
 import {
@@ -39,7 +39,7 @@ import {
   type TownEdits, type TownProp, type TownTool,
 } from '@/lib/townEdits';
 import {
-  buildable, claimProp, cutTrees, drawProp, paintWater, waterable, drawTallGrass, paintable, paintRoads, placeProps, propCells,
+  buildable, claimProp, cutTrees, drawProp, fellTree, treeAt, paintWater, waterable, drawTallGrass, paintable, paintRoads, placeProps, propCells,
   releaseProp, renderTallGrass,
 } from '@/game/townEdits';
 import { spend, walletNow } from '@/lib/walletStore';
@@ -170,6 +170,9 @@ export default class OverworldScene extends Phaser.Scene {
     this.editingExterior = false;
     this.building = false;
     this.tool = null;
+    this.hover = null;
+    this.marked = [];
+    this.trunks = null;
     this.propObjects = new Map();
     this.paintObjects = new Map();
 
@@ -497,42 +500,30 @@ export default class OverworldScene extends Phaser.Scene {
       }));
   };
 
-  // The map shows the town, the land for sale next to it (under its cloud, a lighter white), and
-  // one plot's width of the cloud beyond: cropped to that, so it's drawn as large as it can be.
+  // The whole world, and which of it is the player's: the little map is cropped to that, the
+  // big one shades out the rest (components/Minimap.tsx).
   private minimapSource(world: WorldModel, grid: WorldGrid, player: Phaser.GameObjects.Sprite): MinimapSource {
-    let [x0, y0, x1, y1] = [grid.w, grid.h, 0, 0];
-    for (let y = 0; y < grid.h; y++) {
-      for (let x = 0; x < grid.w; x++) {
-        if (this.clouded(x, y) && !this.forSale.has(this.plotAtTile(x, y))) continue;
-        x0 = Math.min(x0, x);
-        y0 = Math.min(y0, y);
-        x1 = Math.max(x1, x + 1);
-        y1 = Math.max(y1, y + 1);
-      }
-    }
-    x0 = Math.max(0, x0 - PLOT);
-    y0 = Math.max(0, y0 - PLOT);
-    x1 = Math.min(grid.w, x1 + PLOT);
-    y1 = Math.min(grid.h, y1 + PLOT);
-    const w = Math.max(1, x1 - x0);
-    const h = Math.max(1, y1 - y0);
+    const { w, h } = grid;
     const tiles = new Uint8Array(w * h);
+    const land = new Uint8Array(w * h);
+    let [x0, y0, x1, y1] = [w, h, 0, 0];
     for (let y = 0; y < h; y++) {
       for (let x = 0; x < w; x++) {
-        const gx = x + x0;
-        const gy = y + y0;
-        const k = key(gx, gy);
-        tiles[y * w + x] = this.clouded(gx, gy)
-          ? this.forSale.has(this.plotAtTile(gx, gy)) ? MINIMAP_TILE.forSale : MINIMAP_TILE.cloud
-          : grid.water.has(k)
-            ? MINIMAP_TILE.water
-            : grid.road.has(k)
-              ? MINIMAP_TILE.road
-              : grid.plaza.has(k)
-                ? MINIMAP_TILE.plaza
-                : grid.blocked.has(k)
-                  ? MINIMAP_TILE.blocked
-                  : MINIMAP_TILE.grass;
+        const k = key(x, y);
+        // The forest at the world's edge is never anyone's, even next to bought land.
+        const edge = x < grid.forest || y < grid.forest || x >= w - grid.forest || y >= h - grid.forest;
+        const mine = !edge && !this.clouded(x, y);
+        if (mine) [x0, y0, x1, y1] = [Math.min(x0, x), Math.min(y0, y), Math.max(x1, x + 1), Math.max(y1, y + 1)];
+        land[y * w + x] = mine ? MINIMAP_LAND.open : !edge && this.forSale.has(this.plotAtTile(x, y)) ? MINIMAP_LAND.forSale : MINIMAP_LAND.locked;
+        tiles[y * w + x] = grid.water.has(k)
+          ? MINIMAP_TILE.water
+          : grid.road.has(k)
+            ? MINIMAP_TILE.road
+            : grid.plaza.has(k)
+              ? MINIMAP_TILE.plaza
+              : grid.blocked.has(k)
+                ? MINIMAP_TILE.blocked
+                : MINIMAP_TILE.grass;
       }
     }
     const byId = new Map(world.regions.flatMap((r) => r.houses.map((h) => [h.id, h] as const)));
@@ -543,24 +534,29 @@ export default class OverworldScene extends Phaser.Scene {
         h,
         biome: grid.biome,
         tiles,
+        land,
+        open: { x: x0, y: y0, w: Math.max(1, x1 - x0), h: Math.max(1, y1 - y0) },
+        plots: this.plots
+          .filter((p) => this.plotClouds.has(p.id))
+          .map((p) => ({ gx: p.x, gy: p.y, size: PLOT, forSale: this.forSale.has(p.id) })),
         houses: grid.houses.map((r) => ({
           id: r.houseId,
           name: byId.get(r.houseId)?.name ?? '',
-          gx: r.gx - x0,
-          gy: r.gy - y0,
+          gx: r.gx,
+          gy: r.gy,
           w: r.w,
           h: r.h,
           roof: byId.get(r.houseId)?.roofColor ?? 'red',
         })),
-        areas: grid.areas.map((a) => ({ name: a.region.name, gx: a.originGx - x0, gy: a.originGy - y0, w: a.width, h: a.height })),
+        areas: grid.areas.map((a) => ({ name: a.region.name, gx: a.originGx, gy: a.originGy, w: a.width, h: a.height })),
         townName: world.name,
       },
       frame: () => ({
-        player: { x: player.x / TILE - x0, y: player.y / TILE - 0.5 - y0 },
-        view: { x: cam.worldView.x / TILE - x0, y: cam.worldView.y / TILE - y0, w: cam.worldView.width / TILE, h: cam.worldView.height / TILE },
+        player: { x: player.x / TILE, y: player.y / TILE - 0.5 },
+        view: { x: cam.worldView.x / TILE, y: cam.worldView.y / TILE, w: cam.worldView.width / TILE, h: cam.worldView.height / TILE },
         peers: currentPresences()
           .filter(([, p]) => p.scene === 'overworld')
-          .map(([, p]) => ({ x: p.gx + 0.5 - x0, y: p.gy + 0.5 - y0 })),
+          .map(([, p]) => ({ x: p.gx + 0.5, y: p.gy + 0.5 })),
       }),
     };
   }
@@ -589,6 +585,7 @@ export default class OverworldScene extends Phaser.Scene {
   private onTownTool = ({ tool }: { tool: TownTool | null }) => {
     this.tool = tool;
     this.hover?.clear();
+    this.markTrees([]);
   };
 
   private message(text: string) {
@@ -614,6 +611,34 @@ export default class OverworldScene extends Phaser.Scene {
 
   // ------------------------------------------------------------ placing a new house
 
+  // Trees shown in red: in the way of a house, or about to be cut.
+  private marked: TreeRecord[] = [];
+  private trunks: Phaser.GameObjects.Graphics | null = null;
+
+  private markTrees(trees: TreeRecord[]) {
+    const tint = (t: TreeRecord, on: boolean) => {
+      for (const o of t.objects as Phaser.GameObjects.Image[]) if (o.active) on ? o.setTint(0xff7a6a) : o.clearTint();
+    };
+    for (const t of this.marked) if (!trees.includes(t)) tint(t, false);
+    for (const t of trees) if (!this.marked.includes(t)) tint(t, true);
+    this.marked = trees;
+    // The trunk's tiles too, over the clouds: at the edge of the land a cloud can hide a tree.
+    this.trunks?.clear();
+    if (trees.length === 0) return;
+    this.trunks ??= this.add.graphics().setDepth(1e6 - 1);
+    this.trunks.fillStyle(0xe43b44, 0.45).lineStyle(1, 0xffd0c8, 1);
+    for (const k of trees.flatMap((t) => t.cells)) {
+      const [x, y] = k.split(',').map(Number);
+      this.trunks.fillRect(x * TILE, y * TILE, TILE, TILE).strokeRect(x * TILE + 0.5, y * TILE + 0.5, TILE - 1, TILE - 1);
+    }
+  }
+
+  // The tree the axe is over. Not one on land still under the clouds: that isn't the player's yet.
+  private treeUnder(p: Phaser.Input.Pointer): TreeRecord | null {
+    const w = this.cameras.main.getWorldPoint(p.x, p.y);
+    return this.grid && treeAt(this.grid, w.x, w.y, (x, y) => !this.clouded(x, y));
+  }
+
   // A see-through copy of the new house follows the pointer, red where it can't go.
   private placing: { ghost: Phaser.GameObjects.Image; outline: Phaser.GameObjects.Graphics; at: { gx: number; gy: number } | null } | null = null;
 
@@ -632,6 +657,7 @@ export default class OverworldScene extends Phaser.Scene {
     this.placing?.ghost.destroy();
     this.placing?.outline.destroy();
     this.placing = null;
+    this.markTrees([]);
   };
 
   private onPlacePointer = (p: Phaser.Input.Pointer) => {
@@ -643,9 +669,14 @@ export default class OverworldScene extends Phaser.Scene {
     const gx = Math.round(wp.x / TILE - w / 2);
     const gy = Math.round(wp.y / TILE - h / 2);
     const water = Object.keys(this.town.ground).filter((k) => this.town.ground[k] === 'water');
-    const ok = houseFits(this.grid, variant, gx, gy, new Set([...this.town.props.flatMap(propCells), ...water]));
+    const fits = houseFits(this.grid, variant, gx, gy, new Set([...this.town.props.flatMap(propCells), ...water]));
+    // Trees have to be cut down first; the ones in the way are picked out in red.
+    const trees = fits ? treesInTheWay(this.grid, variant, gx, gy) : [];
+    this.markTrees(trees);
+    const ok = fits && trees.length === 0;
     const { ghost, outline } = this.placing;
-    ghost.setPosition(gx * TILE, gy * TILE).setVisible(true).setTint(ok ? 0xffffff : 0xff5a5a);
+    // Fainter over trees, so the ones to cut can be seen.
+    ghost.setPosition(gx * TILE, gy * TILE).setVisible(true).setTint(ok ? 0xffffff : 0xff5a5a).setAlpha(trees.length ? 0.3 : 0.75);
     outline
       .clear()
       .fillStyle(ok ? 0x63c74d : 0xe43b44, 0.25)
@@ -654,6 +685,9 @@ export default class OverworldScene extends Phaser.Scene {
       .strokeRect(gx * TILE + 1, gy * TILE + 1, w * TILE - 2, h * TILE - 2);
     this.placing.at = ok ? { gx, gy } : null;
     if (!p.isDown || p.event.type === 'pointermove' || p.event.type === 'mousemove') return;
+    if (trees.length > 0) {
+      return this.message(`Cut down the ${trees.length === 1 ? 'tree' : `${trees.length} trees`} in the way first, with the axe under Trees.`);
+    }
     if (!ok) return this.message("Something's in the way there. Find a spot where the house isn't red.");
     // The region it went in: the one under it, or the nearest.
     const cx = gx + w / 2, cy = gy + h / 2;
@@ -826,6 +860,18 @@ export default class OverworldScene extends Phaser.Scene {
 
   private onBuildPointer = (p: Phaser.Input.Pointer) => {
     if (!this.building || !this.tool || !this.grid || !this.hover || this.placing) return;
+    if (this.tool.kind === 'cut') {
+      const tree = this.treeUnder(p);
+      this.markTrees(tree ? [tree] : []);
+      if (!p.isDown || p.event.type === 'pointermove' || p.event.type === 'mousemove') return;
+      if (!tree) return this.message('Click a tree to cut it down.');
+      this.markTrees([]);
+      fellTree(this, this.grid, tree);
+      sfx('chop');
+      this.town.cut.push(tree.id);
+      this.saveTown();
+      return;
+    }
     const { gx, gy } = this.tileAt(p);
     const { cells, ok } = this.toolCells(gx, gy);
     this.hover.clear();
@@ -875,6 +921,7 @@ export default class OverworldScene extends Phaser.Scene {
     }
 
 
+    if (tool.kind !== 'ground') return;
     // Ground: only tiles that would change, and only what's paintable, are paid for.
     const paint = tool.paint;
     const cells: string[] = [];

@@ -12,10 +12,11 @@ export type TownProp = { item: TownPropId; gx: number; gy: number };
 export type TownTool =
   | { kind: 'prop'; item: TownPropId }
   | { kind: 'ground'; paint: GroundPaint }
+  | { kind: 'cut' }
   | { kind: 'remove' };
 
 export type TownEdits = {
-  // Anchor tiles ("x,y") of trees cut down, from when trees could be cut. Still honoured.
+  // Anchor tiles ("x,y") of trees cut down with the axe.
   cut: string[];
   // Plots of land bought, by plot ("i,j": PLOT-tile squares counted from the town's corner).
   plots: string[];

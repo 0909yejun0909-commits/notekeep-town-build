@@ -388,7 +388,7 @@ const STEPS: Step[] = [
     id: 'add-house',
     text: (
       <>
-        <p>Houses are free. Type a name, press Empty house, then click the town where it should go. It shows red where something's in the way.</p>
+        <p>Houses are free. Type a name, press Empty house, then click the town where it should go. It shows red where something&apos;s in the way; trees come down with the axe, under Trees.</p>
         <p>
           Already have notes on your computer? From a folder brings a whole folder in as a house: its notes become books
           on the shelf and its folders become rooms.

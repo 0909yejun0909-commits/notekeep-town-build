@@ -28,6 +28,14 @@ const thump: Play = (e, d, t) => {
   noise(e, d, t, { filter: 'lowpass', freq: 1200, dur: 0.06, gain: 0.3 });
 };
 
+// An axe going in, then the tree creaking over and landing.
+const chop: Play = (e, d, t) => {
+  noise(e, d, t, { filter: 'bandpass', freq: 1500, q: 1.5, dur: 0.05, gain: 0.5 });
+  tone(e, d, t, { wave: 'triangle', freq: 320, to: 140, dur: 0.07, gain: 0.45 });
+  noise(e, d, t + 0.4, { filter: 'lowpass', freq: 600, dur: 0.22, gain: 0.4 });
+  tone(e, d, t + 0.4, { wave: 'triangle', freq: 110, to: 55, dur: 0.18, gain: 0.4 });
+};
+
 const cushion: Play = (e, d, t) => {
   noise(e, d, t, { filter: 'lowpass', freq: 500, dur: 0.14, gain: 0.45 });
   tone(e, d, t, { wave: 'triangle', freq: 110, to: 75, dur: 0.12, gain: 0.3 });
@@ -74,6 +82,7 @@ const SOUNDS = {
   buy: both(phrase(PHRASES.buy), file(['coins'], 0.5)),
   error: phrase(PHRASES.error),
   place: thump,
+  chop,
   sit: both(cushion, file(['creak-1', 'creak-2'], 0.5)),
   lie: both(cushion, file(['cloth'], 0.5, 0.05)),
   move: phrase(PHRASES.move),

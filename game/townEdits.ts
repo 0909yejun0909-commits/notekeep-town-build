@@ -169,24 +169,44 @@ export function cutTree(g: WorldGrid, t: TreeRecord) {
   }
 }
 
+// A grove tree is also gone if it would stand where one was cut: a new house can shift the
+// groves around it by a tile, and cleared land must stay clear.
 export function cutTrees(g: WorldGrid, ids: Set<string>, border: boolean) {
-  for (const t of g.trees) if (t.border === border && !t.cut && ids.has(t.id)) cutTree(g, t);
+  for (const t of g.trees) {
+    if (t.border === border && !t.cut && (ids.has(t.id) || (!border && t.cells.some((k) => ids.has(k))))) cutTree(g, t);
+  }
 }
 
-// The standing tree on tile k, if any; on the forest ring, the nearest ring tree within a
-// tile or two, since its trees overlap and there's no one trunk per tile.
-export function treeAt(g: WorldGrid, k: string): TreeRecord | null {
-  const standing = g.trees.filter((t) => !t.cut);
+// The standing tree at a point in the world (in pixels): the one whose trunk is on that tile,
+// or else the frontmost one whose picture covers it, so clicking anywhere on a tree works.
+// Only trees standing wholly on land `mine` says is the player's.
+export function treeAt(g: WorldGrid, px: number, py: number, mine: (x: number, y: number) => boolean): TreeRecord | null {
+  const k = key(Math.floor(px / TILE), Math.floor(py / TILE));
+  const standing = g.trees.filter((t) => !t.cut && t.cells.length > 0 && t.cells.every((c) => mine(...xy(c))));
   const direct = standing.find((t) => t.cells.includes(k));
   if (direct) return direct;
-  const [x, y] = xy(k);
   let best: TreeRecord | null = null;
-  let bestD = 2.5;
+  let depth = -Infinity;
   for (const t of standing) {
-    if (!t.border) continue;
-    const [tx, ty] = xy(t.id);
-    const d = Math.hypot(tx + 0.5 - x, ty - y);
-    if (d < bestD) [best, bestD] = [t, d];
+    for (const o of t.objects as Phaser.GameObjects.Image[]) {
+      const b = o.getBounds();
+      // The frame has a little empty space at its sides, and more under the foot of the trunk.
+      if (o.depth <= depth || px < b.x + 3 || px > b.right - 3 || py < b.y + 3 || py > o.y + 4) continue;
+      [best, depth] = [t, o.depth];
+    }
   }
   return best;
+}
+
+// Cuts a tree with it seen to fall: its picture tips over from the foot of the trunk and fades.
+export function fellTree(scene: Phaser.Scene, g: WorldGrid, t: TreeRecord) {
+  const falling = t.objects as Phaser.GameObjects.Image[];
+  t.objects = [];
+  cutTree(g, t);
+  const side = xy(t.id)[0] % 2 ? -1 : 1;
+  for (const o of falling) {
+    o.clearTint();
+    scene.tweens.add({ targets: o, angle: 82 * side, duration: 420, ease: 'Quad.easeIn' });
+    scene.tweens.add({ targets: o, alpha: 0, delay: 400, duration: 260, onComplete: () => o.destroy() });
+  }
 }

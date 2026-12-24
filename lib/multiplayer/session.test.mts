@@ -26,10 +26,10 @@ function until(check: (s: SessionState) => boolean): Promise<SessionState> {
   });
 }
 
-function heard(room: Room, t: string): Promise<RoomEvent & { kind: 'message' }> {
+function heard(room: Room, t: string, when: (msg: any) => boolean = () => true): Promise<RoomEvent & { kind: 'message' }> {
   return new Promise((resolve) => {
     const off = room.on((e) => {
-      if (e.kind !== 'message' || e.msg.t !== t) return;
+      if (e.kind !== 'message' || e.msg.t !== t || !when(e.msg)) return;
       off();
       resolve(e);
     });
@@ -51,7 +51,8 @@ test('a live session announces itself, tracks peers and carries chat both ways',
   assert.equal(getSession().name, 'Ada');
 
   const guest = await Room.join(url, hostRoom.roomId, key);
-  const greeting = await heard(guest, 'presence');
+  // One sent before the host stood anywhere may still be on its way.
+  const greeting = await heard(guest, 'presence', (m) => m.scene !== null);
   assert.deepEqual(greeting.msg, { t: 'presence', name: 'Ada', scene: 'overworld', gx: 4, gy: 5, facing: 'up' });
 
   const moves: Array<[string, unknown]> = [];
