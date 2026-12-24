@@ -561,52 +561,52 @@ Read: [Oyez](https://www.oyez.org/) for short, fair case summaries, and the [Con
 Twelve questions, 18 minutes. Answers and reasons at the end.
 
 1. "The accumulation of all powers in the same hands may justly be pronounced the very definition of tyranny." The author would most support
-   a) a strong single executive
-   b) separation of powers
-   c) direct democracy
-   d) a return to the Articles
+   a) direct democracy
+   b) a strong single executive
+   c) a return to the Articles
+   d) separation of powers
 
 2. *Federalist No. 10* says the best way to deal with factions is to
-   a) ban them
-   b) make everyone agree
-   c) control their effects in a large republic
-   d) keep the country small
+   a) keep the country small
+   b) control their effects in a large republic
+   c) ban them
+   d) make everyone agree
 
 3. Which gives states the most freedom?
-   a) a categorical grant
-   b) a block grant
-   c) an unfunded mandate
+   a) an unfunded mandate
+   b) a categorical grant
+   c) a block grant
    d) a preemption
 
 4. *US v. Lopez* limited Congress's use of the
    a) supremacy clause
    b) commerce clause
-   c) equal protection clause
-   d) establishment clause
+   c) establishment clause
+   d) equal protection clause
 
 5. Which power belongs only to the Senate?
-   a) starting tax bills
-   b) impeaching
-   c) confirming judges
-   d) overriding vetoes
+   a) overriding vetoes
+   b) confirming judges
+   c) impeaching
+   d) starting tax bills
 
 6. A president who wants an agreement with another country without the Senate's vote can use
-   a) a treaty
+   a) an executive agreement
    b) a pocket veto
-   c) an executive agreement
+   c) a treaty
    d) cloture
 
 7. An agency writes detailed rules to carry out a clean water law. This is an example of
-   a) judicial review
-   b) discretionary rule-making authority
+   a) discretionary rule-making authority
+   b) judicial review
    c) logrolling
    d) patronage
 
 8. A public school punishes students for silently wearing protest pins. Which case best helps the students?
-   a) *Schenck v. US*
-   b) *Engel v. Vitale*
-   c) *Tinker v. Des Moines*
-   d) *New York Times v. US*
+   a) *Engel v. Vitale*
+   b) *Schenck v. US*
+   c) *New York Times v. US*
+   d) *Tinker v. Des Moines*
 
 9. *Gideon v. Wainwright* is an example of
    a) selective incorporation
@@ -615,34 +615,34 @@ Twelve questions, 18 minutes. Answers and reasons at the end.
    d) racial gerrymandering
 
 10. In a recession, a Keynesian economist would recommend
-    a) cutting government spending
-    b) raising taxes
-    c) more government spending
-    d) balancing the budget at once
+    a) raising taxes
+    b) balancing the budget at once
+    c) cutting government spending
+    d) more government spending
 
 11. The "free rider" problem explains why
-    a) people benefit from groups without joining
-    b) members of Congress are reelected
-    c) third parties lose
-    d) turnout is higher in presidential years
+    a) third parties lose
+    b) turnout is higher in presidential years
+    c) people benefit from groups without joining
+    d) members of Congress are reelected
 
 12. The winner-take-all system of electoral votes leads candidates to
     a) campaign equally in every state
-    b) focus on swing states
-    c) ignore large states
-    d) skip primaries
+    b) skip primaries
+    c) focus on swing states
+    d) ignore large states
 
 ## Answers
 
-1. **b.** Madison, *Federalist 47*. Power must be divided.
-2. **c.**
-3. **b.** Few strings.
+1. **d.** Madison, *Federalist 47*. Power must be divided.
+2. **b.**
+3. **c.** Few strings.
 4. **b.**
-5. **c.** The House does (a) and (b), and both do (d).
-6. **c.**
-7. **b.**
-8. **c.** Silent, symbolic, no disruption.
+5. **b.** The House does (d) and (c), and both do (a).
+6. **a.**
+7. **a.**
+8. **d.** Silent, symbolic, no disruption.
 9. **a.** The 6th Amendment applied to states through the 14th.
-10. **c.**
-11. **a.**
-12. **b.**
+10. **d.**
+11. **c.**
+12. **c.**

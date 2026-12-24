@@ -923,88 +923,88 @@ A free textbook: [OpenStax Chemistry 2e](https://openstax.org/details/books/chem
 Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the end.
 
 1. Which has the smallest radius?
-   a) Na⁺
-   b) Mg²⁺
-   c) F⁻
+   a) Mg²⁺
+   b) F⁻
+   c) Na⁺
    d) O²⁻
 
 2. The first four ionization energies of an element are 738, 1451, 7733 and 10,540 kJ/mol. It's in group
-   a) 1
-   b) 2
-   c) 13
-   d) 14
+   a) 13
+   b) 14
+   c) 2
+   d) 1
 
 3. The bond angle in NF₃ is closest to
-   a) 90°
-   b) 102°
-   c) 120°
-   d) 180°
+   a) 102°
+   b) 90°
+   c) 180°
+   d) 120°
 
 4. Which has the highest boiling point?
-   a) CH₃CH₃
-   b) CH₃F
-   c) CH₃OH
-   d) CH₄
+   a) CH₄
+   b) CH₃OH
+   c) CH₃F
+   d) CH₃CH₃
 
 5. A rigid flask of gas is heated from 27°C to 327°C. The pressure
    a) goes up 12 times
-   b) doubles
-   c) stays the same
-   d) goes up by 300 atm
+   b) stays the same
+   c) goes up by 300 atm
+   d) doubles
 
 6. The net ionic equation for HF(aq) with NaOH(aq) is
-   a) H⁺ + OH⁻ → H₂O
+   a) HF + NaOH → NaF + H₂O
    b) HF + OH⁻ → F⁻ + H₂O
-   c) HF + NaOH → NaF + H₂O
-   d) Na⁺ + F⁻ → NaF
+   c) Na⁺ + F⁻ → NaF
+   d) H⁺ + OH⁻ → H₂O
 
 7. For A → products, a plot of ln[A] against time is a straight line. After three half-lives, the fraction left is
-   a) 1/3
-   b) 1/6
-   c) 1/8
-   d) 0
+   a) 1/8
+   b) 0
+   c) 1/3
+   d) 1/6
 
 8. N₂O₄(g) ⇄ 2NO₂(g) is endothermic. Which change increases K?
-   a) adding N₂O₄
+   a) a catalyst
    b) a bigger container
    c) raising the temperature
-   d) a catalyst
+   d) adding N₂O₄
 
 9. A buffer contains equal moles of HA and A⁻, pKa 4.2. After a little strong acid is added, the pH is
-   a) 7.0
-   b) slightly above 4.2
-   c) exactly 4.2
-   d) slightly below 4.2
+   a) slightly above 4.2
+   b) slightly below 4.2
+   c) 7.0
+   d) exactly 4.2
 
 10. Which salt makes a basic solution?
-    a) NH₄Cl
-    b) KNO₃
+    a) KNO₃
+    b) NH₄Cl
     c) NaCH₃COO
     d) NaCl
 
 11. A reaction has ΔH > 0 and ΔS > 0. It's thermodynamically favorable
     a) always
     b) never
-    c) only at high temperature
-    d) only at low temperature
+    c) only at low temperature
+    d) only at high temperature
 
 12. In a cell, Ag⁺/Ag (+0.80 V) and Fe²⁺/Fe (−0.44 V). While it runs
     a) the Ag electrode loses mass
-    b) electrons flow from Ag to Fe
-    c) the voltage starts at 1.24 V under standard conditions
-    d) Fe²⁺ is reduced
+    b) Fe²⁺ is reduced
+    c) electrons flow from Ag to Fe
+    d) the voltage starts at 1.24 V under standard conditions
 
 ## Answers
 
-1. **b.** All have 10 electrons. Mg has the most protons of these.
-2. **b.** The jump is after the second.
-3. **b.** Four groups with one lone pair: under 109.5°.
-4. **c.** Hydrogen bonds: H attached to O. In CH₃F the H's are on carbon.
-5. **b.** 300 K to 600 K.
+1. **a.** All have 10 electrons. Mg has the most protons of these.
+2. **c.** The jump is after the second.
+3. **a.** Four groups with one lone pair: under 109.5°.
+4. **b.** Hydrogen bonds: H attached to O. In CH₃F the H's are on carbon.
+5. **d.** 300 K to 600 K.
 6. **b.** HF is weak, so keep it whole.
-7. **c.** (1/2)³.
+7. **a.** (1/2)³.
 8. **c.** Only temperature changes K. (b) shifts it but leaves K alone.
-9. **d.** Some A⁻ becomes HA, so the ratio drops a bit.
+9. **b.** Some A⁻ becomes HA, so the ratio drops a bit.
 10. **c.** Acetate comes from a weak acid and takes H⁺ from water.
-11. **c.** −TΔS must outweigh ΔH.
-12. **c.** 0.80 − (−0.44) = 1.24. Fe is the anode and loses mass, and electrons go from Fe to Ag.
+11. **d.** −TΔS must outweigh ΔH.
+12. **d.** 0.80 − (−0.44) = 1.24. Fe is the anode and loses mass, and electrons go from Fe to Ag.

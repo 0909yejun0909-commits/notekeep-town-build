@@ -823,88 +823,88 @@ Check a video's date. Anything before 2026 may describe the old essay choices.
 Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
 
 1. Which best explains the shift from indentured servants to enslaved Africans in the Chesapeake after 1676?
-   a) the invention of the cotton gin
+   a) the end of tobacco farming
    b) planters' fear of rebellion by freed servants, and fewer English migrants
-   c) a law banning servitude
-   d) the end of tobacco farming
+   c) the invention of the cotton gin
+   d) a law banning servitude
 
 2. The end of "salutary neglect" after 1763 was mainly a result of
-   a) Britain's war debt
-   b) the Declaration of Independence
-   c) the Navigation Acts being cancelled
-   d) French demands
+   a) French demands
+   b) the Navigation Acts being cancelled
+   c) the Declaration of Independence
+   d) Britain's war debt
 
 3. Shays' Rebellion and the Whiskey Rebellion differed most in
-   a) their location near the sea
-   b) how strongly the national government could respond
-   c) the use of enslaved soldiers
+   a) the use of enslaved soldiers
+   b) their location near the sea
+   c) how strongly the national government could respond
    d) being about slavery
 
 4. The Second Great Awakening most directly encouraged
-   a) the Federalist Party
-   b) reform movements such as abolition and temperance
-   c) the end of tariffs
-   d) Indian removal
+   a) Indian removal
+   b) the end of tariffs
+   c) the Federalist Party
+   d) reform movements such as abolition and temperance
 
 5. The Kansas-Nebraska Act angered many northerners because it
-   a) banned slavery in the West
+   a) ended the Fugitive Slave Act
    b) opened land to slavery where the Missouri Compromise had banned it
-   c) admitted California
-   d) ended the Fugitive Slave Act
+   c) banned slavery in the West
+   d) admitted California
 
 6. Sharecropping in the postwar South most often led to
-   a) land ownership for freed people
-   b) quick industrial growth
+   a) quick industrial growth
+   b) higher cotton prices
    c) long-term debt and dependence
-   d) higher cotton prices
+   d) land ownership for freed people
 
 7. The Populists of the 1890s wanted
-   a) a stricter gold standard
+   a) an end to farming subsidies
    b) free coinage of silver and government control of railroads
    c) Prohibition only
-   d) an end to farming subsidies
+   d) a stricter gold standard
 
 8. Muckrakers such as Upton Sinclair helped bring about
-   a) the Pure Food and Drug Act
-   b) the Dawes Act
-   c) the Sherman Act
-   d) Social Security
+   a) the Sherman Act
+   b) Social Security
+   c) the Dawes Act
+   d) the Pure Food and Drug Act
 
 9. The most lasting effect of the New Deal was
-   a) ending unemployment by 1937
-   b) a larger federal role in the economy and people's welfare
+   a) a larger federal role in the economy and people's welfare
+   b) equal pay for women
    c) the end of the two-party system
-   d) equal pay for women
+   d) ending unemployment by 1937
 
 10. The policy of containment is best shown by
     a) the Neutrality Acts
-    b) the Marshall Plan
-    c) the Fourteen Points
+    b) the Fourteen Points
+    c) the Marshall Plan
     d) the Open Door notes
 
 11. The Voting Rights Act of 1965 followed most directly from
-    a) the Montgomery bus boycott
-    b) the marches at Selma
+    a) the marches at Selma
+    b) Freedom Summer in 1955
     c) *Plessy v. Ferguson*
-    d) Freedom Summer in 1955
+    d) the Montgomery bus boycott
 
 12. The rise of the conservative movement in the 1970s was helped by
     a) stagflation and distrust of government
-    b) the success of the Great Society
-    c) the end of the Cold War
-    d) the New Deal coalition growing
+    b) the New Deal coalition growing
+    c) the success of the Great Society
+    d) the end of the Cold War
 
 ## Answers
 
 1. **b.** Bacon's Rebellion. The cotton gin came in 1793.
-2. **a.**
-3. **b.** Under the Articles Congress could do little. Under the Constitution Washington sent an army.
-4. **b.**
+2. **d.**
+3. **c.** Under the Articles Congress could do little. Under the Constitution Washington sent an army.
+4. **d.**
 5. **b.** Popular sovereignty replaced the 36°30′ line.
 6. **c.**
 7. **b.**
-8. **a.** 1906.
-9. **b.** Unemployment was still about 14% in 1937.
-10. **b.** Aid to stop communism from spreading in Europe.
-11. **b.** March 1965. (d) has the wrong date: it was 1964.
+8. **d.** 1906.
+9. **a.** Unemployment was still about 14% in 1937.
+10. **c.** Aid to stop communism from spreading in Europe.
+11. **a.** March 1965. (b) has the wrong date: it was 1964.
 12. **a.**

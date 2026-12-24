@@ -778,40 +778,40 @@ Say the answer before you look. These work at your study desk too.
 Twelve questions, 24 minutes. Use g = 10 m/s². Answers and reasons at the end.
 
 1. A ball is thrown straight up. At the top
-   a) v = 0 and a = 0
+   a) v = 10 m/s down
    b) v = 0 and a = 10 m/s² down
-   c) v is up and a is down
-   d) v = 10 m/s down
+   c) v = 0 and a = 0
+   d) v is up and a is down
 
 2. A car brakes from speed v and stops in distance d. From 3v, with the same brakes, it stops in
-   a) 3d
-   b) 6d
+   a) d√3
+   b) 3d
    c) 9d
-   d) d√3
+   d) 6d
 
 3. A ball rolls off a table at 4 m/s from a height of 1.25 m. It lands how far from the table?
-   a) 1 m
-   b) 2 m
+   a) 2 m
+   b) 1 m
    c) 4 m
    d) 5 m
 
 4. A 50 N box doesn't move while you push it with 15 N on a level floor (μₛ = 0.4). Friction is
-   a) 20 N
-   b) 15 N
-   c) 5 N
-   d) 0
+   a) 15 N
+   b) 20 N
+   c) 0
+   d) 5 N
 
 5. A 2 kg and a 3 kg block touch on a smooth floor. You push the 2 kg one with 10 N toward the other. The force between them is
-   a) 10 N
-   b) 6 N
-   c) 5 N
+   a) 6 N
+   b) 5 N
+   c) 10 N
    d) 4 N
 
 6. A satellite moves to an orbit with 4 times the radius. Its speed becomes
-   a) 1/4
-   b) 1/2
-   c) 2 times
-   d) 4 times
+   a) 4 times
+   b) 2 times
+   c) 1/4
+   d) 1/2
 
 7. A 1 kg block slides from rest down a smooth 0.8 m high ramp and squashes a spring with k = 400 N/m. The greatest squash is
    a) 0.04 m
@@ -820,46 +820,46 @@ Twelve questions, 24 minutes. Use g = 10 m/s². Answers and reasons at the end.
    d) 2.0 m
 
 8. A 3 kg cart at 4 m/s sticks to a 1 kg cart at rest. How much kinetic energy is lost?
-   a) 0
-   b) 6 J
-   c) 12 J
-   d) 18 J
+   a) 12 J
+   b) 18 J
+   c) 6 J
+   d) 0
 
 9. A uniform 4 m board of weight 100 N rests on supports at its two ends. A 200 N child stands 1 m from the left end. The *left* support pushes with
    a) 100 N
-   b) 150 N
-   c) 200 N
-   d) 250 N
+   b) 200 N
+   c) 250 N
+   d) 150 N
 
 10. A hoop and a solid disk with the same mass and radius roll from rest down a ramp. At the bottom
-    a) the hoop is faster
-    b) the disk is faster
-    c) same speed, since the mass is the same
-    d) the hoop has more total energy
+    a) same speed, since the mass is the same
+    b) the hoop is faster
+    c) the hoop has more total energy
+    d) the disk is faster
 
 11. A block on a spring has period T. Double the mass *and* double the amplitude. The new period is
-    a) T
-    b) √2 T
+    a) 2√2 T
+    b) T
     c) 2T
-    d) 2√2 T
+    d) √2 T
 
 12. A block floats with 3/4 of its volume under water. Its density is
     a) 250 kg/m³
-    b) 750 kg/m³
-    c) 1000 kg/m³
+    b) 1000 kg/m³
+    c) 750 kg/m³
     d) 1333 kg/m³
 
 ## Answers
 
 1. **b.**
 2. **c.** d depends on v².
-3. **b.** 1.25 = 5t² → 0.5 s. 4 × 0.5.
-4. **b.** Static friction matches the push. 20 N is only its limit.
-5. **b.** a = 10/5 = 2 m/s². The 3 kg block needs 3 × 2.
-6. **b.** v = √(GM/r).
+3. **a.** 1.25 = 5t² → 0.5 s. 4 × 0.5.
+4. **a.** Static friction matches the push. 20 N is only its limit.
+5. **a.** a = 10/5 = 2 m/s². The 3 kg block needs 3 × 2.
+6. **d.** v = √(GM/r).
 7. **b.** mgh = 8 J = ½(400)x² → x² = 0.04.
-8. **b.** Before: 24 J. v = 3 m/s. After: ½(4)(9) = 18 J.
-9. **c.** Around the right end: F(4) = 100(2) + 200(3) = 800.
-10. **b.** Less of its energy goes into spinning. Total energies are equal.
-11. **b.** Amplitude doesn't matter.
-12. **b.** 3/4 of water's 1000.
+8. **c.** Before: 24 J. v = 3 m/s. After: ½(4)(9) = 18 J.
+9. **b.** Around the right end: F(4) = 100(2) + 200(3) = 800.
+10. **d.** Less of its energy goes into spinning. Total energies are equal.
+11. **d.** Amplitude doesn't matter.
+12. **c.** 3/4 of water's 1000.

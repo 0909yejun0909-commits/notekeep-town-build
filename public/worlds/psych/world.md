@@ -606,46 +606,46 @@ The course changed in 2024-25, so older videos may cover things no longer tested
 Fourteen questions, 16 minutes. Answers and reasons at the end.
 
 1. After an accident a woman understands what's said to her but speaks slowly, in broken words. The damage is probably in
-   a) Wernicke's area
-   b) Broca's area
+   a) Broca's area
+   b) Wernicke's area
    c) the occipital lobe
    d) the cerebellum
 
 2. A drug that blocks receptors for a neurotransmitter is
-   a) an agonist
-   b) an antagonist
-   c) a reuptake inhibitor
-   d) a hormone
+   a) an antagonist
+   b) a hormone
+   c) an agonist
+   d) a reuptake inhibitor
 
 3. You jump at a loud noise and your heart races. Which system calms you afterward?
-   a) somatic
-   b) sympathetic
-   c) parasympathetic
-   d) central
+   a) central
+   b) parasympathetic
+   c) somatic
+   d) sympathetic
 
 4. After news of a shark attack, people overestimate the danger of sharks. This is
-   a) the availability heuristic
-   b) anchoring
-   c) functional fixedness
-   d) the gambler's fallacy
+   a) anchoring
+   b) the gambler's fallacy
+   c) the availability heuristic
+   d) functional fixedness
 
 5. You keep typing your old password when you try to remember your new one. This is
-   a) retroactive interference
-   b) proactive interference
-   c) encoding failure
-   d) the spacing effect
+   a) encoding failure
+   b) retroactive interference
+   c) the spacing effect
+   d) proactive interference
 
 6. A child sees water poured into a taller glass and says there's more now. The child lacks
-   a) object permanence
+   a) conservation
    b) attachment
-   c) conservation
-   d) a schema
+   c) a schema
+   d) object permanence
 
 7. A mother stops nagging when the room is clean, so her son cleans more often. For the son, this is
-   a) positive reinforcement
-   b) negative reinforcement
-   c) positive punishment
-   d) negative punishment
+   a) negative punishment
+   b) positive punishment
+   c) positive reinforcement
+   d) negative reinforcement
 
 8. A slot machine pays after an unpredictable number of plays. The schedule is
    a) fixed ratio
@@ -654,34 +654,34 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    d) variable interval
 
 9. "He failed because he's lazy; I failed because the test was unfair." This shows
-   a) groupthink
-   b) the actor-observer bias
-   c) the halo effect
-   d) deindividuation
+   a) deindividuation
+   b) groupthink
+   c) the actor-observer bias
+   d) the halo effect
 
 10. A man angry with his boss goes home and shouts at his dog. Freud would call it
-    a) projection
-    b) displacement
-    c) regression
-    d) denial
+    a) denial
+    b) regression
+    c) projection
+    d) displacement
 
 11. "My heart is pounding, so I must be afraid" fits which theory best?
     a) Cannon-Bard
     b) James-Lange
-    c) Lazarus
-    d) drive reduction
+    c) drive reduction
+    d) Lazarus
 
 12. A person hears voices that aren't there. This is
     a) a negative symptom
-    b) a positive symptom
-    c) a compulsion
+    b) a compulsion
+    c) a positive symptom
     d) dissociation
 
 13. Researchers find r = −0.85 between screen time at night and hours of sleep. They can say
-    a) screens cause less sleep
-    b) the two are weakly related
-    c) people with more screen time tend to sleep less
-    d) sleep causes less screen time
+    a) people with more screen time tend to sleep less
+    b) sleep causes less screen time
+    c) the two are weakly related
+    d) screens cause less sleep
 
 14. The main purpose of random *assignment* is to
     a) make the sample represent the population
@@ -691,17 +691,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
 
 ## Answers
 
-1. **b.** Broken speech, good understanding.
-2. **b.**
-3. **c.**
-4. **a.** Easy to recall seems common.
-5. **b.** *Old* gets in the way of new.
-6. **c.**
-7. **b.** Something unpleasant is removed and the behavior goes up.
+1. **a.** Broken speech, good understanding.
+2. **a.**
+3. **b.**
+4. **c.** Easy to recall seems common.
+5. **d.** *Old* gets in the way of new.
+6. **a.**
+7. **d.** Something unpleasant is removed and the behavior goes up.
 8. **b.** Number of plays, unpredictable.
-9. **b.** Personality for them, situation for me.
-10. **b.** A safer target.
+9. **c.** Personality for them, situation for me.
+10. **d.** A safer target.
 11. **b.** Body first, then the feeling.
-12. **b.** Something *added*.
-13. **c.** Strong, but a correlation. It never shows cause.
+12. **c.** Something *added*.
+13. **a.** Strong, but a correlation. It never shows cause.
 14. **b.** (a) is random *sampling*.

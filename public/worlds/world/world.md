@@ -719,77 +719,77 @@ Anything filmed before 2026 may describe the old essay choices.
 Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
 
 1. Champa rice mattered in Song China because it
-   a) was used as money
-   b) allowed more harvests and population growth
-   c) replaced the civil service exam
-   d) came from the Americas
+   a) allowed more harvests and population growth
+   b) came from the Americas
+   c) was used as money
+   d) replaced the civil service exam
 
 2. Merchants in the Indian Ocean formed diaspora communities mainly because
-   a) they were forced out of their homes
+   a) the Mongols required it
    b) they had to wait for monsoon winds to change
-   c) the Mongols required it
-   d) camels couldn't cross the sea
+   c) camels couldn't cross the sea
+   d) they were forced out of their homes
 
 3. One effect of Mongol rule across Eurasia was
-   a) the end of the Silk Roads
-   b) safer long-distance trade
+   a) safer long-distance trade
+   b) the first joint-stock companies
    c) the spread of Christianity to China's majority
-   d) the first joint-stock companies
+   d) the end of the Silk Roads
 
 4. The devshirme system gave Ottoman sultans
-   a) tax income from trade
-   b) loyal soldiers and officials without local ties
-   c) control of Persia
-   d) printing presses
+   a) control of Persia
+   b) tax income from trade
+   c) printing presses
+   d) loyal soldiers and officials without local ties
 
 5. In the 1500s and 1600s much of the silver mined in Spanish America ended up in
-   a) Russia
-   b) China
+   a) China
+   b) Russia
    c) West Africa
    d) Japan
 
 6. The Haitian Revolution was different from other Atlantic revolutions because
    a) it was led by Creole landowners
-   b) enslaved people won freedom and independence
+   b) it had no Enlightenment influence
    c) it kept its king
-   d) it had no Enlightenment influence
+   d) enslaved people won freedom and independence
 
 7. Japan's government began the Meiji reforms mainly to
-   a) avoid being dominated by Western powers
-   b) spread Buddhism
-   c) restore the shogun
+   a) spread Buddhism
+   b) restore the shogun
+   c) avoid being dominated by Western powers
    d) join the Ottoman Empire
 
 8. The Berlin Conference of 1884-85
    a) ended the First World War
    b) set rules for Europeans claiming land in Africa
-   c) freed the Congo
-   d) united Germany
+   c) united Germany
+   d) freed the Congo
 
 9. Governments' response to the Great Depression in the USSR and the US had in common
-   a) collectivizing farms
+   a) ending all trade
    b) more government involvement in the economy
-   c) one-party rule
-   d) ending all trade
+   c) collectivizing farms
+   d) one-party rule
 
 10. Leaders such as Nehru and Nkrumah supported the Non-Aligned Movement to
-    a) join NATO
-    b) stay independent of both superpowers
-    c) bring back empires
-    d) spread communism
+    a) spread communism
+    b) bring back empires
+    c) stay independent of both superpowers
+    d) join NATO
 
 11. Algeria's independence was more violent than Ghana's largely because Algeria had
     a) no natural resources
-    b) a large population of European settlers
-    c) been neutral in the Second World War
-    d) no independence movement
+    b) been neutral in the Second World War
+    c) no independence movement
+    d) a large population of European settlers
 
 12. The Green Revolution refers to
-    a) environmental protests
-    b) high-yield crops and fertilizers
-    c) independence movements in Africa
-    d) solar energy
+    a) independence movements in Africa
+    b) solar energy
+    c) high-yield crops and fertilizers
+    d) environmental protests
 
 ## Answers
 
-1. **b.** 2. **b.** 3. **b.** The Pax Mongolica. 4. **b.** 5. **b.** Through Manila and Europe, since China collected taxes in silver. 6. **b.** 7. **a.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **b.** 11. **b.** 12. **b.**
+1. **a.** 2. **b.** 3. **a.** The Pax Mongolica. 4. **d.** 5. **a.** Through Manila and Europe, since China collected taxes in silver. 6. **d.** 7. **c.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **c.** 11. **d.** 12. **c.**
