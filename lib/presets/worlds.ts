@@ -35,37 +35,37 @@ export const PRESETS: Preset[] = [
   {
     id: 'debate', code: 'DEBATE', name: 'Debate', group: 'activity', biome: 'forest', style: 'oldtown',
     blurb: 'Formats, building a case, evidence, speaking, rebuttals and tournament day.',
-    rooms: ['clubroom', 'debate', 'library', 'theater', 'drills', 'debate'],
+    rooms: ['clubroom', 'debate', 'library', 'theater', 'drills', 'gym'],
   },
   {
     id: 'mun', code: 'MODEL-UN', name: 'Model UN', group: 'activity', biome: 'snow', style: 'campus',
-    blurb: 'From your first conference to resolutions, caucuses and crisis committees.',
-    rooms: ['mun', 'library', 'council', 'mun', 'newsroom', 'council'],
+    blurb: 'Research, speeches, caucuses, resolutions, crisis committees and winning awards.',
+    rooms: ['mun', 'library', 'theater', 'council', 'newsroom', 'court', 'mun'],
   },
   {
     id: 'deca', code: 'DECA', name: 'DECA', group: 'activity', biome: 'desert', style: 'campus',
-    blurb: 'Picking an event, the exam, role-plays, marketing, finance, projects.',
-    rooms: ['clubroom', 'study', 'business', 'cafe', 'bank', 'business'],
+    blurb: 'The exam, role-plays, business know-how, written events and practice cases.',
+    rooms: ['clubroom', 'study', 'business', 'bank', 'cafe', 'business'],
   },
   {
     id: 'mocktrial', code: 'MOCK-TRIAL', name: 'Mock Trial', group: 'activity', biome: 'forest', style: 'oldtown',
-    blurb: 'How a trial works, case theory, examinations, objections and witnesses.',
-    rooms: ['court', 'library', 'theater', 'court', 'museum', 'backstage'],
+    blurb: 'Case theory, openings, witnesses, objections and hearsay, closings, drills.',
+    rooms: ['court', 'library', 'theater', 'museum', 'court', 'backstage'],
   },
   {
     id: 'robotics', code: 'ROBOTICS', name: 'Robotics', group: 'activity', biome: 'desert', style: 'village',
-    blurb: 'The season, strategy, building, programming and competition day.',
-    rooms: ['clubroom', 'council', 'workshop', 'code', 'newsroom', 'gym'],
+    blurb: 'Strategy, drivetrains, mechanisms, wiring, code, awards and competition day.',
+    rooms: ['clubroom', 'council', 'workshop', 'workshop', 'lab', 'code', 'newsroom', 'gym'],
   },
   {
     id: 'leadership', code: 'LEADERSHIP', name: 'Leadership', group: 'activity', biome: 'forest', style: 'village',
-    blurb: 'Starting a club, student council, events, service and leading people.',
-    rooms: ['clubroom', 'council', 'service', 'greenhouse', 'lounge'],
+    blurb: 'Starting a club, leading people, events, service, speaking and looking after yourself.',
+    rooms: ['clubroom', 'council', 'cafe', 'service', 'theater', 'greenhouse'],
   },
   {
     id: 'college', code: 'COLLEGE', name: 'College Apps', group: 'activity', biome: 'snow', style: 'village',
-    blurb: 'Activities, essays, tests, interviews and paying for it.',
-    rooms: ['lounge', 'study', 'library', 'mathroom', 'cafe', 'bank'],
+    blurb: 'Your list, activities, essays, tests, interviews, paying for it and choosing.',
+    rooms: ['lounge', 'clubroom', 'library', 'study', 'cafe', 'bank', 'lounge'],
   },
   {
     id: 'calc', code: 'AP-CALC', name: 'AP Calculus AB', group: 'course', biome: 'desert', style: 'campus',
@@ -104,13 +104,13 @@ export const PRESETS: Preset[] = [
   },
   {
     id: 'gov', code: 'AP-GOV', name: 'AP US Government', group: 'course', biome: 'forest', style: 'campus',
-    blurb: 'The Constitution, the branches, rights and cases, beliefs and elections.',
-    rooms: ['library', 'council', 'court', 'newsroom', 'debate', 'study'],
+    blurb: 'The documents, the branches, rights and cases, elections, and the four free responses.',
+    rooms: ['library', 'council', 'court', 'newsroom', 'debate', 'study', 'study'],
   },
   {
     id: 'lang', code: 'AP-LANG', name: 'AP English Lang', group: 'course', biome: 'snow', style: 'oldtown',
-    blurb: 'Rhetoric, evidence, reasoning, style and the three essays.',
-    rooms: ['theater', 'museum', 'debate', 'art', 'newsroom', 'study'],
+    blurb: 'Reading like a writer, the three essays, style, multiple choice and practice passages.',
+    rooms: ['theater', 'debate', 'museum', 'clubroom', 'newsroom', 'art', 'library', 'study'],
   },
 ];
 
@@ -131,7 +131,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten, so a player with an older copy is told there's a
 // newer one (they choose whether to start over for it).
-export const WORLDS_VERSION = 2;
+export const WORLDS_VERSION = 3;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

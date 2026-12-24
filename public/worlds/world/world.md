@@ -535,7 +535,7 @@ Reggae, Bollywood, K-pop, hip-hop, World Cup, Olympics, social media. *Is it ble
 > **No points:** "Medical advances changed life expectancy and gave people opportunities." (Which ones? When?)
 >
 > **Points:** "The **Green Revolution** introduced high-yield wheat to **India** in the 1960s, *which* ended its dependence on imported grain. **However**, small farmers who couldn't afford fertilizer often lost their land, **so** the change helped some far more than others."
-=== Unit 10 The Exam/How the Exam Works Now
+=== Unit Review The Exam/How the Exam Works Now
 Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). Fully digital: you type in the Bluebook app.
 
 | Part | | Time | Worth |
@@ -564,7 +564,7 @@ Environment, Culture, Government, Economy, Social structure, Technology. Wheneve
 > **Comparison:** "**Both** ... **however** ... **because** ..."
 >
 > **Change:** "From X to Y, A changed ... **while** B stayed ..."
-=== Unit 10 The Exam/The DBQ With an Example
+=== Unit Review The Exam/The DBQ With an Example
 | Point | How |
 |---|---|
 | **Thesis** (1) | Claim plus reasons |
@@ -594,7 +594,7 @@ That one paragraph uses the document, sources it, *and* argues.
 > "Before 1850, trade within Africa moved mostly by foot, camel and river, and Europeans held only coastal forts. After the Industrial Revolution, factories in Britain and France demanded raw materials, and steamships and quinine let them move inland. In 1884-85 the Berlin Conference divided the continent."
 
 **Right before, and connected.** Not "since the beginning of time".
-=== Unit 10 The Exam/Mistakes, Plan and Channels
+=== Unit Review The Exam/Mistakes, Plan and Channels
 ## What the 2025 graders saw
 
 - **Wrong place:** asked about the Americas, answered about Africa

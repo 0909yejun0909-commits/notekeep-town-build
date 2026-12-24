@@ -832,7 +832,7 @@ Uses electricity to force an unfavorable reaction. **q = It**, then divide by F 
 4. K = 1. What's ΔG°?
 
 **Answers:** 1. **1.06 V**, nickel. 2. −50 + 29.8 = **−20.2, yes**; −50 + 60 = **+10, no**. 3. **Positive**. 4. **0**.
-=== Unit 10 The Exam/How the Exam Works
+=== Unit Review The Exam/How the Exam Works
 Checked against the College Board's page for the **May 2027** exam (Thursday, May 6).
 
 | Section | Questions | Time | Worth |
@@ -862,7 +862,7 @@ Calculators are allowed throughout, and you get a periodic table and formula she
 > "Compound Y has the higher boiling point (**claim**). It has 74 electrons and X has 58 (**evidence**). More electrons make the cloud more polarizable, so dispersion forces between molecules are stronger and take more energy to overcome (**reason**)."
 
 Two or three sentences. Stop when you've answered. Extra wrong statements can cancel a right one.
-=== Unit 10 The Exam/What Loses Points
+=== Unit Review The Exam/What Loses Points
 Straight from the College Board's report on the 2025 exam.
 
 | They wrote | Problem |
@@ -893,7 +893,7 @@ Know these tools and why you'd choose them:
 | Beaker | Holding, never measuring |
 
 **For any error question:** which measurement's wrong → which way → follow it through the formula to the answer.
-=== Unit 10 The Exam/Six Weeks and Channels
+=== Unit Review The Exam/Six Weeks and Channels
 | Week | Topics | Every day |
 |---|---|---|
 | 1 | Units 1 and 2 | 5 mole problems, 3 Lewis structures |

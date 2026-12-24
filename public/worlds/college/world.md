@@ -247,7 +247,7 @@ Be honest and a bit surprising. Nobody believes everyone's favorite book is *Uly
 ## Reuse, carefully
 
 Group similar questions across colleges and write one strong version of each. **Then check the college's name.** Wrong names happen every year.
-=== Unit 4 Tests/SAT or ACT?
+=== Unit 4 Tests/SAT or ACT
 Many colleges are **test-optional**, some require scores again, and some don't look at all. Check each one's own page this year.
 
 ## Side by side

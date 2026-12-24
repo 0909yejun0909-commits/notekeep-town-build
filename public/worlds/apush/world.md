@@ -670,7 +670,7 @@ Reagan's arms buildup, Gorbachev's reforms, and unrest in eastern Europe. **Berl
 - **Deregulation:** removing government rules on business
 - **NAFTA:** 1994 trade agreement with Canada and Mexico
 - **Moral Majority:** 1979 religious conservative group active in politics
-=== Unit 10 The Exam/How the Exam Works Now
+=== Unit Review The Exam/How the Exam Works Now
 Checked against the College Board's page for the **May 2027** exam (Friday, May 7). It's fully digital, typed in the Bluebook app.
 
 | Part | | Time | Worth |
@@ -699,7 +699,7 @@ Each has a, b and c, one point each. **No thesis.** Two or three sentences for e
 1. Read the **source line** first: who, when
 2. Ask *what period, what theme?*
 3. Wrong answers are often **true but from the wrong time**
-=== Unit 10 The Exam/Writing the DBQ
+=== Unit Review The Exam/Writing the DBQ
 ![[dbq.svg|You can earn five or six without anything fancy]]
 
 ## The first 15 minutes
@@ -739,7 +739,7 @@ One specific thing that's in **no** document, *explained*, not just dropped in.
 ## Complexity: more reachable than people think
 
 The Chief Reader says too many skip it. Ways to earn it: explain **both** change and continuity; use **all seven** documents well; source **four**; connect to another period and *explain* it. A single sentence at the end isn't enough.
-=== Unit 10 The Exam/Long Essay, Mistakes and Channels
+=== Unit Review The Exam/Long Essay, Mistakes and Channels
 ## Long essay: 6 points
 
 Thesis 1, context 1, evidence 2 (two specific pieces, used to support), reasoning 1, complexity 1.

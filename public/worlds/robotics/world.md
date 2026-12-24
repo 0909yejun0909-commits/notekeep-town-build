@@ -215,7 +215,7 @@ If all six wheels touched the floor, turning would drag the corners sideways. Lo
 
 ## Chain
 
-![[chain.jpg|Two sizes of roller chain and how they're put together]]
+![[chain.svg|Two sizes of roller chain and how they're put together]]
 
 - **#25** chain is light and strong enough for most things. **#35** is heavier, and forgives sloppy alignment, so it's good if you don't have precise machines.
 - **Avoid master links and half links** on the final robot. A chain with a master link breaks *at the master link*. Use a chain tool, and design center distances that need an even number of links.
