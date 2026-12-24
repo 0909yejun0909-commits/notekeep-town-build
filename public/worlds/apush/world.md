@@ -819,3 +819,92 @@ The three types, and their words:
 | [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Official review |
 
 Check a video's date. Anything before 2026 may describe the old essay choices.
+=== Unit Review The Exam/Mixed Practice Test
+Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
+
+1. Which best explains the shift from indentured servants to enslaved Africans in the Chesapeake after 1676?
+   a) the invention of the cotton gin
+   b) planters' fear of rebellion by freed servants, and fewer English migrants
+   c) a law banning servitude
+   d) the end of tobacco farming
+
+2. The end of "salutary neglect" after 1763 was mainly a result of
+   a) Britain's war debt
+   b) the Declaration of Independence
+   c) the Navigation Acts being cancelled
+   d) French demands
+
+3. Shays' Rebellion and the Whiskey Rebellion differed most in
+   a) their location near the sea
+   b) how strongly the national government could respond
+   c) the use of enslaved soldiers
+   d) being about slavery
+
+4. The Second Great Awakening most directly encouraged
+   a) the Federalist Party
+   b) reform movements such as abolition and temperance
+   c) the end of tariffs
+   d) Indian removal
+
+5. The Kansas-Nebraska Act angered many northerners because it
+   a) banned slavery in the West
+   b) opened land to slavery where the Missouri Compromise had banned it
+   c) admitted California
+   d) ended the Fugitive Slave Act
+
+6. Sharecropping in the postwar South most often led to
+   a) land ownership for freed people
+   b) quick industrial growth
+   c) long-term debt and dependence
+   d) higher cotton prices
+
+7. The Populists of the 1890s wanted
+   a) a stricter gold standard
+   b) free coinage of silver and government control of railroads
+   c) Prohibition only
+   d) an end to farming subsidies
+
+8. Muckrakers such as Upton Sinclair helped bring about
+   a) the Pure Food and Drug Act
+   b) the Dawes Act
+   c) the Sherman Act
+   d) Social Security
+
+9. The most lasting effect of the New Deal was
+   a) ending unemployment by 1937
+   b) a larger federal role in the economy and people's welfare
+   c) the end of the two-party system
+   d) equal pay for women
+
+10. The policy of containment is best shown by
+    a) the Neutrality Acts
+    b) the Marshall Plan
+    c) the Fourteen Points
+    d) the Open Door notes
+
+11. The Voting Rights Act of 1965 followed most directly from
+    a) the Montgomery bus boycott
+    b) the marches at Selma
+    c) *Plessy v. Ferguson*
+    d) Freedom Summer in 1955
+
+12. The rise of the conservative movement in the 1970s was helped by
+    a) stagflation and distrust of government
+    b) the success of the Great Society
+    c) the end of the Cold War
+    d) the New Deal coalition growing
+
+## Answers
+
+1. **b.** Bacon's Rebellion. The cotton gin came in 1793.
+2. **a.**
+3. **b.** Under the Articles Congress could do little. Under the Constitution Washington sent an army.
+4. **b.**
+5. **b.** Popular sovereignty replaced the 36°30′ line.
+6. **c.**
+7. **b.**
+8. **a.** 1906.
+9. **b.** Unemployment was still about 14% in 1937.
+10. **b.** Aid to stop communism from spreading in Europe.
+11. **b.** March 1965. (d) has the wrong date: it was 1964.
+12. **a.**

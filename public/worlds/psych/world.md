@@ -602,3 +602,106 @@ This course is about 60% vocabulary **in action**. For each term, write an examp
 | [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained |
 
 The course changed in 2024-25, so older videos may cover things no longer tested. Free textbook: [OpenStax Psychology 2e](https://openstax.org/details/books/psychology-2e).
+=== Unit 6 Research/Mixed Practice Test
+Fourteen questions, 16 minutes. Answers and reasons at the end.
+
+1. After an accident a woman understands what's said to her but speaks slowly, in broken words. The damage is probably in
+   a) Wernicke's area
+   b) Broca's area
+   c) the occipital lobe
+   d) the cerebellum
+
+2. A drug that blocks receptors for a neurotransmitter is
+   a) an agonist
+   b) an antagonist
+   c) a reuptake inhibitor
+   d) a hormone
+
+3. You jump at a loud noise and your heart races. Which system calms you afterward?
+   a) somatic
+   b) sympathetic
+   c) parasympathetic
+   d) central
+
+4. After news of a shark attack, people overestimate the danger of sharks. This is
+   a) the availability heuristic
+   b) anchoring
+   c) functional fixedness
+   d) the gambler's fallacy
+
+5. You keep typing your old password when you try to remember your new one. This is
+   a) retroactive interference
+   b) proactive interference
+   c) encoding failure
+   d) the spacing effect
+
+6. A child sees water poured into a taller glass and says there's more now. The child lacks
+   a) object permanence
+   b) attachment
+   c) conservation
+   d) a schema
+
+7. A mother stops nagging when the room is clean, so her son cleans more often. For the son, this is
+   a) positive reinforcement
+   b) negative reinforcement
+   c) positive punishment
+   d) negative punishment
+
+8. A slot machine pays after an unpredictable number of plays. The schedule is
+   a) fixed ratio
+   b) variable ratio
+   c) fixed interval
+   d) variable interval
+
+9. "He failed because he's lazy; I failed because the test was unfair." This shows
+   a) groupthink
+   b) the actor-observer bias
+   c) the halo effect
+   d) deindividuation
+
+10. A man angry with his boss goes home and shouts at his dog. Freud would call it
+    a) projection
+    b) displacement
+    c) regression
+    d) denial
+
+11. "My heart is pounding, so I must be afraid" fits which theory best?
+    a) Cannon-Bard
+    b) James-Lange
+    c) Lazarus
+    d) drive reduction
+
+12. A person hears voices that aren't there. This is
+    a) a negative symptom
+    b) a positive symptom
+    c) a compulsion
+    d) dissociation
+
+13. Researchers find r = −0.85 between screen time at night and hours of sleep. They can say
+    a) screens cause less sleep
+    b) the two are weakly related
+    c) people with more screen time tend to sleep less
+    d) sleep causes less screen time
+
+14. The main purpose of random *assignment* is to
+    a) make the sample represent the population
+    b) make the groups similar at the start
+    c) hide the purpose of the study
+    d) protect privacy
+
+## Answers
+
+1. **b.** Broken speech, good understanding.
+2. **b.**
+3. **c.**
+4. **a.** Easy to recall seems common.
+5. **b.** *Old* gets in the way of new.
+6. **c.**
+7. **b.** Something unpleasant is removed and the behavior goes up.
+8. **b.** Number of plays, unpredictable.
+9. **b.** Personality for them, situation for me.
+10. **b.** A safer target.
+11. **b.** Body first, then the feeling.
+12. **b.** Something *added*.
+13. **c.** Strong, but a correlation. It never shows cause.
+14. **b.** (a) is random *sampling*.

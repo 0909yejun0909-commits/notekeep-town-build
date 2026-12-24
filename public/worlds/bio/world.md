@@ -940,3 +940,92 @@ Past free-response questions with answers: [AP Central](https://apcentral.colleg
 | [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Official review sessions |
 
 A free textbook: [OpenStax Biology for AP Courses](https://openstax.org/details/books/biology-ap-courses).
+=== Unit 9 The Exam/Mixed Practice Test
+Twelve questions, 18 minutes. Answers and reasons at the end.
+
+1. Water climbs a narrow glass tube mainly because of
+   a) cohesion and adhesion
+   b) high specific heat
+   c) ionic bonds
+   d) low density of ice
+
+2. A plant cell is placed in a solution and its membrane pulls away from the wall. The solution was
+   a) hypotonic
+   b) isotonic
+   c) hypertonic
+   d) pure water
+
+3. Adding more substrate returns an enzyme to its top speed although an inhibitor is present. The inhibitor
+   a) changed the enzyme's shape at an allosteric site
+   b) competes for the active site
+   c) broke the enzyme's peptide bonds
+   d) raised the reaction's ΔG
+
+4. A poison makes the inner mitochondrial membrane leak H⁺. What happens first?
+   a) glycolysis stops
+   b) oxygen use stops
+   c) ATP synthase makes less ATP
+   d) the Krebs cycle runs backward
+
+5. A cell has a receptor stuck in its active shape. Most likely
+   a) the pathway needs more ligand
+   b) the response happens without any ligand
+   c) no second messenger is made
+   d) the ligand enters the nucleus
+
+6. A cell with 2n = 12 finishes meiosis I. Each new cell has
+   a) 12 chromosomes, each with one chromatid
+   b) 6 chromosomes, each with two chromatids
+   c) 6 chromosomes, each with one chromatid
+   d) 3 chromosomes
+
+7. Two unaffected parents have a daughter with a genetic disorder. It's most likely
+   a) autosomal dominant
+   b) autosomal recessive
+   c) X-linked recessive
+   d) mitochondrial
+
+8. In *E. coli* a mutation stops the lac repressor from binding DNA. The lac genes are
+   a) never transcribed
+   b) transcribed only with lactose
+   c) transcribed all the time
+   d) deleted
+
+9. In a population 9% show a recessive trait. If it's in equilibrium, what share are carriers?
+   a) 9%
+   b) 21%
+   c) 42%
+   d) 49%
+
+10. After a storm, 12 birds of 4,000 survive by luck and start a new population. This is
+    a) natural selection
+    b) a bottleneck
+    c) gene flow
+    d) convergent evolution
+
+11. In the logistic model a population grows fastest when N is
+    a) very small
+    b) half of K
+    c) equal to K
+    d) above K
+
+12. Plants with a chemical grew 14 ± 2 cm, plants without it 11 ± 2 cm (±2 standard errors). The best conclusion is
+    a) the chemical works, because 14 is more than 11
+    b) the bars overlap, so the difference may not be significant
+    c) the null hypothesis is proven
+    d) the experiment had no control
+
+## Answers
+
+1. **a.** Adhesion to glass, cohesion between molecules.
+2. **c.** Water left the cell for the higher solute outside.
+3. **b.** Competitive. Noncompetitive can't be overcome this way.
+4. **c.** The gradient is lost, so less H⁺ flows through ATP synthase. Electrons still move, so oxygen is still used.
+5. **b.**
+6. **b.** Pairs have separated, but sisters are still joined.
+7. **b.** Both parents carry it. If it were X-linked recessive, her father would have shown it.
+8. **c.** Nothing blocks RNA polymerase.
+9. **c.** q = 0.3, p = 0.7, 2pq = 0.42.
+10. **b.** Chance, not fitness: genetic drift.
+11. **b.**
+12. **b.** 12 to 16 and 9 to 13 overlap.

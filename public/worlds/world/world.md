@@ -715,3 +715,81 @@ That one paragraph uses the document, sources it, *and* argues.
 | [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Official review |
 
 Anything filmed before 2026 may describe the old essay choices.
+=== Unit Review The Exam/Mixed Practice Test
+Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
+
+1. Champa rice mattered in Song China because it
+   a) was used as money
+   b) allowed more harvests and population growth
+   c) replaced the civil service exam
+   d) came from the Americas
+
+2. Merchants in the Indian Ocean formed diaspora communities mainly because
+   a) they were forced out of their homes
+   b) they had to wait for monsoon winds to change
+   c) the Mongols required it
+   d) camels couldn't cross the sea
+
+3. One effect of Mongol rule across Eurasia was
+   a) the end of the Silk Roads
+   b) safer long-distance trade
+   c) the spread of Christianity to China's majority
+   d) the first joint-stock companies
+
+4. The devshirme system gave Ottoman sultans
+   a) tax income from trade
+   b) loyal soldiers and officials without local ties
+   c) control of Persia
+   d) printing presses
+
+5. In the 1500s and 1600s much of the silver mined in Spanish America ended up in
+   a) Russia
+   b) China
+   c) West Africa
+   d) Japan
+
+6. The Haitian Revolution was different from other Atlantic revolutions because
+   a) it was led by Creole landowners
+   b) enslaved people won freedom and independence
+   c) it kept its king
+   d) it had no Enlightenment influence
+
+7. Japan's government began the Meiji reforms mainly to
+   a) avoid being dominated by Western powers
+   b) spread Buddhism
+   c) restore the shogun
+   d) join the Ottoman Empire
+
+8. The Berlin Conference of 1884-85
+   a) ended the First World War
+   b) set rules for Europeans claiming land in Africa
+   c) freed the Congo
+   d) united Germany
+
+9. Governments' response to the Great Depression in the USSR and the US had in common
+   a) collectivizing farms
+   b) more government involvement in the economy
+   c) one-party rule
+   d) ending all trade
+
+10. Leaders such as Nehru and Nkrumah supported the Non-Aligned Movement to
+    a) join NATO
+    b) stay independent of both superpowers
+    c) bring back empires
+    d) spread communism
+
+11. Algeria's independence was more violent than Ghana's largely because Algeria had
+    a) no natural resources
+    b) a large population of European settlers
+    c) been neutral in the Second World War
+    d) no independence movement
+
+12. The Green Revolution refers to
+    a) environmental protests
+    b) high-yield crops and fertilizers
+    c) independence movements in Africa
+    d) solar energy
+
+## Answers
+
+1. **b.** 2. **b.** 3. **b.** The Pax Mongolica. 4. **b.** 5. **b.** Through Manila and Europe, since China collected taxes in silver. 6. **b.** 7. **a.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **b.** 11. **b.** 12. **b.**

@@ -557,3 +557,92 @@ Once a week, take one headline and answer in three sentences: *Which branch acte
 | [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Official |
 
 Read: [Oyez](https://www.oyez.org/) for short, fair case summaries, and the [Constitution Center's Interactive Constitution](https://constitutioncenter.org/the-constitution), where two scholars who disagree explain each clause.
+=== Unit 7 The Exam/Mixed Practice Test
+Twelve questions, 18 minutes. Answers and reasons at the end.
+
+1. "The accumulation of all powers in the same hands may justly be pronounced the very definition of tyranny." The author would most support
+   a) a strong single executive
+   b) separation of powers
+   c) direct democracy
+   d) a return to the Articles
+
+2. *Federalist No. 10* says the best way to deal with factions is to
+   a) ban them
+   b) make everyone agree
+   c) control their effects in a large republic
+   d) keep the country small
+
+3. Which gives states the most freedom?
+   a) a categorical grant
+   b) a block grant
+   c) an unfunded mandate
+   d) a preemption
+
+4. *US v. Lopez* limited Congress's use of the
+   a) supremacy clause
+   b) commerce clause
+   c) equal protection clause
+   d) establishment clause
+
+5. Which power belongs only to the Senate?
+   a) starting tax bills
+   b) impeaching
+   c) confirming judges
+   d) overriding vetoes
+
+6. A president who wants an agreement with another country without the Senate's vote can use
+   a) a treaty
+   b) a pocket veto
+   c) an executive agreement
+   d) cloture
+
+7. An agency writes detailed rules to carry out a clean water law. This is an example of
+   a) judicial review
+   b) discretionary rule-making authority
+   c) logrolling
+   d) patronage
+
+8. A public school punishes students for silently wearing protest pins. Which case best helps the students?
+   a) *Schenck v. US*
+   b) *Engel v. Vitale*
+   c) *Tinker v. Des Moines*
+   d) *New York Times v. US*
+
+9. *Gideon v. Wainwright* is an example of
+   a) selective incorporation
+   b) prior restraint
+   c) judicial restraint
+   d) racial gerrymandering
+
+10. In a recession, a Keynesian economist would recommend
+    a) cutting government spending
+    b) raising taxes
+    c) more government spending
+    d) balancing the budget at once
+
+11. The "free rider" problem explains why
+    a) people benefit from groups without joining
+    b) members of Congress are reelected
+    c) third parties lose
+    d) turnout is higher in presidential years
+
+12. The winner-take-all system of electoral votes leads candidates to
+    a) campaign equally in every state
+    b) focus on swing states
+    c) ignore large states
+    d) skip primaries
+
+## Answers
+
+1. **b.** Madison, *Federalist 47*. Power must be divided.
+2. **c.**
+3. **b.** Few strings.
+4. **b.**
+5. **c.** The House does (a) and (b), and both do (d).
+6. **c.**
+7. **b.**
+8. **c.** Silent, symbolic, no disruption.
+9. **a.** The 6th Amendment applied to states through the 14th.
+10. **c.**
+11. **a.**
+12. **b.**

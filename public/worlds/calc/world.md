@@ -990,3 +990,94 @@ sin²x + cos²x = 1. sin 2x = 2 sin x cos x. cos 2x = 1 − 2 sin²x.
 Pause **before** they solve it and try. Then compare. Ten minutes like this beats an hour of nodding along.
 
 [Desmos](https://www.desmos.com/calculator) is free. Whenever something confuses you, graph it.
+=== Unit 9 The Exam/Mixed Practice Test
+Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
+
+1. lim x→0 of (tan 3x)/(2x) =
+   a) 0
+   b) 2/3
+   c) 3/2
+   d) does not exist
+
+2. If f(x) = x²·e^(2x), then f ′(1) =
+   a) 2e²
+   b) 4e²
+   c) 3e²
+   d) e²
+
+3. The function f is continuous on [1, 6] with f(1) = 4 and f(6) = −2. Which *must* be true?
+   a) f ′(c) = −6/5 for some c
+   b) f(c) = 0 for some c
+   c) f is decreasing
+   d) f has a maximum at x = 1
+
+4. If x²y + y³ = 10, then dy/dx at (3, 1) =
+   a) −1/2
+   b) −6/12, but only if y > 0
+   c) 1/2
+   d) −2
+
+5. A function has f ′(x) = (x + 2)(x − 3)². Where does f have a relative minimum?
+   a) x = −2 only
+   b) x = 3 only
+   c) x = −2 and x = 3
+   d) nowhere
+
+6. ∫ from 0 to π/2 of cos x·e^(sin x) dx =
+   a) e
+   b) e − 1
+   c) 1 − e
+   d) 1
+
+7. If g(x) = ∫ from 2 to x² of √(1 + t³) dt, then g′(1) =
+   a) √2
+   b) 2√2
+   c) 3
+   d) 0
+
+8. A particle has v(t) = t² − 4t + 3. On which interval is it slowing down?
+   a) (0, 1)
+   b) (1, 2)
+   c) (3, 5)
+   d) (0, 2)
+
+9. The table shows f, which is increasing and concave up. Which estimate of ∫ f is certainly too *small*?
+   a) right Riemann sum
+   b) trapezoidal sum
+   c) left Riemann sum
+   d) none of them
+
+10. The solution of dy/dx = 2xy with y(0) = 5 is
+    a) y = 5e^(x²)
+    b) y = e^(x²) + 4
+    c) y = 5e^(2x)
+    d) y = x² + 5
+
+11. The region between y = x² and y = 4 is the base of a solid with square cross-sections perpendicular to the **y-axis**. Its volume is
+    a) ∫ from 0 to 4 of y dy
+    b) ∫ from 0 to 4 of 4y dy
+    c) ∫ from −2 to 2 of (4 − x²)² dx
+    d) π∫ from 0 to 4 of y dy
+
+12. f(3) = 2, f ′(3) = 5, and f ″ < 0 everywhere. The tangent line estimate of f(3.1) is
+    a) 2.5, too big
+    b) 2.5, too small
+    c) 2.05, too big
+    d) 7.5, too small
+
+## Answers
+
+1. **c.** tan 3x behaves like 3x near 0, so 3x/2x.
+2. **b.** f ′ = 2x·e^(2x) + 2x²·e^(2x) = 2e² + 2e².
+3. **b.** IVT: 0 is between 4 and −2. (a) needs *differentiable*, which wasn't given.
+4. **a.** 2xy + x²y′ + 3y²y′ = 0 → 6 + 9y′ + 3y′ = 0 → −1/2.
+5. **a.** f ′ changes from − to + at −2. At 3 the square keeps the sign the same.
+6. **b.** u = sin x, from 0 to 1: e − 1.
+7. **b.** √(1 + (x²)³)·2x at 1 = √2·2.
+8. **a.** v > 0 and a = 2t − 4 < 0 on (0, 1): opposite signs. On (1, 2) both are negative, so it speeds up.
+9. **c.** Increasing: left is too low, right too high. Concave up: trapezoids too high.
+10. **a.** ln|y| = x² + C, and C = ln 5.
+11. **b.** At height y the width is 2√y, so the square's area is 4y.
+12. **a.** 2 + 5(0.1) = 2.5. Concave down means the tangent's above the curve.
+
+**Score:** 10 or more, you're ready for free response. 7 to 9, review what you missed. Under 7, go back to that unit's first book.
