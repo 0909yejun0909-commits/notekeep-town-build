@@ -1013,6 +1013,7 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 
 | Picture | By | License |
 |---|---|---|
+| [Coloured flames of methanol solutions of metal salts and compounds](https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg) | Hegelrast | CC BY-SA 4.0 |
 | [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
 | [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
 

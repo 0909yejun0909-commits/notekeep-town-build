@@ -53,7 +53,7 @@ Slower, travel in blood. Adrenaline (danger), **ghrelin** (hungry), **leptin** (
 
 ![[lobes.svg|Learn one job for each]]
 
-![[brain.jpg|A human brain cut down the middle. The curved band is the corpus callosum.]]
+![[brain.jpg|The brain cut down the middle, in an old anatomical illustration. The curved band is the corpus callosum.]]
 
 | Part | Job | Remember with |
 |---|---|---|
@@ -710,6 +710,7 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 
 | Picture | By | License |
 |---|---|---|
+| [Human brain](https://commons.wikimedia.org/wiki/File:Human_brain.jpg) | Erald Mecani | CC BY-SA 3.0 |
 | [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
 | [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
 

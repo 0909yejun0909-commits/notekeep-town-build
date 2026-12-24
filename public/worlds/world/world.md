@@ -154,7 +154,7 @@ Genghis Khan united the steppe peoples (1206). Four khanates: Yuan China, the Go
 - **Zamindar:** Mughal landholder who collected taxes
 - **Divine right:** the idea that God chose the king
 - **Ghazi ideal:** warriors spreading Islam, part of early Ottoman expansion
-=== Unit 3 Land Empires 1450-1750/Practice: Building an Empire
+=== Unit 3 Land Empires 1450-1750/Practice, Building an Empire
 ## Four short answers
 
 > A Mughal court historian writes that Emperor Akbar "invited scholars of every faith to debate before him, and took daughters of Hindu kings as his wives, so that the hearts of all his subjects might be won."
@@ -798,6 +798,7 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 
 | Picture | By | License |
 |---|---|---|
+| [Berlin Wall 1961-11-20](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) | National Archives | Public domain |
 | [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
 | [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
 | [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |

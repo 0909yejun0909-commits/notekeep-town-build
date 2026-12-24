@@ -917,6 +917,7 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
 | [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
 | [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
+| [Civil rights march on Washington, D.C. from Lincoln (cropped)](https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg) | This photograph was made by Rowland Scherman at the March on Washingto | Public domain |
 | [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
 | [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
 | [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |

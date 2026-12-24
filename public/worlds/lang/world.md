@@ -211,7 +211,7 @@ You get a nonfiction passage and 40 minutes. **How does the writer's language wo
 "First he..., then he turns to..., finally he..." follows the writer's own strategy, so your line of reasoning is almost automatic. "Paragraph one: diction. Paragraph two: syntax" leads to lists.
 
 ![[paragraph.svg|Green should be the biggest part]]
-=== Unit 3 Rhetorical Analysis/Worked Example: Gettysburg
+=== Unit 3 Rhetorical Analysis/Worked Example, Gettysburg
 ![[lincoln-gettysburg.jpg|The dedication at Gettysburg, November 19, 1863. Lincoln is in the crowd, without a hat.]]
 
 > Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.
