@@ -10,6 +10,7 @@ export type EndReason =
   | 'room-full'
   | 'too-large'
   | 'too-many-connections'
+  | 'room-taken'
   | 'connection-lost'
   | 'relay-unreachable';
 
@@ -40,15 +41,17 @@ function reasonFor(code: number): EndReason {
   if (code === 4004) return 'room-not-found';
   if (code === 1009) return 'too-large';
   if (code === 4029) return 'too-many-connections';
+  if (code === 4009) return 'room-taken';
   return 'connection-lost';
 }
 
-function connect(relayUrl: string, room: string): Promise<{ ws: WebSocket; welcome: Welcome }> {
+function connect(relayUrl: string, room: string, id?: string): Promise<{ ws: WebSocket; welcome: Welcome }> {
   return new Promise((resolve, reject) => {
     let ws: WebSocket;
     try {
       const url = new URL(relayUrl);
       url.searchParams.set('room', room);
+      if (id) url.searchParams.set('id', id);
       ws = new WebSocket(url);
     } catch {
       reject(new RoomError('relay-unreachable'));
@@ -87,8 +90,10 @@ export class Room {
   private inbox: Promise<unknown> = Promise.resolve();
   private closing = false;
 
-  static async create(relayUrl: string, key: CryptoKey): Promise<Room> {
-    const { ws, welcome } = await connect(relayUrl, 'new');
+  // `roomId` asks the relay for that id (a world code's, lib/multiplayer/worldCode.ts), so
+  // visitors who know the code find the room; without it the relay makes one up.
+  static async create(relayUrl: string, key: CryptoKey, roomId?: string): Promise<Room> {
+    const { ws, welcome } = await connect(relayUrl, 'new', roomId);
     return new Room(relayUrl, key, ws, welcome, true);
   }
 

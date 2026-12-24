@@ -44,7 +44,7 @@ test('a live session announces itself, tracks peers and carries chat both ways',
   const key = await generateRoomKey();
   const hostRoom = await Room.create(url, key);
   let cleanedUp = false;
-  startSession(hostRoom, 'host', '  Ada  ', { share: 'notes', invite: 'link' }, () => (cleanedUp = true));
+  startSession(hostRoom, 'host', '  Ada  ', { share: 'notes', code: null }, () => (cleanedUp = true));
   assert.equal(othersInTown(), false);
   setSelfPresence({ scene: 'overworld', gx: 4, gy: 5, facing: 'up' });
   assert.equal(getSession().status, 'live');
@@ -90,7 +90,7 @@ test('a guest session ends with the reason when the host goes away', T, async ()
   const key = await generateRoomKey();
   const hostRoom = await Room.create(url, key);
   const guestRoom = await Room.join(url, hostRoom.roomId, key);
-  startSession(guestRoom, 'guest', 'Bo', { share: 'notes', invite: null }, () => {});
+  startSession(guestRoom, 'guest', 'Bo', { share: 'notes', code: null }, () => {});
   hostRoom.close();
   const ended = await until((s) => s.status === 'ended');
   assert.equal(ended.end, 'host-left');

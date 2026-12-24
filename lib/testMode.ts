@@ -3,7 +3,7 @@
 // as the page loads, so nothing from one run is there the next. Only the text style is kept. A
 // folder of notes from the computer is never touched: what's wiped is the browser's own copy.
 
-export const TEST_MODE = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('test');
+export const TEST_MODE = typeof window !== 'undefined' && new URLSearchParams(window.location?.search ?? '').has('test');
 
 const KEEP = ['notekeep-town:font'];
 

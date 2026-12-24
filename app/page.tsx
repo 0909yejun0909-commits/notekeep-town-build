@@ -10,7 +10,9 @@ import TitleMenu from '@/components/TitleMenu';
 import InteriorEditor from '@/components/InteriorEditor';
 import ExteriorEditor from '@/components/ExteriorEditor';
 import FastTravel from '@/components/FastTravel';
-import RoomPanel from '@/components/RoomPanel';
+import VisitHud from '@/components/VisitHud';
+import VisitorsPanel from '@/components/VisitorsPanel';
+import TeleportOverlay from '@/components/TeleportOverlay';
 import JoinScreen from '@/components/JoinScreen';
 import ChatPanel from '@/components/ChatPanel';
 import PlayerTags from '@/components/PlayerTags';
@@ -39,7 +41,7 @@ import NowPlaying from '@/components/NowPlaying';
 import NotebookMode from '@/components/NotebookMode';
 import { bus } from '@/game/bus';
 import { readInvite, type Invite } from '@/lib/multiplayer/guest';
-import { RELAY_URL } from '@/lib/multiplayer/session';
+import { enterTunnel } from '@/lib/multiplayer/travel';
 import type { NoteRef } from '@/lib/types';
 
 const PhaserCanvas = dynamic(() => import('@/components/PhaserCanvas'), { ssr: false });
@@ -49,8 +51,13 @@ function Game() {
   const [openNote, setOpenNote] = useState<NoteRef | null>(null);
   const [invite, setInvite] = useState<Invite | null>(null);
 
+  const [visitors, setVisitors] = useState(false);
+
+  // Travelling here from another world: the tunnel stays up until this one is on screen.
   useEffect(() => {
-    if (RELAY_URL) setInvite(readInvite());
+    const found = readInvite();
+    if (found?.arriving) void enterTunnel('Finding the world...', true);
+    setInvite(found);
   }, []);
 
   useEffect(() => {
@@ -70,8 +77,8 @@ function Game() {
     <div className="relative h-screen w-screen overflow-hidden bg-black">
       <PhaserCanvas />
 
-      {!vault && !invite && <TitleMenu onVault={setVault} />}
-      {!vault && invite && <JoinScreen invite={invite} onVault={setVault} />}
+      {!vault && !invite && <TitleMenu onVault={setVault} onVisit={() => setInvite({ code: '', arriving: false })} />}
+      {!vault && invite && <JoinScreen invite={invite} onVault={setVault} onBack={() => setInvite(null)} />}
 
       <Bookshelf />
       <NoteReader note={openNote} />
@@ -82,7 +89,7 @@ function Game() {
       <Minimap />
       <PlayerTags />
       <ChatPanel />
-      <RoomPanel />
+      <VisitHud onVisitors={() => setVisitors(true)} />
       <AchievementTracker />
       <CoinPurse />
       <AchievementToast />
@@ -93,7 +100,7 @@ function Game() {
       <Arcade />
       <ChoiceMenu />
       <BiomePicker />
-      <Settings />
+      <Settings onVisitors={() => setVisitors(true)} />
       <NowPlaying />
       <SoundPlayer />
       <Meditate />
@@ -105,6 +112,8 @@ function Game() {
       <NpcDialogue />
       <PlotTooltip />
       <NotebookMode />
+      {visitors && <VisitorsPanel onClose={() => setVisitors(false)} />}
+      <TeleportOverlay />
     </div>
   );
 }

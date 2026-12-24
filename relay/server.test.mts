@@ -7,6 +7,7 @@ import {
   CLOSE_ROOM_FULL,
   CLOSE_ROOM_NOT_FOUND,
   CLOSE_TOO_MANY,
+  CLOSE_ROOM_TAKEN,
   type RelayOptions,
 } from './server.mts';
 
@@ -90,6 +91,20 @@ test('messages route to host, to everyone else, or to one peer, stamped with the
   assert.ok(hostId);
 
   host.ws.close();
+  await relay.close();
+});
+
+test('a host can claim a room id, once, and guests find the room by it', T, async () => {
+  const relay = await createRelay({ port: 0 });
+  const id = 'A'.repeat(22);
+  const host = client(relay.port, `new&id=${id}`);
+  assert.equal((await host.next('welcome')).roomId, id);
+  const guest = client(relay.port, id);
+  assert.equal((await guest.next('welcome')).roomId, id);
+  const second = client(relay.port, `new&id=${id}`);
+  assert.equal(await second.closed, CLOSE_ROOM_TAKEN);
+  const malformed = client(relay.port, 'new&id=short');
+  assert.equal(await malformed.closed, CLOSE_ROOM_TAKEN);
   await relay.close();
 });
 

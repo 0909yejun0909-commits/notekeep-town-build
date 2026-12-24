@@ -77,6 +77,21 @@ type BusEvents = {
   'house-renamed': { from: string; to: string };
   // A note's file was renamed (lib/noteRename.ts): furniture holding it holds the new one.
   'note-renamed': { from: string; to: string };
+  // Shared worlds (lib/multiplayer). The world the scenes draw was replaced (a note, room or
+  // house added); a visitor saved one of the host's notes, or changed one of its rooms.
+  'world-replaced': undefined;
+  'remote-note-saved': { id: string };
+  'room-changed': { roomId: string };
+  // Visiting: what the host lets you do changed; you changed the town's grounds (the scene has
+  // put them in the registry); the host refused a change you made, so it has to be undone.
+  'perms-changed': undefined;
+  'guest-town-edited': undefined;
+  'guest-refused': { error: string };
+  // Something to tell the player about a shared world (components/VisitHud.tsx).
+  'visit-notice': { text: string };
+  // Travelling between worlds (game/teleport.ts): the player is beamed away, or arrives.
+  'teleport-out': undefined;
+  'teleport-in': undefined;
   'commit-exterior-variant': {
     houseId: string;
     variant: number;

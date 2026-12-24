@@ -17,13 +17,26 @@ export type WalletView = {
   notice: Notice | null;
   streak: number;
   studiedToday: boolean;
+  // Whose coins these are: the town's own; the player's own, taken along to a world they're
+  // visiting; or the host's, shown to a visitor who may spend them.
+  source: 'own' | 'visiting' | 'host';
 };
+
+// What a visitor spending the host's coins asks the host to do (lib/multiplayer/protocol.ts HostOp).
+export type PurseAction = { op: 'buy'; item: string } | { op: 'spend'; amount: number } | { op: 'unlock'; ids: string[] };
+export type Purse = { balance: number; inventory: Inventory; unlocks: string[] };
 
 // key null = the demo town, whose notes reset on reload, so its wallet does too.
 // `units` is each note's reward units (wallet.ts rewardUnits). A note in `unsure` was only
 // read as far as its head when the town opened, so its count may be short: its first save
 // sets its real count without paying for words that were already there.
-type Session = { key: string | null; units: Map<string, number>; unsure: Set<string>; data: WalletData };
+// `mode` 'visiting' is the player's own wallet in someone else's world: it spends, but notes
+// written there don't pay. 'host' is a copy of the host's purse: every purchase is also sent to
+// the host (`remote`), whose answer replaces the copy.
+type Session = {
+  key: string | null; units: Map<string, number>; unsure: Set<string>; data: WalletData;
+  mode: 'own' | 'visiting' | 'host'; remote?: (action: PurseAction) => void;
+};
 
 const total = (s: Session) => {
   let n = 0;
@@ -31,7 +44,9 @@ const total = (s: Session) => {
   return n;
 };
 
-const INACTIVE: WalletView = { active: false, balance: 0, inventory: {}, unlocks: [], notice: null, streak: 0, studiedToday: false };
+const INACTIVE: WalletView = { active: false, balance: 0, inventory: {}, unlocks: [], notice: null, streak: 0, studiedToday: false, source: 'own' };
+// The wallet of the town last opened as one's own: the coins a player takes visiting.
+const HOME_KEY = 'notekeep:home-wallet';
 const NO_UNLOCKS: readonly string[] = [];
 
 let session: Session | null = null;
@@ -75,6 +90,7 @@ function publish(notice?: Notice | null) {
       notice: notice === undefined ? view.notice : notice,
       streak: currentStreak(session.data.streak, today),
       studiedToday: session.data.streak.lastDay === today,
+      source: session.mode,
     };
     if (session.key) {
       try {
@@ -102,7 +118,14 @@ export function startWallet(vaultName: string, persist: boolean, heads: Map<stri
     if (encoder.encode(head).length >= HEAD_BYTES - 4) unsure.add(id);
   }
   const notes = [...units.values()].filter((u) => u > 0).length;
-  session = { key, units, unsure, data: null as unknown as WalletData };
+  session = { key, units, unsure, data: null as unknown as WalletData, mode: 'own' };
+  if (key) {
+    try {
+      localStorage.setItem(HOME_KEY, key);
+    } catch {
+      // Storage unavailable: there's just no purse to take visiting.
+    }
+  }
   const { data, earned, fresh } = settle(key ? load(key) : null, total(session), notes, grant);
   session.data = data;
   if (earned > 0) track('coinsEarned', earned);
@@ -145,8 +168,93 @@ export function stopWallet() {
   publish();
 }
 
+// ---- Visiting someone else's world ----
+
+// The player's own coins, brought along: the wallet of their own town, as saved. What they
+// buy with it is theirs and is saved back; nothing written while visiting pays. Without a town
+// of their own they come with an empty purse.
+export function startVisitingWallet() {
+  if (session?.mode === 'visiting') return;
+  let key: string | null = null;
+  try {
+    key = localStorage.getItem(HOME_KEY);
+  } catch {
+    key = null;
+  }
+  const saved = key ? load(key) : null;
+  session = {
+    key: saved ? key : null,
+    units: new Map(),
+    unsure: new Set(),
+    data: saved ?? withStreak({ balance: 0, record: 0, inventory: {}, unlocks: [], v: 2 } as unknown as WalletData),
+    mode: 'visiting',
+  };
+  publish(null);
+}
+
+// What's in the player's own purse at home, for a host to see who's visiting. Null without one.
+export function homeBalance(): number | null {
+  if (session?.mode === 'visiting') return session.data.balance;
+  try {
+    const key = localStorage.getItem(HOME_KEY);
+    return key ? (load(key)?.balance ?? null) : null;
+  } catch {
+    return null;
+  }
+}
+
+// The host's purse, as the host showed it: `send` passes each purchase on to the host.
+export function showHostPurse(purse: Purse, send: (action: PurseAction) => void) {
+  const base = session?.mode === 'host' ? session.data : withStreak({ balance: 0, record: 0, inventory: {}, unlocks: [], v: 2 } as unknown as WalletData);
+  session = {
+    key: null,
+    units: new Map(),
+    unsure: new Set(),
+    data: { ...base, balance: purse.balance, inventory: purse.inventory, unlocks: purse.unlocks },
+    mode: 'host',
+    remote: send,
+  };
+  publish(null);
+}
+
+// The town's own purse, for its host to show a visitor.
+export function purseNow(): Purse | null {
+  return session?.mode === 'own' ? { balance: session.data.balance, inventory: session.data.inventory, unlocks: session.data.unlocks ?? [] } : null;
+}
+
+export function subscribeWallet(cb: () => void): () => void {
+  listeners.add(cb);
+  return () => {
+    listeners.delete(cb);
+  };
+}
+
+// A visitor building with their own coins took pieces out of a room: they go back into the
+// host's inventory, not the visitor's.
+export function creditReturned(saved: { item: CatalogItemId }[], draft: { item: CatalogItemId }[]) {
+  if (!session || session.mode !== 'own') return;
+  const count = (list: { item: CatalogItemId }[]) => {
+    const n = new Map<CatalogItemId, number>();
+    for (const p of list) n.set(p.item, (n.get(p.item) ?? 0) + 1);
+    return n;
+  };
+  const before = count(saved);
+  const after = count(draft);
+  const inventory = { ...session.data.inventory };
+  let changed = false;
+  for (const [item, n] of before) {
+    const back = n - (after.get(item) ?? 0);
+    if (back <= 0) continue;
+    inventory[item] = (inventory[item] ?? 0) + back;
+    changed = true;
+  }
+  if (!changed) return;
+  session.data = { ...session.data, inventory };
+  publish();
+}
+
 export function noteSaved(id: string, content: string, title: string) {
-  if (!session) return;
+  if (!session || session.mode !== 'own') return;
   const next = rewardUnits(content);
   if (session.unsure.delete(id)) {
     // Its real count, now known: anything above the guess was already written.
@@ -163,7 +271,7 @@ export function noteSaved(id: string, content: string, title: string) {
 // What saving this draft would pay, or the word count it next pays at. Null when it can't pay:
 // no wallet, a note not fully read yet, or deleted notes left the count below the record.
 export function noteProgress(id: string, draft: string): { words: number; needed: number; reward: number } | null {
-  if (!session || session.unsure.has(id)) return null;
+  if (!session || session.mode !== 'own' || session.unsure.has(id)) return null;
   const words = wordCount(draft);
   const others = total(session) - (session.units.get(id) ?? 0);
   const pay = Math.max(0, others + rewardUnits(draft) - session.data.record) * NOTE_REWARD;
@@ -175,7 +283,7 @@ export function noteProgress(id: string, draft: string): { words: number; needed
 
 // Passing a quiz at a desk. Returns the coins paid: 0 when today's reward is already taken.
 export function studyPassed(): number {
-  if (!session) return 0;
+  if (!session || session.mode === 'host') return 0;
   const { data, earned } = settleStudy(session.data, localDay(new Date()));
   session.data = data;
   if (earned > 0) {
@@ -196,6 +304,7 @@ export function buy(item: CatalogItemId): boolean {
   if (!session || price === null || session.data.balance < price) return false;
   const inventory = { ...session.data.inventory, [item]: (session.data.inventory[item] ?? 0) + 1 };
   session.data = { ...session.data, balance: session.data.balance - price, inventory };
+  session.remote?.({ op: 'buy', item });
   publish();
   return true;
 }
@@ -210,7 +319,8 @@ export function unlockCost(view: WalletView, id: string): number {
 export function unlockAll(ids: string[]): boolean {
   const todo = [...new Set(ids)].filter((id) => unlockCost(view, id) > 0);
   if (todo.length === 0) return true;
-  if (!session) return false;
+  // The host's coins buy things for the host's town, never an outfit.
+  if (!session || (session.mode === 'host' && todo.some((id) => /Style:|Color:/.test(id)))) return false;
   const price = todo.reduce((n, id) => n + unlockPrice(id, DEFAULT_APPEARANCE), 0);
   if (session.data.balance < price) return false;
   session.data = {
@@ -218,6 +328,7 @@ export function unlockAll(ids: string[]): boolean {
     balance: session.data.balance - price,
     unlocks: [...(session.data.unlocks ?? []), ...todo],
   };
+  session.remote?.({ op: 'unlock', ids: todo });
   publish();
   return true;
 }
@@ -233,7 +344,7 @@ export function topUpTutorial(min: number) {
 
 // Coins for something other than a note (resting, meditating). No wallet, nothing paid.
 export function reward(amount: number, text: string) {
-  if (!session || amount <= 0) return;
+  if (!session || session.mode === 'host' || amount <= 0) return;
   session.data = { ...session.data, balance: session.data.balance + amount };
   track('coinsEarned', amount);
   publish(notice(amount, text));
@@ -245,13 +356,21 @@ export function spend(amount: number): boolean {
   if (amount <= 0) return true;
   if (!session || session.data.balance < amount) return false;
   session.data = { ...session.data, balance: session.data.balance - amount };
+  session.remote?.({ op: 'spend', amount });
   publish();
   return true;
 }
 
 export function commitLayoutChange(saved: { item: CatalogItemId }[], draft: { item: CatalogItemId }[]) {
   if (!session) return;
-  session.data = { ...session.data, inventory: applyLayoutChange(session.data.inventory, saved, draft) };
+  let inventory = applyLayoutChange(session.data.inventory, saved, draft);
+  if (session.mode === 'visiting') {
+    // In someone else's room, with one's own pieces: what's put down is used up, but what's
+    // taken out was the host's and goes back to the host (creditReturned, on their side).
+    const own = session.data.inventory;
+    inventory = Object.fromEntries(Object.entries(own).map(([item, n]) => [item, Math.min(n, inventory[item] ?? 0)]).filter(([, n]) => (n as number) > 0));
+  }
+  session.data = { ...session.data, inventory };
   publish();
 }
 

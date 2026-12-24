@@ -127,6 +127,16 @@ export default function Notebook() {
     [flush],
   );
 
+  // A visitor changed the note that's open here: shown, unless it's being edited.
+  useEffect(() => {
+    const onSaved = ({ id }: { id: string }) => {
+      const p = pending.current;
+      if (p && p.note.id === id && p.text === p.saved) void openNote(p.note);
+    };
+    bus.on('remote-note-saved', onSaved);
+    return () => bus.off('remote-note-saved', onSaved);
+  }, [openNote]);
+
   // First the note that was open in town, else the first note there is.
   useEffect(() => {
     if (!world || open) return;

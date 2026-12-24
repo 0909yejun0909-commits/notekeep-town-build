@@ -11,6 +11,11 @@ export const CLOSE_ROOM_CLOSED = 4001;
 export const CLOSE_ROOM_FULL = 4003;
 export const CLOSE_ROOM_NOT_FOUND = 4004;
 export const CLOSE_TOO_MANY = 4029;
+export const CLOSE_ROOM_TAKEN = 4009;
+
+// A host may ask for its room's id (derived from a world code, lib/multiplayer/worldCode.ts),
+// so visitors who know the code find the room. It has to look like the ids made here.
+const ROOM_ID = /^[A-Za-z0-9_-]{22}$/;
 
 export type RelayOptions = {
   port?: number;
@@ -56,7 +61,9 @@ export async function createRelay(opts: RelayOptions = {}) {
       else perIp.delete(ip);
     });
 
-    const wanted = new URL(req.url ?? '/', 'http://relay').searchParams.get('room');
+    const query = new URL(req.url ?? '/', 'http://relay').searchParams;
+    const wanted = query.get('room');
+    const asked = query.get('id');
     const peer: Peer = { id: randomBytes(8).toString('base64url'), ws, alive: true, windowStart: Date.now(), sent: 0 };
     ws.on('pong', () => {
       peer.alive = true;
@@ -64,7 +71,13 @@ export async function createRelay(opts: RelayOptions = {}) {
 
     let room: Room;
     if (wanted === 'new') {
-      room = { id: randomBytes(16).toString('base64url'), host: peer, peers: new Map([[peer.id, peer]]) };
+      // The same world can't be hosted twice (a second tab): the first host keeps it.
+      if (asked !== null && (!ROOM_ID.test(asked) || rooms.has(asked))) {
+        send(peer, { type: 'error', code: 'room-taken' });
+        ws.close(CLOSE_ROOM_TAKEN);
+        return;
+      }
+      room = { id: asked ?? randomBytes(16).toString('base64url'), host: peer, peers: new Map([[peer.id, peer]]) };
       rooms.set(room.id, room);
     } else {
       const existing = wanted ? rooms.get(wanted) : undefined;

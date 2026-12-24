@@ -14,18 +14,19 @@ import { sfx } from '@/game/audio/sfx';
 import type { VaultHandle } from '@/lib/types';
 import { endTutorial, markTutorialOffered, startTutorial, tutorialOffered } from '@/lib/tutorial';
 
-type Choice = 'town' | 'demo' | 'hero' | 'credits';
+type Choice = 'town' | 'demo' | 'visit' | 'hero' | 'credits';
 
 const ITEMS: Array<[Choice, string]> = [
   ['town', 'Your town'],
   ['demo', 'Tutorial'],
+  ['visit', 'Visit a world'],
   ['hero', 'Your hero'],
   ['credits', 'Credits'],
 ];
 
 const DEVELOPERS = ['Jayden Yang', 'Jason Kim', 'Roy Park', 'Ian Hsu'];
 
-export default function TitleMenu({ onVault }: { onVault: (vault: VaultHandle) => void }) {
+export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: VaultHandle) => void; onVisit: () => void }) {
   const [view, setView] = useState<'menu' | 'hero' | 'credits'>('menu');
   const [cursor, setCursor] = useState(0);
   const [busy, setBusy] = useState(false);
@@ -71,7 +72,8 @@ export default function TitleMenu({ onVault }: { onVault: (vault: VaultHandle) =
       markTutorialOffered();
       setFirstVisit(false);
     }
-    if (choice === 'town') load(openTown, 'Opening your town...');
+    if (choice === 'visit') onVisit();
+    else if (choice === 'town') load(openTown, 'Opening your town...');
     else if (choice === 'demo') {
       startTutorial();
       load(openDemoVault, 'Starting the tutorial...');

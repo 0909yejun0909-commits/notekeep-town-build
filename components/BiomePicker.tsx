@@ -6,6 +6,7 @@ import { trackDistinct } from '@/lib/achievementStore';
 import { DEFAULT_TOWN_BIOME, TOWN_BIOMES, TOWN_BIOME_LABEL, loadTownBiome, saveTownBiome } from '@/lib/biome';
 import { biomeUnlockId } from '@/lib/wallet';
 import { unlockAll, unlockCost, useWallet } from '@/lib/walletStore';
+import { useSession } from '@/lib/multiplayer/session';
 import Coin from './Coin';
 import type { TownBiome } from '@/lib/types';
 import styles from './BiomePicker.module.css';
@@ -84,7 +85,8 @@ export default function BiomePicker() {
 
   // A town that hasn't bought the biome last picked (on this browser, maybe for another vault)
   // opens in the forest.
-  const lockedNow = biome !== null && wallet.active && cost(biome) > 0;
+  const visiting = useSession().role === 'guest';
+  const lockedNow = biome !== null && wallet.active && !visiting && cost(biome) > 0;
   useEffect(() => {
     if (lockedNow) apply(DEFAULT_TOWN_BIOME);
   }, [lockedNow]);
@@ -95,7 +97,8 @@ export default function BiomePicker() {
     return () => clearTimeout(t);
   }, [note]);
 
-  if (!biome || indoors || building) return null;
+  // Someone else's town: its look is theirs to pick; only Build is offered, to those who may.
+  if (!biome || indoors || building || (visiting && !wallet.active)) return null;
 
   function pick(next: TownBiome) {
     if (next === biome) return;
@@ -133,8 +136,8 @@ export default function BiomePicker() {
     <div className={styles.corner} data-hud>
       {note && <p className={styles.note}>{note}</p>}
       <div className={styles.plank} role="group" aria-label="Town biome">
-        <span className={styles.label}>Town</span>
-        {TOWN_BIOMES.map((b) => (
+        {!visiting && <span className={styles.label}>Town</span>}
+        {(visiting ? [] : TOWN_BIOMES).map((b) => (
           <button
             key={b}
             className={`${styles.option} ${b === biome ? styles.selected : ''}`}
@@ -156,7 +159,7 @@ export default function BiomePicker() {
             )}
           </button>
         ))}
-        {/* Village building: only for the town's owner, who has the coins to spend. */}
+        {/* Village building: for the town's owner, and visitors allowed to, who have coins to spend. */}
         {wallet.active && (
           <button
             className={`${styles.build} ${builtOnce ? '' : styles.buildNew}`}

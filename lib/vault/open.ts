@@ -2,13 +2,14 @@
 
 import { testReset } from '@/lib/testMode';
 import { createContext, createElement, useContext, useState, type ReactNode } from 'react';
-import type { InteriorLayout, NoteRef, Room, VaultHandle, WorldModel } from '@/lib/types';
+import type { InteriorLayout, NoteRef, Room, TownBiome, VaultHandle, WorldModel } from '@/lib/types';
 import { HOUSE_MARKER, isNotePath, makeLinkResolver, parseVault, ROOT_ID } from '@/lib/vault/parse';
 import { foldersOf, movedPath, newHousePath, newNotePath, newRoomPath, renamedNotePath } from '@/lib/vault/paths';
 import { DEMO_FILES, DEMO_VAULT_NAME } from '@/lib/vault/demo';
 import { vaultFingerprint } from '@/lib/interiorStore';
 import { loadAppearance } from '@/lib/appearance';
-import { notesAdded, notesMoved, startWallet, stopWallet } from '@/lib/walletStore';
+import { notesAdded, notesMoved, startWallet, stopWallet, walletNow } from '@/lib/walletStore';
+import { bus } from '@/game/bus';
 import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT } from '@/lib/wallet';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
@@ -17,18 +18,22 @@ import type { TownEdits } from '@/lib/townEdits';
 export function publishWorld(
   world: WorldModel,
   fingerprint: string | null,
-  guest?: { layouts: Record<string, InteriorLayout>; town?: TownEdits },
+  guest?: { layouts: Record<string, InteriorLayout>; town?: TownEdits; biome?: TownBiome },
 ) {
   const attempt = () => {
     const game = (window as any).__game;
     if (!game?.registry) return false;
     if (guest) {
-      stopWallet();
+      // A visitor's own coins (or the host's purse, shown to them) stay as they are while the
+      // host's world is sent again.
+      if (walletNow().source === 'own') stopWallet();
       stopAchievements();
       // No fingerprint: a guest's own saved customizations must never repaint the host's town.
       game.registry.set('role', 'guest');
       game.registry.set('sessionLayouts', guest.layouts);
       game.registry.set('sessionTown', guest.town ?? null);
+      // Not saved: the player's own town keeps its own look.
+      if (guest.biome && guest.biome !== game.registry.get('townBiome')) game.registry.set('townBiome', guest.biome);
       game.registry.remove('vaultFingerprint');
     } else {
       game.registry.remove('role');
@@ -51,6 +56,7 @@ export function publishWorld(
 // start; exterior overrides are re-applied by OverworldScene.create() as usual.
 export function replaceWorld(world: WorldModel) {
   (window as any).__game?.registry.set('world', world);
+  bus.emit('world-replaced', undefined);
 }
 
 function findNote(world: WorldModel, id: string): NoteRef {

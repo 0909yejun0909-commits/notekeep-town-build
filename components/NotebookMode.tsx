@@ -18,7 +18,7 @@ export function useNotebook(): { available: boolean; on: boolean } {
   const { vault } = useVault();
   const step = useTutorialStep();
   const wallet = useWallet();
-  const available = !!vault && step === null && wallet.active;
+  const available = !!vault && step === null && wallet.active && wallet.source === 'own';
   return { available, on: available && mode === 'notebook' };
 }
 

@@ -32,7 +32,8 @@ import { setPlace } from '@/game/audio/music';
 import { setGround, type Ground } from '@/game/audio/sfx';
 import { getLabelSource, setLabelSource, type SceneLabel } from '@/game/sceneLabels';
 import { MINIMAP_TILE, getMinimapSource, setMinimapSource, type MinimapSource } from '@/game/minimap';
-import { currentPresences, setSelfPresence } from '@/lib/multiplayer/session';
+import { askHost, currentPresences, mayBuild, setSelfPresence } from '@/lib/multiplayer/session';
+import { beamIn, beamOut } from '@/game/teleport';
 import {
   BRUSH, GROUND_PRICE, PLOT, PLOT_MARGIN, PLOT_PRICE, TOWN_PROP_BY_ID, emptyTownEdits, loadTownEdits, parseTownEdits, saveTownEdits,
   type TownEdits, type TownProp, type TownTool,
@@ -95,8 +96,16 @@ export default class OverworldScene extends Phaser.Scene {
     wallColor: WallColor;
     roofColor: RoofColor;
   }) => {
-    if (!this.fingerprint) return;
-    saveExteriorOverride(this.fingerprint, houseId, variant, material, wallColor, roofColor);
+    if (this.fingerprint) saveExteriorOverride(this.fingerprint, houseId, variant, material, wallColor, roofColor);
+    else if (mayBuild()) {
+      // Someone else's house: shown changed here at once, and the host is asked to keep it.
+      const world = this.game.registry.get('world') as WorldModel | undefined;
+      const house = world?.regions.flatMap((r) => r.houses).find((h) => h.id === houseId);
+      if (house) applyExteriorOverride(house, { variant, material, wallColor, roofColor });
+      void askHost({ op: 'exterior', houseId, variant, material, wallColor, roofColor }).then((r) => {
+        if (!r.ok) bus.emit('guest-refused', { error: r.error });
+      });
+    } else return;
     // Preserve the player's position across the restart, the same way exiting a house does via
     // the registry's one-shot `returnTile` — otherwise the player would visually teleport back
     // to the first house's entry every time they customize a building elsewhere on the map.
@@ -107,12 +116,22 @@ export default class OverworldScene extends Phaser.Scene {
     this.scene.restart();
   };
 
+  private onTeleportOut = () => {
+    if (this.player) beamOut(this, this.player);
+  };
+
+  private onTeleportIn = () => {
+    this.game.registry.remove('arriving');
+    if (this.player) beamIn(this, this.player);
+  };
+
   private onCloseExteriorEditor = () => {
     this.editingExterior = false;
   };
 
   private onWorldUpdated = ({ exteriorChanged }: { exteriorChanged: boolean }) => {
     if (!exteriorChanged || !this.player) return;
+    if (this.building) return this.rebuildKeepingBuild();
     const { gx, gy } = worldToTile(this.player.x, this.player.y);
     this.game.registry.set('returnTile', { gx, gy });
     this.scene.restart();
@@ -385,6 +404,8 @@ export default class OverworldScene extends Phaser.Scene {
     attachRemotePlayers(this, 'overworld', player);
 
     this.game.registry.set('player', player);
+    // Travelled here from another world: out of sight until the beam sets them down.
+    if (this.game.registry.get('arriving')) player.setVisible(false);
     this.game.registry.set('isWalkable', isWalkable);
 
     // NPCs read isWalkable from the registry, so they spawn only after it is published.
@@ -415,6 +436,8 @@ export default class OverworldScene extends Phaser.Scene {
     bus.on('commit-exterior-variant', this.onCommitExterior);
     bus.on('close-exterior-editor', this.onCloseExteriorEditor);
     bus.on('world-updated', this.onWorldUpdated);
+    bus.on('teleport-out', this.onTeleportOut);
+    bus.on('teleport-in', this.onTeleportIn);
     bus.on('open-town-editor', this.onOpenTownEditor);
     bus.on('close-town-editor', this.onCloseTownEditor);
     bus.on('town-tool', this.onTownTool);
@@ -437,6 +460,8 @@ export default class OverworldScene extends Phaser.Scene {
       bus.off('commit-exterior-variant', this.onCommitExterior);
       bus.off('close-exterior-editor', this.onCloseExteriorEditor);
       bus.off('world-updated', this.onWorldUpdated);
+      bus.off('teleport-out', this.onTeleportOut);
+      bus.off('teleport-in', this.onTeleportIn);
       bus.off('open-town-editor', this.onOpenTownEditor);
       bus.off('close-town-editor', this.onCloseTownEditor);
       bus.off('town-tool', this.onTownTool);
@@ -714,8 +739,9 @@ export default class OverworldScene extends Phaser.Scene {
   // Pointing at a locked plot outlines it and shows its price (components/PlotTooltip.tsx);
   // clicking buys it. Not while a build tool is in hand, so a brush stroke never buys land.
   private onPlotPointer = (p: Phaser.Input.Pointer) => {
-    const guest = this.game.registry.get('role') === 'guest';
-    if (!this.grid || !this.plotHover || guest || !this.fingerprint || (this.building && this.tool) || this.placing) return this.clearPlotHover();
+    const owner = !!this.fingerprint && this.game.registry.get('role') !== 'guest';
+    const visitor = this.game.registry.get('role') === 'guest' && mayBuild();
+    if (!this.grid || !this.plotHover || !(owner || visitor) || (this.building && this.tool) || this.placing) return this.clearPlotHover();
     const w = this.cameras.main.getWorldPoint(p.x, p.y);
     const plot = plotAt(this.plots, Math.floor(w.x / TILE), Math.floor(w.y / TILE));
     if (!plot || !this.plotClouds.has(plot.id) || this.revealing) return this.clearPlotHover();
@@ -757,6 +783,11 @@ export default class OverworldScene extends Phaser.Scene {
 
   private saveTown() {
     if (this.fingerprint) saveTownEdits(this.fingerprint, this.town);
+    else if (this.game.registry.get('role') === 'guest' && mayBuild()) {
+      // Someone else's town: lib/multiplayer/guest.ts sends it to the host from here.
+      this.game.registry.set('sessionTown', structuredClone(this.town));
+      bus.emit('guest-town-edited', undefined);
+    }
     bus.emit('town-edited', { bag: this.town.bag });
   }
 
@@ -881,7 +912,7 @@ export default class OverworldScene extends Phaser.Scene {
   }
 
   private openExteriorEditor(house: House, region: Region) {
-    if (this.editingExterior || this.building) return;
+    if (this.editingExterior || this.building || !mayBuild()) return;
     this.editingExterior = true;
     bus.emit('open-exterior-editor', {
       houseId: house.id,

@@ -614,8 +614,24 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     };
   }, []);
 
+  // The vault as it is now. Its world is replaced whenever a note is added anywhere (by a visitor
+  // too), and that mustn't start the open note over, so only its functions are watched.
+  const vaultNow = useRef(vault);
+  vaultNow.current = vault;
+  const readNote = vault?.readNote;
+  // Bumped to read the open note again: someone in another world changed it.
+  const [again, setAgain] = useState(0);
+  useEffect(() => {
+    const onSaved = ({ id }: { id: string }) => {
+      if (id === note?.id && !editingRef.current) setAgain((n) => n + 1);
+    };
+    bus.on('remote-note-saved', onSaved);
+    return () => bus.off('remote-note-saved', onSaved);
+  }, [note]);
+
   const display = useCallback(
     async (text: string, cancelled: () => boolean) => {
+      const vault = vaultNow.current;
       if (!note || !vault) return;
       const { map, urls } = await resolveEmbeds(text, vault, note.id);
       if (cancelled()) {
@@ -628,10 +644,11 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
       contentMapRef.current = linked;
       setContent(linked.text);
     },
-    [note, vault],
+    [note],
   );
 
   useEffect(() => {
+    const vault = vaultNow.current;
     urlsRef.current.forEach((u) => URL.revokeObjectURL(u));
     urlsRef.current = [];
     setContent(null);
@@ -686,7 +703,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     return () => {
       cancelled = true;
     };
-  }, [note, vault, display, beginDraft]);
+  }, [note, readNote, again, display, beginDraft]);
 
   useLayoutEffect(() => {
     const el = pagesRef.current;

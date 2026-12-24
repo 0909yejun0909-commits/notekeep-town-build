@@ -7,6 +7,8 @@ import { sfx } from '@/game/audio/sfx';
 import Coin from './Coin';
 import styles from './CoinPurse.module.css';
 import { endTutorial } from '@/lib/tutorial';
+import { getSession } from '@/lib/multiplayer/session';
+import { travelHome } from '@/lib/multiplayer/travel';
 
 // 9x9 pixel house for the Home button, drawn like the biome picker's icons.
 const HOME_ICON = ['....O....', '...ORO...', '..ORRRO..', '.ORRRRRO.', 'OOOOOOOOO', '.OWWWWWO.', '.OWWDWWO.', '.OWWDWWO.', '.OOOOOOO.'];
@@ -15,6 +17,7 @@ const HOME_COLOR: Record<string, string> = { O: '#3f2832', R: '#c0392b', W: '#f4
 // Back to the title screen. A reload, like the study session's "Back to title": every
 // scene, overlay and wallet starts clean, and everything worth keeping is already saved.
 function goHome() {
+  if (getSession().role === 'guest') return void travelHome();
   endTutorial();
   window.location.assign(window.location.pathname);
 }
@@ -47,7 +50,7 @@ export default function CoinPurse() {
         <div
           className={styles.purse}
           data-tour="coins"
-          title={`A new note of ${MIN_WORDS}+ words earns ${NOTE_REWARD} coins, and ${NOTE_REWARD} more every ${MORE_WORDS} words after. Spend them on furniture, house upgrades, outfits and town biomes.`}
+          title={wallet.source === 'host' ? "The owner's coins. They're letting you build with them." : wallet.source === 'visiting' ? 'Your own coins, brought from home.' : `A new note of ${MIN_WORDS}+ words earns ${NOTE_REWARD} coins, and ${NOTE_REWARD} more every ${MORE_WORDS} words after. Spend them on furniture, house upgrades, outfits and town biomes.`}
         >
           <Coin size={24} />
           <span key={wallet.balance} className={styles.amount}>{wallet.balance}</span>

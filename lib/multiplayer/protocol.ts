@@ -1,6 +1,8 @@
 import type { Direction } from '@/game/gridMovement';
-import type { InteriorLayout, WorldModel } from '@/lib/types';
+import type { InteriorLayout, MaterialId, RoofColor, TownBiome, WallColor, WorldModel } from '@/lib/types';
+import { TOWN_BIOMES } from '@/lib/biome';
 import { parseTownEdits, type TownEdits } from '@/lib/townEdits';
+import { HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, WALL_COLORS } from '@/lib/houseCatalog';
 
 // Everything peers say to each other, inside the encryption. Every inbound message goes
 // through parseAppMessage, because other players' clients are not ours.
@@ -22,6 +24,8 @@ export type WorldPayload = {
   share: ShareMode;
   // The host's village edits (lib/townEdits.ts), so guests walk the same town.
   town?: TownEdits;
+  // The season or land the host's town is dressed as.
+  biome?: TownBiome;
 };
 
 export type NoteRequest = { reqId: string; path: string; kind: 'text' | 'binary' };
@@ -30,13 +34,48 @@ export type NoteResponse =
   | { t: 'note-res'; reqId: string; ok: true; text?: string; b64?: string; mime?: string }
   | { t: 'note-res'; reqId: string; ok: false; error: string };
 
+// What a host lets one visitor do (lib/multiplayer/visitors.ts). The host checks every request
+// against these; a visitor's own copy only decides what its screen offers.
+export type Perms = {
+  read: boolean; // open notes and read them
+  write: boolean; // edit notes and add new ones
+  build: boolean; // change the town, its houses and rooms, paying with their own coins
+  hostCoins: boolean; // what they buy while building comes out of the host's purse instead
+};
+export const NO_PERMS: Perms = { read: false, write: false, build: false, hostCoins: false };
+
+// A purse as a visitor spending the host's coins sees it.
+export type PurseView = { balance: number; inventory: Record<string, number>; unlocks: string[] };
+
+// Things a visitor asks the host to do. Each is answered with a `res` carrying the same reqId.
+export type HostOp =
+  | { op: 'note-write'; path: string; text: string }
+  | { op: 'note-create'; folder: string; title: string }
+  | { op: 'layout'; roomId: string; layout: InteriorLayout }
+  | { op: 'exterior'; houseId: string; variant: number; material: MaterialId; wallColor: WallColor; roofColor: RoofColor }
+  | { op: 'town'; town: TownEdits }
+  | { op: 'buy'; item: string }
+  | { op: 'spend'; amount: number }
+  | { op: 'unlock'; ids: string[] };
+
+export type HostResult = { ok: true; noteId?: string } | { ok: false; error: string };
+
 export type AppMessage =
-  | { t: 'hello' }
+  // A visitor introduces itself to the host: who it is, and what's in its own purse.
+  | { t: 'hello'; playerId: string; name: string; coins: number | null }
   | ({ t: 'world' } & WorldPayload)
   | ({ t: 'presence' } & Presence)
   | { t: 'chat'; text: string }
   | ({ t: 'note-req' } & NoteRequest)
-  | NoteResponse;
+  | NoteResponse
+  // The host tells a visitor what it may do here, and shows it the host's purse if it may spend from it.
+  | { t: 'you'; perms: Perms; hostName: string; purse: PurseView | null }
+  // The host sends a visitor away.
+  | { t: 'bye'; reason: 'blocked' | 'sent-home' }
+  | ({ t: 'req'; reqId: string } & HostOp)
+  | ({ t: 'res'; reqId: string } & HostResult)
+  // A visitor's own purse and what it has spent here since it last said, for the host's records.
+  | { t: 'status'; coins: number | null; spent: number };
 
 export const MAX_CHAT = 500;
 export const MAX_NAME = 24;
@@ -47,6 +86,63 @@ export function cleanName(name: string): string {
 }
 
 const str = (v: unknown) => (typeof v === 'string' ? v : undefined);
+const coins = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? Math.floor(v) : null);
+const PLAYER_ID = /^[A-Za-z0-9_-]{22}$/;
+export const MAX_NOTE_BYTES = 4 * 1024 * 1024;
+
+function parsePerms(p: unknown): Perms | null {
+  if (!p || typeof p !== 'object') return null;
+  const q = p as Record<string, unknown>;
+  return { read: q.read === true, write: q.write === true, build: q.build === true, hostCoins: q.hostCoins === true };
+}
+
+function parsePurse(p: unknown): PurseView | null {
+  if (!p || typeof p !== 'object') return null;
+  const q = p as Record<string, unknown>;
+  if (typeof q.balance !== 'number' || !q.inventory || typeof q.inventory !== 'object' || !Array.isArray(q.unlocks)) return null;
+  const inventory: Record<string, number> = {};
+  for (const [k, v] of Object.entries(q.inventory)) if (typeof v === 'number' && v > 0) inventory[k] = Math.floor(v);
+  return { balance: Math.max(0, Math.floor(q.balance)), inventory, unlocks: q.unlocks.filter((u): u is string => typeof u === 'string') };
+}
+
+function parseOp(m: Record<string, any>): HostOp | null {
+  switch (m.op) {
+    case 'note-write':
+      return typeof m.path === 'string' && typeof m.text === 'string' ? { op: 'note-write', path: m.path, text: m.text } : null;
+    case 'note-create':
+      return typeof m.folder === 'string' && typeof m.title === 'string' ? { op: 'note-create', folder: m.folder, title: m.title } : null;
+    case 'layout': {
+      const l = m.layout;
+      const ok =
+        typeof m.roomId === 'string' && l && typeof l === 'object' &&
+        Number.isInteger(l.floorFrame) && Number.isInteger(l.wallTriple) &&
+        ['small', 'medium', 'large'].includes(l.roomSize) &&
+        l.shelf && Number.isInteger(l.shelf.gx) && Number.isInteger(l.shelf.gy) &&
+        (l.shelf.item === undefined || typeof l.shelf.item === 'string') &&
+        Array.isArray(l.placements) && l.placements.length <= 400 &&
+        l.placements.every(
+          (p: any) => p && typeof p.item === 'string' && Number.isInteger(p.gx) && Number.isInteger(p.gy) && [0, 90, 180, 270].includes(p.rotation),
+        );
+      return ok ? { op: 'layout', roomId: m.roomId, layout: l } : null;
+    }
+    case 'exterior':
+      return typeof m.houseId === 'string' && (HOUSE_VARIANTS as readonly number[]).includes(m.variant) &&
+        (MATERIALS as readonly string[]).includes(m.material) && (WALL_COLORS as readonly string[]).includes(m.wallColor) &&
+        (ROOF_COLORS as readonly string[]).includes(m.roofColor)
+        ? { op: 'exterior', houseId: m.houseId, variant: m.variant, material: m.material, wallColor: m.wallColor, roofColor: m.roofColor }
+        : null;
+    case 'town':
+      return m.town && typeof m.town === 'object' ? { op: 'town', town: parseTownEdits(m.town) } : null;
+    case 'buy':
+      return typeof m.item === 'string' ? { op: 'buy', item: m.item } : null;
+    case 'spend':
+      return Number.isInteger(m.amount) && m.amount > 0 && m.amount <= 100_000 ? { op: 'spend', amount: m.amount } : null;
+    case 'unlock':
+      return Array.isArray(m.ids) && m.ids.length <= 20 && m.ids.every((i: unknown) => typeof i === 'string') ? { op: 'unlock', ids: m.ids } : null;
+    default:
+      return null;
+  }
+}
 
 export function parseAppMessage(raw: string): AppMessage | null {
   let m: Record<string, any>;
@@ -59,7 +155,25 @@ export function parseAppMessage(raw: string): AppMessage | null {
 
   switch (m.t) {
     case 'hello':
-      return { t: 'hello' };
+      if (typeof m.playerId !== 'string' || !PLAYER_ID.test(m.playerId)) return null;
+      return { t: 'hello', playerId: m.playerId, name: cleanName(str(m.name) ?? ''), coins: coins(m.coins) };
+    case 'you': {
+      const perms = parsePerms(m.perms);
+      if (!perms) return null;
+      return { t: 'you', perms, hostName: cleanName(str(m.hostName) ?? ''), purse: parsePurse(m.purse) };
+    }
+    case 'bye':
+      return { t: 'bye', reason: m.reason === 'blocked' ? 'blocked' : 'sent-home' };
+    case 'req': {
+      const op = typeof m.reqId === 'string' ? parseOp(m) : null;
+      return op ? { t: 'req', reqId: m.reqId, ...op } : null;
+    }
+    case 'res':
+      if (typeof m.reqId !== 'string') return null;
+      if (m.ok === true) return { t: 'res', reqId: m.reqId, ok: true, ...(typeof m.noteId === 'string' ? { noteId: m.noteId } : {}) };
+      return { t: 'res', reqId: m.reqId, ok: false, error: str(m.error) ?? 'The host said no.' };
+    case 'status':
+      return { t: 'status', coins: coins(m.coins), spent: coins(m.spent) ?? 0 };
     case 'world':
       if (!m.world || !Array.isArray(m.world.regions) || !m.layouts || typeof m.layouts !== 'object') return null;
       return {
@@ -68,6 +182,7 @@ export function parseAppMessage(raw: string): AppMessage | null {
         layouts: m.layouts,
         share: m.share === 'town' ? 'town' : 'notes',
         ...(m.town !== undefined ? { town: parseTownEdits(m.town) } : {}),
+        ...((TOWN_BIOMES as readonly unknown[]).includes(m.biome) ? { biome: m.biome } : {}),
       };
     case 'presence': {
       const sceneOk = m.scene === null || m.scene === 'overworld' || (typeof m.scene === 'string' && m.scene.startsWith('house:'));

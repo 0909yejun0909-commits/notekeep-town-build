@@ -4,15 +4,16 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { getVolume, isMuted, setVolume, subscribeMute, toggleMute } from '@/game/audio/engine';
 import { FONT_STYLES, setFontStyle, setViewMode, useFontStyle } from '@/lib/displayPrefs';
 import { useNotebook } from './NotebookMode';
+import WorldSettings from './WorldSettings';
 import styles from './Settings.module.css';
 
 // 9x9 pixel gear.
 const GEAR = ['...O.O...', '..OOOOO..', '.OOO.OOO.', 'OOO...OOO', '.O.....O.', 'OOO...OOO', '.OOO.OOO.', '..OOOOO..', '...O.O...'];
 const STEP = 0.05;
 
-// The gear in the bottom right: sound, the text style and the notebook view, in one panel.
+// The gear in the bottom right: sound, the text style, the notebook view and shared worlds, in one panel.
 // The same gear sits over the notebook view, drawn to match it.
-export default function Settings() {
+export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   const muted = useSyncExternalStore(subscribeMute, isMuted, () => false);
   const volume = useSyncExternalStore(subscribeMute, getVolume, () => 1);
   const font = useFontStyle();
@@ -109,7 +110,8 @@ export default function Settings() {
             </div>
           </div>
 
-          <div className={styles.section}>
+          {/* The notebook view has one typeface of its own, so there's nothing to pick there. */}
+          {!notebook.on && <div className={styles.section}>
             <div className={styles.head}>Text style</div>
             <div className={styles.fonts} role="radiogroup" aria-label="Text style">
               {FONT_STYLES.map((f) => (
@@ -127,7 +129,7 @@ export default function Settings() {
               ))}
             </div>
             <div className={styles.hint}>{FONT_STYLES.find((f) => f.id === font)?.hint}</div>
-          </div>
+          </div>}
 
           <div className={styles.section}>
             <div className={styles.head}>
@@ -154,6 +156,13 @@ export default function Settings() {
                     : 'A plain notes app: folders on the side, the page beside them.'}
             </div>
           </div>
+
+          <WorldSettings
+            onVisitors={() => {
+              setOpen(false);
+              onVisitors();
+            }}
+          />
         </div>
       )}
       <button

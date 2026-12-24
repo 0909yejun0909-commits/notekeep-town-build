@@ -74,7 +74,7 @@ test('a guest with the wrong key is heard as undecryptable', T, async () => {
   const host = await Room.create(url, await generateRoomKey());
   const guest = await Room.join(url, host.roomId, await generateRoomKey());
   const bad = nextEvent(host, (e) => e.kind === 'undecryptable');
-  await guest.send('host', { t: 'hello' });
+  await guest.send('host', { t: 'hello', playerId: 'A'.repeat(22), name: 'Bo', coins: null });
   assert.deepEqual(await bad, { kind: 'undecryptable', from: guest.selfId });
   host.close();
   guest.close();

@@ -2,26 +2,33 @@
 
 import { useSyncExternalStore } from 'react';
 import type { Direction } from '@/game/gridMovement';
-import { MAX_CHAT, cleanName, type Presence, type SceneId, type ShareMode } from './protocol.ts';
+import { MAX_CHAT, NO_PERMS, cleanName, type HostOp, type HostResult, type Perms, type Presence, type SceneId, type ShareMode } from './protocol.ts';
 import type { EndReason, Room, RoomEvent } from './room.ts';
 
-// The one study-session store. React reads it through useSession; Phaser reads
-// presence through onPresence, which never touches React state (it fires ~7×/s
-// per walking player).
+// The one store for a shared world: yours with visitors in it, or someone else's you're
+// visiting. React reads it through useSession; Phaser reads presence through onPresence, which
+// never touches React state (it fires ~7×/s per walking player).
 
-export const RELAY_URL = process.env.NEXT_PUBLIC_RELAY_URL ?? '';
+// Where the relay (relay/server.mts) runs. While developing, the one `npm run relay` starts on
+// this computer; a published copy of the game has to be told (NEXT_PUBLIC_RELAY_URL).
+export const RELAY_URL = process.env.NEXT_PUBLIC_RELAY_URL ?? (process.env.NODE_ENV === 'development' ? 'ws://localhost:8787' : '');
 
-export type SessionEnd = EndReason | 'broken-link';
+export type SessionEnd = EndReason | 'broken-link' | 'bad-code' | 'blocked' | 'sent-home' | 'no-relay';
 
 export const END_MESSAGES: Record<SessionEnd, string> = {
-  'host-left': 'The host left, so the study session is over.',
-  'room-not-found': 'That study session has ended or never existed.',
-  'room-full': 'That study session is full (16 people).',
-  'too-large': 'A message was too large for the relay.',
+  'host-left': 'The owner closed their world, so the visit is over.',
+  'room-not-found': "That world isn't open right now. Its owner has to be in it, with visitors switched on.",
+  'room-full': 'That world is full (16 people).',
+  'too-large': 'A message was too large for the multiplayer server.',
   'too-many-connections': 'Too many connections from your network right now. Close a few tabs and try again.',
-  'connection-lost': 'Lost the connection to the study session.',
+  'room-taken': 'This world is already open in another tab or window.',
+  'connection-lost': 'Lost the connection to the world.',
   'relay-unreachable': "Couldn't reach the multiplayer server.",
-  'broken-link': 'This invite link is broken or incomplete. Ask the host to send it again.',
+  'broken-link': "That code didn't open the world. Check it with the owner: they may have made a new one.",
+  'bad-code': "That isn't a world code. A code looks like ABCD-EFGH-JKLM.",
+  blocked: "This world's owner isn't letting you in.",
+  'sent-home': "This world's owner sent you home.",
+  'no-relay': 'Multiplayer needs a server, and none is set up for this copy of the game yet.',
 };
 
 export type Peer = { id: string; name: string };
@@ -33,21 +40,25 @@ export type SessionState = {
   selfId: string | null;
   name: string;
   share: ShareMode;
-  invite: string | null;
+  // The world's code: the host's own, or the one a visitor came in with.
+  code: string | null;
+  // Visiting: what the host lets you do here, and what they're called.
+  perms: Perms;
+  hostName: string;
   peers: Peer[];
   chat: ChatLine[];
   end: SessionEnd | null;
 };
 
 const OFF: SessionState = {
-  status: 'off', role: null, selfId: null, name: '', share: 'notes', invite: null, peers: [], chat: [], end: null,
+  status: 'off', role: null, selfId: null, name: '', share: 'notes', code: null, perms: NO_PERMS, hostName: '', peers: [], chat: [], end: null,
 };
 const MAX_LINES = 100;
 const NAME_KEY = 'notekeep:name';
 
 let state = OFF;
 let room: Room | null = null;
-let cleanup: (() => void) | null = null;
+let cleanup: ((reason: SessionEnd | null) => void) | null = null;
 let selfPresence: Omit<Presence, 'name'> = { scene: null, gx: 0, gy: 0, facing: 'down' };
 let nextChatId = 1;
 const listeners = new Set<() => void>();
@@ -151,12 +162,12 @@ export function startSession(
   r: Room,
   role: 'host' | 'guest',
   name: string,
-  opts: { share: ShareMode; invite: string | null },
-  onEnd: () => void,
+  opts: { share: ShareMode; code: string | null },
+  onEnd: (reason: SessionEnd | null) => void,
 ) {
   room = r;
   cleanup = onEnd;
-  set({ ...OFF, status: 'live', role, selfId: r.selfId, name: cleanName(name), share: opts.share, invite: opts.invite });
+  set({ ...OFF, status: 'live', role, selfId: r.selfId, name: cleanName(name), share: opts.share, code: opts.code });
   r.on(handleRoomEvent);
   sendSelfPresence('all');
 }
@@ -164,8 +175,9 @@ export function startSession(
 export function endSession(reason: SessionEnd | null) {
   const r = room;
   room = null;
-  cleanup?.();
+  const done = cleanup;
   cleanup = null;
+  done?.(reason);
   r?.close();
   for (const id of [...presences.keys()]) dropPeer(id);
   set(reason ? { ...OFF, status: 'ended', role: state.role, end: reason } : OFF);
@@ -177,6 +189,34 @@ export function dismissEnd() {
 
 export function setSessionShare(share: ShareMode) {
   if (state.share !== share) set({ share });
+}
+
+// Visiting: the host said what you may do in their world.
+export function setGuestAccess(perms: Perms, hostName: string) {
+  set({ perms, hostName });
+}
+
+// Whether the town being drawn may be changed from here: it's one's own, or its owner lets this
+// visitor build.
+export function mayBuild(): boolean {
+  return state.role !== 'guest' || state.perms.build;
+}
+
+// Visiting: asking the host to do something (save a note, change a room). lib/multiplayer/guest.ts
+// provides the way while a visit is on; scenes and the vault handle go through askHost.
+let requester: ((op: HostOp) => Promise<HostResult>) | null = null;
+
+export function setHostRequester(fn: ((op: HostOp) => Promise<HostResult>) | null) {
+  requester = fn;
+}
+
+export function askHost(op: HostOp): Promise<HostResult> {
+  return requester ? requester(op) : Promise.resolve({ ok: false, error: "You're not visiting a world." });
+}
+
+// The name others see: the one saved, or "Player".
+export function playerName(): string {
+  return cleanName(loadName() || 'Player');
 }
 
 export function sendChat(text: string) {

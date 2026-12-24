@@ -2,7 +2,6 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { MINIMAP_TILE, getMinimapSource, type MinimapLayout } from '@/game/minimap';
-import { RELAY_URL } from '@/lib/multiplayer/session';
 import { useFontStyle } from '@/lib/displayPrefs';
 import type { RoofColor, TownBiome } from '@/lib/types';
 import styles from './Minimap.module.css';
@@ -295,7 +294,7 @@ export default function Minimap() {
   };
 
   return (
-    <div className={styles.corner} style={{ top: RELAY_URL ? 72 : 16 }}>
+    <div className={styles.corner} style={{ top: 16 }}>
       <div className={styles.plank}>
         <button
           className={styles.header}

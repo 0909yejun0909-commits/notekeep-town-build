@@ -54,5 +54,31 @@ test('garbage and unknown types are ignored', () => {
   assert.equal(parseAppMessage('not json'), null);
   assert.equal(parseAppMessage('null'), null);
   assert.equal(parse({ t: 'shutdown' }), null);
-  assert.deepEqual(parse({ t: 'hello', extra: 1 }), { t: 'hello' });
+});
+
+const ID = 'A'.repeat(22);
+
+test('a visitor says who it is; without a player id it is not heard', () => {
+  assert.equal(parse({ t: 'hello' }), null);
+  assert.equal(parse({ t: 'hello', playerId: 'short', name: 'Bo' }), null);
+  assert.deepEqual(parse({ t: 'hello', playerId: ID, name: '  Bo ', coins: 12.7, extra: 1 }), { t: 'hello', playerId: ID, name: 'Bo', coins: 12 });
+  assert.deepEqual(parse({ t: 'hello', playerId: ID, name: 'Bo', coins: 'lots' }), { t: 'hello', playerId: ID, name: 'Bo', coins: null });
+});
+
+test('only an explicit true grants a permission', () => {
+  assert.deepEqual(parse({ t: 'you', perms: { read: true, write: 1, build: 'yes' }, hostName: 'Ada' }), {
+    t: 'you', perms: { read: true, write: false, build: false, hostCoins: false }, hostName: 'Ada', purse: null,
+  });
+  assert.equal(parse({ t: 'you' }), null);
+});
+
+test('requests to the host are checked field by field', () => {
+  assert.deepEqual(parse({ t: 'req', reqId: 'q1', op: 'spend', amount: 15 }), { t: 'req', reqId: 'q1', op: 'spend', amount: 15 });
+  for (const amount of [0, -5, 1.5, 1e9, '15']) assert.equal(parse({ t: 'req', reqId: 'q1', op: 'spend', amount }), null);
+  assert.equal(parse({ t: 'req', reqId: 'q1', op: 'delete-everything' }), null);
+  assert.equal(parse({ t: 'req', op: 'spend', amount: 15 }), null);
+  const look = { t: 'req', reqId: 'q1', op: 'exterior', houseId: 'R/H', variant: 1, material: 'stone', wallColor: 'base', roofColor: 'blue' };
+  assert.deepEqual(parse(look), look);
+  assert.equal(parse({ ...look, material: 'gold' }), null);
+  assert.equal(parse({ t: 'req', reqId: 'q1', op: 'layout', roomId: 'r', layout: { floorFrame: 0 } }), null);
 });

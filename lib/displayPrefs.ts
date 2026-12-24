@@ -69,10 +69,15 @@ export function onBeforeViewSwitch(fn: () => Promise<void>): () => void {
   return () => void flushers.delete(fn);
 }
 
+// Saves whatever's open now; false if something couldn't be.
+export async function saveOpenWork(): Promise<boolean> {
+  const results = await Promise.allSettled([...flushers].map((f) => f()));
+  return !results.some((r) => r.status === 'rejected');
+}
+
 export async function setViewMode(next: ViewMode): Promise<boolean> {
   if (next === viewMode()) return true;
-  const results = await Promise.allSettled([...flushers].map((f) => f()));
-  if (results.some((r) => r.status === 'rejected')) return false;
+  if (!(await saveOpenWork())) return false;
   view = next;
   write(VIEW_KEY, next);
   notify();

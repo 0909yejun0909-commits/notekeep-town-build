@@ -45,7 +45,8 @@ import {
   type FurnitureAction,
 } from '@/lib/catalog';
 import { attachRemotePlayers } from '@/game/remotePlayers';
-import { setSelfPresence } from '@/lib/multiplayer/session';
+import { beamOut } from '@/game/teleport';
+import { askHost, mayBuild, setSelfPresence } from '@/lib/multiplayer/session';
 
 function findHouse(world: WorldModel | undefined, houseId: string): House | undefined {
   if (!world) return undefined;
@@ -189,8 +190,16 @@ export default class InteriorScene extends Phaser.Scene {
   };
 
   private onCommitLayout = ({ roomId, layout }: { roomId: string; layout: InteriorLayout }) => {
-    if (roomId !== this.roomId || !this.fingerprint) return;
-    saveLayout(this.fingerprint, roomId, layout);
+    if (roomId !== this.roomId) return;
+    if (this.fingerprint) saveLayout(this.fingerprint, roomId, layout);
+    else if (mayBuild()) {
+      // Someone else's room: shown changed here at once, and the host is asked to keep it.
+      const layouts = (this.game.registry.get('sessionLayouts') as Record<string, InteriorLayout> | undefined) ?? {};
+      this.game.registry.set('sessionLayouts', { ...layouts, [roomId]: layout });
+      void askHost({ op: 'layout', roomId, layout }).then((r) => {
+        if (!r.ok) bus.emit('guest-refused', { error: r.error });
+      });
+    } else return;
     this.scene.restart({ houseId: this.houseId, roomId });
   };
 
@@ -205,8 +214,23 @@ export default class InteriorScene extends Phaser.Scene {
     this.layout = movedLayout(this.layout, from, to);
   };
 
+  // A visitor changed this room: shown as soon as nothing's open over it.
+  private onRoomChanged = ({ roomId }: { roomId: string }) => {
+    if (roomId === this.roomId && !this.overlayOpen() && !this.exiting) this.scene.restart({ houseId: this.houseId, roomId });
+  };
+
+  private onTeleportOut = () => {
+    this.exiting = true;
+    beamOut(this, this.player);
+  };
+
+  // Visiting, and allowed to customize rooms now, or no longer.
+  private onPermsChanged = () => {
+    if (!this.overlayOpen() && !this.exiting) this.scene.restart({ houseId: this.houseId, roomId: this.roomId });
+  };
+
   private onWorldUpdated = () => {
-    if (this.fingerprint) return;
+    if (this.fingerprint || this.editingLayout) return;
     const layouts = this.game.registry.get('sessionLayouts') as Record<string, InteriorLayout> | undefined;
     const next = layouts?.[this.roomId];
     if (next && JSON.stringify(next) !== JSON.stringify(this.layout)) this.scene.restart({ houseId: this.houseId, roomId: this.roomId });
@@ -350,7 +374,7 @@ export default class InteriorScene extends Phaser.Scene {
     this.label(labelRightX, 1, this.isEntrance ? house.name : room.name, 1, 0, {
       suffix: ` (${this.isEntrance ? noteCount : room.notes.length})`,
       maxWidth: labelRightX - Math.max(w - 1 - HEADER_TILES, TOP_FIRST_GX) * TILE,
-      action: this.game.registry.get('role') === 'guest' ? undefined
+      action: !mayBuild() ? undefined
         : { text: 'CUSTOMIZE', color: '#ffe066', onClick: () => this.openEditor(), tour: 'customize' },
     });
 
@@ -441,7 +465,13 @@ export default class InteriorScene extends Phaser.Scene {
     bus.on('commit-interior-layout', this.onCommitLayout);
     bus.on('world-updated', this.onWorldUpdated);
     bus.on('note-renamed', this.onNoteRenamed);
+    bus.on('teleport-out', this.onTeleportOut);
+    bus.on('room-changed', this.onRoomChanged);
+    bus.on('perms-changed', this.onPermsChanged);
     this.events.once('shutdown', () => {
+      bus.off('teleport-out', this.onTeleportOut);
+      bus.off('room-changed', this.onRoomChanged);
+      bus.off('perms-changed', this.onPermsChanged);
       bus.off('note-renamed', this.onNoteRenamed);
       if (getLabelSource() === this.projectLabels) setLabelSource(null);
       this.scale.off(Phaser.Scale.Events.RESIZE, this.fitCamera);

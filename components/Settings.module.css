@@ -33,12 +33,15 @@
   position: absolute;
   right: 0;
   bottom: calc(100% + 10px);
-  width: 290px;
+  width: 310px;
   box-sizing: border-box;
   padding: 10px 14px 12px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  max-height: calc(100vh - 210px);
+  overflow-y: auto;
+  scrollbar-color: #6d483b transparent;
   background: #3f2832;
   border: 3px solid #1f1418;
   box-shadow: inset 0 3px 0 #6d483b, 0 4px 0 rgba(24, 20, 37, 0.45);
@@ -284,4 +287,84 @@
 .plain .picked:hover {
   border-color: #37352f;
   background: #f1f0ec;
+}
+
+/* ---- Shared worlds (components/WorldSettings.tsx) ---- */
+.panel > .section {
+  flex: none;
+}
+.codeRow {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+.code {
+  flex: 1;
+  padding: 4px 8px;
+  background: #1f1418;
+  color: #ffe066;
+  font-family: var(--pixel-font);
+  font-size: 21px;
+  line-height: 26px;
+  text-align: center;
+  white-space: nowrap;
+  user-select: all;
+}
+.small {
+  padding: 2px 10px 4px;
+  background: #f4e4c1;
+  border: 3px solid #1f1418;
+  box-shadow: inset 0 -3px 0 #e4a672;
+  color: #3f2832;
+  font: inherit;
+  font-size: 17px;
+  line-height: 22px;
+  cursor: pointer;
+}
+.small:hover:not(:disabled) {
+  background: #fff7e6;
+}
+.small:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.input {
+  width: 150px;
+  box-sizing: border-box;
+  padding: 3px 8px;
+  background: #fff7e6;
+  border: 3px solid #1f1418;
+  color: #3f2832;
+  font: inherit;
+  font-size: 18px;
+  line-height: 22px;
+  outline: none;
+}
+.input:focus {
+  box-shadow: 0 0 0 2px #ffe066;
+}
+.grow {
+  flex: 1;
+  width: 0;
+}
+.plain .panel {
+  max-height: calc(100vh - 90px);
+}
+.plain .code {
+  border-radius: 6px;
+  background: #f1f0ec;
+  color: #37352f;
+  font-size: 16px;
+}
+.plain .small,
+.plain .input {
+  border: 1px solid #d9d6cf;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: none;
+  color: #37352f;
+  font-size: 14px;
+}
+.plain .small:hover:not(:disabled) {
+  background: #f7f6f3;
 }

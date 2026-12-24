@@ -2,8 +2,13 @@ import Phaser from 'phaser';
 import { getAnchorSource, setAnchorSource, type AvatarAnchor } from '@/game/anchors';
 import { stepMs, tileToWorld, type Direction } from '@/game/gridMovement';
 import { dressPlayer } from '@/game/playerSprite';
+import { beamIn, beamOut } from '@/game/teleport';
 import type { Presence, SceneId } from '@/lib/multiplayer/protocol';
 import { currentPresences, getSession, onPresence } from '@/lib/multiplayer/session';
+
+// Everyone seen standing in this world so far, so only someone new arrives in a beam (not
+// someone stepping out of a house).
+const settled = new Set<string>();
 
 const HEAD = 32; // world px from a sprite's feet to just above its head
 
@@ -18,10 +23,15 @@ export function attachRemotePlayers(scene: Phaser.Scene, sceneId: SceneId, local
   const avatars = new Map<string, Avatar>();
   const depthByY = sceneId === 'overworld';
 
-  const place = (peerId: string, p: Presence | null) => {
+  const place = (peerId: string, p: Presence | null, live = true) => {
     const avatar = avatars.get(peerId);
+    const fresh = live && !settled.has(peerId);
+    if (p?.scene) settled.add(peerId);
+    if (!p) settled.delete(peerId);
     if (!p || p.scene !== sceneId) {
       if (!avatar) return;
+      // Gone from the world, not just through a door.
+      if (!p) beamOut(scene, avatar.sprite);
       scene.tweens.killTweensOf(avatar.sprite);
       avatar.undress();
       avatar.sprite.destroy();
@@ -35,6 +45,7 @@ export function attachRemotePlayers(scene: Phaser.Scene, sceneId: SceneId, local
       sprite.setDepth(depthByY ? sprite.y : 10);
       avatars.set(peerId, { sprite, undress: dressPlayer(scene, sprite), gx: p.gx, gy: p.gy, facing: p.facing });
       animate(sprite, 'idle', p.facing);
+      if (fresh) beamIn(scene, sprite);
       return;
     }
 
@@ -66,8 +77,8 @@ export function attachRemotePlayers(scene: Phaser.Scene, sceneId: SceneId, local
     });
   };
 
-  for (const [peerId, p] of currentPresences()) place(peerId, p);
-  const off = onPresence(place);
+  for (const [peerId, p] of currentPresences()) place(peerId, p, false);
+  const off = onPresence((peerId, p) => place(peerId, p));
 
   const sortDepth = () => {
     for (const a of avatars.values()) a.sprite.setDepth(depthByY ? a.sprite.y : 10);
