@@ -258,7 +258,7 @@ You get a nonfiction passage and 40 minutes. **How does the writer's language wo
 2. "This makes the reader want to keep reading."
 
 **Try:** 1. "By describing the river as 'the color of old coins', she makes readers picture what the mine left behind before she's named the mine." 2. Say *what* the reader now expects or fears, and why that helps the argument.
-=== Unit 3 Rhetorical Analysis/Practice Passage: Douglass
+=== Unit 3 Rhetorical Analysis/Practice Passage, Douglass
 On July 5, 1852, **Frederick Douglass**, who had escaped slavery, was invited by an antislavery society in Rochester, New York, to speak in honor of Independence Day.
 
 > Fellow-citizens, pardon me, allow me to ask, why am I called upon to speak here to-day? What have I, or those I represent, to do with your national independence? Are the great principles of political freedom and of natural justice, embodied in that Declaration of Independence, extended to us? ...
