@@ -1,218 +1,633 @@
-=== Unit 1 Global Tapestry/The World in 1200
-- **Song China:** paper money, Champa rice, civil service exams, Neo-Confucianism, foot binding
-- **Islamic world:** the Abbasids fade, but Islam spreads through trade and Sufi teachers. Baghdad's House of Wisdom kept and grew Greek and Indian learning.
-- **South and Southeast Asia:** Delhi Sultanate, Vijayanagara, Khmer (Angkor Wat)
-- **Americas:** Aztec (tribute, floating gardens), Inca (roads, *mit'a* labor)
-- **Africa:** Mali, Great Zimbabwe, Ethiopia
-- **Europe:** feudalism, manors, the Church
+=== Unit 1 Global Tapestry 1200-1450/States Around the World
+![[units.svg|Units 3 to 6 are worth the most]]
 
-**Question to ask everywhere:** how did rulers justify and keep their power? Religion, exams, tribute and armies are the usual answers.
-=== Unit 1 Global Tapestry/Unit 1 Practice
-1. Why did Champa rice matter?
-2. How did the Inca and Aztec rule differently?
-3. How did Islam spread in Southeast Asia?
-4. Who worked on a manor?
+The big question: **how did rulers get and keep power?** For each state, learn one method and one new idea.
 
-## Answers
-1. It grew fast and resisted drought, so there was **more food and a population boom**
-2. Inca: **direct**, with labor service and roads. Aztec: **indirect**, collecting tribute from conquered cities.
-3. Mostly by **merchants and Sufis**, not armies
-4. **Serfs**, tied to the land in return for protection
-=== Unit 2 Networks of Exchange/Silk, Sand and Sea
-| Route | Goods | Technology |
-|---|---|---|
-| Silk Roads | Luxury: silk, porcelain | Caravanserai, credit |
-| Indian Ocean | Bulk: spices, cotton, timber | Dhow, compass, **monsoon** knowledge |
-| Trans-Saharan | Gold for salt | Camel saddle, caravans |
-
-**The Mongols** built the largest land empire. After brutal conquest came the *Pax Mongolica*: safe roads and busy trade.
-
-**What travels with goods:** religions, crops, technology, and the **Black Death**.
-
-**Travelers:** Ibn Battuta, Marco Polo, Margery Kempe. **Mansa Musa's** pilgrimage in 1324 showed the world Mali's gold.
-=== Unit 2 Networks of Exchange/Unit 2 Practice
-1. Why did merchants settle in far-off ports?
-2. Were the Mongols good or bad for trade?
-3. How did the Black Death change Europe?
-4. Why was Swahili a new language?
-
-## Answers
-1. They waited for the **monsoon winds** to turn, and formed **diaspora** communities
-2. Destructive at first, then good: they **protected the roads**
-3. Fewer workers meant **higher wages** and weaker feudalism
-4. **Bantu languages mixed with Arabic** through trade
-=== Unit 3 Land-Based Empires/Gunpowder Empires
-| Empire | Religion | Known for |
-|---|---|---|
-| Ottoman | Sunni Islam | *Devshirme*, Janissaries, Constantinople (1453) |
-| Safavid | Shia Islam | Rivalry with the Ottomans |
-| Mughal | Sunni rulers, mostly Hindu subjects | Akbar's tolerance, Taj Mahal |
-| Qing | Confucian state, Manchu rulers | Huge growth in land and people |
-
-**Also:** Tokugawa Japan controlled its *daimyo*. Russia grew east under Ivan IV and Peter the Great.
-
-**How rulers showed power:** monuments, art, religion, tax systems, paid officials.
-
-**Reformation (1517):** Luther splits the Church. Wars follow, and so does the Catholic Reformation.
-=== Unit 3 Land-Based Empires/Unit 3 Practice
-1. What was the *devshirme*?
-2. How did Akbar keep a mostly Hindu empire together?
-3. Why did the Ottomans and Safavids fight?
-4. How did Louis XIV's Versailles help him rule?
-
-## Answers
-1. Christian boys taken, converted and trained as **soldiers and officials** loyal to the sultan
-2. **Tolerance**: ended the tax on non-Muslims, gave Hindus high posts
-3. Land, and the **Sunni and Shia** split
-4. It kept **nobles close**, busy and dependent on him
-=== Unit 4 Oceans Connected/The Atlantic World
-**Why then?** Better ships (caravel), the compass and astrolabe, state money, and a search for routes around the Ottomans.
-
-- **Columbian Exchange:** potatoes and maize fed the Old World. Smallpox devastated the New.
-- **Triangular trade:** around 12.5 million Africans were forced onto ships, and nearly 2 million died on the way
-- **Labor:** encomienda, *mit'a* in silver mines, indenture, **chattel slavery**
-- **Silver** from Potosí flowed to China by way of Manila
-- **Joint-stock companies:** shared risk (Dutch and British East India Companies)
-
-**Resistance:** maroon communities, the Pueblo Revolt (1680), Queen Nzinga.
-=== Unit 4 Oceans Connected/Unit 4 Practice
-1. What is mercantilism?
-2. Why did China want silver?
-3. How did the slave trade change West Africa?
-4. Give one example of blended religion
-
-## Answers
-1. Wealth is limited, so **export more than you import**, and use colonies to do it
-2. **Taxes** had to be paid in it
-3. Lost people, more **women than men** in places, and states that grew strong by trading captives
-4. **Vodun in Haiti**, or the Virgin of Guadalupe in Mexico
-=== Unit 5 Revolutions/Ideas, Nations, Machines
-**Enlightenment:** Locke (natural rights), Montesquieu (separate powers), Rousseau (social contract)
-
-- **American** (1776), **French** (1789), **Haitian** (1791), **Latin American** (Bolívar, 1810s)
-- **Nationalism** later unites Italy and Germany
-
-**Industrial Revolution, starting in Britain. Why there?** Coal and iron, rivers and ports, money from trade, workers leaving farms, laws protecting property.
-
-- First textiles and steam, then steel, chemicals and electricity
-- **Responses:** unions, Marx's *Communist Manifesto* (1848), reform laws
-- **Japan's Meiji Restoration** (1868): industrialize quickly, or be colonized
-=== Unit 5 Revolutions/Unit 5 Practice
-1. How was Haiti's revolution unlike the others?
-2. What's the difference between capitalism and socialism?
-3. How did industry change family life?
-4. How did the Ottomans respond?
-
-## Answers
-1. It was led by **enslaved people**, and ended slavery as well as colonial rule
-2. **Private** owners working for profit, against ownership shared by workers or the state
-3. Work left home. Middle-class women were expected to stay there, while **poor women and children** worked in factories.
-4. **Tanzimat reforms**: new laws, schools and army
-=== Unit 6 Industry's Consequences/Empire and Migration
-**Why build empires?** Raw materials, markets, rivalry, and **Social Darwinism** and the "civilizing mission" as excuses.
-
-- **Berlin Conference, 1884 to 1885:** Europeans divide Africa. No Africans invited.
-- **India:** British Crown rule after the 1857 rebellion
-- **China:** the Opium Wars, unequal treaties, spheres of influence
-- **Congo:** Leopold's rule killed millions for rubber
-
-**Export economies:** cotton, rubber, palm oil, guano instead of food.
-
-**Migration:** indentured workers from India and China, Irish leaving the famine. New places reacted with laws like the **Chinese Exclusion Act** and White Australia.
-=== Unit 6 Industry's Consequences/Unit 6 Practice
-1. Name two ways people resisted empire
-2. How did Britain force opium on China?
-3. How did steamships and railways help empires?
-4. Why did Ethiopia stay independent?
-
-## Answers
-1. War (**Zulu, Yaa Asantewaa**), rebellion (India 1857), religious movements (**Ghost Dance**, Xhosa cattle killing)
-2. By **winning the Opium Wars** when China tried to stop the trade
-3. Moved **troops, goods and orders** quickly inland
-4. Menelik II bought modern weapons and **beat Italy at Adwa** in 1896
-=== Unit 7 Global Conflict/World Wars
-**World War I:** militarism, alliances, imperialism, nationalism. **Total war:** whole economies and colonies pulled in. Trenches, machine guns, gas.
-
-**Between:** Versailles, the Depression, and strongmen: Mussolini, Hitler, Stalin (Five-Year Plans, famine in Ukraine). Mandates handed Ottoman lands to Britain and France.
-
-**World War II:** Axis expansion, appeasement, Poland 1939. Firebombing and atomic bombs hit cities on purpose.
-
-**Mass atrocities**
-- Armenian genocide, from 1915
-- The **Holocaust**: six million Jews and millions of others
-- Later: Cambodia, Rwanda
-
-**Also:** revolutions in Mexico (1910), China (1911), Russia (1917).
-=== Unit 7 Global Conflict/Unit 7 Practice
-1. What makes a war "total"?
-2. How did colonies take part in World War I?
-3. How did governments respond to the Depression?
-4. How did World War I help cause World War II?
-
-## Answers
-1. The **whole society** is mobilized: factories, rationing, propaganda, civilians as targets
-2. Millions of **soldiers and laborers** from India and Africa, who then expected more freedom
-3. More **state control**: the New Deal, fascism, Soviet plans
-4. **Harsh peace terms**, broken economies, and borders nobody liked
-=== Unit 8 Cold War and Decolonization/Two Blocs, New Nations
-**US against USSR:** capitalism against communism. NATO and the Warsaw Pact, an arms race, and **proxy wars** (Korea, Vietnam, Angola, Afghanistan).
-
-**China:** Mao wins in 1949. The **Great Leap Forward** caused a famine that killed tens of millions. Then the Cultural Revolution.
-
-## Decolonization
-- **Negotiated:** India (1947, with a violent partition), Ghana (1957)
-- **By war:** Algeria, Vietnam, Angola
-- **Non-Aligned Movement:** Nehru, Nasser and others refuse to choose
-
-**The end:** a stalled Soviet economy, Afghanistan, Gorbachev's *glasnost* and *perestroika*, the Berlin Wall in 1989, collapse in 1991.
-=== Unit 8 Cold War and Decolonization/Unit 8 Practice
-1. Why did empires break up after 1945?
-2. What is a proxy war?
-3. Why was India split up?
-4. How did South Africa end apartheid?
-
-## Answers
-1. Europe was **broke and tired**, and independence movements were strong and organized
-2. Superpowers back **opposite sides** without fighting each other directly
-3. Hindu and Muslim leaders couldn't agree on **sharing power**, so Pakistan was created
-4. Protest, **sanctions** and talks. Mandela was elected in 1994.
-=== Unit 9 Globalization/A Connected World
-- **Technology:** the Green Revolution, vaccines, containers, the internet
-- **Disease:** AIDS, Ebola, COVID-19. Also diseases of long life, like Alzheimer's.
-- **Environment:** deforestation, water shortages, climate change
-- **Economy:** free markets (Reagan, Thatcher, Deng Xiaoping's China), multinationals, the WTO, factories in Asia and Latin America
-- **Rights:** the Universal Declaration (1948), feminism, the end of apartheid
-- **Culture:** K-pop, Bollywood, the World Cup, global brands
-
-**Resistance:** fair trade, anti-WTO protests, local languages and traditions being protected.
-
-**Institutions:** the UN, World Bank, IMF.
-=== Unit 9 Globalization/Unit 9 Practice
-1. What did the Green Revolution do, good and bad?
-2. How did China's economy change after 1978?
-3. Why do some people resist globalization?
-4. What's still the same as in 1200?
-
-## Answers
-1. Far **more food**, but more chemicals and debt for small farmers
-2. **Market reforms** and export zones, with the Party still in charge
-3. Lost jobs, low wages, harm to the environment, fear for **local culture**
-4. Trade still spreads **religion, ideas and disease** along with goods
-=== Unit Review/The Exam
-| Part | What | Time | Worth |
+| Place | State | How it ruled | Remember |
 |---|---|---|---|
-| 1A | 55 multiple choice | 55 min | 40% |
-| 1B | 3 short answers | 40 min | 20% |
-| 2 | Document question (DBQ) | 60 min | 25% |
-| 2 | Long essay (LEQ) | 40 min | 15% |
+| **China** | Song | **Confucian bureaucracy**, civil service exam | Champa rice, gunpowder, printing, Grand Canal, paper money |
+| **Islamic world** | Abbasid breaks up → Seljuks, **Mamluks**, Delhi Sultanate | Often Turkic rulers, Islamic law | **House of Wisdom** in Baghdad, algebra, medicine |
+| **South, SE Asia** | Vijayanagara, **Khmer**, Srivijaya, Majapahit | Hindu and Buddhist temples show power | **Angkor Wat:** first Hindu, then Buddhist |
+| **Americas** | **Mexica (Aztec)**, **Inca** | Aztec: tribute. Inca: **mit'a** labor. | Chinampas; roads, terraces, quipu |
+| **Africa** | **Mali**, Great Zimbabwe, Ethiopia | Trade, taxes, religion | Gold; stone churches |
+| **Europe** | Many small kingdoms | **Feudalism**, the Church | Manors, serfs |
 
-Units 3 to 6 carry the most weight.
+![[machu-picchu.jpg|Machu Picchu. Terraces let the Inca farm a mountainside.]]
 
-## Three kinds of question
-- **Comparison:** say one thing alike *and* one different, and why
-- **Causation:** short-term, long-term, and which mattered most
-- **Continuity and change:** what changed, what didn't
+## Belief systems in one line each
 
-Always give a place, a date and a name. "Trade grew" is weak. "Mansa Musa's Mali grew rich taxing gold and salt" is evidence.
+- **Confucianism:** order through proper relationships, respect for elders
+- **Buddhism:** end suffering by ending desire. No caste.
+- **Hinduism:** caste, dharma, reincarnation
+- **Islam:** one God, five pillars, a shared law across many lands
+- **Neo-Confucianism:** Confucian ethics mixed with Buddhist and Daoist ideas
+- **Bhakti and Sufism:** personal, emotional devotion. Easy to spread, and they appealed across class.
+=== Unit 1 Global Tapestry 1200-1450/Comparing and Practice
+## Compare: how did states legitimize rule?
 
-Check the current format on the College Board's site.
+> "**Both** the Song and the Inca justified power with religion or philosophy. **However**, the Song chose officials by **examination** in Confucian texts, **whereas** the Inca claimed the ruler descended from the **sun god**. **This difference came from** China's long tradition of written scholarship, which let the state train and test officials."
+
+A comparison needs **both sides *and* a reason**.
+
+## Short answers
+
+1. One continuity in China from earlier dynasties to the Song
+2. How Islam spread without conquest
+3. One way women's lives in Song China were restricted
+4. An essay said: "Religion was a major part of state building for the Song and Vijayanagara." It didn't earn the point. Why?
+
+**Answers**
+
+1. "The use of a **Confucian-trained bureaucracy**, chosen by exam, which had begun under the Han."
+2. "**Merchants** and **Sufi missionaries** settled in port cities, and local people saw the benefits of sharing traders' faith."
+3. "**Foot binding** among the upper classes limited movement, and it showed a family's wealth."
+4. It never says **how**. Name what each state *did*: "The Song used Confucian texts in their exams, *which* produced officials loyal to the emperor."
+
+## Key terms
+
+- **Champa rice:** fast-ripening, drought-resistant rice from Vietnam that let China's population grow
+- **Mit'a:** Inca system of required labor for the state
+- **Chinampas:** Aztec floating gardens
+- **Filial piety:** respect and duty toward parents and elders
+- **Dar al-Islam:** lands where Islam is the main faith
+- **Syncretism:** blending of two or more beliefs or cultures
+=== Unit 2 Networks 1200-1450/Trade Routes
+![[networks.svg|Learn this table and you can answer most of Unit 2]]
+
+![[silk-road.jpg|The land routes crossed deserts and mountains, so only light, costly goods were worth carrying]]
+
+## Why trade grew
+
+- **New technology:** compass, astrolabe, larger ships, camel saddles
+- **Money ideas:** bills of exchange, banking houses, paper money
+- **States that protected trade:** Mongols, Mali, Malacca
+
+## Indian Ocean
+
+Sailors used **monsoon winds**, blowing one way in summer, the other in winter. Waiting for the wind meant living in port for months, so merchants **married locally** and formed **diaspora communities**: Arabs in East Africa, Chinese in Southeast Asia. **Swahili** language mixes Bantu and Arabic.
+
+**Zheng He (1405-33):** huge Ming fleets sailed to Africa to show power and collect tribute. Then the Ming stopped.
+
+## Mali
+
+![[mansa-musa.jpg|Mansa Musa holding gold, on a map made in Spain in 1375. Even Europeans had heard.]]
+
+**Mansa Musa's** pilgrimage to Mecca (1324) gave away so much gold that its price fell in Cairo. He brought back scholars and built **Timbuktu** into a center of learning.
+=== Unit 2 Networks 1200-1450/Mongols and Effects
+## The Mongols
+
+Genghis Khan united the steppe peoples (1206). Four khanates: Yuan China, the Golden Horde, the Ilkhanate, Chagatai.
+
+| Destroyed | Built |
+|---|---|
+| Cities, irrigation, Baghdad (1258) | **Pax Mongolica:** the Silk Roads safe from end to end |
+| Millions of lives | Moved medicine, gunpowder, engineers, maps |
+
+*For complexity: they were destructive **and** connecting.*
+
+## What moves with goods
+
+| Kind | Examples |
+|---|---|
+| **Culture** | Buddhism to China, Islam to West Africa and Southeast Asia, gunpowder and paper westward |
+| **Travelers** | **Ibn Battuta**, **Marco Polo**, Margery Kempe |
+| **Crops** | Bananas in Africa, Champa rice, citrus |
+| **Disease** | **Black Death**, 1340s: killed perhaps a third of Europe. Fewer workers → higher wages → serfdom weakens. |
+
+## Practice
+
+1. One similarity and one difference: Silk Roads and Indian Ocean
+2. One environmental effect of trade
+3. Why did diaspora communities form?
+
+**Answers**
+
+1. "Both spread Islam. But the Indian Ocean carried **bulk goods** like timber and cotton, since ships hold more than camels."
+2. "**Bubonic plague** spread with rats and fleas along trade routes and killed tens of millions."
+3. "Merchants had to **wait months for the monsoon** to change, so they settled and married, bringing their religion and language."
+
+## Key terms
+
+- **Caravanserai:** inns a day's travel apart where caravans rested and traded
+- **Bill of exchange:** a paper promise to pay, safer than carrying coins
+- **Diaspora:** a community living away from its homeland, keeping its culture
+- **Pax Mongolica:** the peace under Mongol rule that made trade safe
+- **Swahili:** East African coastal culture mixing Bantu and Arabic
+=== Unit 3 Land Empires 1450-1750/Gunpowder Empires
+![[empires.svg|Compare by reading down a column]]
+
+**How they grew:** cannons and guns, plus strong central states.
+
+## Four tools rulers used
+
+1. **Bureaucrats and soldiers loyal only to them.** Ottoman **devshirme**: Christian boys taken, converted, trained as **Janissaries** or officials.
+2. **Religion.** Safavids made **Shi'a** Islam official. European kings claimed **divine right**. Aztec sacrifice.
+3. **Art and buildings.** Taj Mahal, Versailles, Süleymaniye Mosque.
+4. **Taxes.** Ottoman **tax farming**, Mughal **zamindars**, Ming taxes in silver, Aztec tribute lists.
+
+> In 2025 someone wrote that Muslim rulers used "paper money" for revenue. Wrong place and time. **Tax farming** or the **jizya** is a safe, specific answer.
+
+## Tolerance, and why
+
+- **Akbar** (Mughal) ended the tax on non-Muslims and married Hindu princesses. *Why?* He was a Muslim ruling a **Hindu majority**, and needed their cooperation.
+- **Millets:** Ottoman Christians and Jews ran their own courts. *It kept skilled, taxpaying people loyal.*
+- **Aurangzeb** reversed it → revolts → decline
+
+**Rivalry:** Ottomans (Sunni) and Safavids (Shi'a), at **Chaldiran, 1514**.
+
+## Religion splits
+
+- **Protestant Reformation (1517):** Luther against indulgences. The printing press spreads it.
+- **Counter-Reformation:** Jesuits, Council of Trent
+- **Sikhism:** new faith in South Asia, with ideas shared by Hinduism and Islam
+
+## Practice
+
+*Compare how two land empires legitimized their rule.*
+
+> "**Both** the Ottomans and Safavids used Islam. **But** Ottoman sultans claimed leadership of *all* Muslims while letting others keep their faith, **whereas** the Safavids forced conversion to Shi'ism, **because** they needed an identity to set themselves apart from their Sunni neighbors."
+
+## Key terms
+
+- **Devshirme:** Ottoman practice of taking Christian boys to train as soldiers and officials
+- **Tax farming:** selling the right to collect taxes to private people
+- **Zamindar:** Mughal landholder who collected taxes
+- **Divine right:** the idea that God chose the king
+- **Ghazi ideal:** warriors spreading Islam, part of early Ottoman expansion
+=== Unit 4 Ocean Empires 1450-1750/Exploration and Exchange
+## Why Europe, why then?
+
+- Wanted Asian goods without Ottoman and Venetian middlemen
+- **Borrowed technology:** compass (China), astrolabe and lateen sail (Islamic world), plus the **caravel**
+- Rival states paid for voyages, and wanted converts
+
+| Who | Did |
+|---|---|
+| **Portugal** | Around Africa, **trading posts** in the Indian Ocean |
+| **Spain** | The Americas, the Philippines, **silver** |
+| **Netherlands, England, France** | **Joint-stock companies:** VOC, East India Company |
+
+## Columbian Exchange
+
+**Potatoes, maize and cassava** fed population growth in Europe, Asia *and* Africa. **Smallpox and measles** killed most Native Americans. **Sugar** created plantations. Horses changed the Plains.
+
+## Silver connects the world
+
+Potosí (mined with **mit'a** forced labor) → Spain → **China**, which wanted silver for taxes. The **Manila galleons** crossed the Pacific. *First truly global trade.*
+
+## Economic systems
+
+- **Mercantilism:** export more than you import, colonies serve the mother country
+- **Joint-stock company:** many investors, shared risk
+
+## Who stayed strong?
+
+Don't write as if Europe ruled the world in 1700. In Asia, Europeans were small customers of powerful states. **Tokugawa Japan** and **Qing China** limited them to one or two ports, and **Kongo** and the **Asante** set terms of trade.
+=== Unit 4 Ocean Empires 1450-1750/Labor, Society and Resistance
+## Labor systems
+
+| System | Where | What |
+|---|---|---|
+| **Chattel slavery** | Plantations | People as property, for life, inherited, by race. **12.5 million** forced onto ships. |
+| **Encomienda** → **hacienda** | Spanish America | Native labor for a settler |
+| **Mit'a** | Andes | Inca system, **changed** by Spain for the mines |
+| **Indentured servitude** | North America | Years of work for passage |
+
+*Mit'a is a perfect "continuity **and** change" example.*
+
+## Effects on Africa
+
+- Mostly **men** taken, so more women than men in some areas, and more polygyny
+- States such as **Dahomey** and Asante grew rich and armed by selling captives, and others were ruined
+- New crops (maize, cassava) helped population partly recover
+- **Economic effects on the *Americas***: plantations, sugar, wealth for planters. In 2025 many answered about Africa when asked about the Americas. **Underline the place.**
+
+## New societies
+
+**Casta system:** Peninsulares → Creoles → Mestizos and Mulattoes → Native and African. **Syncretism:** Vodun, Santería, the **Virgin of Guadalupe**.
+
+## Resistance
+
+**Pueblo Revolt (1680)**, **Maroon** communities, **Queen Nzinga** of Ndongo, the Fronde in France, Cossack revolts in Russia, the Maratha against the Mughals.
+
+## Practice
+
+1. One way the Columbian Exchange changed Africa
+2. Compare a labor system before and after Spain arrived
+3. *To what extent did economic rivalry lead to European empires, 1450-1750?* Write a thesis.
+
+**Answers**
+
+1. "**Maize and cassava** gave more food, *which* helped some populations grow despite the slave trade."
+2. "The Inca **mit'a** had workers build roads for the state in turn, with food given in return. Spain kept the name but used it for **deadly silver mining** at Potosí."
+3. "Although the wish to spread Christianity encouraged voyages, rivalry over trade was the main reason, **because** states chartered companies to seize spice ports **and** fought for silver and sugar colonies."
+*(Don't use the Congo and King Leopold. That's the 1880s!)*
+=== Unit 5 Revolutions 1750-1900/Political Revolutions
+**The Enlightenment asked: why should kings rule?**
+
+| Thinker | Idea |
+|---|---|
+| **Locke** | Natural rights: life, liberty, property |
+| **Rousseau** | Social contract, the general will |
+| **Montesquieu** | Separation of powers |
+| **Wollstonecraft** | Women have reason too, so educate them |
+
+| Revolution | Causes | Result |
+|---|---|---|
+| **American** (1776) | Taxes, self-rule | Republic. Slavery stays. |
+| **French** (1789) | Debt, hunger, unfair estates | Terror → Napoleon. Ideas spread. |
+| **Haitian** (1791) | Slavery, French ideas | **The only successful slave revolt.** First Black republic. Forced to pay France for a century. |
+| **Latin American** (1810s-20s) | Creoles kept from power | Bolívar, San Martín. **Creoles** replace Peninsulares; the social order stays. |
+
+**Compare:** Haiti overturned society. Latin America mostly changed who was on top.
+
+## Nationalism
+
+People with a shared language, history or faith should have **their own state**. United **Italy** and **Germany** (Bismarck, "blood and iron"). Threatened the Ottomans and Austria.
+
+## Reform
+
+Abolition, workers' rights, **women's suffrage** (Seneca Falls 1848; New Zealand first, 1893), Olympe de Gouges.
+
+## Practice: ideology
+
+*How did ideologies help revolutionary movements?*
+
+> **Vague (no point):** "They used ideologies to set a standard and get people on board."
+>
+> **Point:** "In Haiti, leaders such as **Toussaint Louverture** used the French **Declaration of the Rights of Man**, *arguing that* if all men are born free, slavery was illegal, *which* united enslaved people in a common cause."
+=== Unit 5 Revolutions 1750-1900/Industrial Revolution
+![[industry.svg|Any two of these, explained, make a causation paragraph]]
+
+![[power-loom.jpg|A power-loom shed in Britain, 1835. Look at who is working, and how many machines each person watches.]]
+
+## Spread
+
+| Where | How |
+|---|---|
+| Belgium, France, Germany | Followed Britain |
+| **United States** | Immigrants, land, railroads |
+| **Russia** | The state builds the Trans-Siberian Railway |
+| **Japan** | **Meiji Restoration (1868):** the state copies the West *to avoid being colonized* |
+| **Egypt** | Muhammad Ali's cotton mills, held back by Britain |
+
+**Declined:** shipbuilding and textiles in **India and Egypt**, as cheap British cloth poured in.
+
+First wave: coal, steam, textiles, iron. **Second (from 1870):** steel, chemicals, electricity, oil.
+
+## Economic ideas
+
+- **Adam Smith:** free markets, "invisible hand"
+- **Marx:** history is class struggle. The **proletariat** will overthrow the **bourgeoisie**.
+- **Transnational companies:** HSBC, Unilever
+
+## Society
+
+New middle class and working class. Crowded, dirty cities, pollution. Child labor. Working women in factories, middle-class women in "separate spheres". Responses: **unions**, votes, public schools, sewers.
+
+**The Ottomans (Tanzimat)** and **China (Self-Strengthening)** tried to reform. Conservatives resisted, and it was too little.
+
+## Key terms
+
+- **Enclosure:** fencing common land into private farms, pushing workers to cities
+- **Meiji Restoration:** 1868, Japan's rapid modernization under the emperor
+- **Proletariat:** industrial working class
+- **Tanzimat:** 19th-century Ottoman reforms in law, schools and army
+- **Capitalism:** private owners, free markets, profit
+=== Unit 6 Effects of Industry 1750-1900/Imperialism
+**Factories needed raw materials and customers.** They also gave Europe steamships, **quinine**, telegraphs and machine guns.
+
+## Excuses
+
+- **Social Darwinism:** the "fittest" nations should rule
+- **Civilizing mission**, "White Man's Burden"
+- Missionaries
+
+## Where and how
+
+| Place | |
+|---|---|
+| **Africa** | **Berlin Conference (1884-85)** divides it, with no Africans in the room. By 1914 only Ethiopia and Liberia are free. |
+| **Congo** | Belgium's King Leopold: forced labor for **rubber**, millions die |
+| **India** | East India Company → **Rebellion of 1857** → direct British rule |
+| **China** | **Opium Wars** (1839-42, 1856-60) → unequal treaties, **spheres of influence** |
+| **Southeast Asia** | French Indochina, Dutch East Indies. **Siam** stays free by playing rivals. |
+| **Settler colonies** | Australia, New Zealand, South Africa, Algeria |
+
+**Economic imperialism:** controlling without ruling, as British companies in Argentina and foreign powers in China.
+
+## Export economies
+
+Colonies grew **one crop** for sale (cotton in Egypt, rubber in the Amazon, palm oil in West Africa) and bought finished goods. They then depended on world prices and on imported food.
+
+## Resistance
+
+- **Direct:** Rebellion of 1857, **Yaa Asantewaa** (Asante), **Samory Touré**, Túpac Amaru II (1780)
+- **Religious:** **Ghost Dance**, **Xhosa Cattle-Killing (1856-57)**, Mahdist state in Sudan
+- **New states:** Zulu Kingdom, Sokoto Caliphate
+- **Ethiopia beats Italy at Adwa, 1896**
+=== Unit 6 Effects of Industry 1750-1900/Migration and Practice
+## Why people moved
+
+| Push | Pull |
+|---|---|
+| Irish famine, poverty, pogroms | Factory jobs, land, gold |
+| After slavery ended: **indentured labor** from India and China for sugar, railways, mines | |
+
+New transport made it possible to go *and come back*.
+
+**Effects:** Chinatowns, Indian communities in the Caribbean and East Africa, Italians in Argentina. **Women** at home took on men's roles.
+
+**Backlash:** Chinese Exclusion Act (1882), White Australia policy.
+
+## Practice
+
+1. Compare British control of India after 1857 with European control of China
+2. One effect of cash crops on colonized people
+3. How did steam and telegraph affect African societies, 1850-1960?
+
+**Answers**
+
+1. "Britain **ruled India directly** with its own officials, **while** China kept its emperor but lost control of trade and ports through **spheres of influence**."
+2. "Farmers forced to grow **cotton or peanuts** had less land for food, *which* made famines worse when prices or rains failed."
+3. "**Railways** carried crops from inland to the coast, *which* helped colonial economies but drew men away from villages to work. Later, **newspapers and radio** let nationalist leaders reach many people." Weak essays in 2025 only quoted documents, or said technology "shared information" without a named effect.
+
+## Key terms
+
+- **Berlin Conference:** 1884-85 meeting where Europeans divided Africa
+- **Sphere of influence:** an area where one foreign power controls trade
+- **Indentured labor:** work contract for years in exchange for passage
+- **Opium Wars:** Britain forced China to open to trade
+- **Export economy:** one that depends on selling a few raw products
+=== Unit 7 Global Conflict 1900-Now/World War I and Between
+## Old empires fall first
+
+- **Qing (1911):** weak against foreigners, Sun Yat-sen
+- **Ottoman:** the "sick man", ends 1922
+- **Russia (1917):** Lenin's Bolsheviks
+- **Mexico (1910-20):** land and democracy
+
+## World War I
+
+![[ww1.svg|MAIN causes, then the spark]]
+
+![[verdun.jpg|French soldiers at Verdun, 1916. About 700,000 were killed or wounded there.]]
+
+- **Total war:** whole economies, propaganda, women in factories, **colonial soldiers**
+- **New weapons:** machine guns, gas, tanks, planes → trenches, stalemate
+- **Treaty of Versailles (1919):** Germany blamed, heavy payments
+- **Mandates:** Ottoman lands go to Britain and France instead of becoming free. Broken promises → anger.
+- **Armenian Genocide (1915)**
+
+## Between the wars
+
+**Great Depression** → governments step in:
+
+| Country | Response |
+|---|---|
+| US | New Deal |
+| **USSR** | **Five-Year Plans**, collective farms → famine in Ukraine (Holodomor) |
+| **Germany, Italy** | **Fascism:** nation first, strong leader, military spending |
+| Japan | Expands for resources: Manchuria, 1931 |
+
+**Anti-colonial movements grow:** Indian National Congress, **Gandhi's** Salt March (1930), West African strikes.
+=== Unit 7 Global Conflict 1900-Now/World War II and Practice
+**Causes:** anger at Versailles, the Depression, fascism, expansion by Japan, Italy and Germany, and **appeasement** (Munich, 1938).
+
+- Total war again: **bombing of cities**, atomic bombs
+- **The Holocaust:** six million Jews, and millions of others (Roma, disabled people, Poles, Soviet prisoners)
+- 70 to 85 million dead, most of them civilians
+
+**Other atrocities to know:** Armenians, Holodomor, Cambodia (1975-79), Rwanda (1994).
+
+**Result:** Europe is weakened, the **US and USSR** lead, the **United Nations** forms, and colonies demand freedom.
+
+## Compare the wars
+
+| | WWI | WWII |
+|---|---|---|
+| Causes | Alliances, militarism, imperial rivalry | Fascism, unfinished business from WWI, Depression |
+| Fighting | Trenches | Movement, air power |
+| Civilians | Suffered | Were **targeted** |
+| Colonies | Gave soldiers, got little | Gave soldiers, got **independence** |
+
+## Practice
+
+1. One continuity between WWI and WWII
+2. How did the Depression help fascism?
+3. *Evaluate the most significant cause of global conflict 1900-1950.* Write a thesis.
+
+**Answers**
+
+1. "Both used **propaganda** and colonial troops to mobilize whole populations."
+2. "Unemployment made people distrust democracy, *so* leaders like Hitler, promising jobs and pride, gained votes."
+3. "Although alliances spread the fighting in 1914, **nationalism** was the most significant cause, **because** it drove Balkan movements against Austria before WWI **and** the fascist demand for territory before WWII."
+
+## Key terms
+
+- **Total war:** using all of a nation's people and resources
+- **Appeasement:** giving in to demands to avoid war
+- **Mandate system:** League of Nations gave former Ottoman and German lands to the winners to run
+- **Collectivization:** the Soviet state taking over private farms
+- **Genocide:** the deliberate destruction of a people
+=== Unit 8 Cold War and Decolonization/The Cold War
+Two superpowers, two systems: **capitalism and democracy** against **communism and one party**. They never fought each other directly.
+
+| Idea | Example |
+|---|---|
+| **Alliances** | NATO (1949), Warsaw Pact (1955) |
+| **Proxy wars** | Korea, Vietnam, **Angola**, Nicaragua, Afghanistan |
+| **Arms race** | Hydrogen bombs, "mutually assured destruction" |
+| **Non-Aligned Movement** | Bandung (1955). Nehru, Nasser, **Sukarno**, **Nkrumah**: we choose neither. |
+
+![[berlin-wall.jpg|East German workers building the Wall, November 1961. It kept people *in*.]]
+
+## Communism in China
+
+Mao wins in **1949**.
+
+- **Great Leap Forward (1958-62):** forced communes, tens of millions starve
+- **Cultural Revolution (1966-76):** attack old ideas and teachers
+- **Deng Xiaoping (from 1978):** markets, but one party. **Tiananmen, 1989**.
+
+Also: land reform in Vietnam, Ethiopia (Mengistu), and Kerala; the **White Revolution** in Iran, then the **Iranian Revolution (1979)**.
+
+## Why it ended
+
+- The USSR's economy couldn't keep up with military spending
+- War in **Afghanistan (1979-89)**
+- **Gorbachev:** *glasnost* (openness), *perestroika* (restructuring)
+- Protests in Poland (Solidarity), East Germany
+- **Wall falls 1989. USSR ends 1991.**
+=== Unit 8 Cold War and Decolonization/New Nations
+![[decolonization.svg|Settlers with land made peace much harder]]
+
+**Why then?** WWII weakened Europe, colonies had fought for "freedom", and both superpowers opposed old-style empires.
+
+## Cases
+
+- **India and Pakistan (1947):** independence *and* **Partition**. Up to 15 million moved, and around a million died. **Kashmir** is still disputed.
+- **Ghana (1957):** Kwame Nkrumah, strikes and votes
+- **Algeria (1954-62):** a million French settlers, brutal war
+- **Vietnam:** against France, then the US
+- **Israel (1948):** Arab-Israeli wars, Palestinian refugees
+- **Biafra (1967-70):** a region tries to leave Nigeria. **Québec:** a peaceful movement.
+
+## After independence
+
+- **Governments run the economy:** Nasser takes the **Suez Canal (1956)**, Nyerere's ujamaa in Tanzania
+- **Borders** drawn by Europeans mix or split peoples
+- **Migration to the former ruler:** South Asians to Britain, Algerians to France
+
+## Resisting power
+
+| Nonviolent | Violent |
+|---|---|
+| Gandhi, King, **Mandela** later on | Shining Path (Peru), al-Qaeda, IRA |
+
+**Apartheid** in South Africa ends in 1994 with Mandela elected.
+
+## Practice
+
+1. Compare independence in India and Algeria
+2. Why did leaders like Nasser join the Non-Aligned Movement?
+3. One cause of the end of the Cold War, explained
+
+**Answers**
+
+1. "India's was largely **negotiated** after mass nonviolent protest, **while** Algeria's took an eight-year war, **because** about a million French settlers owned land and refused to leave."
+2. "To accept aid from both sides **without** losing the independence they'd just won."
+3. "**Glasnost** allowed open criticism, *so* people learned about past abuses, and the Party lost control in one republic after another."
+=== Unit 9 Globalization 1900-Now/Science, Trade and Protest
+![[population.svg|Flat for centuries, then almost straight up]]
+
+## Technology
+
+- **Medicine:** antibiotics, vaccines (smallpox gone by 1980), birth control
+- **Green Revolution:** high-yield wheat and rice, fertilizers. Fed a billion people; needed money, water and chemicals, so richer farmers gained most.
+- **Energy:** oil, nuclear
+- **Communication:** radio, phones, internet; **container ships**
+
+**Disease changes with wealth:** poverty → malaria, tuberculosis, cholera. Long lives → heart disease, Alzheimer's. **New:** 1918 flu, HIV, Ebola, COVID-19.
+
+## One world economy
+
+- **Free-market reforms:** Reagan, Thatcher, Deng, Pinochet
+- **Trade groups:** WTO, EU, ASEAN, NAFTA
+- **Multinationals:** Toyota, Nestlé, Coca-Cola
+- Factories move to Asia and Latin America. Knowledge jobs in rich countries.
+
+## Rights and protest
+
+- **Universal Declaration of Human Rights (1948)**
+- Feminism, Negritude, liberation theology, end of apartheid, US civil rights
+- Environment: **Greenpeace**, **Green Belt Movement** (Wangari Maathai, Kenya), Paris Agreement
+- **Against globalization:** Seattle protests against the WTO (1999)
+
+## Culture
+
+Reggae, Bollywood, K-pop, hip-hop, World Cup, Olympics, social media. *Is it blending, or losing local cultures?* Argue both.
+
+## Practice: the 2025 essay
+
+*Evaluate how far medicine or science changed people's lives after 1900.*
+
+> **No points:** "Medical advances changed life expectancy and gave people opportunities." (Which ones? When?)
+>
+> **Points:** "The **Green Revolution** introduced high-yield wheat to **India** in the 1960s, *which* ended its dependence on imported grain. **However**, small farmers who couldn't afford fertilizer often lost their land, **so** the change helped some far more than others."
+=== Unit 10 The Exam/How the Exam Works Now
+Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). Fully digital: you type in the Bluebook app.
+
+| Part | | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 55, in sets | 55 min | **40%** |
+| Short answer | **3, all required** | 40 min | **20%** |
+| DBQ | 7 documents, 1200 to 2001 | 60 min (15 reading) | **25%** |
+| Long essay | **One broad prompt, required** | 40 min | **15%** |
+
+> **What changed:** earlier books describe a *choice* of short answers and three essay options. Now all three short answers are required, and there's one long-essay prompt covering about half the course. You choose the developments within it.
+
+## Short answers
+
+1. A historian's text. 2. A primary text. 3. An image, map or chart. Each has three one-point parts.
+
+**Answer, Cite, Explain.** Two or three sentences for each. No thesis.
+
+## Six themes (ENVIRONMENT to SOCIETY)
+
+Environment, Culture, Government, Economy, Social structure, Technology. Whenever you're stuck: *what changed in each of these?*
+
+## Essay formulas
+
+> **Causation:** "The most important cause of X was Y, **because** ... **and** ..."
+>
+> **Comparison:** "**Both** ... **however** ... **because** ..."
+>
+> **Change:** "From X to Y, A changed ... **while** B stayed ..."
+=== Unit 10 The Exam/The DBQ With an Example
+| Point | How |
+|---|---|
+| **Thesis** (1) | Claim plus reasons |
+| **Context** (1) | 3 to 4 sentences on what came before, linked to your topic |
+| **Documents** (2) | Use 3 for one. Use **4 to support your argument** for both. |
+| **Outside evidence** (1) | One named thing, explained |
+| **Sourcing** (1) | For **2** documents, say why its author, audience, purpose or situation matters |
+| **Complexity** (1) | Several causes, both sides, another period; carried through |
+
+## Planning grid (15 minutes)
+
+| Doc | Says, in 5 words | Side | Why did they say it? |
+|---|---|---|---|
+| 1 | Railway brings cotton faster | Helps economy | Company report, for investors |
+| 2 | Village lost its men | Harms society | African teacher, in a letter |
+
+## From quote to evidence
+
+> **Weak:** "Document 4 says 'huge new cotton mills'."
+>
+> **Strong:** "Document 4, an **advertisement by a British shipping line**, praises Cairo's modern hotels and mills. **Because** it's meant to sell tickets to tourists, it leaves out the workers who lived in poverty nearby, **which shows** how Europeans presented colonial change as progress."
+
+That one paragraph uses the document, sources it, *and* argues.
+
+## Context that works
+
+> "Before 1850, trade within Africa moved mostly by foot, camel and river, and Europeans held only coastal forts. After the Industrial Revolution, factories in Britain and France demanded raw materials, and steamships and quinine let them move inland. In 1884-85 the Berlin Conference divided the continent."
+
+**Right before, and connected.** Not "since the beginning of time".
+=== Unit 10 The Exam/Mistakes, Plan and Channels
+## What the 2025 graders saw
+
+- **Wrong place:** asked about the Americas, answered about Africa
+- **Wrong century:** Leopold's Congo in an essay ending in 1750
+- **Misread words:** "American Indians" taken as people from India
+- Repeating the question's words as the answer
+- **Name nothing:** "revolutionaries used ideologies". Which? Where?
+- Modern ideas put on the past
+- Copying documents instead of using them
+
+**Fix for most of them:** in every sentence, include a **proper noun and a date or century**.
+
+## Six weeks
+
+| Week | Units | Write |
+|---|---|---|
+| 1 | 1 and 2 | 3 short answers |
+| 2 | 3 and 4 | 1 long essay |
+| 3 | 5 and 6 | 1 DBQ, untimed |
+| 4 | 7 and 8 | 1 DBQ, timed |
+| 5 | 9, then your weakest | 1 of each |
+| 6 | All | A full practice exam |
+
+[Past questions and sample essays](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions)
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and essay how-to's |
+| [Freemanpedia](https://www.youtube.com/results?search_query=Freeman-pedia+AP+World+History) | Clear charts and comparisons |
+| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Overviews, fun |
+| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | The wars and revolutions, told as comedy. Check facts elsewhere. |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Official review |
+
+Anything filmed before 2026 may describe the old essay choices.
