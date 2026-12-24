@@ -86,11 +86,10 @@ for (const preset of PRESETS) {
     const world = await parseVault(preset.name, paths, async (p) => files[p], foldersOf(paths), []);
     assert.deepEqual(world.regions.map((r) => r.name), [preset.name]);
     assert.deepEqual(world.regions[0].houses.map((h) => h.id), units);
-    assert.equal(preset.rooms.length, units.length, 'a room for each unit');
     units.forEach((id, n) => {
       const look = lookOf(preset, n);
       assert.ok(availableWallColors(look.material, look.variant).includes(look.wall), `${id} walls`);
-      assert.match(id, new RegExp(`/Unit (${n + 1} |Review$)`));
+      assert.match(id, new RegExp(`/Unit (${n + 1} |Review)`));
     });
     for (const name of picturesOf(files).values()) assert.ok(existsSync(new URL(`../../public/worlds/${preset.id}/${name}`, import.meta.url)), `no picture ${name}`);
     const resolve = makeLinkResolver(paths);

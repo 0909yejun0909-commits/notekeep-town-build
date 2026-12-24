@@ -88,6 +88,14 @@ function atomNode(r: Extract<Run, { atom: string }>, resolve: EditorHooks['resol
     const img = el('img');
     img.alt = r.text;
     span.appendChild(img);
+    // The words after the bar in ![[picture|caption]].
+    if (r.kind === 'embed' && r.atom.includes('|')) {
+      img.dataset.caption = r.text;
+      const cap = el('span');
+      cap.className = 'note-cap';
+      cap.textContent = r.text;
+      span.appendChild(cap);
+    }
     if (/^(https?:|data:|blob:)/.test(target)) img.src = target;
     else void resolve(target).then((url) => url && (img.src = url));
   } else span.textContent = r.text;

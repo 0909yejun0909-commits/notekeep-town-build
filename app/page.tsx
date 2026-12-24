@@ -39,6 +39,7 @@ import Meditate from '@/components/Meditate';
 import RestHud from '@/components/RestHud';
 import NowPlaying from '@/components/NowPlaying';
 import NotebookMode from '@/components/NotebookMode';
+import PictureViewer from '@/components/PictureViewer';
 import { bus } from '@/game/bus';
 import { readInvite, type Invite } from '@/lib/multiplayer/guest';
 import { enterTown, enterTunnel } from '@/lib/multiplayer/travel';
@@ -121,6 +122,7 @@ function Game() {
       <NpcDialogue />
       <PlotTooltip />
       <NotebookMode />
+      <PictureViewer />
       {visitors && <VisitorsPanel onClose={() => setVisitors(false)} />}
       <TeleportOverlay />
     </div>

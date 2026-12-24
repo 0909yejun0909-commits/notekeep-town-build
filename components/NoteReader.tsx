@@ -98,7 +98,9 @@ export async function resolveBinary(vault: VaultHandle, notePath: string, path: 
   const candidates = dir ? [dir + path, path] : [path];
   for (const candidate of candidates) {
     try {
-      const blob = await vault.readBinary(candidate);
+      let blob = await vault.readBinary(candidate);
+      // An SVG only shows as one if it says it is, and a file kept in the browser may not.
+      if (/\.svg$/i.test(candidate) && blob.type !== 'image/svg+xml') blob = new Blob([blob], { type: 'image/svg+xml' });
       return URL.createObjectURL(blob);
     } catch {
       continue;
@@ -273,9 +275,13 @@ const READER_CSS = `
   .note-prose th { background: ${INK_WASH}; font-weight: 700; }
   .note-prose hr { border: 0; border-top: 2px dashed ${INK_LINE}; margin: 12px 0; }
   .note-prose img, .note-prose video {
-    display: block; max-width: 100%; max-height: 240px; margin: 4px 0 12px; break-inside: avoid;
-    border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.25); image-rendering: pixelated;
+    display: block; max-width: 100%; max-height: 260px; margin: 4px 0 12px; break-inside: avoid;
+    border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);
   }
+  .note-prose img { cursor: zoom-in; }
+  .note-fig { display: block; break-inside: avoid; margin: 4px 0 12px; }
+  .note-fig img { margin: 0; }
+  .note-cap { display: block; margin-top: 5px; font-size: 13px; line-height: 1.35; font-style: italic; color: ${INK_SOFT}; }
   .note-prose mark.hl {
     background: var(--hl); color: inherit; border-radius: 3px; padding: 0 2px;
     -webkit-box-decoration-break: clone; box-decoration-break: clone;
@@ -1003,7 +1009,14 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
       const url = typeof src === 'string' ? src : undefined;
       const ext = extOf(title || alt || '');
       if (VIDEO_EXT.includes(ext)) return <video controls src={url} />;
-      return <img src={url} alt={alt} />;
+      // An embed's own name isn't a caption: `![[plan.png]]` shows none, `![[plan.png|The plan]]` does.
+      const caption = alt && title && alt !== title ? alt : '';
+      return (
+        <span className="note-fig">
+          <img src={url} alt={alt} data-caption={caption} title="Click to enlarge" />
+          {caption && <span className="note-cap">{caption}</span>}
+        </span>
+      );
     },
   };
 
