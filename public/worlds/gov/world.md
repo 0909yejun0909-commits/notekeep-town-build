@@ -1,5 +1,5 @@
 === Unit 1 Foundations/Ideas Behind the Constitution
-![[we-the-people.jpg|The first page of the Constitution, 1787]]
+![[we-the-people.jpg|The opening words of the Constitution, 1787]]
 
 | Idea | Means | Found in |
 |---|---|---|
@@ -646,3 +646,15 @@ Twelve questions, 18 minutes. Answers and reasons at the end.
 10. **d.**
 11. **c.**
 12. **c.**
+=== Unit 7 The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [US Capitol east side](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner (1978–) | CC BY-SA 3.0 |
+| [Bloody Sunday-officers await demonstrators](https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg) | U.S. Department of Justice | Public domain |
+| [Scene at the Signing of the Constitution of the United States](https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg) | Howard Chandler Christy (1873–1952) | Public domain |
+| [Panorama of United States Supreme Court Building at Dusk](https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg) | Joe Ravi | CC BY-SA 3.0 |
+| [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

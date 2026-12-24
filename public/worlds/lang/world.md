@@ -608,3 +608,11 @@ Thesis, one body paragraph with one good example and three sentences of commenta
 | [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun |
 
 Read: [American Rhetoric](https://www.americanrhetoric.com/) (speech texts and recordings) and any newspaper's opinion page.
+=== Unit 8 The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Lincolnatgettysburg](https://commons.wikimedia.org/wiki/File:Lincolnatgettysburg.jpg) | Photographer attributions vary from unidentified (William Frassanito)  | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

@@ -354,7 +354,7 @@ Name the kind of learning, exactly.
 
 ## Groups
 
-![[asch.jpg|Asch, 1950s. Everyone else in on it gives a wrong answer. Will the real participant go along?]]
+![[asch.svg|Asch, 1950s. Everyone else is an actor and gives a wrong answer. Will the real participant go along?]]
 
 | Study or idea | Found |
 |---|---|
@@ -711,5 +711,6 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | Picture | By | License |
 |---|---|---|
 | [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
+| [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

@@ -801,6 +801,7 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
 | [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
 | [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
+| [SeidenstrasseGMT](https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG) | Kelvin Case | CC BY-SA 3.0 |
 | [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

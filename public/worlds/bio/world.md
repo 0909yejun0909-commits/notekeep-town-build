@@ -1035,7 +1035,8 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | Picture | By | License |
 |---|---|---|
 | [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
-| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann (talk) at en.wikipedia | Public domain |
+| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann at en.wikipedia | Public domain |
+| [Lichte en zwarte versie berkenspanner crop](https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner_crop.jpg) | Martinowsky; Chiswick Chap | CC BY-SA 4.0 |
 | [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
