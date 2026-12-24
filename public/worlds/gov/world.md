@@ -446,7 +446,7 @@ Link **everything** back to the scenario. "Partisanship means..." is a definitio
 ## 2. Quantitative
 
 - (a) Read a number, exactly
-- (b) Describe a **trend** with a direction: "**increased** overall from 25 to 37 percent between 1997 and 2015". One point isn't a trend.
+- (b) Describe a **trend** with a direction: "concern **increased** overall between 1997 and 2015, with a dip around 2010". One point isn't a trend.
 - (c), (d) Connect it to politics, naming the actor, the action, and the direction
 
 ## 3. SCOTUS comparison
