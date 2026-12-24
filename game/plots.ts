@@ -52,20 +52,11 @@ export function openPlot(g: WorldGrid, p: Plot, keep: Set<string> = new Set()) {
 
 // Under the town's day and night tint (game/daylight.ts), over everything in town.
 export const CLOUD_DEPTH = 99000;
-const CLOUD_KINDS = 12;
-// Lightest to darkest: the tones the clouds are shaded in, then their outline.
-const TONES = [0xffffff, 0xf1f5fb, 0xe0e8f3, 0xc9d5e6, 0xadbdd4];
-const OUTLINE = 0x93a4c0;
-// 4 x 4 ordered dither: shading steps from one tone to the next in a fine pixel checker, the way
-// pixel art shades a curve, instead of in flat bands.
+// Sunlit white down to the periwinkle of a cloud's shaded underside.
+const TONES = [0xffffff, 0xf2f7ff, 0xdce8fb, 0xc0d2f3, 0xa3b8e6];
+const DEEP = 0x8fa5db;
+// 4 x 4 ordered dither, used only in the narrow band where one tone gives way to the next.
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
-// Light from above and to the left, a little in front.
-const LIGHT = (() => {
-  const v = [-0.45, -0.75, 0.5];
-  const n = Math.hypot(...v);
-  return v.map((c) => c / n);
-})();
-
 // A seeded 0..1 sequence, so a plot's clouds sit the same way every time the town is drawn.
 function seeded(seed: number) {
   let s = seed >>> 0 || 1;
@@ -75,8 +66,6 @@ function seeded(seed: number) {
   };
 }
 
-const hash01 = (x: number, y: number, k: number) => ((((x * 374761393) ^ (y * 668265263) ^ (k * 2147483647)) >>> 0) % 1000) / 1000;
-
 function putPixel(data: Uint8ClampedArray, w: number, x: number, y: number, rgb: number) {
   const i = (y * w + x) * 4;
   data[i] = (rgb >> 16) & 255;
@@ -85,109 +74,135 @@ function putPixel(data: Uint8ClampedArray, w: number, x: number, y: number, rgb:
   data[i + 3] = 255;
 }
 
-// A tone for a lighting level, dithered at (x, y) between the two tones it falls between.
+// A tone for a lighting level: flat bands, like cel shading, with a fine pixel checker just
+// where one band meets the next so the step is soft.
 function tone(level: number, x: number, y: number): number {
   const t = Math.max(0, Math.min(TONES.length - 1.001, level));
   const lo = Math.floor(t);
-  return TONES[t - lo > BAYER[(y % 4) * 4 + (x % 4)] ? lo + 1 : lo];
+  const f = t - lo;
+  return TONES[f > 0.7 && (f - 0.7) / 0.3 > BAYER[(y % 4) * 4 + (x % 4)] ? lo + 1 : lo];
 }
 
-// The cloud sprites, drawn a pixel at a time. Each is a heap of round puffs, back ones first.
-// Every pixel is lit as if the puff it's on were a ball, the level dithered between five tones,
-// with a little grain so no two puffs are shaded quite alike. A thin outline goes round the heap,
-// and where a puff sits in front of another a soft crease of shade shows along its edge.
-// All the sprites go on one sheet, a frame each, so a whole bank draws in one batch.
+// Cloud shapes in three sizes: big cumulus heaps, middling ones and small puffs to fill in.
+const CLOUD_SIZES = [
+  { name: 'big', count: 5, base: [4, 6], r: [12, 16], tiers: 3 },
+  { name: 'mid', count: 5, base: [3, 4], r: [9, 12], tiers: 2 },
+  { name: 'small', count: 4, base: [2, 3], r: [6, 8], tiers: 1 },
+] as const;
+type CloudSize = (typeof CLOUD_SIZES)[number]['name'];
+
+// The cloud sprites, drawn a pixel at a time, in the manner of a storybook cumulus. Each is a
+// heap of round billows: a row along the bottom and smaller rows resting on it. A billow is
+// white with a sunlit crest where it meets the sky, and shades to periwinkle along its foot,
+// deepest on the cloud's own underside, so the shading follows every bump of the outline.
+// No outline. All sprites share one sheet.
 function ensureCloudTextures(scene: Phaser.Scene) {
   if (scene.textures.exists('plot-clouds')) return;
-  const drawn: { w: number; h: number; img: ImageData }[] = [];
+  const drawn: { key: string; w: number; h: number; img: ImageData }[] = [];
   const scratch = document.createElement('canvas').getContext('2d')!;
-  for (let k = 0; k < CLOUD_KINDS; k++) {
-    const rnd = seeded(9157 * (k + 1));
-    const puffs: [number, number, number][] = [];
-    const n = 3 + Math.floor(rnd() * 3);
-    let x = 0;
-    const rows: [number, number, number][] = [];
-    for (let i = 0; i < n; i++) {
-      const r = 8 + Math.floor(rnd() * 4);
-      x += i === 0 ? r : Math.round(r * 1.1);
-      rows.push([x, Math.round((rnd() - 0.5) * 3), r]);
-    }
-    const width = x + rows[rows.length - 1][2];
-    const m = 1 + Math.floor(rnd() * 3);
-    for (let i = 0; i < m; i++) {
-      const r = 10 + Math.floor(rnd() * 5);
-      puffs.push([Math.round(width * ((i + 0.5) / m) + (rnd() - 0.5) * 6), -Math.round(r * 0.6 + rnd() * 3), r]);
-    }
-    puffs.push(...rows);
-    const left = Math.floor(Math.min(...puffs.map(([px, , r]) => px - r))) - 2;
-    const top = Math.floor(Math.min(...puffs.map(([, py, r]) => py - r))) - 2;
-    const w = Math.ceil(Math.max(...puffs.map(([px, , r]) => px + r))) - left + 3;
-    const h = Math.ceil(Math.max(...puffs.map(([, py, r]) => py + r))) - top + 3;
-    const img = scratch.createImageData(w, h);
-    for (let py = 0; py < h; py++) {
-      for (let px = 0; px < w; px++) {
-        const X = px + left + 0.5;
-        const Y = py + top + 0.5;
-        // The frontmost puff this pixel is on, and whether one behind it is there too.
-        let hit = -1;
-        let behind = false;
-        let near = -1;
-        puffs.forEach(([cx, cy, r], i) => {
-          const d = Math.hypot(X - cx, Y - cy);
-          if (d <= r) {
-            if (hit >= 0) behind = true;
-            hit = i;
-          } else if (d <= r + 1.2) near = i;
-        });
-        if (hit < 0) {
-          // Outlined along the underside only; the sides are a soft shade and the top a pale
-          // rim that melts into the clouds behind, so a bank doesn't read as rows of scales.
-          if (near >= 0) {
-            const below = (Y - puffs[near][1]) / puffs[near][2];
-            putPixel(img.data, w, px, py, below > 0.4 ? OUTLINE : below > -0.3 ? TONES[3] : TONES[2]);
-          }
-          continue;
+  let seed = 1;
+  for (const size of CLOUD_SIZES) {
+    for (let k = 0; k < size.count; k++) {
+      const rnd = seeded(9157 * seed++);
+      const between = ([lo, hi]: readonly [number, number]) => lo + Math.floor(rnd() * (hi - lo + 1));
+      // [x, y, radius, tier]: each tier is a billow resting on the row below it.
+      const balls: [number, number, number, number][] = [];
+      let n = between(size.base);
+      let x = 0;
+      let rowY = 0;
+      let rowLeft = 0;
+      let rowRight = 0;
+      for (let tier = 0; tier < size.tiers && n > 0; tier++) {
+        const row: [number, number, number, number][] = [];
+        x = tier === 0 ? 0 : rowLeft + (rowRight - rowLeft) * (0.12 + rnd() * 0.12);
+        for (let i = 0; i < n; i++) {
+          const r = between(size.r) - tier;
+          x += i === 0 ? r : r * (1.05 + rnd() * 0.25);
+          row.push([Math.round(x), Math.round(rowY + (rnd() - 0.5) * 3), r, tier]);
         }
-        const [cx, cy, r] = puffs[hit];
-        const nx = (X - cx) / r;
-        const ny = (Y - cy) / r;
-        const nz = Math.sqrt(Math.max(0, 1 - nx * nx - ny * ny));
-        const lit = nx * LIGHT[0] + ny * LIGHT[1] + nz * LIGHT[2];
-        const edge = Math.hypot(X - cx, Y - cy) > r - 1.3;
-        // A crease where the lower rim of this puff lies over the puff behind.
-        const crease = edge && behind && ny > 0.2;
-        let level = (1 - lit) * 2.2 + (hash01(px, py, k) - 0.5) * 0.5;
-        if (crease) level = Math.max(level, 3.1);
-        putPixel(img.data, w, px, py, tone(level, px, py));
+        balls.push(...row);
+        rowLeft = row[0][0] - row[0][2];
+        rowRight = row[row.length - 1][0] + row[row.length - 1][2];
+        rowY -= between(size.r) * (0.75 + rnd() * 0.2);
+        n -= 1 + Math.floor(rnd() * 2);
       }
+      const left = Math.floor(Math.min(...balls.map(([bx, , r]) => bx - r))) - 1;
+      const top = Math.floor(Math.min(...balls.map(([, by, r]) => by - r))) - 1;
+      const w = Math.ceil(Math.max(...balls.map(([bx, , r]) => bx + r))) - left + 1;
+      const h = Math.ceil(Math.max(...balls.map(([, by, r]) => by + r))) - top + 1;
+      // Which billow (tier) shows at a point: the highest one there, or -1 for open sky.
+      const tierAt = (X: number, Y: number): number => {
+        let t = -1;
+        for (const [bx, by, r, tier] of balls) if (tier > t && (X - bx) ** 2 + (Y - by) ** 2 <= r * r) t = tier;
+        return t;
+      };
+      // How far, going down and a touch right, until `test` no longer holds (capped).
+      const fall = (X: number, Y: number, test: (t: number) => boolean, cap: number) => {
+        for (let d = 0.5; d <= cap; d += 0.5) if (!test(tierAt(X + d * 0.25, Y + d))) return d;
+        return cap;
+      };
+      const img = scratch.createImageData(w, h);
+      for (let py = 0; py < h; py++) {
+        for (let px = 0; px < w; px++) {
+          const X = px + left + 0.5;
+          const Y = py + top + 0.5;
+          const tier = tierAt(X, Y);
+          if (tier < 0) continue;
+          // To the cloud's own underside, and to the foot of this billow where it rests on
+          // the one below.
+          const toFoot = fall(X, Y, (t) => t >= 0, 9);
+          const toFold = fall(X, Y, (t) => t >= tier, 6);
+          if (toFoot <= 1) {
+            putPixel(img.data, w, px, py, DEEP);
+            continue;
+          }
+          let level = 1;
+          level = Math.max(level, 1 + 3 * ((9 - toFoot) / 9) ** 1.4);
+          level = Math.max(level, 1 + 1.7 * ((6 - toFold) / 6));
+          // The crest: sunlit where open sky is just above and to the left.
+          if (level < 1.6 && (tierAt(X - 1.2, Y - 2.4) < 0 || tierAt(X - 2.4, Y - 0.6) < 0)) level = 0;
+          putPixel(img.data, w, px, py, tone(level, px, py));
+        }
+      }
+      drawn.push({ key: `${size.name}-${k}`, w, h, img });
     }
-    drawn.push({ w, h, img });
   }
   const sheet = scene.textures.createCanvas('plot-clouds', drawn.reduce((n, d) => n + d.w + 1, 0), Math.max(...drawn.map((d) => d.h)))!;
   let at = 0;
-  drawn.forEach(({ w, h, img }, k) => {
+  for (const { key, w, h, img } of drawn) {
     sheet.getContext().putImageData(img, at, 0);
-    sheet.add(`${k}`, 0, at, 0, w, h);
+    sheet.add(key, 0, at, 0, w, h);
     at += w + 1;
-  });
+  }
   sheet.refresh();
-  // The cloud floor under them all: the shaded undersides of clouds further down, dithered and
-  // grained the same way, so wherever the clouds part a little there's still cloud.
-  const size = 32;
+  // The cloud floor under them all: soft swells of the shaded tones, so wherever the clouds
+  // part a little there's still cloud beneath.
+  const size = 64;
   const floor = scene.textures.createCanvas('plot-cloud-floor', size, size)!;
   const fctx = floor.getContext();
   const fimg = fctx.createImageData(size, size);
+  const turn = (v: number) => (v / size) * Math.PI * 2;
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
-      const wave = Math.sin((x / size) * Math.PI * 2) * 0.25 + Math.sin((y / size) * Math.PI * 4 + x * 0.2) * 0.25;
-      putPixel(fimg.data, size, x, y, tone(2.7 + wave + (hash01(x, y, 99) - 0.5) * 0.6, x, y));
+      const swell = Math.sin(turn(x) + Math.sin(turn(y)) * 1.3) * 0.5 + Math.sin(turn(y) * 2 + Math.cos(turn(x)) * 1.1) * 0.4;
+      putPixel(fimg.data, size, x, y, tone(3.1 + swell * 0.75, x, y));
     }
   }
   fctx.putImageData(fimg, 0, 0);
   floor.refresh();
 }
 
-export type PlotCloud = { base: Phaser.GameObjects.TileSprite; puffs: Phaser.GameObjects.Image[]; cx: number; cy: number };
+// `box` holds the clouds, so the whole bank can drift a little; `shadows` lie on the land by
+// the bank's open edges.
+export type PlotCloud = {
+  base: Phaser.GameObjects.TileSprite;
+  box: Phaser.GameObjects.Container;
+  puffs: Phaser.GameObjects.Image[];
+  shadows: Phaser.GameObjects.Image[];
+  drift: Phaser.Tweens.Tween;
+  cx: number;
+  cy: number;
+};
 
 // The tiles a plot's cloud covers: the plot, and on the outer ring the forest behind it too,
 // out to the edge of the world.
@@ -201,13 +216,15 @@ export function cloudArea(p: Plot, cols: number, rows: number, w: number, h: num
   };
 }
 
-// A bank of cloud over one plot: a shaded floor so nothing shows between the clouds, and the
-// clouds themselves, overlapping, the nearer ones over the farther, the edge ones puffing out
-// over the land next to it.
+// A bank of cloud over one plot: a shaded floor so nothing shows between the clouds, big clouds
+// laid loosely across it, middling ones between them and small puffs filling in, each lower one
+// over the ones above it. The edge ones puff out over the land next to it and lay a soft shadow
+// there. The bank drifts a pixel or two, slowly, each plot in its own time.
 // `clear` says which sides face land that isn't under cloud: there the floor stops short, so the
 // bank's edge is clouds, not a straight line.
 export type ClearSides = { left: boolean; right: boolean; top: boolean; bottom: boolean };
 const EDGE_INSET = 6;
+const SHADOW = 0x16243f;
 
 export function drawPlotCloud(scene: Phaser.Scene, p: Plot, area: ReturnType<typeof cloudArea>, clear: ClearSides): PlotCloud {
   ensureCloudTextures(scene);
@@ -217,37 +234,67 @@ export function drawPlotCloud(scene: Phaser.Scene, p: Plot, area: ReturnType<typ
   const fx1 = x1 - (clear.right ? EDGE_INSET : 0);
   const fy1 = y1 - (clear.bottom ? EDGE_INSET : 0);
   const base = scene.add.tileSprite(fx0, fy0, fx1 - fx0, fy1 - fy0, 'plot-cloud-floor').setOrigin(0, 0).setDepth(CLOUD_DEPTH);
+  base.setTilePosition(fx0, fy0);
   const rnd = seeded(((p.i + 97) * 7919) ^ ((p.j + 97) * 104729));
-  const puffs: Phaser.GameObjects.Image[] = [];
-  // Two layers of clouds, packed so they overlap: a back one, and a front one set between it.
-  const stepX = 36;
-  const stepY = 22;
-  for (const layer of [0, 1]) {
-    for (let y = y0 + 4 + layer * (stepY / 2), row = 0; y < y1 + 10; y += stepY, row++) {
-      for (let x = x0 + ((row + layer) % 2 ? stepX / 2 : 0); x < x1 + 10; x += stepX) {
-        const img = scene.add
-          .image(Math.round(x + (rnd() - 0.5) * 12), Math.round(y + (rnd() - 0.5) * 6), 'plot-clouds', `${Math.floor(rnd() * CLOUD_KINDS)}`)
-          .setDepth(CLOUD_DEPTH + 1);
-        puffs.push(img);
+  const spots: { x: number; y: number; frame: string }[] = [];
+  const scatter = (size: CloudSize, count: number, stepX: number, stepY: number, jitter: number, phase: number) => {
+    for (let y = y0 + phase * stepY, row = 0; y < y1 + 6; y += stepY, row++) {
+      for (let x = x0 + (row % 2 ? stepX / 2 : 0) + phase * stepX * 0.3; x < x1 + 6; x += stepX) {
+        spots.push({
+          x: Math.round(x + (rnd() - 0.5) * jitter),
+          y: Math.round(y + (rnd() - 0.5) * jitter * 0.6),
+          frame: `${size}-${Math.floor(rnd() * count)}`,
+        });
       }
     }
-  }
-  // Nearer (lower) clouds over farther ones.
-  puffs.sort((a, b) => a.y - b.y).forEach((img, i) => img.setDepth(CLOUD_DEPTH + 1 + i * 0.001));
-  return { base, puffs, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2 };
+  };
+  scatter('big', 5, 62, 38, 22, 0.25);
+  scatter('mid', 5, 50, 30, 20, 0.7);
+  scatter('small', 4, 44, 34, 26, 0.45);
+  spots.sort((a, b) => a.y - b.y);
+  // Lower plots' banks over the ones above them, like the clouds inside a bank.
+  const box = scene.add.container(0, 0).setDepth(CLOUD_DEPTH + 2 + (p.j + 8) * 0.01 + (p.i + 8) * 0.0001);
+  const puffs = spots.map((s) => scene.add.image(s.x, s.y, 'plot-clouds', s.frame));
+  box.add(puffs);
+  // Shadows on the land, under the clouds that hang over an open edge.
+  const reach = 20;
+  const shadows = spots
+    .filter(
+      (s) =>
+        (clear.left && s.x < x0 + reach) || (clear.right && s.x > x1 - reach) || (clear.top && s.y < y0 + reach) || (clear.bottom && s.y > y1 - reach),
+    )
+    .map((s) =>
+      scene.add
+        .image(s.x + 5, s.y + 8, 'plot-clouds', s.frame)
+        .setTintFill(SHADOW)
+        .setAlpha(0.2)
+        .setDepth(CLOUD_DEPTH - 1),
+    );
+  const drift = scene.tweens.add({
+    targets: box,
+    y: { from: -1, to: 1 },
+    x: { from: rnd() < 0.5 ? -1 : 1, to: rnd() < 0.5 ? -1 : 1 },
+    duration: 3800 + Math.floor(rnd() * 2600),
+    delay: Math.floor(rnd() * 2000),
+    ease: 'Sine.easeInOut',
+    yoyo: true,
+    repeat: -1,
+  });
+  return { base, box, puffs, shadows, drift, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2 };
 }
 
 // Bought: the plot's clouds drift apart from its middle and thin away, gently at first and
 // each a moment after the last, then `done`.
 export function partClouds(scene: Phaser.Scene, cloud: PlotCloud, done: () => void) {
-  scene.tweens.add({ targets: cloud.base, alpha: 0, duration: 700, ease: 'Sine.easeInOut' });
+  cloud.drift.stop();
+  cloud.box.setPosition(0, 0).setDepth(CLOUD_DEPTH + 4);
+  scene.tweens.add({ targets: [cloud.base, ...cloud.shadows], alpha: 0, duration: 700, ease: 'Sine.easeInOut' });
   cloud.puffs.forEach((img, i) => {
     let dx = img.x - cloud.cx;
     let dy = img.y - cloud.cy;
     if (Math.hypot(dx, dy) < 4) [dx, dy] = [Math.cos(i), Math.sin(i)];
     const len = Math.hypot(dx, dy);
     const push = 90 + (i % 5) * 12;
-    img.setDepth(img.depth + 1);
     scene.tweens.add({
       targets: img,
       x: img.x + (dx / len) * push,
@@ -261,7 +308,8 @@ export function partClouds(scene: Phaser.Scene, cloud: PlotCloud, done: () => vo
   });
   scene.time.delayedCall(1800, () => {
     cloud.base.destroy();
-    cloud.puffs.forEach((img) => img.destroy());
+    cloud.box.destroy(true);
+    cloud.shadows.forEach((img) => img.destroy());
     done();
   });
 }
