@@ -1,4 +1,8 @@
 .shell {
+  /* One plain, professional typeface for all of it, whatever the town's text style is. */
+  --pixel-font: var(--smooth-font);
+  --label-font: var(--smooth-font);
+  --note-font: var(--smooth-font);
   --nb-bg: #ffffff;
   --nb-side: #f7f6f3;
   --nb-line: #e9e7e2;
@@ -264,6 +268,10 @@
   border-bottom: 1px solid var(--nb-line);
   min-height: 46px;
   flex-wrap: wrap;
+}
+
+.top :global(.note-tool) {
+  font-family: var(--smooth-font);
 }
 
 .top :global(.note-tools) {

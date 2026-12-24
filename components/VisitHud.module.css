@@ -99,3 +99,18 @@
 .card p {
   margin: 0;
 }
+
+/* Narrower, the coin purse and the minimap leave no room for all of it. */
+@media (max-width: 1240px) {
+  .may {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .pill {
+    top: 72px;
+  }
+  .notice {
+    top: 122px;
+  }
+}

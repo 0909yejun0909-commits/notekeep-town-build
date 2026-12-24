@@ -16,15 +16,15 @@
   src: url('/assets/ui/cute-fantasy.ttf') format('truetype');
 }
 
-/* The town's everyday letters: pixel letters with softer, finer steps than Tiny5, so they read
-   like a game without being blocky. Pixelify Sans, SIL Open Font License (public/fonts), with its
-   digits redrawn so every stroke joins (scripts/fonts/pixelify-digits.py). One weight: pixel
-   letters are drawn as they are, never thickened into a smeared bold. */
+/* The town's everyday letters: the tall, thin letters of an old terminal, in the manner of the
+   daily game Krillion. Much finer steps than Tiny5, every stroke joined, and no two characters
+   alike. VT323 by Peter Hull, SIL Open Font License (public/fonts). It's drawn small and narrow
+   for its size, so it's scaled up once here and every font-size in the UI stays as it was. */
 @font-face {
-  font-family: 'PixelifySans';
-  src: url('/fonts/PixelifySans-Town.woff2') format('woff2');
+  font-family: 'VT323';
+  src: url('/fonts/VT323.woff2') format('woff2');
   font-weight: 100 900;
-  size-adjust: 104%;
+  size-adjust: 130%;
   font-display: block;
 }
 
@@ -33,19 +33,19 @@
 :root {
   --smooth-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica,
     'Apple Color Emoji', Arial, sans-serif, 'Segoe UI Emoji', 'Segoe UI Symbol';
-  --pixel-font: 'PixelifySans', 'Tiny5', monospace;
-  --label-font: 'PixelifySans', 'Tiny5', monospace;
+  --pixel-font: 'VT323', 'Tiny5', monospace;
+  --label-font: 'VT323', 'Tiny5', monospace;
   --background: #ffffff;
   --foreground: #171717;
 }
 
 /* The font setting (lib/displayPrefs.ts): Pixel is the chunky Tiny5 everywhere, notes too;
-   Smooth is Notion's type everywhere; Mixed (no change here) is soft pixel letters with book type
+   Smooth is Notion's type everywhere; Mixed (no change here) is terminal letters with book type
    for notes. */
 :root[data-font='pixel'] {
-  --pixel-font: 'Tiny5', 'PixelifySans', monospace;
-  --label-font: 'Tiny5', 'PixelifySans', monospace;
-  --note-font: 'Tiny5', 'PixelifySans', monospace;
+  --pixel-font: 'Tiny5', 'VT323', monospace;
+  --label-font: 'Tiny5', 'VT323', monospace;
+  --note-font: 'Tiny5', 'VT323', monospace;
 }
 :root[data-font='smooth'] {
   --pixel-font: var(--smooth-font);

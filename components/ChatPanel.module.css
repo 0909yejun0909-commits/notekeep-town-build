@@ -1,0 +1,49 @@
+/* The chat, in the coin purse's dark wood, beside the trophy button. */
+.panel {
+  position: absolute;
+  left: 72px;
+  bottom: 16px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(320px, calc(100vw - 88px));
+  box-sizing: border-box;
+  padding: 8px 10px 10px;
+  background: #3f2832;
+  border: 3px solid #1f1418;
+  box-shadow: inset 0 3px 0 #6d483b, 0 4px 0 rgba(24, 20, 37, 0.45);
+  color: #f4e4c1;
+  font-family: var(--pixel-font);
+  font-size: 19px;
+  line-height: 24px;
+}
+.log {
+  max-height: 150px;
+  overflow-y: auto;
+}
+.log p {
+  margin: 0;
+}
+.line {
+  overflow-wrap: anywhere;
+}
+.who {
+  color: #ffe066;
+}
+.hint {
+  color: #e4a672;
+}
+.input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 3px 8px;
+  background: #fff7e6;
+  border: 3px solid #1f1418;
+  color: #3f2832;
+  font: inherit;
+  outline: none;
+}
+.input:focus {
+  box-shadow: 0 0 0 2px #ffe066;
+}

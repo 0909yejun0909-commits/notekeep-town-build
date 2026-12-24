@@ -12,7 +12,7 @@ const SIZE = 260;
 // the softer letters need a little more room to read.
 const LABEL_FONTS: Record<string, [number, string]> = {
   pixel: [9, 'CuteFantasy, Tiny5, monospace'],
-  mixed: [11, 'PixelifySans, CuteFantasy, monospace'],
+  mixed: [15, 'VT323, CuteFantasy, monospace'],
   smooth: [11, 'ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'],
 };
 const LABEL_MAX = 72;

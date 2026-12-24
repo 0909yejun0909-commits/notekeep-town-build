@@ -126,6 +126,8 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
           </div>
         </div>
       )}
+      {!vault && <div className={styles.hint}>Open your town to see its code and let friends visit.</div>}
+      {step !== null && <div className={styles.hint}>Finish the tutorial first. Your own town has a code friends can visit it with.</div>}
       {step === null && vault && (
         <form
           className={styles.section}

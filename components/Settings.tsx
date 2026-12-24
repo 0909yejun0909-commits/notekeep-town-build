@@ -5,6 +5,7 @@ import { getVolume, isMuted, setVolume, subscribeMute, toggleMute } from '@/game
 import { FONT_STYLES, setFontStyle, setViewMode, useFontStyle } from '@/lib/displayPrefs';
 import { useNotebook } from './NotebookMode';
 import WorldSettings from './WorldSettings';
+import { useTravel } from '@/lib/multiplayer/travel';
 import styles from './Settings.module.css';
 
 // 9x9 pixel gear.
@@ -19,6 +20,12 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   const font = useFontStyle();
   const notebook = useNotebook();
   const [open, setOpen] = useState(false);
+  const [tab, setTab] = useState<'general' | 'worlds'>('general');
+  // Off to another world: the panel gets out of the way of the beam.
+  const travelling = useTravel().phase !== 'idle';
+  useEffect(() => {
+    if (travelling) setOpen(false);
+  }, [travelling]);
   const [dragging, setDragging] = useState(false);
   const [switching, setSwitching] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -58,11 +65,28 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   };
 
   return (
-    <div ref={box} className={`${styles.dock} ${notebook.on ? styles.plain : ''}`} data-hud>
+    <div ref={box} className={`${styles.dock} ${open ? styles.raised : ''} ${notebook.on ? styles.plain : ''}`} data-hud>
       {open && (
         <div className={styles.panel} role="dialog" aria-label="Settings" onKeyDown={(e) => e.stopPropagation()} onKeyUp={(e) => e.stopPropagation()}>
           <div className={styles.title}>Settings</div>
+          <div className={styles.tabs} role="tablist">
+            {(['general', 'worlds'] as const).map((t) => (
+              <button key={t} role="tab" aria-selected={tab === t} data-settings-tab={t} className={`${styles.tab} ${tab === t ? styles.tabOn : ''}`} onClick={() => setTab(t)}>
+                {t === 'general' ? 'General' : 'Multiplayer'}
+              </button>
+            ))}
+          </div>
 
+          {tab === 'worlds' && (
+            <WorldSettings
+              onVisitors={() => {
+                setOpen(false);
+                onVisitors();
+              }}
+            />
+          )}
+
+          {tab === 'general' && <>
           <div className={styles.section}>
             <div className={styles.head}>
               <span>Sound</span>
@@ -156,13 +180,7 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
                     : 'A plain notes app: folders on the side, the page beside them.'}
             </div>
           </div>
-
-          <WorldSettings
-            onVisitors={() => {
-              setOpen(false);
-              onVisitors();
-            }}
-          />
+          </>}
         </div>
       )}
       <button

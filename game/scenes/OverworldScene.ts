@@ -369,6 +369,8 @@ export default class OverworldScene extends Phaser.Scene {
     const first = entries[0];
     let spawnGx = returnTile ? returnTile.gx : first ? first.gx : Math.floor(worldW / 2);
     let spawnGy = returnTile ? returnTile.gy : first ? first.gy + 2 : Math.floor(worldH / 2);
+    // Beamed in from another world: a step to the side of the door, where its owner often stands.
+    if (this.game.registry.get('arriving') && !returnTile) spawnGx += 1;
     // A saved returnTile can be stale after an exterior-variant commit reshapes the world —
     // regionSize() growing or shrinking shifts every region's shared cellW/cellH origin, so a
     // tile that was valid before the restart can now sit outside the new world. Clamp before

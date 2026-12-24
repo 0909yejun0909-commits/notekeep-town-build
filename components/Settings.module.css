@@ -7,6 +7,10 @@
   z-index: 30;
   font-family: var(--pixel-font);
 }
+/* Open, it's over the minimap and the coin purse. */
+.raised {
+  z-index: 60;
+}
 
 .gear {
   display: flex;
@@ -180,8 +184,8 @@
   font-size: 17px;
 }
 .sample_mixed {
-  font-family: 'PixelifySans', monospace;
-  font-size: 17px;
+  font-family: 'VT323', monospace;
+  font-size: 18px;
 }
 .sample_smooth {
   font-family: var(--smooth-font);
@@ -191,6 +195,7 @@
 
 /* Over the notebook view: the same controls, drawn like the notebook. */
 .plain {
+  --pixel-font: var(--smooth-font);
   right: 16px;
   bottom: 16px;
   z-index: 320;
@@ -289,6 +294,43 @@
   background: #f1f0ec;
 }
 
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+.tab {
+  flex: 1;
+  padding: 3px 0 5px;
+  background: #573a3a;
+  border: 3px solid #1f1418;
+  color: #e4a672;
+  font: inherit;
+  font-size: 18px;
+  line-height: 22px;
+  cursor: pointer;
+}
+.tab:hover {
+  color: #f4e4c1;
+}
+.tabOn,
+.tabOn:hover {
+  background: #f4e4c1;
+  box-shadow: inset 0 -3px 0 #e4a672;
+  color: #3f2832;
+}
+.plain .tab {
+  border: 0;
+  border-bottom: 2px solid #e9e7e2;
+  background: none;
+  box-shadow: none;
+  color: #7d7a73;
+  font-size: 14px;
+}
+.plain .tabOn {
+  border-color: #37352f;
+  color: #37352f;
+}
+
 /* ---- Shared worlds (components/WorldSettings.tsx) ---- */
 .panel > .section {
   flex: none;
@@ -303,8 +345,10 @@
   padding: 4px 8px;
   background: #1f1418;
   color: #ffe066;
-  font-family: var(--pixel-font);
-  font-size: 21px;
+  /* Not the pixel letters: a code has to be copied down without mixing up B and 8 or Z and 2. */
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 18px;
+  font-weight: 600;
   line-height: 26px;
   text-align: center;
   white-space: nowrap;

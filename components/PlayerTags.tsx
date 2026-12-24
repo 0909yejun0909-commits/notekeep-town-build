@@ -60,11 +60,11 @@ export default function PlayerTags() {
           style={{ visibility: 'hidden' }}
         >
           {bubbles.has(p.id) && (
-            <div className="mb-1 max-w-56 break-words rounded bg-white px-2 py-1 text-xs text-black shadow">
+            <div className="mb-1 max-w-64 break-words border-[3px] border-[#3f2832] bg-[#fff7e6] px-2 py-0.5 text-[18px] leading-[22px] text-[#3f2832]" style={{ fontFamily: 'var(--pixel-font)' }}>
               {bubbles.get(p.id)}
             </div>
           )}
-          <div className="whitespace-nowrap rounded bg-black/70 px-1.5 text-[11px] leading-4 text-white">{p.name}</div>
+          <div className="whitespace-nowrap bg-[#3f2832] px-1.5 text-[17px] leading-5 text-[#f4e4c1]" style={{ fontFamily: 'var(--pixel-font)' }}>{p.name}</div>
         </div>
       ))}
     </div>
