@@ -546,7 +546,7 @@ Don't make PID do everything. **Feedforward** is your best guess at the power ne
 2. Raise **kV** until big moves cover the right distance
 3. Add **P** until it snaps to the target, then **D** to stop the bounce
 
-![[pid-d.png|Adding D calms the overshoot. Too much gets sluggish or jittery.]]
+![[pid-d.png|The same system with three amounts of D. More D rings less but responds more slowly.]]
 
 ## When it goes wrong
 
