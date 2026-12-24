@@ -53,6 +53,8 @@ function Game() {
 
   const [visitors, setVisitors] = useState(false);
   const arrived = useRef(false);
+  // Why the world travelled to couldn't be opened, said on the title screen.
+  const [arrivalError, setArrivalError] = useState<string | null>(null);
 
   // Travelling here from another world: the tunnel stays up until this one is on screen.
   useEffect(() => {
@@ -60,7 +62,7 @@ function Game() {
     if (found?.town) {
       if (arrived.current) return;
       arrived.current = true;
-      void enterTown(found.code, setVault, undefined, true).catch(() => {});
+      void enterTown(found.code, setVault, { restart: found.restart, sealed: true }).catch((err) => setArrivalError(err instanceof Error ? err.message : null));
       return;
     }
     if (found?.arriving) void enterTunnel('Finding the world...', true);
@@ -84,7 +86,7 @@ function Game() {
     <div className="relative h-screen w-screen overflow-hidden bg-black">
       <PhaserCanvas />
 
-      {!vault && !invite && <TitleMenu onVault={setVault} onVisit={() => setInvite({ code: '', arriving: false })} />}
+      {!vault && !invite && <TitleMenu onVault={setVault} notice={arrivalError} />}
       {!vault && invite && <JoinScreen invite={invite} onVault={setVault} onBack={() => setInvite(null)} />}
 
       <Bookshelf />

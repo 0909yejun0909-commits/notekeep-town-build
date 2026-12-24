@@ -8,29 +8,25 @@ import CharacterCreator from './CharacterCreator';
 import TitleFrame from './TitleFrame';
 import Spotlight from './Spotlight';
 import spot from './Spotlight.module.css';
-import { enterTown } from '@/lib/multiplayer/travel';
-import WorldPicker from './WorldPicker';
-import { openDemoVault, openPreset, openTown, VaultError } from '@/lib/vault/open';
+import { openDemoVault, openTown, VaultError } from '@/lib/vault/open';
 import { bus } from '@/game/bus';
 import { sfx } from '@/game/audio/sfx';
 import type { VaultHandle } from '@/lib/types';
 import { endTutorial, markTutorialOffered, startTutorial, tutorialOffered } from '@/lib/tutorial';
 
-type Choice = 'town' | 'worlds' | 'demo' | 'visit' | 'hero' | 'credits';
+type Choice = 'town' | 'demo' | 'hero' | 'credits';
 
 const ITEMS: Array<[Choice, string]> = [
   ['town', 'Your town'],
-  ['worlds', 'School worlds'],
   ['demo', 'Tutorial'],
-  ['visit', 'Visit a world'],
   ['hero', 'Your hero'],
   ['credits', 'Credits'],
 ];
 
 const DEVELOPERS = ['Jayden Yang', 'Jason Kim', 'Roy Park', 'Ian Hsu'];
 
-export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: VaultHandle) => void; onVisit: () => void }) {
-  const [view, setView] = useState<'menu' | 'worlds' | 'hero' | 'credits'>('menu');
+export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultHandle) => void; notice?: string | null }) {
+  const [view, setView] = useState<'menu' | 'hero' | 'credits'>('menu');
   const [cursor, setCursor] = useState(0);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
@@ -75,8 +71,7 @@ export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: Vault
       markTutorialOffered();
       setFirstVisit(false);
     }
-    if (choice === 'visit') onVisit();
-    else if (choice === 'town') load(openTown, 'Opening your town...');
+    if (choice === 'town') load(openTown, 'Opening your town...');
     else if (choice === 'demo') {
       startTutorial();
       load(openDemoVault, 'Starting the tutorial...');
@@ -122,12 +117,10 @@ export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: Vault
 
   return (
     <TitleFrame
-      subtitle={view === 'worlds' ? 'One world for each activity or course, a house for each unit' : 'Your notes, as a town you can walk around'}
+      subtitle="Your notes, as a town you can walk around"
       hint={
         view === 'menu'
           ? 'Arrow keys to choose, Enter to select'
-          : view === 'worlds'
-            ? 'Or type a code anywhere you can visit a world'
           : view === 'credits'
             ? 'Enter or Esc to go back'
             : 'Up/Down picks a row, Left/Right changes it, Enter when done'
@@ -153,26 +146,8 @@ export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: Vault
               </li>
             ))}
           </ul>
-          {status && <p className={styles.status}>{status}</p>}
+          {(status ?? notice) && <p className={styles.status}>{status ?? notice}</p>}
         </div>
-      ) : view === 'worlds' ? (
-        <WorldPicker
-          busy={busy}
-          status={status}
-          onPick={(preset, restart) => {
-            sfx('select');
-            setBusy(true);
-            markTutorialOffered();
-            enterTown(preset.code, onVault, () => openPreset(preset, restart)).catch((err) => {
-              setStatus(err instanceof VaultError ? err.message : "Couldn't open that world. Try again.");
-              setBusy(false);
-            });
-          }}
-          onBack={() => {
-            setStatus(null);
-            setView('menu');
-          }}
-        />
       ) : view === 'credits' ? (
         <div className={`${pixel.parchment} ${styles.credits}`}>
           <h2 className={styles.creditsTitle}>Credits</h2>

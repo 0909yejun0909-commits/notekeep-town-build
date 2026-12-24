@@ -1,5 +1,3 @@
-// The notes of the AP US History world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 1491 to 1607/Contact
 **Before 1492**, Native societies differed by place: maize farming in the Southwest, nomads on the Plains, large villages in the Northeast and Mississippi Valley.
 
@@ -209,4 +207,3 @@ Thesis (1), context (1), documents (2), outside evidence (1), sourcing two docum
 - Context means what came **before**, in three or four sentences
 
 Check the current format on the College Board's site.
-`;

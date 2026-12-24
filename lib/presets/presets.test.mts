@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { CATALOG_BY_ID } from '@/lib/catalog';
 import { availableWallColors } from '@/lib/houseCatalog';
 import { ROOM_SIZES, canPlace, canPlaceShelf, doorSlots, footprintCells, shelfOccupied, structuralOccupied } from '@/lib/interiorLayout';
@@ -8,7 +10,7 @@ import { foldersOf } from '@/lib/vault/paths';
 import { wordCount } from '@/lib/wallet';
 import type { InteriorLayout } from '@/lib/types';
 import { normalizeCode } from '@/lib/multiplayer/worldCode';
-import { HOME_CODE, PRESETS, lookOf, notesOf, presetByCode, unitsOf } from './worlds.ts';
+import { HOME_CODE, PRESETS, lookOf, notesOf, picturesOf, presetByCode, unitsOf } from './worlds.ts';
 import { ROOM_THEMES, themedRoom } from './rooms.ts';
 
 const LAYER_ORDER = { rug: 0, floor: 1, wall: 1, tabletop: 2 };
@@ -78,7 +80,7 @@ test('every world has a code of its own that can never be a player\'s', () => {
 
 for (const preset of PRESETS) {
   test(`${preset.name}: one region, a house for each unit in order, notes that hold together`, async () => {
-    const files = notesOf(preset, (await preset.load()).default);
+    const files = notesOf(preset, await readFile(new URL(`../../public/worlds/${preset.id}/world.md`, import.meta.url), 'utf8'));
     const paths = Object.keys(files);
     const units = unitsOf(files);
     const world = await parseVault(preset.name, paths, async (p) => files[p], foldersOf(paths), []);
@@ -90,12 +92,13 @@ for (const preset of PRESETS) {
       assert.ok(availableWallColors(look.material, look.variant).includes(look.wall), `${id} walls`);
       assert.match(id, new RegExp(`/Unit (${n + 1} |Review$)`));
     });
+    for (const name of picturesOf(files).values()) assert.ok(existsSync(new URL(`../../public/worlds/${preset.id}/${name}`, import.meta.url)), `no picture ${name}`);
     const resolve = makeLinkResolver(paths);
     for (const [path, text] of Object.entries(files)) {
       assert.ok(wordCount(text) >= 50, `${path} is short`);
       assert.doesNotMatch(path, /[\\:*?"<>|]/, path);
       assert.doesNotMatch(text, /\u2014|^@/m, path);
-      for (const [, link] of text.matchAll(/\[\[([^\]]+)\]\]/g)) assert.ok(resolve(link), `${path} links to ${link}`);
+      for (const [, link] of text.matchAll(/(?<!!)\[\[([^\]|]+)/g)) assert.ok(resolve(link), `${path} links to ${link}`);
     }
   });
 }

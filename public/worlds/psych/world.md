@@ -1,5 +1,3 @@
-// The notes of the AP Psychology world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Biological Bases/Neurons and the Brain
 **A neuron fires all or nothing.** Dendrites receive, the axon sends, neurotransmitters cross the synapse.
 
@@ -163,4 +161,3 @@ The two free-response questions are an **article analysis** and an **evidence-ba
 - **Statistically significant:** unlikely to be chance
 
 Define the term, then apply it to the person in the question. Check the current format on the College Board's site.
-`;

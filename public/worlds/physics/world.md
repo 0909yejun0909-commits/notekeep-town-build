@@ -1,5 +1,3 @@
-// The notes of the AP Physics 1 world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Kinematics/Describing Motion
 - **Displacement** and **velocity** have direction. Distance and speed don't.
 
@@ -217,4 +215,3 @@ The four free-response questions: mathematical routines, translating between rep
 - Check the units and whether the size makes sense
 
 You may use a calculator and formula sheet. Check the current format on the College Board's site.
-`;

@@ -1,5 +1,3 @@
-// The notes of the AP Calculus AB world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Limits/Limits and Continuity
 A **limit** is what a function heads toward, whether or not it gets there.
 
@@ -205,4 +203,3 @@ Each half has a part with a calculator and a part without.
 - Don't simplify. 2(3) + 1 is a fine answer, and you can't slip up on it.
 
 Check the current format on the College Board's site.
-`;

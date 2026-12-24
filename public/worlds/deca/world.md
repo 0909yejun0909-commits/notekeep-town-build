@@ -1,5 +1,3 @@
-// The notes of the DECA world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Getting Started/How DECA Works
 DECA is a business competition. Most events have two parts: a **multiple-choice exam** on your career cluster and a **role-play** with a judge.
 
@@ -146,4 +144,3 @@ Write to the **score sheet**. If a section is worth 15 points, it needs more tha
 - How will you know it worked?
 
 Dress a step above what the business would wear. Smile, stand still, and thank them by name.
-`;

@@ -1,5 +1,3 @@
-// The notes of the AP English Language world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 The Rhetorical Situation/SPACECAT
 Before you analyze *how* something's written, know the situation.
 
@@ -153,4 +151,3 @@ The question: how does this writer achieve their purpose?
 - Leave three minutes to reread. Missing words are the easiest thing to fix.
 
 Check the current format on the College Board's site.
-`;

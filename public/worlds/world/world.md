@@ -1,5 +1,3 @@
-// The notes of the AP World History world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Global Tapestry/The World in 1200
 - **Song China:** paper money, Champa rice, civil service exams, Neo-Confucianism, foot binding
 - **Islamic world:** the Abbasids fade, but Islam spreads through trade and Sufi teachers. Baghdad's House of Wisdom kept and grew Greek and Indian learning.
@@ -218,4 +216,3 @@ Units 3 to 6 carry the most weight.
 Always give a place, a date and a name. "Trade grew" is weak. "Mansa Musa's Mali grew rich taxing gold and salt" is evidence.
 
 Check the current format on the College Board's site.
-`;

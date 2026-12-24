@@ -2,8 +2,9 @@ import type { MaterialId, RoofColor, TownBiome, WallColor } from '@/lib/types';
 import type { RoomTheme } from './rooms';
 
 // Ready-made worlds, each about one thing: an activity or a course, whose houses are its units.
-// Opening one keeps a copy in the browser (lib/vault/open.ts openPreset), with its own coins and
-// looks, apart from "Your town". Each has a short code that takes anyone there from anywhere a
+// None of their notes or pictures are part of the app: they're files under public/worlds, fetched
+// when someone first asks for that world. Opening one keeps a copy in the browser (lib/vault/open.ts
+// openPreset) that's the player's to change, with its own coins and looks, apart from "Your town". Each has a short code that takes anyone there from anywhere a
 // world's code can be typed.
 
 export type HouseLook = { variant: number; material: MaterialId; wall: WallColor; roof: RoofColor };
@@ -19,7 +20,6 @@ export type Preset = {
   rooms: RoomTheme[];
   // Which run of house looks the town uses.
   style: keyof typeof STYLES;
-  load: () => Promise<{ default: string }>;
 };
 
 const look = (variant: number, material: MaterialId, roof: RoofColor, wall: WallColor = 'base'): HouseLook => ({ variant, material, wall, roof });
@@ -36,97 +36,81 @@ export const PRESETS: Preset[] = [
     id: 'debate', code: 'DEBATE', name: 'Debate', group: 'activity', biome: 'forest', style: 'oldtown',
     blurb: 'Formats, building a case, evidence, speaking, rebuttals and tournament day.',
     rooms: ['clubroom', 'debate', 'library', 'theater', 'drills', 'debate'],
-    load: () => import('./notes/debate'),
   },
   {
     id: 'mun', code: 'MODEL-UN', name: 'Model UN', group: 'activity', biome: 'snow', style: 'campus',
     blurb: 'From your first conference to resolutions, caucuses and crisis committees.',
     rooms: ['mun', 'library', 'council', 'mun', 'newsroom', 'council'],
-    load: () => import('./notes/mun'),
   },
   {
     id: 'deca', code: 'DECA', name: 'DECA', group: 'activity', biome: 'desert', style: 'campus',
     blurb: 'Picking an event, the exam, role-plays, marketing, finance, projects.',
     rooms: ['clubroom', 'study', 'business', 'cafe', 'bank', 'business'],
-    load: () => import('./notes/deca'),
   },
   {
     id: 'mocktrial', code: 'MOCK-TRIAL', name: 'Mock Trial', group: 'activity', biome: 'forest', style: 'oldtown',
     blurb: 'How a trial works, case theory, examinations, objections and witnesses.',
     rooms: ['court', 'library', 'theater', 'court', 'museum', 'backstage'],
-    load: () => import('./notes/mocktrial'),
   },
   {
     id: 'robotics', code: 'ROBOTICS', name: 'Robotics', group: 'activity', biome: 'desert', style: 'village',
     blurb: 'The season, strategy, building, programming and competition day.',
     rooms: ['clubroom', 'council', 'workshop', 'code', 'newsroom', 'gym'],
-    load: () => import('./notes/robotics'),
   },
   {
     id: 'leadership', code: 'LEADERSHIP', name: 'Leadership', group: 'activity', biome: 'forest', style: 'village',
     blurb: 'Starting a club, student council, events, service and leading people.',
     rooms: ['clubroom', 'council', 'service', 'greenhouse', 'lounge'],
-    load: () => import('./notes/leadership'),
   },
   {
     id: 'college', code: 'COLLEGE', name: 'College Apps', group: 'activity', biome: 'snow', style: 'village',
     blurb: 'Activities, essays, tests, interviews and paying for it.',
     rooms: ['lounge', 'study', 'library', 'mathroom', 'cafe', 'bank'],
-    load: () => import('./notes/college'),
   },
   {
     id: 'calc', code: 'AP-CALC', name: 'AP Calculus AB', group: 'course', biome: 'desert', style: 'campus',
     blurb: 'Limits, derivatives, integrals and everything they do, unit by unit.',
     rooms: ['mathroom', 'study', 'mathroom', 'observatory', 'mathroom', 'library', 'greenhouse', 'bank', 'study'],
-    load: () => import('./notes/calc'),
   },
   {
     id: 'bio', code: 'AP-BIO', name: 'AP Biology', group: 'course', biome: 'forest', style: 'village',
     blurb: 'Molecules, cells, energy, genetics, evolution and ecology.',
     rooms: ['lab', 'lab', 'greenhouse', 'lounge', 'museum', 'lab', 'museum', 'greenhouse', 'study'],
-    load: () => import('./notes/bio'),
   },
   {
     id: 'chem', code: 'AP-CHEM', name: 'AP Chemistry', group: 'course', biome: 'snow', style: 'campus',
     blurb: 'Atoms, bonds, reactions, rates, equilibrium, acids and electrochemistry.',
     rooms: ['observatory', 'lab', 'lab', 'lab', 'workshop', 'cafe', 'council', 'lab', 'workshop', 'study'],
-    load: () => import('./notes/chem'),
   },
   {
     id: 'physics', code: 'AP-PHYSICS', name: 'AP Physics 1', group: 'course', biome: 'desert', style: 'oldtown',
     blurb: 'Motion, forces, energy, momentum, rotation, oscillations and fluids.',
     rooms: ['gym', 'workshop', 'lab', 'gym', 'workshop', 'observatory', 'music', 'lab', 'study'],
-    load: () => import('./notes/physics'),
   },
   {
     id: 'apush', code: 'APUSH', name: 'AP US History', group: 'course', biome: 'forest', style: 'oldtown',
     blurb: 'All nine periods, from 1491 to today, and how to write the DBQ.',
     rooms: ['museum', 'cafe', 'court', 'council', 'library', 'bank', 'newsroom', 'clubroom', 'lounge', 'study'],
-    load: () => import('./notes/apush'),
   },
   {
     id: 'world', code: 'AP-WORLD', name: 'AP World History', group: 'course', biome: 'desert', style: 'oldtown',
     blurb: 'From the Silk Roads to globalization, 1200 to the present.',
     rooms: ['museum', 'cafe', 'museum', 'observatory', 'debate', 'workshop', 'newsroom', 'mun', 'clubroom', 'library'],
-    load: () => import('./notes/world'),
   },
   {
     id: 'psych', code: 'AP-PSYCH', name: 'AP Psychology', group: 'course', biome: 'snow', style: 'village',
     blurb: 'The brain, thinking, learning, people in groups, and mental health.',
     rooms: ['lab', 'library', 'clubroom', 'theater', 'lounge', 'study'],
-    load: () => import('./notes/psych'),
   },
   {
     id: 'gov', code: 'AP-GOV', name: 'AP US Government', group: 'course', biome: 'forest', style: 'campus',
     blurb: 'The Constitution, the branches, rights and cases, beliefs and elections.',
     rooms: ['library', 'council', 'court', 'newsroom', 'debate', 'study'],
-    load: () => import('./notes/gov'),
   },
   {
     id: 'lang', code: 'AP-LANG', name: 'AP English Lang', group: 'course', biome: 'snow', style: 'oldtown',
     blurb: 'Rhetoric, evidence, reasoning, style and the three essays.',
     rooms: ['theater', 'museum', 'debate', 'art', 'newsroom', 'study'],
-    load: () => import('./notes/lang'),
   },
 ];
 
@@ -145,6 +129,12 @@ export function presetByCode(code: string): Preset | undefined {
 export const HOME_CODE = 'HOME';
 export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
+// Raised when the worlds' notes are rewritten, so a player with an older copy is told there's a
+// newer one (they choose whether to start over for it).
+export const WORLDS_VERSION = 2;
+
+export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
+
 // A world's notes by path, from its text: a line "=== Unit/Note" starts each one. Each unit is
 // a folder, so a house, in the one region that is the world itself.
 export function notesOf(preset: Preset, text: string): Record<string, string> {
@@ -155,6 +145,16 @@ export function notesOf(preset: Preset, text: string): Record<string, string> {
     files[`${preset.name}/${path}.md`] = `# ${path.slice(path.lastIndexOf('/') + 1)}\n\n${part.slice(end + 1).trim()}\n`;
   }
   return files;
+}
+
+// The pictures those notes show (`![[name.svg|caption]]`), by the path each is kept at: beside
+// the note, in its unit's folder.
+export function picturesOf(files: Record<string, string>): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const [path, text] of Object.entries(files)) {
+    for (const [, name] of text.matchAll(/!\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g)) out.set(`${path.slice(0, path.lastIndexOf('/'))}/${name}`, name);
+  }
+  return out;
 }
 
 // The house folders in those notes, in unit order.

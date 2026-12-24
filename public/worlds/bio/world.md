@@ -1,5 +1,3 @@
-// The notes of the AP Biology world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Chemistry of Life/Water and Macromolecules
 Water is **polar**, so it forms hydrogen bonds. That gives it cohesion, adhesion, a high heat capacity, and ice that floats.
 
@@ -198,4 +196,3 @@ Populations evolve, individuals don't. **Natural selection** needs variation, in
 - Answer in sentences, not bullet points
 
 Get the formula sheet from the College Board and practice with it. Check the current format there too.
-`;

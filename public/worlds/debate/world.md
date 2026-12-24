@@ -1,5 +1,3 @@
-// The notes of the Debate world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Getting Started/Formats at a Glance
 | Format | Sides | What it argues about |
 |---|---|---|
@@ -163,4 +161,3 @@ End with two or three clear **voting issues**: the reasons you win, in order.
 | 1 | Pro | Dropped their second point | Flow in pen |
 
 Reread the log monthly. If the same thing keeps beating you, that's next month's practice.
-`;

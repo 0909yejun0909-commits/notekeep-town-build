@@ -14,7 +14,7 @@ import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT, biomeUnlockId, unlockId } from '
 import { loadTownBiome, setBiomeWorld } from '@/lib/biome';
 import { saveExteriorOverride } from '@/lib/exteriorStore';
 import { markUndecorated } from '@/lib/townEdits';
-import { isHomeCode, lookOf, notesOf, presetByCode, unitsOf, type Preset } from '@/lib/presets/worlds';
+import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, unitsOf, worldFile, type Preset } from '@/lib/presets/worlds';
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
@@ -226,6 +226,24 @@ export function presetStarted(preset: Preset): boolean {
   }
 }
 
+const versionKey = (preset: Preset) => `notekeep:world-version:${preset.id}`;
+
+// Whether the player's copy was made before the world's notes were last rewritten.
+export function presetOutdated(preset: Preset): boolean {
+  try {
+    return presetStarted(preset) && Number(localStorage.getItem(versionKey(preset)) ?? 0) < WORLDS_VERSION;
+  } catch {
+    return false;
+  }
+}
+
+// A file of a ready-made world, from the site.
+async function fetchWorldFile(preset: Preset, name: string): Promise<Response> {
+  const res = await fetch(worldFile(preset, name)).catch(() => null);
+  if (!res?.ok) throw new VaultError(`Couldn't download ${preset.name}. Check your connection and try again.`);
+  return res;
+}
+
 // Forgets the player's copy: its notes, looks, coins and achievements. The next open is a new one.
 async function forgetPreset(preset: Preset, root: FileSystemDirectoryHandle) {
   await root.removeEntry(presetDir(preset), { recursive: true }).catch(() => {});
@@ -257,10 +275,15 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
     }
   };
   const fresh = restart || !(await copied());
+  // Downloaded before the old copy goes, so losing the connection never costs the player theirs.
+  const files = fresh ? notesOf(preset, await (await fetchWorldFile(preset, 'world.md')).text()) : {};
+  const pictures = await Promise.all(
+    // A picture that won't load is left out: the note says what it would have shown.
+    [...picturesOf(files)].map(async ([path, name]) => [path, await fetchWorldFile(preset, name).then((r) => r.blob(), () => null)] as const),
+  );
   if (fresh) await forgetPreset(preset, root);
   const stored = await root.getDirectoryHandle(presetDir(preset), { create: true });
   const dir = escapedDir(stored, preset.name);
-  const files = fresh ? notesOf(preset, (await preset.load()).default) : {};
   const units = unitsOf(files);
   if (fresh) {
     const folder = async (path: string) => {
@@ -274,7 +297,15 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
       Object.entries(files).map(async ([path, text]) =>
         writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), text)),
     );
+    await Promise.all(
+      pictures.map(async ([path, blob]) => blob && writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), blob)),
+    );
     await stored.getFileHandle(COPIED, { create: true });
+    try {
+      localStorage.setItem(versionKey(preset), String(WORLDS_VERSION));
+    } catch {
+      // Storage unavailable: it's just offered again.
+    }
   }
   setBiomeWorld(preset.id, preset.biome);
   const looks = units.map((_, n) => lookOf(preset, n));
@@ -308,10 +339,10 @@ export const openedPreset = () => opened;
 
 // The town a code that isn't another player's leads to: a ready-made world, or home. Null for
 // any other code.
-export function townWithCode(code: string): { name: string; open: () => Promise<VaultHandle | null> } | null {
-  if (isHomeCode(code)) return { name: TOWN_NAME.toLowerCase(), open: openTown };
+export function townWithCode(code: string): { name: string; open: (restart?: boolean) => Promise<VaultHandle | null> } | null {
+  if (isHomeCode(code)) return { name: TOWN_NAME.toLowerCase(), open: () => openTown() };
   const preset = presetByCode(code);
-  return preset ? { name: preset.name, open: () => openPreset(preset) } : null;
+  return preset ? { name: preset.name, open: (restart = false) => openPreset(preset, restart) } : null;
 }
 
 async function writeFile(handle: FileSystemFileHandle, data: string | Blob) {

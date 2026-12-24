@@ -1,5 +1,3 @@
-// The notes of the AP US Government world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Foundations/Constitution and Federalism
 **Ideas:** natural rights, popular sovereignty, social contract, limited government
 
@@ -143,4 +141,3 @@ If the gap is smaller than the margin, it's too close to call.
 Know the **9 foundational documents** and the **required cases**. Make a card for each: facts, question, ruling, clause.
 
 The lists and format can change. Check the College Board's site for this year's.
-`;

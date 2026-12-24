@@ -1,5 +1,3 @@
-// The notes of the AP Chemistry world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Atomic Structure/Atoms and Trends
 - **Moles** = grams ÷ molar mass
 - **Mass spectrum:** each peak is an isotope. Average mass is weighted by how common each one is.
@@ -228,4 +226,3 @@ You get a periodic table and formula sheet, and may use a calculator.
 - For particle drawings, count your atoms
 
 Check the current format on the College Board's site.
-`;

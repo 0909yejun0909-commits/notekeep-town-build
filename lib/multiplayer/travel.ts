@@ -55,7 +55,8 @@ async function away(label: string) {
 
 // Off to the world with this code: another player's, a ready-made one, or home. Nothing happens
 // if it isn't a code, or an open note couldn't be saved first.
-export async function travelTo(input: string): Promise<'ok' | 'bad-code' | 'unsaved'> {
+// `restart` throws away the player's copy of a ready-made world for a new one.
+export async function travelTo(input: string, restart = false): Promise<'ok' | 'bad-code' | 'unsaved'> {
   const town = townWithCode(input);
   const code = town ? input.trim() : normalizeCode(input);
   if (!code) return 'bad-code';
@@ -64,7 +65,7 @@ export async function travelTo(input: string): Promise<'ok' | 'bad-code' | 'unsa
   await away(`Travelling to ${town ? town.name : formatCode(code)}`);
   endSession(null);
   // Only the part after the # changes, which on its own wouldn't load anything.
-  history.replaceState(null, '', town ? townUrl(code) : travelUrl(code));
+  history.replaceState(null, '', town ? townUrl(code, restart) : travelUrl(code));
   location.reload();
   return 'ok';
 }
@@ -94,14 +95,46 @@ function expectArrival() {
   mark();
 }
 
-// Straight into a ready-made world or home, from the title screen or after travelling: the
+// ---- Friends' worlds this player has been to, for the travel menu ----
+
+export type VisitedWorld = { code: string; name: string };
+const VISITED_KEY = 'notekeep:visited-worlds';
+const MAX_VISITED = 20;
+
+export function visitedWorlds(): VisitedWorld[] {
+  try {
+    const raw = JSON.parse(localStorage.getItem(VISITED_KEY) ?? '[]');
+    return Array.isArray(raw) ? raw.filter((w) => typeof w?.name === 'string' && normalizeCode(String(w?.code))) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveVisited(list: VisitedWorld[]) {
+  try {
+    localStorage.setItem(VISITED_KEY, JSON.stringify(list.slice(0, MAX_VISITED)));
+  } catch {
+    // Storage unavailable: it just isn't listed.
+  }
+}
+
+export function rememberWorld(code: string, name: string) {
+  const clean = normalizeCode(code);
+  if (clean) saveVisited([{ code: clean, name }, ...visitedWorlds().filter((w) => w.code !== clean)]);
+}
+
+export function forgetWorld(code: string) {
+  saveVisited(visitedWorlds().filter((w) => w.code !== code));
+}
+
+// Straight into a ready-made world or home, after travelling or typing its code when joining: the
 // tunnel closes, the town opens behind it, and the player is set down. False if it couldn't be.
-export async function enterTown(code: string, onVault: (v: VaultHandle) => void, open?: () => Promise<VaultHandle | null>, sealed = false): Promise<void> {
+export async function enterTown(code: string, onVault: (v: VaultHandle) => void, { restart = false, sealed = false } = {}): Promise<void> {
   const town = townWithCode(code);
   if (!town) return;
   await enterTunnel(`Travelling to ${town.name}`, sealed);
   try {
-    const vault = await (open ?? town.open)();
+    const vault = await town.open(restart);
     if (!vault) throw new Error('No town');
     onVault(vault);
     void arrive();

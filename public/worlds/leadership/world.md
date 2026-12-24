@@ -1,5 +1,3 @@
-// The notes of the Clubs and Leadership world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Starting a Club/Founding Checklist
 - [ ] Check it doesn't already exist
 - [ ] Write one sentence: who it's for and what you do
@@ -127,4 +125,3 @@ If it could be a message, send a message.
 Praise in front of people, correct in private.
 
 If someone's being bullied, or you're worried about someone's safety, that isn't yours to handle alone. Tell your adviser that day.
-`;

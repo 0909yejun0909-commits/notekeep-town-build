@@ -20,7 +20,8 @@ import { deriveRoom, normalizeCode, playerId } from './worldCode.ts';
 // when the page was reloaded to travel here, so the journey's animation carries on.
 // `town`: a code after #world= instead, for a ready-made world or home (lib/vault/open.ts
 // townWithCode), which needs no one else's computer.
-export type Invite = { code: string; arriving: boolean; town?: boolean };
+// `restart`: with a new copy of that ready-made world.
+export type Invite = { code: string; arriving: boolean; town?: boolean; restart?: boolean };
 
 export class JoinError extends Error {
   reason: SessionEnd;
@@ -40,7 +41,7 @@ export function readInvite(): Invite | null {
     const params = new URLSearchParams(location.hash.slice(1));
     const code = params.get('join');
     const town = params.get('world');
-    invite = code ? { code, arriving: params.get('tp') === '1' } : town ? { code: town, arriving: true, town: true } : null;
+    invite = code ? { code, arriving: params.get('tp') === '1' } : town ? { code: town, arriving: true, town: true, restart: params.get('new') === '1' } : null;
     if (invite) history.replaceState(null, '', location.pathname + location.search);
   }
   return invite;
@@ -51,8 +52,8 @@ export function travelUrl(code: string): string {
   return `${location.pathname}${location.search}#join=${encodeURIComponent(code)}&tp=1`;
 }
 
-export function townUrl(code: string): string {
-  return `${location.pathname}${location.search}#world=${encodeURIComponent(code)}`;
+export function townUrl(code: string, restart = false): string {
+  return `${location.pathname}${location.search}#world=${encodeURIComponent(code)}${restart ? '&new=1' : ''}`;
 }
 
 // Joins the world with this code.

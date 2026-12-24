@@ -1,5 +1,3 @@
-// The notes of the Model UN world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Getting Started/First Conference
 You represent a country, not yourself. Argue what **they** would argue, even if you disagree.
 
@@ -147,4 +145,3 @@ Small rooms where you play a **person**, and your secret notes change the story.
 4. What you'll do next
 
 Build an **arc**: a long plan in small steps, each making the next possible. Take the updates seriously, since each is a chance for you to be the one with a plan.
-`;

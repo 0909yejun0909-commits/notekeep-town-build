@@ -1,5 +1,3 @@
-// The notes of the Robotics world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 The Season/Season Timeline
 Dates depend on your program (FTC, FRC, VEX), but the shape is the same.
 
@@ -155,4 +153,3 @@ Watch every match, not only yours.
 
 ## Picking partners
 Choose teams who do what you can't. If you're not a captain, visit the pits of the teams who are, and hand them one page about your robot.
-`;

@@ -2,10 +2,22 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { NoteRef } from '@/lib/types';
-import { useVault } from '@/lib/vault/open';
+import { openedPreset, presetOutdated, presetStarted, useVault } from '@/lib/vault/open';
+import { HOME_CODE, PRESETS, presetByCode, type Preset } from '@/lib/presets/worlds';
+import { END_MESSAGES } from '@/lib/multiplayer/session';
+import { forgetWorld, travelTo, useTravel, visitedWorlds, type VisitedWorld } from '@/lib/multiplayer/travel';
+import { formatCode, normalizeCode } from '@/lib/multiplayer/worldCode';
+import { useTutorialStep } from '@/lib/tutorial';
 import { buildIndex, escapeRe, searchIndex, type Destination } from '@/lib/noteSearch';
 import { bus } from '@/game/bus';
 import styles from './FastTravel.module.css';
+
+// The bar along the top: places in this town, then the other worlds there are to travel to.
+type Tab = 'here' | 'activity' | 'course' | 'friends';
+const TABS: [Tab, string][] = [['here', 'This town'], ['activity', 'Activities'], ['course', 'AP courses'], ['friends', 'Friends']];
+
+// Another world in the list: a ready-made one, home, or a friend's.
+type WorldRow = { key: string; name: string; code: string; about: string; preset?: Preset; friend?: VisitedWorld };
 
 const MAX_RESULTS = 8;
 const MAX_RECENT = 5;
@@ -40,6 +52,14 @@ export default function FastTravel() {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [active, setActive] = useState(0);
+  const [tab, setTab] = useState<Tab>('here');
+  const [friends, setFriends] = useState<VisitedWorld[]>([]);
+  const [error, setError] = useState<string | null>(null);
+  // The world whose Start over was clicked once: again throws the player's copy away.
+  const [asking, setAsking] = useState<string | null>(null);
+  const travelling = useTravel().phase !== 'idle';
+  // The tutorial's town is all there is until it's done.
+  const tutorial = useTutorialStep() !== null;
   const [recent, setRecent] = useState<string[]>([]);
   const [shortcut, setShortcut] = useState('Ctrl K');
   const inputRef = useRef<HTMLInputElement>(null);
@@ -81,6 +101,9 @@ export default function FastTravel() {
     bus.emit('close-shelf', undefined);
     setQuery('');
     setActive(0);
+    setError(null);
+    setAsking(null);
+    setFriends(visitedWorlds());
     setOpen(true);
   };
 
@@ -115,6 +138,50 @@ export default function FastTravel() {
     return searchIndex(index, query, MAX_RESULTS);
   }, [index, words, query, recent]);
 
+  // The other worlds to list: those on this tab, or, with something typed, any that match it by
+  // name or code. A friend's whole code typed in is a place to go too.
+  const worlds = useMemo<WorldRow[]>(() => {
+    if (tutorial) return [];
+    const here = openedPreset();
+    const home: WorldRow = { key: 'home', name: 'Your town', code: HOME_CODE, about: 'Back to your own town' };
+    const ready = PRESETS.filter((p) => p !== here).map((p): WorldRow => ({ key: p.id, name: p.name, code: p.code, about: p.blurb, preset: p }));
+    const known = friends.map((f): WorldRow => ({ key: f.code, name: `${f.name}'s world`, code: formatCode(f.code), about: 'Open while its owner is in it', friend: f }));
+    if (words.length > 0) {
+      const typed = normalizeCode(query);
+      const exact = presetByCode(query);
+      const all = [...(here ? [home] : []), ...ready, ...known];
+      const found = all.filter((w) => w.preset === exact && !!exact || words.every((word) => `${w.name} ${w.code} ${w.about}`.toLowerCase().includes(word)));
+      if (typed && !found.some((w) => normalizeCode(w.code) === typed)) found.unshift({ key: typed, name: "A friend's world", code: formatCode(typed), about: 'Teleport to the world with this code' });
+      return found.sort((a, b) => Number(b.preset === exact && !!exact) - Number(a.preset === exact && !!exact));
+    }
+    if (tab === 'here') return [];
+    return [...(here ? [home] : []), ...(tab === 'friends' ? known : ready.filter((w) => w.preset!.group === tab))];
+  }, [tab, words, query, friends, tutorial, open]);
+
+  // One list for the arrow keys: places here first, unless another tab is open.
+  const places = words.length > 0 || tab === 'here' ? results : [];
+  const worldsFirst = words.length > 0 && worlds.length > 0 && (tab !== 'here' || !!presetByCode(query) || !!normalizeCode(query));
+  const total = places.length + worlds.length;
+
+  useEffect(() => {
+    if (travelling) setOpen(false);
+  }, [travelling]);
+
+  const goTo = async (code: string, restart = false) => {
+    setError(null);
+    const r = await travelTo(code, restart);
+    if (r === 'bad-code') setError(END_MESSAGES['bad-code']);
+    if (r === 'unsaved') setError("Couldn't save the open note first. Try again.");
+  };
+  const pickTab = (t: Tab) => {
+    setTab(t);
+    setQuery('');
+    setActive(0);
+    setAsking(null);
+    setError(null);
+    inputRef.current?.focus();
+  };
+
   useEffect(() => {
     listRef.current?.querySelector(`[data-index="${active}"]`)?.scrollIntoView({ block: 'nearest' });
   }, [active]);
@@ -128,11 +195,63 @@ export default function FastTravel() {
 
   if (!open) {
     return (
-      <button className={styles.launcher} onClick={show} title="Search your notes and travel there">
+      <button className={styles.launcher} onClick={show} title="Travel to a note, a house or another world">
         Travel <kbd className={styles.kbd}>{shortcut}</kbd>
       </button>
     );
   }
+
+  const placeAt = (i: number) => (worldsFirst ? i + worlds.length : i);
+  const worldAt = (i: number) => (worldsFirst ? i : i + places.length);
+  const enter = () => {
+    const p = places[worldsFirst ? active - worlds.length : active];
+    const w = worlds[worldsFirst ? active : active - places.length];
+    if (p) travel(p);
+    else if (w) void goTo(w.code);
+    // Something typed that's nowhere: said as a code that isn't one, on the tabs for worlds.
+    else if (query.trim() && tab !== 'here') void goTo(query);
+  };
+
+  const worldRows = worlds.map((w, i) => {
+    const at = worldAt(i);
+    const started = w.preset && presetStarted(w.preset);
+    const newer = w.preset && presetOutdated(w.preset);
+    return (
+      <div key={w.key} className={styles.worldRow} onMouseMove={() => setActive(at)}>
+        <button data-index={at} data-travel-world={w.code} className={`${styles.row} ${at === active ? styles.active : ''}`} onClick={() => void goTo(w.code)}>
+          <span className={`${styles.icon} ${styles.iconWorld}`} />
+          <span className={styles.text}>
+            <span className={styles.title}>
+              <Highlight text={w.name} words={words} />
+            </span>
+            <span className={styles.preview}>{w.about}</span>
+          </span>
+          {started && <span className={styles.yours}>{newer ? 'New notes' : 'Your copy'}</span>}
+          <span className={styles.code}>{w.code}</span>
+        </button>
+        {at === active && started && (
+          <button
+            className={styles.side}
+            title={`Throws away your copy, with any notes you added, for ${newer ? 'one with the new notes' : 'a new one'}`}
+            onClick={() => (asking === w.key ? void goTo(w.code, true) : setAsking(w.key))}
+          >
+            {asking === w.key ? 'Lose your changes?' : 'Start over'}
+          </button>
+        )}
+        {at === active && w.friend && (
+          <button
+            className={styles.side}
+            onClick={() => {
+              forgetWorld(w.friend!.code);
+              setFriends(visitedWorlds());
+            }}
+          >
+            Forget
+          </button>
+        )}
+      </div>
+    );
+  });
 
   const recentCount = words.length === 0 ? results.filter((d) => d.kind === 'note').length : 0;
 
@@ -145,7 +264,7 @@ export default function FastTravel() {
             ref={inputRef}
             className={styles.input}
             value={query}
-            placeholder="a note, a topic, a house…"
+            placeholder={tutorial ? 'a note, a topic, a house…' : tab === 'here' ? 'a note, a house, a world or its code…' : 'a world or its code, like AP-BIO…'}
             spellCheck={false}
             onChange={(e) => {
               setQuery(e.target.value);
@@ -156,13 +275,17 @@ export default function FastTravel() {
               e.stopPropagation();
               if (e.key === 'ArrowDown') {
                 e.preventDefault();
-                setActive((a) => Math.min(a + 1, results.length - 1));
+                setActive((a) => Math.min(a + 1, total - 1));
               } else if (e.key === 'ArrowUp') {
                 e.preventDefault();
                 setActive((a) => Math.max(a - 1, 0));
-              } else if (e.key === 'Enter' && results[active]) {
+              } else if (e.key === 'Tab' && !tutorial) {
                 e.preventDefault();
-                travel(results[active]);
+                const at = TABS.findIndex(([t]) => t === tab);
+                pickTab(TABS[(at + (e.shiftKey ? TABS.length - 1 : 1)) % TABS.length][0]);
+              } else if (e.key === 'Enter') {
+                e.preventDefault();
+                enter();
               } else if (e.key === 'Escape') {
                 e.preventDefault();
                 setOpen(false);
@@ -172,16 +295,32 @@ export default function FastTravel() {
           />
         </div>
 
+        {!tutorial && (
+          <div className={styles.tabs} role="tablist">
+            {TABS.map(([t, label]) => (
+              <button key={t} role="tab" aria-selected={tab === t} data-travel-tab={t} className={`${styles.tab} ${tab === t ? styles.tabOn : ''}`} onClick={() => pickTab(t)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
+
         <div ref={listRef} className={styles.list}>
-          {results.length === 0 && <div className={styles.empty}>Nothing in town matches “{query}”.</div>}
-          {results.map((d, i) => (
+          {error && <div className={styles.empty} role="alert">{error}</div>}
+          {total === 0 && !error && (
+            <div className={styles.empty}>
+              {words.length > 0 ? `Nothing matches “${query}”.` : tab === 'friends' ? "Type a friend's code above to teleport to their world. Worlds you've visited are kept here." : 'Nowhere to go yet.'}
+            </div>
+          )}
+          {worldsFirst && worldRows}
+          {places.map((d, i) => (
             <div key={d.key} style={{ display: 'contents' }}>
               {words.length === 0 && i === 0 && recentCount > 0 && <div className={styles.section}>Recent</div>}
               {words.length === 0 && i === recentCount && <div className={styles.section}>Houses</div>}
               <button
-                data-index={i}
-                className={`${styles.row} ${i === active ? styles.active : ''}`}
-                onMouseMove={() => setActive(i)}
+                data-index={placeAt(i)}
+                className={`${styles.row} ${placeAt(i) === active ? styles.active : ''}`}
+                onMouseMove={() => setActive(placeAt(i))}
                 onClick={() => travel(d)}
               >
                 <span className={`${styles.icon} ${d.kind === 'house' ? styles.iconHouse : ''}`} />
@@ -202,9 +341,10 @@ export default function FastTravel() {
               </button>
             </div>
           ))}
+          {!worldsFirst && worldRows}
         </div>
 
-        <div className={styles.hint}>↑↓ to choose · Enter to travel · Esc to stay put</div>
+        <div className={styles.hint}>{tutorial ? '' : 'Tab to switch · '}↑↓ to choose · Enter to travel · Esc to stay put</div>
       </div>
     </div>
   );

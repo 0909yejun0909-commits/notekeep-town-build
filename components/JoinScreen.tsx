@@ -6,9 +6,9 @@ import pixel from './pixelUi.module.css';
 import TitleFrame from './TitleFrame';
 import { JoinError, joinWorld, type Invite } from '@/lib/multiplayer/guest';
 import { MAX_NAME } from '@/lib/multiplayer/protocol';
-import { END_MESSAGES, loadName, saveName } from '@/lib/multiplayer/session';
+import { END_MESSAGES, getSession, loadName, saveName } from '@/lib/multiplayer/session';
 import { VaultError, townWithCode } from '@/lib/vault/open';
-import { arrive, cancelTravel, enterTown, enterTunnel } from '@/lib/multiplayer/travel';
+import { arrive, cancelTravel, enterTown, enterTunnel, rememberWorld } from '@/lib/multiplayer/travel';
 import { formatCode, normalizeCode } from '@/lib/multiplayer/worldCode';
 import type { VaultHandle } from '@/lib/types';
 
@@ -45,6 +45,7 @@ export default function JoinScreen({ invite, onVault, onBack }: { invite: Invite
     await enterTunnel('Finding the world...');
     try {
       await joinWorld(code, name, null, onVault);
+      rememberWorld(code, getSession().hostName);
       void arrive();
     } catch (err) {
       cancelTravel();

@@ -1,5 +1,3 @@
-// The notes of the College Applications world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 Planning/How Many Activities
 Fewer than you think, for longer than you think.
 
@@ -162,4 +160,3 @@ Around 8 to 10: a couple of long shots, several that fit, and at least two you'd
 **Net price** is what matters: cost minus grants. A college with a high sticker price can end up cheaper than one nearby.
 
 Every college has a net price calculator on its site. Do it with a parent **before** you apply. If an offer isn't enough, you can politely ask for another look.
-`;

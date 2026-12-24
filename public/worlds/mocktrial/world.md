@@ -1,5 +1,3 @@
-// The notes of the Mock Trial world (lib/presets/worlds.ts). "=== Unit/Note" starts each one.
-export default String.raw`
 === Unit 1 How a Trial Works/Trial Order
 1. Opening statements (prosecution or plaintiff first)
 2. Prosecution's witnesses: direct, then cross
@@ -147,4 +145,3 @@ Never invent a fact that matters. Most rules let the other side call you out, an
 Say "Thank you, Your Honor", take one breath and rephrase. A calm recovery often scores higher than never being challenged.
 
 Shake hands with the other team and tell one of them something they did well. You'll see them again.
-`;
