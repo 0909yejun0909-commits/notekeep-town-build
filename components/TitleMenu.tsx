@@ -8,6 +8,7 @@ import CharacterCreator from './CharacterCreator';
 import TitleFrame from './TitleFrame';
 import Spotlight from './Spotlight';
 import spot from './Spotlight.module.css';
+import { enterTown } from '@/lib/multiplayer/travel';
 import WorldPicker from './WorldPicker';
 import { openDemoVault, openPreset, openTown, VaultError } from '@/lib/vault/open';
 import { bus } from '@/game/bus';
@@ -121,12 +122,12 @@ export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: Vault
 
   return (
     <TitleFrame
-      subtitle={view === 'worlds' ? 'Ready-made towns, full of notes to learn from' : 'Your notes, as a town you can walk around'}
+      subtitle={view === 'worlds' ? 'One world for each activity or course, a house for each unit' : 'Your notes, as a town you can walk around'}
       hint={
         view === 'menu'
           ? 'Arrow keys to choose, Enter to select'
           : view === 'worlds'
-            ? 'Yours to edit and build on. Your own town stays as it is.'
+            ? 'Or type a code anywhere you can visit a world'
           : view === 'credits'
             ? 'Enter or Esc to go back'
             : 'Up/Down picks a row, Left/Right changes it, Enter when done'
@@ -160,7 +161,12 @@ export default function TitleMenu({ onVault, onVisit }: { onVault: (vault: Vault
           status={status}
           onPick={(preset, restart) => {
             sfx('select');
-            load(() => openPreset(preset, restart), `Building ${preset.name}...`);
+            setBusy(true);
+            markTutorialOffered();
+            enterTown(preset.code, onVault, () => openPreset(preset, restart)).catch((err) => {
+              setStatus(err instanceof VaultError ? err.message : "Couldn't open that world. Try again.");
+              setBusy(false);
+            });
           }}
           onBack={() => {
             setStatus(null);

@@ -7,7 +7,8 @@ import TitleFrame from './TitleFrame';
 import { JoinError, joinWorld, type Invite } from '@/lib/multiplayer/guest';
 import { MAX_NAME } from '@/lib/multiplayer/protocol';
 import { END_MESSAGES, loadName, saveName } from '@/lib/multiplayer/session';
-import { arrive, cancelTravel, enterTunnel } from '@/lib/multiplayer/travel';
+import { VaultError, townWithCode } from '@/lib/vault/open';
+import { arrive, cancelTravel, enterTown, enterTunnel } from '@/lib/multiplayer/travel';
 import { formatCode, normalizeCode } from '@/lib/multiplayer/worldCode';
 import type { VaultHandle } from '@/lib/types';
 
@@ -23,9 +24,19 @@ export default function JoinScreen({ invite, onVault, onBack }: { invite: Invite
   const [error, setError] = useState<string | null>(null);
   // Which action the cursor points at: Go (what Enter does) or back to the title.
   const [cursor, setCursor] = useState<'join' | 'back'>('join');
-  const canJoin = !busy && name.trim() !== '' && code.trim() !== '';
+  // A ready-made world has nobody in it to be introduced to.
+  const town = townWithCode(code);
+  const canJoin = !busy && (name.trim() !== '' || !!town) && code.trim() !== '';
 
   const join = async () => {
+    if (town) {
+      setBusy(true);
+      setError(null);
+      return enterTown(code, onVault).catch((err) => {
+        setError(err instanceof VaultError ? err.message : "Couldn't open that world. Try again.");
+        setBusy(false);
+      });
+    }
     if (!normalizeCode(code)) return setError(END_MESSAGES['bad-code']);
     setBusy(true);
     setError(null);
@@ -55,7 +66,7 @@ export default function JoinScreen({ invite, onVault, onBack }: { invite: Invite
   const cursorClass = (at: 'join' | 'back') => `${pixel.cursor} ${cursor === at && !busy ? '' : pixel.cursorIdle}`;
 
   return (
-    <TitleFrame subtitle="Visit a friend's town" hint="Type their world's code, then press Enter">
+    <TitleFrame subtitle="Teleport to any world" hint="A friend's code, or a school world's like DEBATE">
       <form
         className={`${pixel.parchment} ${styles.form}`}
         onSubmit={(e) => {
@@ -71,7 +82,7 @@ export default function JoinScreen({ invite, onVault, onBack }: { invite: Invite
             autoFocus={!invite.code}
             value={code}
             maxLength={24}
-            placeholder="ABCD-EFGH-JKLM"
+            placeholder="ABCD-EFGH-JKLM or AP-BIO"
             spellCheck={false}
             autoComplete="off"
             onChange={(e) => setCode(e.target.value.toUpperCase())}

@@ -3,7 +3,9 @@
 import { useSyncExternalStore } from 'react';
 import { bus } from '@/game/bus';
 import { saveOpenWork } from '@/lib/displayPrefs';
-import { travelUrl } from './guest.ts';
+import { townWithCode } from '@/lib/vault/open';
+import type { VaultHandle } from '@/lib/types';
+import { townUrl, travelUrl } from './guest.ts';
 import { endSession } from './session.ts';
 import { formatCode, normalizeCode } from './worldCode.ts';
 
@@ -51,17 +53,18 @@ async function away(label: string) {
   await wait(COVER_MS);
 }
 
-// Off to the world with this code. False, and nothing happens, if it isn't a code, or an open
-// note couldn't be saved first.
+// Off to the world with this code: another player's, a ready-made one, or home. Nothing happens
+// if it isn't a code, or an open note couldn't be saved first.
 export async function travelTo(input: string): Promise<'ok' | 'bad-code' | 'unsaved'> {
-  const code = normalizeCode(input);
+  const town = townWithCode(input);
+  const code = town ? input.trim() : normalizeCode(input);
   if (!code) return 'bad-code';
   if (state.phase !== 'idle') return 'ok';
   if (!(await saveOpenWork())) return 'unsaved';
-  await away(`Travelling to ${formatCode(code)}`);
+  await away(`Travelling to ${town ? town.name : formatCode(code)}`);
   endSession(null);
   // Only the part after the # changes, which on its own wouldn't load anything.
-  history.replaceState(null, '', travelUrl(code));
+  history.replaceState(null, '', town ? townUrl(code) : travelUrl(code));
   location.reload();
   return 'ok';
 }
@@ -77,15 +80,43 @@ export async function travelHome() {
 export async function enterTunnel(label: string, sealed = false) {
   if (state.phase === 'tunnel') return;
   set({ phase: 'tunnel', label, sealed });
+  expectArrival();
   if (!sealed) await wait(COVER_MS);
+}
+
+// Tells the town, before it's first drawn, to keep the player out of sight for their beam.
+function expectArrival() {
+  const mark = () => {
+    const registry = (window as any).__game?.registry;
+    if (registry && !registry.get('world')) registry.set('arriving', true);
+    else if (!registry && state.phase === 'tunnel') requestAnimationFrame(mark);
+  };
+  mark();
+}
+
+// Straight into a ready-made world or home, from the title screen or after travelling: the
+// tunnel closes, the town opens behind it, and the player is set down. False if it couldn't be.
+export async function enterTown(code: string, onVault: (v: VaultHandle) => void, open?: () => Promise<VaultHandle | null>, sealed = false): Promise<void> {
+  const town = townWithCode(code);
+  if (!town) return;
+  await enterTunnel(`Travelling to ${town.name}`, sealed);
+  try {
+    const vault = await (open ?? town.open)();
+    if (!vault) throw new Error('No town');
+    onVault(vault);
+    void arrive();
+  } catch (err) {
+    cancelTravel();
+    throw err;
+  }
 }
 
 // The other world is on screen: the tunnel opens and the player is set down.
 export async function arrive() {
   const game = (window as any).__game;
-  game?.registry?.set('arriving', true);
+  if (!game?.scene?.isActive?.('OverworldScene')) game?.registry?.set('arriving', true);
   // The town is drawn a moment after its world lands.
-  for (let i = 0; i < 80 && !game?.scene?.isActive?.('OverworldScene'); i++) await wait(100);
+  for (let i = 0; i < 80 && !(window as any).__game?.scene?.isActive?.('OverworldScene'); i++) await wait(100);
   await wait(250);
   set({ phase: 'in', label: '' });
   await wait(350);
@@ -95,5 +126,6 @@ export async function arrive() {
 }
 
 export function cancelTravel() {
+  (window as any).__game?.registry?.remove('arriving');
   set(IDLE);
 }

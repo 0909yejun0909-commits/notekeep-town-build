@@ -18,7 +18,9 @@ import { deriveRoom, normalizeCode, playerId } from './worldCode.ts';
 
 // A code typed in, or in the address after #join= (never sent to a server). `arriving` is set
 // when the page was reloaded to travel here, so the journey's animation carries on.
-export type Invite = { code: string; arriving: boolean };
+// `town`: a code after #world= instead, for a ready-made world or home (lib/vault/open.ts
+// townWithCode), which needs no one else's computer.
+export type Invite = { code: string; arriving: boolean; town?: boolean };
 
 export class JoinError extends Error {
   reason: SessionEnd;
@@ -37,7 +39,8 @@ export function readInvite(): Invite | null {
   if (invite === undefined) {
     const params = new URLSearchParams(location.hash.slice(1));
     const code = params.get('join');
-    invite = code ? { code, arriving: params.get('tp') === '1' } : null;
+    const town = params.get('world');
+    invite = code ? { code, arriving: params.get('tp') === '1' } : town ? { code: town, arriving: true, town: true } : null;
     if (invite) history.replaceState(null, '', location.pathname + location.search);
   }
   return invite;
@@ -46,6 +49,10 @@ export function readInvite(): Invite | null {
 // The address that takes this browser to a world: the page, reloaded, with the code after the #.
 export function travelUrl(code: string): string {
   return `${location.pathname}${location.search}#join=${encodeURIComponent(code)}&tp=1`;
+}
+
+export function townUrl(code: string): string {
+  return `${location.pathname}${location.search}#world=${encodeURIComponent(code)}`;
 }
 
 // Joins the world with this code.

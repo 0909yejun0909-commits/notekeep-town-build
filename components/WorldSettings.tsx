@@ -8,7 +8,8 @@ import { travelHome, travelTo } from '@/lib/multiplayer/travel';
 import { useVisitors } from '@/lib/multiplayer/visitors';
 import { formatCode } from '@/lib/multiplayer/worldCode';
 import { useTutorialStep } from '@/lib/tutorial';
-import { replaceWorld, useVault } from '@/lib/vault/open';
+import { HOME_CODE, PRESETS } from '@/lib/presets/worlds';
+import { openedPreset, replaceWorld, useVault } from '@/lib/vault/open';
 import styles from './Settings.module.css';
 
 // The multiplayer part of the settings panel: this world's code and whether it's open, who's
@@ -24,7 +25,9 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
   const [visitError, setVisitError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [renewing, setRenewing] = useState(false);
+  const [listed, setListed] = useState(false);
   const guest = session.role === 'guest';
+  const preset = vault ? openedPreset() : null;
   const own = !!vault && !guest && step === null;
 
   useEffect(() => {
@@ -45,9 +48,9 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
     );
   }
 
-  const go = async () => {
+  const go = async (code = visit) => {
     setVisitError(null);
-    const r = await travelTo(visit);
+    const r = await travelTo(code);
     if (r === 'bad-code') setVisitError(END_MESSAGES['bad-code']);
     if (r === 'unsaved') setVisitError("Couldn't save the open note first. Try again.");
   };
@@ -64,9 +67,22 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
 
   return (
     <>
-      {own && host.code && (
+      {/* The list of codes takes the panel's whole height while it's open. */}
+      {preset && !listed && (
+        <div className={styles.section}>
+          <div className={styles.head}>{preset.name}&apos;s code</div>
+          <div className={styles.codeRow}>
+            <code className={styles.code}>{preset.code}</code>
+            <button className={styles.small} data-go-home onClick={() => void travelTo(HOME_CODE)}>
+              My town
+            </button>
+          </div>
+          <div className={styles.hint}>Anyone who types it gets a copy of this world of their own.</div>
+        </div>
+      )}
+      {own && host.code && !listed && (
         <div className={styles.section} data-world-settings>
-          <div className={styles.head}>Your world&apos;s code</div>
+          <div className={styles.head}>{preset ? 'Invite friends into your copy' : <>Your world&apos;s code</>}</div>
           <div className={styles.codeRow}>
             <code className={styles.code}>{formatCode(host.code)}</code>
             <button
@@ -141,7 +157,7 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
             <input
               className={`${styles.input} ${styles.grow}`}
               value={visit}
-              placeholder="ABCD-EFGH-JKLM"
+              placeholder="A code, like AP-BIO"
               aria-label="World code"
               spellCheck={false}
               autoComplete="off"
@@ -152,6 +168,21 @@ export default function WorldSettings({ onVisitors }: { onVisitors: () => void }
             </button>
           </div>
           {visitError && <div className={styles.hint}>{visitError}</div>}
+          <button type="button" className={styles.small} aria-expanded={listed} data-school-codes onClick={() => setListed(!listed)}>
+            {listed ? 'Hide school worlds' : 'School worlds'}
+          </button>
+          {listed && (
+            <ul className={styles.codes}>
+              {PRESETS.filter((p) => p !== preset).map((p) => (
+                <li key={p.id}>
+                  <button type="button" title={p.blurb} onClick={() => void go(p.code)}>
+                    <span>{p.name}</span>
+                    <span>{p.code}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </form>
       )}
     </>

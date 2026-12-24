@@ -2,7 +2,7 @@
 
 import '@/lib/testMode';
 import dynamic from 'next/dynamic';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { VaultProvider, useVault } from '@/lib/vault/open';
 import NoteReader from '@/components/NoteReader';
 import Bookshelf from '@/components/Bookshelf';
@@ -41,7 +41,7 @@ import NowPlaying from '@/components/NowPlaying';
 import NotebookMode from '@/components/NotebookMode';
 import { bus } from '@/game/bus';
 import { readInvite, type Invite } from '@/lib/multiplayer/guest';
-import { enterTunnel } from '@/lib/multiplayer/travel';
+import { enterTown, enterTunnel } from '@/lib/multiplayer/travel';
 import type { NoteRef } from '@/lib/types';
 
 const PhaserCanvas = dynamic(() => import('@/components/PhaserCanvas'), { ssr: false });
@@ -52,10 +52,17 @@ function Game() {
   const [invite, setInvite] = useState<Invite | null>(null);
 
   const [visitors, setVisitors] = useState(false);
+  const arrived = useRef(false);
 
   // Travelling here from another world: the tunnel stays up until this one is on screen.
   useEffect(() => {
     const found = readInvite();
+    if (found?.town) {
+      if (arrived.current) return;
+      arrived.current = true;
+      void enterTown(found.code, setVault, undefined, true).catch(() => {});
+      return;
+    }
     if (found?.arriving) void enterTunnel('Finding the world...', true);
     setInvite(found);
   }, []);

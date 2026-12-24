@@ -14,7 +14,7 @@ import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT, biomeUnlockId, unlockId } from '
 import { loadTownBiome, setBiomeWorld } from '@/lib/biome';
 import { saveExteriorOverride } from '@/lib/exteriorStore';
 import { markUndecorated } from '@/lib/townEdits';
-import { splitNotes, type Preset } from '@/lib/presets/worlds';
+import { isHomeCode, lookOf, notesOf, presetByCode, unitsOf, type Preset } from '@/lib/presets/worlds';
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
@@ -260,15 +260,16 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
   if (fresh) await forgetPreset(preset, root);
   const stored = await root.getDirectoryHandle(presetDir(preset), { create: true });
   const dir = escapedDir(stored, preset.name);
+  const files = fresh ? notesOf(preset, (await preset.load()).default) : {};
+  const units = unitsOf(files);
   if (fresh) {
-    const files = splitNotes((await preset.load()).default);
     const folder = async (path: string) => {
       let at = dir;
       for (const seg of path.split('/')) at = await at.getDirectoryHandle(seg, { create: true });
       return at;
     };
     // The house marker lets a house be renamed, like one built in town.
-    for (const id of Object.keys(preset.houses)) await (await folder(id)).getFileHandle(HOUSE_MARKER, { create: true });
+    for (const id of units) await (await folder(id)).getFileHandle(HOUSE_MARKER, { create: true });
     await Promise.all(
       Object.entries(files).map(async ([path, text]) =>
         writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), text)),
@@ -276,19 +277,19 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
     await stored.getFileHandle(COPIED, { create: true });
   }
   setBiomeWorld(preset.id, preset.biome);
-  const looks = Object.values(preset.houses).map((h) => h.look);
-  return openFolder(dir, {
+  const looks = units.map((_, n) => lookOf(preset, n));
+  const vault = await openFolder(dir, {
     name: preset.name,
     key: presetKey(preset),
     grant: TOWN_GRANT,
     preset: {
       fresh,
       furnish: (fingerprint) => {
-        for (const [id, h] of Object.entries(preset.houses)) {
-          saveExteriorOverride(fingerprint, id, h.look.variant, h.look.material, h.look.wall, h.look.roof);
-          saveLayout(fingerprint, id, themedRoom(h.room));
-          for (const [name, theme] of Object.entries(h.rooms ?? {})) saveLayout(fingerprint, `${id}/${name}`, themedRoom(theme));
-        }
+        units.forEach((id, n) => {
+          const l = looks[n];
+          saveExteriorOverride(fingerprint, id, l.variant, l.material, l.wall, l.roof);
+          saveLayout(fingerprint, id, themedRoom(preset.rooms[n % preset.rooms.length]));
+        });
         markUndecorated(fingerprint);
       },
       unlocks: [
@@ -297,6 +298,20 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
       ],
     },
   });
+  opened = preset;
+  return vault;
+}
+
+// The ready-made world open now, for the settings panel; null in any other town.
+let opened: Preset | null = null;
+export const openedPreset = () => opened;
+
+// The town a code that isn't another player's leads to: a ready-made world, or home. Null for
+// any other code.
+export function townWithCode(code: string): { name: string; open: () => Promise<VaultHandle | null> } | null {
+  if (isHomeCode(code)) return { name: TOWN_NAME.toLowerCase(), open: openTown };
+  const preset = presetByCode(code);
+  return preset ? { name: preset.name, open: () => openPreset(preset) } : null;
 }
 
 async function writeFile(handle: FileSystemFileHandle, data: string | Blob) {

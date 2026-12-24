@@ -1,112 +1,163 @@
 import type { MaterialId, RoofColor, TownBiome, WallColor } from '@/lib/types';
 import type { RoomTheme } from './rooms';
 
-// Ready-made worlds: whole towns of study notes, furnished and decorated, to walk round and
-// make one's own. Opening one keeps a copy in the browser (lib/vault/open.ts openPreset), with
-// its own coins and looks, apart from "Your town".
+// Ready-made worlds, each about one thing: an activity or a course, whose houses are its units.
+// Opening one keeps a copy in the browser (lib/vault/open.ts openPreset), with its own coins and
+// looks, apart from "Your town". Each has a short code that takes anyone there from anywhere a
+// world's code can be typed.
 
 export type HouseLook = { variant: number; material: MaterialId; wall: WallColor; roof: RoofColor };
-// `room` furnishes the house; `rooms` its other rooms, by name.
-export type PresetHouse = { look: HouseLook; room: RoomTheme; rooms?: Record<string, RoomTheme> };
 
 export type Preset = {
   id: string;
+  code: string;
   name: string;
+  group: 'activity' | 'course';
   blurb: string;
-  topics: string[];
   biome: TownBiome;
-  houses: Record<string, PresetHouse>; // by house id: "Region/House"
+  // The room each unit's house is furnished as, in order.
+  rooms: RoomTheme[];
+  // Which run of house looks the town uses.
+  style: keyof typeof STYLES;
   load: () => Promise<{ default: string }>;
 };
 
 const look = (variant: number, material: MaterialId, roof: RoofColor, wall: WallColor = 'base'): HouseLook => ({ variant, material, wall, roof });
+const STYLES = {
+  village: [look(0, 'wood', 'red'), look(3, 'wood', 'blue', 'green'), look(1, 'wood', 'red', 'green'), look(2, 'stone', 'blue'), look(0, 'wood', 'blue', 'red'), look(3, 'limestone', 'red'), look(1, 'wood', 'blue'), look(0, 'stone', 'red'), look(4, 'wood', 'red')],
+  campus: [look(3, 'stone', 'blue'), look(0, 'limestone', 'blue'), look(2, 'limestone', 'red'), look(1, 'stone', 'blue'), look(3, 'limestone', 'black'), look(0, 'stone', 'black'), look(1, 'limestone', 'blue'), look(3, 'stone', 'red'), look(4, 'limestone', 'blue')],
+  oldtown: [look(0, 'stone', 'red'), look(1, 'stone', 'black'), look(3, 'wood', 'black', 'red'), look(2, 'wood', 'red'), look(0, 'limestone', 'red'), look(3, 'stone', 'black'), look(2, 'stone', 'red'), look(0, 'wood', 'black'), look(4, 'stone', 'red')],
+};
+
+export const lookOf = (preset: Preset, unit: number): HouseLook => STYLES[preset.style][unit % STYLES[preset.style].length];
 
 export const PRESETS: Preset[] = [
   {
-    id: 'clubs',
-    name: 'Clubhouse Row',
-    blurb: 'Extracurriculars: how to start one, get good, and write about it.',
-    topics: ['Debate', 'Model UN', 'DECA', 'Robotics', 'Arts', 'Sports', 'Applying'],
-    biome: 'forest',
-    load: () => import('./clubs'),
-    houses: {
-      'Competitions/Debate': { look: look(1, 'stone', 'blue'), room: 'debate', rooms: { 'Practice Room': 'drills' } },
-      'Competitions/Model UN': { look: look(4, 'limestone', 'blue'), room: 'mun' },
-      'Competitions/DECA': { look: look(0, 'limestone', 'black'), room: 'business' },
-      'Competitions/Mock Trial': { look: look(2, 'stone', 'red'), room: 'court' },
-      'Competitions/Science Olympiad': { look: look(3, 'wood', 'blue', 'green'), room: 'lab' },
-      'Competitions/Math Team': { look: look(0, 'wood', 'blue'), room: 'mathroom' },
-      'Makers/Robotics': { look: look(1, 'wood', 'black', 'red'), room: 'code', rooms: { Workshop: 'workshop' } },
-      'Makers/Coding Club': { look: look(3, 'stone', 'black'), room: 'code' },
-      'Makers/Science Fair': { look: look(0, 'wood', 'red', 'green'), room: 'lab' },
-      'Arts/Music': { look: look(2, 'wood', 'red'), room: 'music' },
-      'Arts/Theater': { look: look(4, 'wood', 'red', 'red'), room: 'theater', rooms: { Backstage: 'backstage' } },
-      'Arts/Visual Art': { look: look(3, 'wood', 'red', 'green'), room: 'art' },
-      'Arts/Newspaper': { look: look(0, 'stone', 'black'), room: 'newsroom' },
-      'Leadership/Student Council': { look: look(2, 'limestone', 'blue'), room: 'council' },
-      'Leadership/Volunteering': { look: look(0, 'wood', 'red'), room: 'service' },
-      'Leadership/Starting a Club': { look: look(3, 'wood', 'black', 'red'), room: 'clubroom' },
-      'Sports/Training': { look: look(1, 'limestone', 'red'), room: 'gym' },
-      'Sports/Playing in College': { look: look(3, 'limestone', 'red'), room: 'study' },
-      'Applying/Activities List': { look: look(0, 'limestone', 'red'), room: 'study' },
-      'Applying/Essays and Interviews': { look: look(1, 'wood', 'blue', 'green'), room: 'library' },
-      'Applying/Balance': { look: look(3, 'wood', 'blue'), room: 'lounge' },
-    },
+    id: 'debate', code: 'DEBATE', name: 'Debate', group: 'activity', biome: 'forest', style: 'oldtown',
+    blurb: 'Formats, building a case, evidence, speaking, rebuttals and tournament day.',
+    rooms: ['clubroom', 'debate', 'library', 'theater', 'drills', 'debate'],
+    load: () => import('./notes/debate'),
   },
   {
-    id: 'stem',
-    name: 'Formula Flats',
-    blurb: 'Algebra to calculus, every main science, coding, and how to study them.',
-    topics: ['Algebra', 'Calculus', 'Biology', 'Chemistry', 'Physics', 'Python'],
-    biome: 'desert',
-    load: () => import('./stem'),
-    houses: {
-      'Math/Algebra': { look: look(0, 'limestone', 'blue'), room: 'mathroom' },
-      'Math/Geometry': { look: look(3, 'limestone', 'red'), room: 'mathroom' },
-      'Math/Precalculus': { look: look(0, 'wood', 'blue'), room: 'study' },
-      'Math/Calculus': { look: look(1, 'limestone', 'blue'), room: 'library' },
-      'Math/Statistics': { look: look(3, 'wood', 'red'), room: 'bank' },
-      'Science/Biology': { look: look(2, 'wood', 'blue', 'green'), room: 'lab', rooms: { Greenhouse: 'greenhouse' } },
-      'Science/Chemistry': { look: look(1, 'wood', 'red', 'green'), room: 'lab' },
-      'Science/Physics': { look: look(0, 'stone', 'black'), room: 'workshop' },
-      'Science/Earth and Space': { look: look(3, 'stone', 'blue'), room: 'observatory' },
-      'Computing/Python': { look: look(0, 'wood', 'black', 'red'), room: 'code' },
-      'Computing/Algorithms': { look: look(3, 'limestone', 'black'), room: 'code' },
-      'Study Skills/Study Lab': { look: look(4, 'limestone', 'red'), room: 'library' },
-    },
+    id: 'mun', code: 'MODEL-UN', name: 'Model UN', group: 'activity', biome: 'snow', style: 'campus',
+    blurb: 'From your first conference to resolutions, caucuses and crisis committees.',
+    rooms: ['mun', 'library', 'council', 'mun', 'newsroom', 'council'],
+    load: () => import('./notes/mun'),
   },
   {
-    id: 'humanities',
-    name: 'Storybook Hollow',
-    blurb: 'History, English, social studies and two languages, under snow.',
-    topics: ['History', 'Essays', 'Literature', 'Economics', 'Spanish', 'French'],
-    biome: 'snow',
-    load: () => import('./humanities'),
-    houses: {
-      'History/US History': { look: look(2, 'stone', 'blue'), room: 'museum' },
-      'History/World History': { look: look(1, 'stone', 'red'), room: 'museum' },
-      'History/Writing History': { look: look(0, 'wood', 'black'), room: 'study' },
-      'English/Essay Writing': { look: look(3, 'wood', 'red'), room: 'newsroom' },
-      'English/Literature': { look: look(4, 'wood', 'blue'), room: 'library' },
-      'English/Grammar': { look: look(0, 'wood', 'red', 'red'), room: 'study' },
-      'Society/Government': { look: look(1, 'limestone', 'black'), room: 'court' },
-      'Society/Economics': { look: look(0, 'limestone', 'blue'), room: 'bank' },
-      'Society/Psychology': { look: look(3, 'stone', 'red'), room: 'lounge' },
-      'Languages/Spanish': { look: look(3, 'limestone', 'red'), room: 'cafe' },
-      'Languages/French': { look: look(0, 'wood', 'blue', 'green'), room: 'cafe' },
-      'Languages/Learning a Language': { look: look(0, 'stone', 'red'), room: 'lounge' },
-    },
+    id: 'deca', code: 'DECA', name: 'DECA', group: 'activity', biome: 'desert', style: 'campus',
+    blurb: 'Picking an event, the exam, role-plays, marketing, finance, projects.',
+    rooms: ['clubroom', 'study', 'business', 'cafe', 'bank', 'business'],
+    load: () => import('./notes/deca'),
+  },
+  {
+    id: 'mocktrial', code: 'MOCK-TRIAL', name: 'Mock Trial', group: 'activity', biome: 'forest', style: 'oldtown',
+    blurb: 'How a trial works, case theory, examinations, objections and witnesses.',
+    rooms: ['court', 'library', 'theater', 'court', 'museum', 'backstage'],
+    load: () => import('./notes/mocktrial'),
+  },
+  {
+    id: 'robotics', code: 'ROBOTICS', name: 'Robotics', group: 'activity', biome: 'desert', style: 'village',
+    blurb: 'The season, strategy, building, programming and competition day.',
+    rooms: ['clubroom', 'council', 'workshop', 'code', 'newsroom', 'gym'],
+    load: () => import('./notes/robotics'),
+  },
+  {
+    id: 'leadership', code: 'LEADERSHIP', name: 'Leadership', group: 'activity', biome: 'forest', style: 'village',
+    blurb: 'Starting a club, student council, events, service and leading people.',
+    rooms: ['clubroom', 'council', 'service', 'greenhouse', 'lounge'],
+    load: () => import('./notes/leadership'),
+  },
+  {
+    id: 'college', code: 'COLLEGE', name: 'College Apps', group: 'activity', biome: 'snow', style: 'village',
+    blurb: 'Activities, essays, tests, interviews and paying for it.',
+    rooms: ['lounge', 'study', 'library', 'mathroom', 'cafe', 'bank'],
+    load: () => import('./notes/college'),
+  },
+  {
+    id: 'calc', code: 'AP-CALC', name: 'AP Calculus AB', group: 'course', biome: 'desert', style: 'campus',
+    blurb: 'Limits, derivatives, integrals and everything they do, unit by unit.',
+    rooms: ['mathroom', 'study', 'mathroom', 'observatory', 'mathroom', 'library', 'greenhouse', 'bank', 'study'],
+    load: () => import('./notes/calc'),
+  },
+  {
+    id: 'bio', code: 'AP-BIO', name: 'AP Biology', group: 'course', biome: 'forest', style: 'village',
+    blurb: 'Molecules, cells, energy, genetics, evolution and ecology.',
+    rooms: ['lab', 'lab', 'greenhouse', 'lounge', 'museum', 'lab', 'museum', 'greenhouse', 'study'],
+    load: () => import('./notes/bio'),
+  },
+  {
+    id: 'chem', code: 'AP-CHEM', name: 'AP Chemistry', group: 'course', biome: 'snow', style: 'campus',
+    blurb: 'Atoms, bonds, reactions, rates, equilibrium, acids and electrochemistry.',
+    rooms: ['observatory', 'lab', 'lab', 'lab', 'workshop', 'cafe', 'council', 'lab', 'workshop', 'study'],
+    load: () => import('./notes/chem'),
+  },
+  {
+    id: 'physics', code: 'AP-PHYSICS', name: 'AP Physics 1', group: 'course', biome: 'desert', style: 'oldtown',
+    blurb: 'Motion, forces, energy, momentum, rotation, oscillations and fluids.',
+    rooms: ['gym', 'workshop', 'lab', 'gym', 'workshop', 'observatory', 'music', 'lab', 'study'],
+    load: () => import('./notes/physics'),
+  },
+  {
+    id: 'apush', code: 'APUSH', name: 'AP US History', group: 'course', biome: 'forest', style: 'oldtown',
+    blurb: 'All nine periods, from 1491 to today, and how to write the DBQ.',
+    rooms: ['museum', 'cafe', 'court', 'council', 'library', 'bank', 'newsroom', 'clubroom', 'lounge', 'study'],
+    load: () => import('./notes/apush'),
+  },
+  {
+    id: 'world', code: 'AP-WORLD', name: 'AP World History', group: 'course', biome: 'desert', style: 'oldtown',
+    blurb: 'From the Silk Roads to globalization, 1200 to the present.',
+    rooms: ['museum', 'cafe', 'museum', 'observatory', 'debate', 'workshop', 'newsroom', 'mun', 'clubroom', 'library'],
+    load: () => import('./notes/world'),
+  },
+  {
+    id: 'psych', code: 'AP-PSYCH', name: 'AP Psychology', group: 'course', biome: 'snow', style: 'village',
+    blurb: 'The brain, thinking, learning, people in groups, and mental health.',
+    rooms: ['lab', 'library', 'clubroom', 'theater', 'lounge', 'study'],
+    load: () => import('./notes/psych'),
+  },
+  {
+    id: 'gov', code: 'AP-GOV', name: 'AP US Government', group: 'course', biome: 'forest', style: 'campus',
+    blurb: 'The Constitution, the branches, rights and cases, beliefs and elections.',
+    rooms: ['library', 'council', 'court', 'newsroom', 'debate', 'study'],
+    load: () => import('./notes/gov'),
+  },
+  {
+    id: 'lang', code: 'AP-LANG', name: 'AP English Lang', group: 'course', biome: 'snow', style: 'oldtown',
+    blurb: 'Rhetoric, evidence, reasoning, style and the three essays.',
+    rooms: ['theater', 'museum', 'debate', 'art', 'newsroom', 'study'],
+    load: () => import('./notes/lang'),
   },
 ];
 
 export const presetById = (id: string) => PRESETS.find((p) => p.id === id);
 
-// A world's notes by path, from its text: a line "=== Region/House/Note" starts each one.
-export function splitNotes(text: string): Record<string, string> {
+const plain = (code: string) => code.toUpperCase().replace(/[^A-Z0-9]/g, '');
+
+// The world with this code, typed in any case, with or without dashes and spaces. None is as
+// long as a player's own world code (lib/multiplayer/worldCode.ts), so the two never clash.
+export function presetByCode(code: string): Preset | undefined {
+  const typed = plain(code);
+  return typed ? PRESETS.find((p) => plain(p.code) === typed) : undefined;
+}
+
+// Takes a player back to "Your town" from any world.
+export const HOME_CODE = 'HOME';
+export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
+
+// A world's notes by path, from its text: a line "=== Unit/Note" starts each one. Each unit is
+// a folder, so a house, in the one region that is the world itself.
+export function notesOf(preset: Preset, text: string): Record<string, string> {
   const files: Record<string, string> = {};
   for (const part of text.split(/^=== /m).slice(1)) {
     const end = part.indexOf('\n');
-    files[`${part.slice(0, end).trim()}.md`] = `${part.slice(end + 1).trim()}\n`;
+    const path = part.slice(0, end).trim();
+    files[`${preset.name}/${path}.md`] = `# ${path.slice(path.lastIndexOf('/') + 1)}\n\n${part.slice(end + 1).trim()}\n`;
   }
   return files;
+}
+
+// The house folders in those notes, in unit order.
+export function unitsOf(files: Record<string, string>): string[] {
+  return [...new Set(Object.keys(files).map((p) => p.slice(0, p.lastIndexOf('/'))))];
 }

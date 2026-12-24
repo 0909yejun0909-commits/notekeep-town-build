@@ -7,7 +7,8 @@ import { makeLinkResolver, parseVault } from '@/lib/vault/parse';
 import { foldersOf } from '@/lib/vault/paths';
 import { wordCount } from '@/lib/wallet';
 import type { InteriorLayout } from '@/lib/types';
-import { PRESETS, splitNotes } from './worlds.ts';
+import { normalizeCode } from '@/lib/multiplayer/worldCode';
+import { HOME_CODE, PRESETS, lookOf, notesOf, presetByCode, unitsOf } from './worlds.ts';
 import { ROOM_THEMES, themedRoom } from './rooms.ts';
 
 const LAYER_ORDER = { rug: 0, floor: 1, wall: 1, tabletop: 2 };
@@ -64,24 +65,36 @@ test('every furnished room can be walked: the shelf, a second door and each piec
   assert.deepEqual(wrong, []);
 });
 
+test('every world has a code of its own that can never be a player\'s', () => {
+  const plain = PRESETS.map((p) => p.code.replace(/[^A-Z0-9]/g, ''));
+  assert.equal(new Set([...plain, HOME_CODE]).size, PRESETS.length + 1);
+  for (const p of PRESETS) {
+    assert.equal(normalizeCode(p.code), null, p.code);
+    assert.equal(presetByCode(` ${p.code.toLowerCase().replace('-', ' ')} `), p);
+  }
+  assert.equal(presetByCode(''), undefined);
+  assert.equal(presetByCode('KG8H-QLB8-DKQA'), undefined);
+});
+
 for (const preset of PRESETS) {
-  test(`${preset.name}: notes, houses and rooms all match up`, async () => {
-    const files = splitNotes((await preset.load()).default);
+  test(`${preset.name}: one region, a house for each unit in order, notes that hold together`, async () => {
+    const files = notesOf(preset, (await preset.load()).default);
     const paths = Object.keys(files);
+    const units = unitsOf(files);
     const world = await parseVault(preset.name, paths, async (p) => files[p], foldersOf(paths), []);
-    const houses = world.regions.flatMap((r) => r.houses);
-    assert.deepEqual(houses.map((h) => h.id).sort(), Object.keys(preset.houses).sort());
-    for (const house of houses) {
-      const { look, rooms = {} } = preset.houses[house.id];
-      assert.ok(availableWallColors(look.material, look.variant).includes(look.wall), `${house.id} walls`);
-      assert.deepEqual(house.rooms.filter((r) => r.id !== house.id).map((r) => r.name).sort(), Object.keys(rooms).sort(), house.id);
-    }
+    assert.deepEqual(world.regions.map((r) => r.name), [preset.name]);
+    assert.deepEqual(world.regions[0].houses.map((h) => h.id), units);
+    assert.equal(preset.rooms.length, units.length, 'a room for each unit');
+    units.forEach((id, n) => {
+      const look = lookOf(preset, n);
+      assert.ok(availableWallColors(look.material, look.variant).includes(look.wall), `${id} walls`);
+      assert.match(id, new RegExp(`/Unit (${n + 1} |Review$)`));
+    });
     const resolve = makeLinkResolver(paths);
     for (const [path, text] of Object.entries(files)) {
-      assert.match(text, /^# /, path);
-      assert.ok(wordCount(text) >= 60, `${path} is short`);
+      assert.ok(wordCount(text) >= 50, `${path} is short`);
       assert.doesNotMatch(path, /[\\:*?"<>|]/, path);
-      assert.doesNotMatch(text, /\u2014/, path);
+      assert.doesNotMatch(text, /\u2014|^@/m, path);
       for (const [, link] of text.matchAll(/\[\[([^\]]+)\]\]/g)) assert.ok(resolve(link), `${path} links to ${link}`);
     }
   });

@@ -19,37 +19,31 @@ type Cell = { x: number; y: number; w: number; h: number };
 const GAP_X = 4;
 const GAP_Y = 5;
 
-// Each region's houses in centred rows, with room for a front garden under every one and the
-// widest ones spread between the rows. `cells` is each region's share of the town.
+// Each region's houses in rows, in order (a course's units read left to right, top to bottom),
+// with room for a front garden under every one. `cells` is each region's share of the town.
 export function arrangeHouses(world: WorldModel, cells: Cell[]): TownEdits['houses'] {
   const out: TownEdits['houses'] = {};
   world.regions.forEach((region, r) => {
     const cell = cells[r];
     const size = (v: number) => HOUSE_FOOTPRINT[v] ?? HOUSE_FOOTPRINT[0];
-    const byWidth = [...region.houses].sort((a, b) => size(b.variant)[0] - size(a.variant)[0]);
-    let best: (typeof byWidth)[] = [byWidth];
+    const houses = region.houses;
+    let best: (typeof houses)[] = [houses];
     // About as many rows as houses in a row, so a region fills its land instead of lining a road.
-    for (let rows = Math.max(1, Math.round(Math.sqrt(byWidth.length))); rows <= byWidth.length; rows++) {
-      // Widest first, each into the row with the most room left.
-      const packed = Array.from({ length: rows }, () => [] as typeof byWidth);
-      const width = (row: typeof byWidth) => row.reduce((s, h) => s + size(h.variant)[0] + GAP_X, -GAP_X);
-      for (const h of byWidth) packed.reduce((a, b) => (width(b) < width(a) ? b : a)).push(h);
-      best = packed;
-      if (packed.every((row) => width(row) <= cell.w)) break;
+    for (let rows = Math.max(1, Math.round(Math.sqrt(houses.length))); rows <= houses.length; rows++) {
+      best = Array.from({ length: rows }, (_, n) => houses.slice(Math.ceil((n * houses.length) / rows), Math.ceil(((n + 1) * houses.length) / rows)));
+      if (best.every((row) => row.reduce((s, h) => s + size(h.variant)[0] + GAP_X, -GAP_X) <= cell.w)) break;
     }
     const heights = best.map((row) => Math.max(...row.map((h) => size(h.variant)[1])));
     const need = heights.reduce((a, b) => a + b, 0);
     const gap = best.length > 1 ? Math.max(3, Math.min(GAP_Y + 4, Math.floor((cell.h - need) / best.length))) : GAP_Y;
     let y = cell.y + Math.max(0, Math.floor((cell.h - need - gap * (best.length - 1)) / 2) - 1);
     best.forEach((row, n) => {
-      // The widest stands in the middle of its row, not always first.
-      const order = row.length > 2 ? [row[1], row[0], ...row.slice(2)] : n % 2 ? [...row].reverse() : row;
-      const total = order.reduce((s, h) => s + size(h.variant)[0], 0);
-      const space = Math.max(3, Math.min(9, Math.floor((cell.w - total) / (order.length + 1))));
+      const total = row.reduce((s, h) => s + size(h.variant)[0], 0);
+      const space = Math.max(3, Math.min(9, Math.floor((cell.w - total) / (row.length + 1))));
       // Rows lean to either side in turn, so they don't stack up in columns.
-      const spare = cell.w - total - space * (order.length - 1);
+      const spare = cell.w - total - space * (row.length - 1);
       let x = cell.x + Math.max(0, Math.floor(best.length === 1 ? spare / 2 : spare * (n % 2 ? 0.7 : 0.3)));
-      for (const h of order) {
+      for (const h of row) {
         const [w, hh] = size(h.variant);
         out[h.id] = [x, y + heights[n] - hh];
         x += w + space;

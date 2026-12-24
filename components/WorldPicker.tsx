@@ -3,13 +3,16 @@
 import { useEffect, useState } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { PRESETS, type Preset } from '@/lib/presets/worlds';
-import { TOWN_BIOME_LABEL } from '@/lib/biome';
 import { presetStarted } from '@/lib/vault/open';
 import pixel from './pixelUi.module.css';
 import styles from './WorldPicker.module.css';
 
-// The ready-made worlds (lib/presets) on the title screen: what's in each, and starting one
-// over once it's been opened.
+const GROUPS: [Preset['group'], string][] = [['activity', 'Activities'], ['course', 'AP courses']];
+const ORDER = GROUPS.flatMap(([g]) => PRESETS.filter((p) => p.group === g));
+const COLUMNS = 4;
+
+// The ready-made worlds (lib/presets) on the title screen: each one's name and code, what's in
+// the one picked, and starting it over once it's been opened.
 export default function WorldPicker({ busy, status, onPick, onBack }: {
   busy: boolean;
   status: string | null;
@@ -18,29 +21,27 @@ export default function WorldPicker({ busy, status, onPick, onBack }: {
 }) {
   const [cursor, setCursor] = useState(0);
   const [started, setStarted] = useState<string[]>([]);
-  // The world whose Start over was clicked once: again throws the player's copy away.
-  const [asking, setAsking] = useState<string | null>(null);
+  // Start over was clicked once: again throws the player's copy away.
+  const [asking, setAsking] = useState(false);
   useEffect(() => setStarted(PRESETS.filter(presetStarted).map((p) => p.id)), []);
 
   const moveTo = (i: number) => {
-    if (i === cursor) return;
+    if (i === cursor || i < 0 || i >= ORDER.length) return;
     sfx('move');
     setCursor(i);
-    setAsking(null);
+    setAsking(false);
   };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      const k = e.key;
-      const n = PRESETS.length + 1;
       if (busy) return;
-      if (k === 'ArrowUp' || k === 'w' || k === 'W') moveTo((cursor + n - 1) % n);
-      else if (k === 'ArrowDown' || k === 's' || k === 'S') moveTo((cursor + 1) % n);
-      else if (k === 'Escape') onBack();
-      else if (k === 'Enter' || k === ' ') {
-        // A focused button (Start over) answers for itself.
+      const step: Record<string, number> = { ArrowLeft: -1, a: -1, ArrowRight: 1, d: 1, ArrowUp: -COLUMNS, w: -COLUMNS, ArrowDown: COLUMNS, s: COLUMNS };
+      if (e.key in step) moveTo(cursor + step[e.key]);
+      else if (e.key === 'Escape') onBack();
+      else if (e.key === 'Enter' || e.key === ' ') {
+        // A focused button (Start over, Back) answers for itself.
         if (document.activeElement instanceof HTMLButtonElement) return;
-        if (!e.repeat) cursor < PRESETS.length ? onPick(PRESETS[cursor], false) : onBack();
+        if (!e.repeat) onPick(ORDER[cursor], false);
       } else return;
       e.preventDefault();
     };
@@ -49,47 +50,47 @@ export default function WorldPicker({ busy, status, onPick, onBack }: {
   });
 
   const keep = (e: React.MouseEvent) => e.preventDefault();
+  const picked = ORDER[cursor];
   return (
     <div className={`${pixel.parchment} ${styles.panel}`} data-worlds>
-      <ul className={styles.list}>
-        {PRESETS.map((p, i) => (
-          <li key={p.id} className={`${styles.card} ${i === cursor ? styles.on : ''}`} onMouseEnter={() => moveTo(i)}>
-            <button className={styles.open} data-world={p.id} disabled={busy} onMouseDown={keep} onClick={() => onPick(p, false)}>
-              <span className={styles.head}>
-                <span className={`${pixel.cursor} ${i === cursor && !busy ? '' : pixel.cursorIdle}`} />
-                <span className={styles.name}>{p.name}</span>
-                <span className={styles.size}>
-                  {Object.keys(p.houses).length} houses, {TOWN_BIOME_LABEL[p.biome].toLowerCase()}
-                </span>
-              </span>
-              <span className={styles.blurb}>{p.blurb}</span>
-              <span className={styles.topics}>{p.topics.join(' · ')}</span>
-            </button>
-            {started.includes(p.id) && (
+      {GROUPS.map(([group, label]) => (
+        <section key={group}>
+          <h2 className={styles.group}>{label}</h2>
+          <div className={styles.grid}>
+            {ORDER.map((p, i) => p.group === group && (
               <button
-                className={styles.again}
+                key={p.id}
+                className={`${styles.card} ${i === cursor ? styles.on : ''}`}
+                data-world={p.id}
                 disabled={busy}
-                title="Throws away your copy, with any notes you added, and makes a new one"
+                onMouseEnter={() => moveTo(i)}
                 onMouseDown={keep}
-                onClick={() => (asking === p.id ? onPick(p, true) : setAsking(p.id))}
+                onClick={() => onPick(p, false)}
               >
-                {asking === p.id ? 'Lose your changes?' : 'Start over'}
+                <span className={styles.name}>{p.name}</span>
+                <span className={styles.code}>{p.code}</span>
               </button>
-            )}
-          </li>
-        ))}
-      </ul>
-      <button
-        className={`${pixel.item} ${cursor === PRESETS.length ? pixel.current : ''}`}
-        disabled={busy}
-        onMouseEnter={() => moveTo(PRESETS.length)}
-        onMouseDown={keep}
-        onClick={onBack}
-      >
-        <span className={`${pixel.cursor} ${cursor === PRESETS.length && !busy ? '' : pixel.cursorIdle}`} />
-        Back
-      </button>
-      {status && <p className={styles.status}>{status}</p>}
+            ))}
+          </div>
+        </section>
+      ))}
+      <div className={styles.foot}>
+        <p className={styles.blurb} role="status">{status ?? picked.blurb}</p>
+        <button className={styles.small} disabled={busy} onMouseDown={keep} onClick={onBack}>
+          Back
+        </button>
+        {started.includes(picked.id) && (
+          <button
+            className={styles.small}
+            disabled={busy}
+            title="Throws away your copy, with any notes you added, and makes a new one"
+            onMouseDown={keep}
+            onClick={() => (asking ? onPick(picked, true) : setAsking(true))}
+          >
+            {asking ? 'Lose your changes?' : 'Start over'}
+          </button>
+        )}
+      </div>
     </div>
   );
 }
