@@ -1,7 +1,7 @@
 === Unit 1 Getting Started/What Mock Trial Is
 You get a made-up case: a story, sworn witness statements, exhibits and the law. Your team tries **both sides** in front of a judge, with students as lawyers and witnesses.
 
-![[team.jpg|A high school team before a trial]]
+![[team.jpg|A high school team in Illinois with their certificates]]
 
 ## The team
 

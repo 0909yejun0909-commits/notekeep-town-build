@@ -103,7 +103,7 @@ Explain **structure → function**, and how organelles work *together*.
 | **Vacuole** | Storage; water pressure in plants | Wilting |
 | **Cytoskeleton** | Shape, movement, tracks | |
 
-![[mitochondrion.jpg|A real mitochondrion. The folds pack in more membrane, so more room for making ATP.]]
+![[mitochondrion.jpg|A 3-D model of one, built from microscope images. The folds (cristae) pack in more membrane, so more room for making ATP.]]
 
 ## The path of a secreted protein
 
