@@ -553,7 +553,7 @@ Checked against the College Board's page for the **May 2027** exam (Thursday, Ma
 
 **Answer, Cite, Explain.** Two or three sentences for each. No thesis.
 
-## Six themes (ENVIRONMENT to SOCIETY)
+## Six themes
 
 Environment, Culture, Government, Economy, Social structure, Technology. Whenever you're stuck: *what changed in each of these?*
 
