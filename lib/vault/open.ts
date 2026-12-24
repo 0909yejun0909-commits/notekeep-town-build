@@ -278,9 +278,13 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
   // Downloaded before the old copy goes, so losing the connection never costs the player theirs.
   const files = fresh ? notesOf(preset, await (await fetchWorldFile(preset, 'world.md')).text()) : {};
   const pictures = await Promise.all(
-    // A picture that won't load is left out: the note says what it would have shown.
     [...picturesOf(files)].map(async ([path, name]) => [path, await fetchWorldFile(preset, name).then((r) => r.blob(), () => null)] as const),
   );
+  // A picture that won't load is left out, along with the line that shows it.
+  const missing = pictures.filter(([, blob]) => !blob).map(([path]) => baseName(path));
+  if (missing.length > 0) {
+    for (const [path, text] of Object.entries(files)) files[path] = text.split('\n').filter((line) => !missing.some((name) => line.startsWith(`![[${name}`))).join('\n');
+  }
   if (fresh) await forgetPreset(preset, root);
   const stored = await root.getDirectoryHandle(presetDir(preset), { create: true });
   const dir = escapedDir(stored, preset.name);

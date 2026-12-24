@@ -138,6 +138,10 @@ export default function FastTravel() {
     return searchIndex(index, query, MAX_RESULTS);
   }, [index, words, query, recent]);
 
+  // A friend's world code typed in full, as ABCD-EFGH-JKLM or run together. Twelve letters are also
+  // just twelve letters ("Related Rates"), so a place here with that name comes before a guess.
+  const friendCode = /^[^\s-]{4}([\s-]?)[^\s-]{4}\1[^\s-]{4}$/.test(query.trim()) && (query.includes('-') || results.length === 0) ? normalizeCode(query) : null;
+
   // The other worlds to list: those on this tab, or, with something typed, any that match it by
   // name or code. A friend's whole code typed in is a place to go too.
   const worlds = useMemo<WorldRow[]>(() => {
@@ -147,20 +151,19 @@ export default function FastTravel() {
     const ready = PRESETS.filter((p) => p !== here).map((p): WorldRow => ({ key: p.id, name: p.name, code: p.code, about: p.blurb, preset: p }));
     const known = friends.map((f): WorldRow => ({ key: f.code, name: `${f.name}'s world`, code: formatCode(f.code), about: 'Open while its owner is in it', friend: f }));
     if (words.length > 0) {
-      const typed = normalizeCode(query);
       const exact = presetByCode(query);
       const all = [...(here ? [home] : []), ...ready, ...known];
       const found = all.filter((w) => w.preset === exact && !!exact || words.every((word) => `${w.name} ${w.code} ${w.about}`.toLowerCase().includes(word)));
-      if (typed && !found.some((w) => normalizeCode(w.code) === typed)) found.unshift({ key: typed, name: "A friend's world", code: formatCode(typed), about: 'Teleport to the world with this code' });
+      if (friendCode && !found.some((w) => normalizeCode(w.code) === friendCode)) found.unshift({ key: friendCode, name: "A friend's world", code: formatCode(friendCode), about: 'Teleport to the world with this code' });
       return found.sort((a, b) => Number(b.preset === exact && !!exact) - Number(a.preset === exact && !!exact));
     }
     if (tab === 'here') return [];
     return [...(here ? [home] : []), ...(tab === 'friends' ? known : ready.filter((w) => w.preset!.group === tab))];
-  }, [tab, words, query, friends, tutorial, open]);
+  }, [tab, words, query, friendCode, friends, tutorial, open]);
 
   // One list for the arrow keys: places here first, unless another tab is open.
   const places = words.length > 0 || tab === 'here' ? results : [];
-  const worldsFirst = words.length > 0 && worlds.length > 0 && (tab !== 'here' || !!presetByCode(query) || !!normalizeCode(query));
+  const worldsFirst = words.length > 0 && worlds.length > 0 && (tab !== 'here' || !!presetByCode(query) || !!friendCode);
   const total = places.length + worlds.length;
 
   useEffect(() => {

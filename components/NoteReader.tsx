@@ -233,7 +233,8 @@ const READER_CSS = `
   .note-frame { overflow: clip; }
   .note-prose { font-family: ${BODY_FONT}; font-size: 16px; line-height: 25px; color: ${INK}; word-wrap: break-word; }
   .note-prose > :first-child { margin-top: 0; }
-  .note-prose p { margin: 0 0 11px; }
+  /* A line break in the text is a line break on the page, as in Obsidian. */
+  .note-prose p { margin: 0 0 11px; white-space: pre-line; }
   .note-prose h1, .note-prose h2, .note-prose h3, .note-prose h4 {
     font-family: ${BODY_FONT}; font-weight: 700; color: ${INK}; margin: 16px 0 8px; line-height: 1.25; break-after: avoid;
   }
@@ -268,8 +269,9 @@ const READER_CSS = `
   }
   .note-prose pre code { background: none; padding: 0; border-radius: 0; }
   .note-prose blockquote {
-    margin: 4px 0 12px; padding: 2px 12px; border-left: 3px solid ${INK_LINE}; color: ${INK_SOFT}; font-style: italic; break-inside: avoid;
+    margin: 4px 0 12px; padding: 6px 12px; border-left: 3px solid ${INK_LINE}; background: rgba(120, 80, 30, 0.07); break-inside: avoid;
   }
+  .note-prose blockquote > :last-child { margin-bottom: 0; }
   .note-prose table { border-collapse: collapse; margin: 4px 0 12px; font-size: 14px; line-height: 1.4; break-inside: avoid; max-width: 100%; }
   .note-prose th, .note-prose td { border: 1px solid ${INK_LINE}; padding: 3px 8px; text-align: left; vertical-align: top; }
   .note-prose th { background: ${INK_WASH}; font-weight: 700; }
