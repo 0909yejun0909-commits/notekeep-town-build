@@ -503,3 +503,12 @@ Watch a cross with the sound on, then list the "chapters". Watch a direct and co
 ## Go and see
 
 Most real courtrooms are open to the public. Sit in the back for a morning. You'll notice how *slowly* and simply good lawyers speak.
+=== Unit 6 Practice/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [A courtroom at the Cherokee County Courthouse in North Carolina, Unite](https://commons.wikimedia.org/wiki/File:A_courtroom_at_the_Cherokee_County_Courthouse_in_North_Carolina%2C_United_States_02.jpg) | Harrison Keely | CC BY 4.0 |
+| [Mock trial team - Benet Academy](https://commons.wikimedia.org/wiki/File:Mock_trial_team_-_Benet_Academy.JPG) | Caroline Senetar | CC BY 3.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

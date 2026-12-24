@@ -525,3 +525,13 @@ You missed a session, lost an argument, fell out of a bloc. The best recovery is
 2. **Clause doctor.** Take a weak clause and add who, how, pay and check in 90 seconds.
 3. **Silent caucus.** Bargain by notes only. You'll learn to be clear.
 4. **Copy a real resolution** by hand once. The format will never confuse you again.
+=== Unit 7 Winning/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [JMUN UNSC](https://commons.wikimedia.org/wiki/File:JMUN_UNSC.jpg) | MUNorg | CC BY-SA 4.0 |
+| [UN Security Council Nov 16 2023](https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg) | Wikiweeki | CC BY 4.0 |
+| [MUN-SH2005KielGermany](https://commons.wikimedia.org/wiki/File:MUN-SH2005KielGermany.jpg) | Unknown | CC BY-SA 2.5 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

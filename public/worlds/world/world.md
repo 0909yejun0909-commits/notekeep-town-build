@@ -173,11 +173,11 @@ Genghis Khan united the steppe peoples (1206). Four khanates: Yuan China, the Go
 
 ## Continuity and change: a ready paragraph
 
-> "From 1450 to 1750 the *tools* of empire changed while the *problem* stayed the same. Gunpowder weapons let the Ottomans take Constantinople in 1453, a city whose walls had held for a thousand years. But conquering a place was still easier than ruling it, so rulers kept using methods from older empires: officials chosen for loyalty, monuments that impressed people, and faith as a reason to obey."
+> "From 1450 to 1750 the *tools* of empire changed while the *problem* stayed the same. Gunpowder weapons let the Ottomans take Constantinople in 1453, a city whose great land walls had held for about a thousand years. But conquering a place was still easier than ruling it, so rulers kept using methods from older empires: officials chosen for loyalty, monuments that impressed people, and faith as a reason to obey."
 
 ## Compare two buildings
 
-The **Taj Mahal** and **Versailles** were both finished in the 1600s, and both cost fortunes. One's a tomb and the other's a palace. What did each tell a visitor about the ruler's power? *(The Taj: wealth, devotion and Islamic art over a mostly Hindu land. Versailles: nobles had to live near the king, where he could watch them.)*
+The **Taj Mahal** and **Versailles** were both built mostly in the 1600s, and both cost fortunes. One's a tomb and the other's a palace. What did each tell a visitor about the ruler's power? *(The Taj: wealth, devotion and Islamic art over a mostly Hindu land. Versailles: nobles had to live near the king, where he could watch them.)*
 === Unit 4 Ocean Empires 1450-1750/Exploration and Exchange
 ## Why Europe, why then?
 
