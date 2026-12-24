@@ -796,3 +796,16 @@ Make it easy to choose you. Visit likely captains before Saturday with **one pag
 4. Write down one thing to try
 
 Ten matches watched like this teach more than a hundred watched for fun.
+=== Unit 8 Competition/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [FIRST Robotics Competition (FRC) 2024 Crescendo Playing Field](https://commons.wikimedia.org/wiki/File:FIRST_Robotics_Competition_%28FRC%29_2024_Crescendo_Playing_Field.jpg) | Dmhll | CC BY 4.0 |
+| [INTO THE DEEP 25268 and 19280](https://commons.wikimedia.org/wiki/File:INTO_THE_DEEP_25268_and_19280.png) | Techdude113 | CC0 |
+| [506 Pandara Drivetrain](https://commons.wikimedia.org/wiki/File:506_Pandara_Drivetrain.png) | AP303 | CC BY-SA 4.0 |
+| [Change with Kd](https://commons.wikimedia.org/wiki/File:Change_with_Kd.png) | Skorkmaz | Public domain |
+| [PID varyingP](https://commons.wikimedia.org/wiki/File:PID_varyingP.jpg) | TimmmyK | CC0 |
+| [Cheesy Poofs' Barrage](https://commons.wikimedia.org/wiki/File:Cheesy_Poofs%27_Barrage.jpg) | Cheesy Poofs | CC BY 2.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
