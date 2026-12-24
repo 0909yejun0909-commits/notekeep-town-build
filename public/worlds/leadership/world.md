@@ -1,127 +1,392 @@
-=== Unit 1 Starting a Club/Founding Checklist
-- [ ] Check it doesn't already exist
-- [ ] Write one sentence: who it's for and what you do
-- [ ] Find a teacher to advise it. Ask in person, and say how little time it takes.
-- [ ] Get five people who'll come every week
-- [ ] Fill in the school's forms
-- [ ] Plan the first **four** meetings before the first one happens
-- [ ] Set up one group chat and one calendar
+=== Unit 1 Starting a Club/Before You Start
+## Three questions
 
-## First meeting
-Names, one fun activity, what's next. Fifteen minutes of doing beats fifteen minutes of explaining the constitution.
-=== Unit 1 Starting a Club/Keeping It Alive
-Most clubs fade in the second year. Here's how yours doesn't.
+1. **Who is it for, and what will they be able to do afterwards?** "A club about business" is vague. "Ten students each launch something they can sell by May" is a club.
+2. **Does it already exist?** If so, join it and add a project. Half the clubs at most schools have three members and a president.
+3. **Would six people come next Tuesday?** Ask them by name. If not, change the idea.
 
-- **Give jobs away.** People stay where they're needed.
-- **Same time, same room.** Changing it loses a third of the group.
-- **One visible thing a term:** an event, a zine, a competition, a fundraiser
-- **Train the next leaders by spring.** Have them run a meeting while you watch.
-- **Keep a handbook:** logins, contacts, what worked, what it cost
+## One sentence
 
-Track simple numbers: members, meetings, money raised, people helped. They tell you what's working, and they're honest details for your applications.
-=== Unit 2 Student Council/Running for Office
-## A platform people remember
-Three promises, each small enough to **actually do**. "Longer lunch" isn't yours to give. "A monthly forum with the principal" is.
+> "We [**do what**] so that [**who**] can [**result**]."
+>
+> "We teach weekend coding lessons so that middle schoolers can build their first game."
 
-## Speech, under two minutes
-1. A true, short story
-2. One problem everyone has noticed
-3. What you'll do in the first month
-4. Your name again
+If you can't fill it in, you're not ready. If you can, you've written your poster, your form and your speech.
 
-## Campaign
-- [ ] Read the election rules on posters and spending
-- [ ] Talk to people outside your own friend group
-- [ ] Ask what they want before telling them your plan
+## Getting approved
 
-Lost? Go to the meetings anyway. Most councils need committee members more than officers.
-=== Unit 2 Student Council/Your First 30 Days
-- [ ] Meet the adviser. Ask what usually goes wrong.
-- [ ] Read last year's notes and budget
-- [ ] Talk to ten people who **didn't** vote for you
-- [ ] Do one small thing you promised, and tell everyone it's done
+- [ ] An adult sponsor. Ask someone who **likes the topic**, and say exactly what you need: "one hour every other Tuesday, and your room".
+- [ ] A meeting time that doesn't clash with sports and the big clubs
+- [ ] Any forms, with a short set of rules (a constitution)
+- [ ] A shared folder from day one
 
-## When the answer is no
-Ask why, and what would make it a yes. Principals say no to surprises and yes to plans with a date, a cost and an adult's name on them.
+## Your first ten members
 
-Send a short update every month: done, doing, stuck. People forgive slow. They don't forgive silence.
-=== Unit 3 Events and Money/Planning an Event
-## Eight weeks out
-- [ ] Goal, date, backup date
-- [ ] Permission and room booked
-- [ ] Budget: every cost, plus 10% for surprises
+Posters get you almost nobody. **Personal invitations** work:
 
-## Four weeks out
-- [ ] Jobs handed out, each with **one** name next to it
-- [ ] Posters, announcements, tickets
+> "You're the best artist I know. We need someone for our game's characters. Will you come Tuesday, just once?"
 
-## The week of
-- [ ] Walk through the space
-- [ ] Minute-by-minute schedule for helpers
-- [ ] Who opens up, who cleans up
+It names a *reason*, a *job* and a *small ask*.
+=== Unit 1 Starting a Club/The First Three Meetings
+People decide whether to come back in the first ten minutes.
 
-## After
-Write down what you spent, how many came and three things to change. Next year's team will thank you, and it's a real result to put on your activities list.
-=== Unit 3 Events and Money/Fundraising
-| Idea | Work | Usually raises |
+## Meeting 1: do something real
+
+| Minutes | Do |
+|---|---|
+| 0 to 5 | Greet at the door by name. Music, snacks. |
+| 5 to 10 | One question for all: "What's something you made?" |
+| 10 to 12 | The sentence: what we do |
+| 12 to 35 | **Actually do it.** Build, debate, cook, plan. |
+| 35 to 40 | Everyone picks one small thing for next time |
+
+No officer elections. No reading out rules. No slides about the club's structure.
+
+## Meeting 2: give away jobs
+
+Say each job out loud with a name and a date: "Priya, you'll ask Mr. Hall about the room by Friday?"
+
+## Meeting 3: a small win
+
+Something finished, that you can take a photo of. A small success in week 3 does more than a grand plan for month 6.
+
+## When numbers drop
+
+They will. Normal: 30 come to the first, 12 to the third. Those 12 *are* your club.
+
+- Message people who missed: "We missed you, and we did X. We need you for Y."
+- Ask two who left why. Listen, and don't argue.
+- Check: does everyone have something to **do**, or only something to hear?
+
+## Keep it alive after you leave
+
+From January, every officer has a younger partner. By May that partner runs a meeting alone while you sit at the back.
+=== Unit 2 Leading People/Running a Good Meeting
+## Should it be a meeting?
+
+If you're only giving information, send a message. Meet to **decide, make, or solve**.
+
+## The agenda, written as questions
+
+> ❌ "Fundraiser"
+>
+> ✅ "**Which** of these two fundraisers do we choose, and **who** leads it? (10 min)"
+
+Send it the day before. When every question's answered, go home, even if it's early.
+
+## While you're in it
+
+- **Start on time**, with whoever's there. Waiting punishes the punctual.
+- One person writes **decisions**, not everything said
+- Ask quieter people *by name, with an easy question*: "Sam, you've done this. What went wrong last time?"
+- Someone's talking for five minutes: "That's useful. Let me stop you there and hear two others."
+- Off topic: write it on a "later" list, and really come back to it
+
+## Deciding
+
+1. What's the question?
+2. Options, without judging, for three minutes
+3. What would make each one fail?
+4. Decide: agreement if you can, a vote if you can't, the leader when it's urgent
+5. **Who does what by when**
+
+## End with three lines
+
+> **Decided:** the car wash, April 12.
+> **Jobs:** Ana, permission by Friday. Leo, supplies list by Monday.
+> **Next:** Tuesday, 3:15, bring one poster idea.
+
+Send it within the hour. If it isn't written, it didn't happen.
+=== Unit 2 Leading People/Handing Over Work
+Doing it all yourself feels responsible. It's how clubs die and leaders burn out.
+
+![[delegation.svg|Say out loud which level you mean]]
+
+Most arguments about work are really about **levels**: you thought it was a 3, they thought it was a 5.
+
+## How to hand something over
+
+Tell them:
+
+1. **What done looks like:** "A poster, letter size, date and place readable from across the hall"
+2. **Why it matters**
+3. **When:** a day, not "soon"
+4. **Which level**
+5. **When you'll check in:** halfway, not the night before
+
+Then *leave them alone*. If it's 80% as good as yours, it's done.
+
+## What should you do yourself?
+
+![[matrix.svg|Be honest about which box you were in today]]
+
+## When someone doesn't do it
+
+First, assume a good reason. Privately:
+
+> "The posters weren't up on Monday. What happened?" *(Then be quiet.)* "OK. What would make Thursday possible? Do you want to swap jobs?"
+
+Second time: make the job smaller, or give it to someone else, kindly and clearly. Never do it silently yourself and then be angry.
+
+## Thank people properly
+
+"Great job everyone" does nothing. "Leo stayed until six fixing the lights, and that's why we opened on time" does. Say it **in front of others**, the same day.
+=== Unit 2 Leading People/Feedback and Conflict
+## Feedback: what you saw, what it did, what's next
+
+> "In today's meeting you answered before Mia finished, twice. *(what I saw)* She stopped offering ideas. *(what it did)* Could you wait until she's done and ask her one question? *(next)*"
+
+Not "you're so rude". Talk about an **action**, never a character. Praise in public, correct in private, soon.
+
+## Taking it
+
+"Thank you. Can you give me an example?" Then stop. You can disagree tomorrow. Today, just understand.
+
+## Two people aren't getting along
+
+1. See each **alone** first: "What happened? What do you need?"
+2. Look for what they both want. There's nearly always something.
+3. Together: each says the *other's* view until the other says "yes, that's it"
+4. Agree on one thing each will do this week
+5. Check in a week later
+
+## If it's with you
+
+Go first: "I think I handled Tuesday badly. I'm sorry I decided without asking. Can we start again?" An apology from the leader changes a whole group.
+
+## Leading friends
+
+- Say it before it happens: "In meetings I may have to say no to you. Outside, nothing changes."
+- Never let them skip work others must do
+- Don't complain about members to other members
+
+## When it's bigger than you
+
+Bullying, threats, someone who might be hurt or might hurt themselves: **tell a trusted adult right away.** Keeping that secret isn't loyalty. It isn't a member's job, or yours, to carry it alone. In the US anyone can call or text **988**.
+=== Unit 3 Events/Planning an Event
+![[event.svg|Start at the day and walk back]]
+
+## The one-page plan
+
+| | |
+|---|---|
+| **Why** | Raise $800 for the food bank |
+| **Who** | 150 students and families |
+| **When, where** | Fri April 12, 5 to 8 pm, gym |
+| **Success is** | $800, 100 people, everyone knows about the food bank |
+| **In charge** | Ana (overall), Leo (food), Priya (money), Sam (people) |
+
+One person is in charge of each thing. "We all will" means nobody will.
+
+## The checks people forget
+
+- [ ] Is the date free? Tests, games, holidays, other schools
+- [ ] Permission in **writing**
+- [ ] Custodians and security told
+- [ ] Power outlets, tables, trash bags, change for the cash box
+- [ ] Can someone in a wheelchair come in and take part?
+- [ ] Food allergies labeled
+- [ ] If it rains
+- [ ] If twice as many come. If half do.
+- [ ] Who cleans, *named*
+
+## On the day
+
+- A printed timeline by the minute, for **every** helper
+- A phone list on paper
+- You have **no job**. Your job is to walk around and solve problems.
+- Take photos of people *doing* things
+
+## Within three days
+
+1. Thank everyone, by name
+2. Count the money with **two people**
+3. Twenty minutes: **Keep? Stop? Try?** Write it down for next year. This one page is the best gift you can leave the club.
+=== Unit 3 Events/Money and Getting the Word Out
+## A budget in five lines
+
+> | | Plan | Real |
+> |---|---|---|
+> | Tickets, 100 × $5 | +500 | |
+> | Snack sales | +450 | |
+> | Food | −120 | |
+> | Decorations, prints | −60 | |
+> | **Left** | **+770** | |
+
+**Be careful with yourself:** count on 60% of the people who say "yes". Then add 10% for surprises.
+
+## Fundraisers, honestly
+
+| Idea | Work | Usually makes | Watch out for |
+|---|---|---|---|
+| Bake sale | Low | $50 to $200 | School food rules |
+| Car wash | Medium | $200 to $500 | Weather |
+| Restaurant night | **Very low** | $100 to $400 | You must bring people |
+| Local sponsors | Medium | $100 each and up | Ask early |
+| Tournament, show | High | $300 to $1,500 | Costs before income |
+
+*(Rough guesses. Yours will depend on your school.)*
+
+**Think in dollars per hour of volunteer time.** Twenty people for five hours to make $200 is $2 an hour. One good sponsor email took ten minutes.
+
+## Asking a business
+
+> "Hi, I'm Priya from Lincoln High's robotics club, two blocks away. Twenty of us are building a robot for a March competition, and parts cost $900. Would you sponsor us for $100? Your name goes on the robot and our shirts, and 400 people will see it on March 9. May I come by Thursday to show you?"
+
+Who, what, exact amount, what they get, next step. Visit in person if you can. Send a thank-you photo afterwards, and they'll say yes next year.
+
+## Getting people there
+
+- One poster = **what, when, where, why care**, in that order of size
+- Personal messages beat posts by a mile
+- Ask ten people to each bring three
+- Post *people*, not logos
+- Remind them the day before **and** an hour before
+=== Unit 4 Service/Projects That Actually Help
+## Ask first
+
+The commonest mistake in service is deciding what people need without asking them. Call the shelter: "What do you run out of?" The answer may be socks, or someone to answer the phone on Sundays, and not a mural.
+
+## Four kinds
+
+| Kind | Example |
+|---|---|
+| **Direct** | Tutoring, serving meals |
+| **Indirect** | Collecting, sorting, building |
+| **Advocacy** | Speaking at a council meeting |
+| **Research** | Testing river water and publishing it |
+
+Small and **regular** beats big and once. Two hours every Saturday for a year changes someone. A one-day event mostly changes your photos.
+
+## Design one
+
+1. **Problem**, in one place, for some people: "New students at our school eat alone"
+2. **Ask** five of them
+3. **Smallest test:** one table, one week, two hosts
+4. **Measure:** how many came back?
+5. Fix it, grow it, **teach someone else to run it**
+
+## Dignity
+
+- Ask before taking photos, and never post faces of children or of people being helped without permission
+- You're not saving anyone. You're working *with* them.
+- Leave when you're not useful
+
+## Keep a record
+
+Date, hours, what you did, and **what changed**. "Tutored 6 fourth graders weekly, five moved up a reading level" tells a story that "120 hours" doesn't. You'll want this for applications, and for the next leader.
+=== Unit 5 Speaking and Elections/Speaking So People Listen
+## Build it backwards
+
+What should they **do** when you sit down? Write that sentence first. Everything else leads to it.
+
+> 1. **Moment:** a picture or a person (20 s)
+> 2. **Problem:** why it matters to *them* (30 s)
+> 3. **Idea:** one, clear (60 s)
+> 4. **Do this:** exactly one action (10 s)
+
+## Before
+
+- Practice **standing up, out loud**, five times. Reading in your head doesn't count.
+- Know your first and last sentences by heart
+- Go in early and stand where you'll stand
+- Nerves and excitement feel the same in your body. Tell yourself "I'm excited."
+
+## During
+
+- Wait two seconds before the first word
+- Look at one person for a whole thought, then another
+- Slower than feels natural
+- Lost? Take a breath, look at your card, go on. Nobody knows but you.
+
+## Things to cut
+
+"Um, so, hi, I'm just going to..." / Apologizing / Reading slides / Three ideas
+
+## Student election speech, 90 seconds
+
+> "Last Tuesday I timed the lunch line. Fourteen minutes. Lunch is twenty-eight.
+>
+> I'm Jordan, and I'm not going to promise you a pool. I'm going to promise you one thing: a second line. I've talked to Ms. Ortiz in the cafeteria. She said yes, if student council finds two volunteers a day. I have eleven names on this list.
+>
+> If you'd like your fourteen minutes back, vote Jordan."
+
+One real problem, proof of work already done, a promise you can *keep*.
+=== Unit 5 Speaking and Elections/Student Council and Working With Adults
+## What you can really change
+
+| Easy | Possible | Hard |
 |---|---|---|
-| Bake sale | Low | A little |
-| Restaurant night | Low | A share of sales |
-| Car wash | Medium | More, if it's sunny |
-| Local sponsors | Medium | The most per hour |
+| Events, spirit weeks, displays | Lunch lines, club money, water fountains, study space | Schedules, dress code, graduation rules |
 
-**Asking a business:** go in person at a quiet time, say what it's for, ask for a specific amount, and offer something back, like a logo on the shirt.
+Start with something easy and visible in the first month. It buys trust for the harder ones.
 
-- Two people count the cash, together, every time
-- Keep every receipt
-- Say thank you in writing within a week, with a photo
-=== Unit 4 Service/Finding Your Cause
-A year at one place means more than ten places once.
+## Getting a yes from a principal
 
-**Ask yourself:** what makes me annoyed that it isn't better? Who do I like spending time with: kids, older people, animals?
+Bring **one page**:
 
-## Ideas
-- Tutor younger students in a subject you're good at
-- Food bank sorting shifts
-- Teach phone skills at a senior center
-- Library story time
-- Park or river cleanups
-- Translate for families at school events
+1. The problem, with a number: "212 of 240 students surveyed can't find a seat"
+2. What you want, exactly
+3. What it costs, and who'll do the work
+4. What might go wrong, and your answer
+5. **A trial:** "Could we try it for three weeks?"
 
-## First email
-Say who you are, when you're free, why them, and ask what they need. Keep it to five sentences. If nobody answers in a week, call.
-=== Unit 4 Service/Tracking Hours
-Write it down the same day. Nobody remembers in June.
+A trial is the magic word. It's much easier to say yes to something that ends.
 
-| Date | Place | Hours | What I did | Signed by |
-|---|---|---|---|---|
-| Sep 14 | Food bank | 3 | Sorted 40 boxes | |
-| Sep 21 | Library | 2 | Read to 12 kids | |
+**If it's no:** "What would need to be true for this to be a yes?" Then go and make it true.
 
-- Ask your school which hours count before you do them
-- Get signatures as you go
-- Keep one sentence about a person you met. It'll matter more than the total when you write about it later.
+## Representing everyone
 
-Honor societies often look at **scholarship, service, leadership and character**, so save proof of each.
-=== Unit 5 Leading People/Meetings That Work
-If it could be a message, send a message.
+- Ask people who *don't* come to meetings. Sit at a different lunch table each week.
+- Report back, even when you failed: "You asked for X. Here's what happened."
 
-1. **Agenda the day before,** each item with a time and a decision to make
-2. Start on time, even with three people there
-3. Ask the quiet ones first
-4. End with who does what by when, read aloud
-5. Notes out the same night
+## Emails to adults
 
-> **Jobs:** Ana books the gym by Friday. Theo asks two sponsors by the 12th.
+> **Subject:** Room 12 on Tuesdays for robotics?
+>
+> Dear Ms. Hall,
+> May the robotics club use Room 12 on Tuesdays, 3:15 to 4:30, from January 14? There are 14 of us, and Mr. Diaz will supervise. We'll leave it as we found it.
+> Could you let me know by Friday?
+> Thank you, Priya Shah, 11th grade
 
-"Someone should" means nobody will. Every job needs one name.
-=== Unit 5 Leading People/When People Don't Get Along
-- Talk to each person **alone** first, and listen more than you speak
-- Describe what happened, not what they're like: "The posters weren't up on Monday", not "You're lazy"
-- Ask what's going on. Often it's something at home, or they never understood the job.
-- Agree on one next step and check on it
+One request, all details, a date, polite. Follow up once after three school days.
+=== Unit 6 Yourself/Time, Burnout and Growing
+## You can't do six things well
 
-## Praise and problems
-Praise in front of people, correct in private.
+Two that you care about, done fully, beat eight half done. Before adding something, decide **what you'll stop**.
 
-If someone's being bullied, or you're worried about someone's safety, that isn't yours to handle alone. Tell your adviser that day.
+## A weekly 15 minutes
+
+Sunday evening:
+
+- [ ] What are the three things that matter this week?
+- [ ] When, exactly, will I do each? *Put them in the calendar.*
+- [ ] Who's waiting for me?
+- [ ] What can I hand over or drop?
+
+## Signs you're overdoing it
+
+Sleeping under 7 hours for weeks, snapping at people, dreading what you used to love, doing work others promised to do. **Tell your co-leader and an adult**, and cut one thing *this week*. Leaving something well (with notes and a new person) is a leadership skill.
+
+## Ask how you're doing
+
+Once a term, ask three people: *"What should I keep doing? What should I stop? What do you wish I knew?"* Say thank you, change **one** thing, and tell them you did.
+
+## Kinds of leaders
+
+Loud and quiet both work. Some push, some support, some organize, some ask the one question that changes the plan. Find yours, and choose people who are strong where you aren't.
+
+## Watch and read
+
+- [Simon Sinek, How Great Leaders Inspire Action](https://www.youtube.com/results?search_query=Simon+Sinek+How+great+leaders+inspire+action): start with why
+- [Brené Brown on vulnerability](https://www.youtube.com/results?search_query=Brene+Brown+power+of+vulnerability)
+- [Julian Treasure, How to Speak So That People Want to Listen](https://www.youtube.com/results?search_query=Julian+Treasure+how+to+speak+so+that+people+want+to+listen)
+- [Derek Sivers, How to Start a Movement](https://www.youtube.com/results?search_query=Derek+Sivers+how+to+start+a+movement): three minutes, about the *first follower*
+- Books: *How to Win Friends and Influence People* (Carnegie), *The Making of a Manager* (Zhuo), *Dare to Lead* (Brown)
+
+## Practice this week
+
+- [ ] Hand over one job, and say its level
+- [ ] Give one exact thank-you in public
+- [ ] End one meeting early
+- [ ] Ask someone quiet what they think

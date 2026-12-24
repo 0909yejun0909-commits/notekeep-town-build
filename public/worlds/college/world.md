@@ -1,162 +1,476 @@
-=== Unit 1 Planning/How Many Activities
-Fewer than you think, for longer than you think.
+=== Unit 1 The Big Picture/How Colleges Decide
+There's no secret formula. But most colleges look at things in roughly this order:
 
-A good mix is **one or two you go deep on**, one that helps someone, and one that's only for fun.
+1. **Grades, in the hardest classes you could reasonably take.** Nothing else comes close.
+2. Test scores, *if* they ask for them or you send them
+3. **What you do** outside class, and how deeply
+4. Essays
+5. Recommendations
+6. Interest, interview, special situations
 
-## Quit or keep?
-- Would I go if it never went on an application?
-- Am I better at something than I was last year?
-- Do I dread it, or am I just tired today?
+Most colleges in the US admit **more than half** of those who apply. The famous ones that take 5% are a tiny part of the picture.
 
-Quitting one thing well is a skill. Finish the season, tell the leader in person, and hand over your work.
+## What "holistic" means
 
-Depth can look like: member, then organizer, then the person who taught the next organizer.
-=== Unit 1 Planning/Weekly Time Budget
-There are 168 hours in a week.
+They read you *in context*: your school, your family duties, what was available. Someone who took all four AP classes their school had isn't behind someone who took nine of thirty. Caring for a brother every afternoon **is** an activity.
 
-| Thing | Hours |
+## What you can still change
+
+| When | Most useful |
 |---|---|
-| Sleep (8 a night) | 56 |
-| School | 35 |
-| Homework | 14 |
-| Meals and getting ready | 17 |
-| Getting around | 7 |
-| **Left** | **39** |
+| 9th, 10th | Grades, reading, trying things, dropping what bores you |
+| 11th | Grades, one or two things done *deeply*, first tests |
+| Summer before 12th | Essay, list, visits |
+| 12th, fall | Applications, and still grades. They'll see them. |
 
-Activities, friends, family and doing nothing all come out of the 39.
+![[timeline.svg|Red boxes have hard deadlines]]
 
-- [ ] Fill in your own numbers
-- [ ] Circle what you won't give up
-- [ ] Leave five hours empty for the week that goes wrong
+> **For the worry:** where you go matters less than what you do there. Good students do well from hundreds of colleges. Aim for *a* good fit, not *the* one.
+=== Unit 1 The Big Picture/Building Your List
+![[list.svg|8 to 12 is plenty. Every one should be a place you'd happily go.]]
 
-If sleep is the only thing you can cut, you have one activity too many. If it all feels like too much, tell someone you trust.
-=== Unit 2 Activities List/How It Works
-On the Common App you get **10 slots**. For each:
+## Start with you, not rankings
 
-- Position or role: 50 characters
-- Organization: 100 characters
-- What you did: **150 characters**
-- Grades, hours a week, weeks a year
+- What do you want to *learn*? Not sure is fine: choose places where it's easy to change.
+- Big or small? City or town? How far from home?
+- What does your family **really** have to spend each year? Ask now, awkward or not.
+- What will you need: a team, a community, disability support, a church, snow?
 
-## Order
-Most important to you first, not most impressive-sounding. A part-time job, caring for a sibling or a hobby you taught yourself all count.
+## Finding out for real
 
-You don't need 10. Five you care about look better than ten you barely remember.
+| Look at | It tells you |
+|---|---|
+| **Common Data Set** (search "[college] common data set") | What they truly value, and typical grades and scores |
+| **Net price calculator** | What *your family* might pay |
+| **College Scorecard** (US government) | Graduation rate, pay after ten years, by subject |
+| Course catalog | Would you want these classes? |
+| Student newspaper | What people argue about |
 
-Check the limits each year. Then go to [[Writing Your Activities]].
-=== Unit 2 Activities List/Writing Your Activities
-150 characters means no "I", no "was responsible for", and no full sentences. **Start with a verb, include a number.**
+## Visits, in person or online
+
+Ask **students**, not guides:
+
+- "What do you do on a normal Wednesday?"
+- "What would you change?"
+- "Who struggles here?"
+- "How easy is it to get into the classes you want?"
+
+Write three lines the same day, or they all blur together.
+
+## Is it really a "likely"?
+
+Only if you're above most of their students **and** can afford it **and** the subject you want isn't harder to get into than the college itself (nursing, computer science and engineering often are).
+=== Unit 1 The Big Picture/Application Types and Deadlines
+| Type | Deadline | Binding? | For you if |
+|---|---|---|---|
+| **Early Decision (ED)** | Early to mid Nov | **Yes. You must go.** | It's your clear first choice *and* you're sure of the money |
+| **Early Action (EA)** | Nov | No | You're ready. Usually worth it. |
+| **Restrictive EA** | Nov | No, but limits other early ones | Read each college's rules |
+| **Regular** | Jan | No | You want fall grades to count |
+| **Rolling** | Any time | No | Apply *early*; places fill |
+| **ED II** | Jan | **Yes** | Second first choice |
+
+**ED warning:** you can't compare offers. If comparing money matters to your family, think hard before using it.
+
+## What each one needs
+
+- [ ] Application form
+- [ ] Main essay (250 to 650 words on the Common App)
+- [ ] **Extra essays**, often several. These are most of the work.
+- [ ] Transcript, sent by your school. Ask weeks ahead.
+- [ ] 1 to 3 recommendations
+- [ ] Test scores, if sending
+- [ ] Fee, or a **fee waiver**. Ask your counselor. It's very common, and doesn't affect your chances.
+- [ ] Money forms, which often have *different* deadlines
+
+## A tracking sheet
+
+| College | Type | Deadline | Essays | Recs | Scores | Money forms | Sent |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Submit **three days early**. Websites crash on deadline night every year.
+=== Unit 2 Activities/What Counts and How to Go Deep
+## Everything counts
+
+Jobs, babysitting your sisters, translating for your grandparents, fixing bikes, a YouTube channel, writing fan fiction, caring for a farm. If you spent time on it, list it.
+
+## Depth beats length
+
+> **Ten clubs, one hour a month each** says: *I joined things.*
+>
+> **Two things for three years, with something to show** says: *this person makes things happen.*
+
+## Four steps to depth
+
+1. **Join** and be useful
+2. **Notice a problem** nobody's fixing
+3. **Fix it** in a small way
+4. **Make it last** without you
+
+> *Example:* joined the library volunteers → noticed no books in Spanish → asked, found $300, bought 40 → set up a yearly request in the library's budget. No title needed.
+
+## Starting late?
+
+Eleventh grade is fine. Take the thing you already do and **push it one step outward**: teach it, sell it, enter it, publish it, organize it.
+
+## Summer
+
+A job is as good as an expensive program, and often better. Colleges know that paid "leadership summits" mostly take money. Good choices: work, family, a free local course, a project of your own, volunteering *regularly*.
+
+## Awards
+
+Lots of real ones are free to enter: Scholastic Art and Writing, math contests, Science Olympiad, essay contests from your library or local paper. If you have none, leave it blank and don't worry.
+=== Unit 2 Activities/Writing the Activities List
+The Common App gives you up to **10 activities**, with about 50 characters for your role, 100 for the organization, and **150 for what you did**. That's one tweet's half. Every word works.
+
+## Verb + what + how much + result
 
 | Before | After |
 |---|---|
-| I was a member of the robotics team and helped build the robot | Designed intake in CAD; cut jam rate from 30% to 5%; trained 6 new builders; regional finalists |
-| Volunteered at the library | Read weekly to 15 kids; started Spanish story hour, now run by 4 volunteers |
+| "I was a member of the robotics club and helped build the robot" | "Built and wired drivetrain for 120-lb robot; taught 6 new members to solder; reached state quarterfinal" |
+| "Worked at a restaurant" | "Trained 5 staff, closed 3 nights a week, handled $2,000 nightly. Earnings help with family rent." |
+| "I take care of my siblings" | "Cook, homework help and bedtime for brothers 6 and 9 every weekday while parents work nights" |
 
-## Verbs
-Built, taught, organized, raised, edited, coached, wrote, repaired, translated, founded, led
+## Rules
 
-Be honest about hours. Readers add them up, and 60 hours a week isn't believable.
-=== Unit 3 Essays/Personal Essay
-The Common App limit is 650 words. The question is always really: **who are you when nobody's grading?**
+- **Order by importance to you**, not by date
+- Start with strong verbs: built, led, raised, designed, taught, repaired, wrote, organized
+- Numbers wherever they're honest
+- Don't repeat the title in the description
+- Skip "I" and "responsible for"
+- Present tense if you still do it
+- Hours: honest guesses. 25 hours a week for *each* of five things isn't believable.
 
-## Finding a topic
-- An object in your room with a story
-- Something you changed your mind about
-- What you do when you should be doing something else
-- A small moment you still think about
+## The Additional Information box (300 words)
 
-## Shape
-1. Start inside a moment
-2. Say what it meant, slowly
-3. Show it somewhere else in your life
-4. End a step further on than you began
+For facts that don't fit elsewhere: a schedule change, a project's details, a course your school doesn't offer. **Not a second essay.** Most people leave it blank, and that's fine.
 
-Small and specific beats big and noble. Read it aloud, and cut anything you'd never say to a friend.
-=== Unit 3 Essays/Supplements
-Shorter essays each college writes itself. "Why us?" is the most common.
+There's a separate question (250 words) for **challenges and circumstances**, such as illness, moving, or family duties that affected your grades. Say what happened, when, and what's changed. Plain facts are strongest.
+=== Unit 3 Essays/Finding Your Topic
+The essay isn't about your biggest achievement. It answers: ***what's it like to know you?***
 
-**Why us, in 150 words**
-1. One thing you want to do or learn
-2. Two **specific** things there: a course, a professor, a project
-3. What you'd do with them
+## Dig for it: 20 minutes, no judging
 
-**Test:** swap in another college's name. If it still makes sense, it isn't specific enough.
+- Ten objects in your room, and why you still have them
+- Something you've changed your mind about
+- What do friends ask *you* for help with?
+- A rule in your family that other families don't have
+- When did you last lose track of time?
+- What do you do that nobody told you to?
+- A small thing that makes you angry
 
-## Save time
-Sort all the prompts into piles: why us, community, an activity, a challenge. Write one strong answer to each, then adapt it. Just double-check the college's name before you hit submit.
-=== Unit 4 Classes and Tests/Choosing Classes
-Colleges look at what you took **compared with what your school offers**.
+**Circle what made you write faster.**
 
-- The hardest classes you can do well in, without wrecking your sleep
-- Four years of English, and math, science, history and a language as far as you can
-- An upward trend helps. A rough freshman year isn't the end.
+## The test
 
-## AP or not?
-Ask: do I like this subject? Do I have an hour a day for it? What else is on my plate?
+1. Could someone else in your class have written it? *Then go smaller.*
+2. Does it show how you **think**, not only what happened?
+3. Would you be happy to talk about it for ten minutes?
 
-Two APs you learn from beat five you survive. If your school has none, colleges know, and they don't hold it against you.
-=== Unit 4 Classes and Tests/SAT and ACT
+## Small is strong
+
+> **Big, blurry:** "My trip to Peru taught me how lucky I am."
+>
+> **Small, sharp:** "I keep a list of every word my grandmother mispronounces. I used to correct them. Now I use them."
+
+## Hard to do well (not forbidden)
+
+- The winning or losing game
+- "I volunteered, but they taught me"
+- A summary of your activities
+- A tribute that's all about the *other* person
+- A trauma you're still in the middle of. You don't owe anyone your hardest story. If you write about it, most of the essay should be about *now*.
+
+**The seven Common App prompts** are the same for 2026-27, and one is "topic of your choice". So write the essay first and pick the prompt later.
+=== Unit 3 Essays/Writing and Fixing It
+## A shape that works
+
+1. **Moment.** Start in the middle of something. Three or four sentences we can *see*.
+2. **What it is.** Step back: here's why it matters
+3. **Turn.** Something got harder, or you noticed something
+4. **What you did or think now**
+5. **End** looking forward, or back at the first image, changed. No moral.
+
+## An example, opening and turn
+
+> The dryer at the laundromat on Fifth eats quarters, and I'm the only one who knows how to make it give them back. You hold the door, count to four, and kick low on the left. I learned it the winter ours broke, when I was eleven and did the wash on Sundays while my mother slept off the night shift.
+>
+> For a long time I thought of those Sundays as something to hide. Then a woman with three kids and a jammed machine asked, "Does anybody know how this thing works?" and I heard myself say, "I do."
+
+*Why it works:* exact details, a voice, no complaint, and by the last line we already like this person. The rest could go on to why they fix things, or how they notice who needs help.
+
+## Drafting
+
+- **Draft 1:** too long, badly spelled, done in one sitting
+- **Wait two days**
+- **Draft 2:** cut the first paragraph. Is it better? (Often, yes.)
+- **Draft 3:** read aloud. Fix every place you stumble.
+- **Two readers**, not eight. Ask: "*What do you now know about me?* Where were you bored?" Not "Is it good?"
+
+## Trim
+
+"I realized that", "This experience taught me", "passionate", "in today's society", "ever since I was young". All can go.
+
+## About AI
+
+Many colleges have rules on it, and signing the application says the work is **yours**. Asking for questions to think about is one thing. Letting it write is another, and it tends to sound like everyone. Your odd details are the whole point.
+=== Unit 3 Essays/Supplement Essays
+Usually 100 to 400 words each. They decide more than people expect, because they show if you *really* want that college.
+
+## "Why us?"
+
+**Formula: something specific there + something specific about you + what you'd do with it.**
+
+> **Could be sent anywhere:** "Your beautiful campus, world-class professors and diverse community are perfect for me."
+>
+> **Could only be this one:** "For two years I've recorded the frogs in our drainage pond, badly, on my phone. Dr. Chen's lab in your biology department uses sound to count species, and first-years can join it for credit. I'd bring 600 recordings and a lot of questions."
+
+Find it in: the course catalog, a professor's page, a club's own site, the student paper. **Two real details** beat ten buzzwords. Check it's still true this year.
+
+## "Why this subject?"
+
+A moment you got curious → what you did about it → a question you still have.
+
+## "Describe a community"
+
+It can be tiny: the 6 a.m. bus, a group chat, a chess table in a park. What's it like, and **what do you do in it?**
+
+## "Tell us about a disagreement"
+
+Show you *listened*. The best ones end with both people understanding more, not with you winning.
+
+## Short answers (favorite book, three words)
+
+Be honest and a bit surprising. Nobody believes everyone's favorite book is *Ulysses*.
+
+## Reuse, carefully
+
+Group similar questions across colleges and write one strong version of each. **Then check the college's name.** Wrong names happen every year.
+=== Unit 4 Tests/SAT or ACT?
+Many colleges are **test-optional**, some require scores again, and some don't look at all. Check each one's own page this year.
+
+## Side by side
+
 | | SAT | ACT |
 |---|---|---|
+| Format | Digital, in the Bluebook app | Digital or paper |
+| Parts | Reading and Writing; Math | English, Math, Reading. **Science now optional.** Writing optional. |
+| Questions | 98 | 131 (without science) |
+| Time | 2 h 14 min | 2 h 5 min (without science) |
 | Score | 400 to 1600 | 1 to 36 |
-| Style | On a computer, adapts to you | Faster pace |
-| Calculator | All of the math | All of the math |
+| Calculator | All math, Desmos built in | All math |
+| Feels like | **Short passages**, trickier questions, more time each | **Longer passages**, more direct, quicker pace |
 
-Take one free practice test of each, then prepare for the one that felt better. The ACT has been changing (science is now optional), so check the current format.
+The ACT changed in 2025: fewer questions, more time for each, and science no longer counts in the main score. Prep books from before that are out of date. Some colleges may still want science, so check.
 
-- Eight to ten weeks, a few hours a week
-- Review **every** miss before doing more questions
-- Two tries is plenty for most people
+The SAT **adapts**: do well in the first half, and the second is harder but worth more.
 
-Many colleges are test-optional, and some have gone back to requiring scores. Check each one.
-=== Unit 5 Letters and Interviews/Recommendation Letters
-**Who:** teachers from junior year who've seen you work through something hard, not only those who gave you an A.
+## How to choose
 
-**When:** ask in spring, or at least four weeks before the deadline.
+Take **one full practice test of each**, timed, a week apart. Compare with an official conversion table. Then do only the one you're better at.
 
-**How:** in person. "Would you feel comfortable writing me a strong letter?" That gives them a kind way to say no.
+## Send scores?
 
-## Give them
-- [ ] A one-page list of what you do
-- [ ] Two moments from their class you remember
-- [ ] Every deadline in one place
+Look up the college's middle 50% range. **In the middle or above: send.** Well below the bottom number: usually don't, if it's optional.
 
-Send a thank-you note, and tell them where you end up.
-=== Unit 5 Letters and Interviews/Interview Prep
-It's a conversation, and most interviewers want to like you.
+## When?
 
-## Have a story ready for
-- Tell me about yourself (90 seconds, not your whole life)
-- Why this school? Name a class, club or professor.
-- A time something went wrong
-- What do you do for fun?
+First try in spring of 11th grade, again in summer or early fall. Most people go up the second time. After three, stop, since your essays and grades matter more.
+=== Unit 4 Tests/How to Study for Them
+**Free and enough:** Khan Academy (official SAT practice), full tests in Bluebook, and ACT's own free practice test.
 
-## Ask them
-- What surprised you about the place?
-- What kind of student is happiest there?
+## Eight weeks, 3 to 4 hours a week
 
-- [ ] Arrive ten minutes early, or test your camera
-- [ ] Phone silent and out of sight
-- [ ] Thank-you email the same day, mentioning one thing you talked about
-=== Unit 6 Deciding/Application Rounds
-| Round | Deadline (usually) | Binding? |
+| Week | Do |
+|---|---|
+| 1 | Full test. Sort every mistake. |
+| 2 to 3 | Your two weakest skills only |
+| 4 | Full test |
+| 5 to 6 | Next two skills |
+| 7 | Full test, same time of day as the real one |
+| 8 | Light review, sleep |
+
+## Sort mistakes: this is the real work
+
+| Kind | Fix |
+|---|---|
+| **Didn't know it** | Learn the rule, do ten |
+| **Misread** | Underline what's asked |
+| **Ran out of time** | Skip sooner, come back |
+| **Careless** | Write the step down |
+
+Keep a mistake notebook. Redo each one a week later **without looking**. Doing 500 new questions and never reviewing is why scores don't move.
+
+## Reading and Writing tips
+
+- Answer in your own words **before** seeing choices
+- The right answer is provable from the text. "Could be true" is wrong.
+- Punctuation is a small set of rules: complete sentences, commas, semicolons, colons, apostrophes. Learn them in a weekend.
+
+## Math tips
+
+- Learn **Desmos** properly: graph both sides, find where they cross
+- Try the answers, or make up a number
+- Know lines, quadratics, percents, ratios, circles, right triangles
+
+## The day
+
+- [ ] Charged laptop with the app already set up, ID, admission ticket, calculator, snack
+- [ ] No new studying the night before
+- [ ] No penalty for guessing: **answer everything**
+=== Unit 5 People/Recommendations and Interviews
+## Who to ask
+
+Teachers from **11th grade**, in main subjects, who've seen you *struggle and improve*. Not the one who gave you the easiest A, and not the most famous person your parents know.
+
+**Ask in spring of 11th grade**, in person:
+
+> "Ms. Lee, I'm applying to college this fall. Your class changed how I write. Would you be able to write me a **strong** recommendation?"
+
+"Strong" gives them a polite way to say no.
+
+## Make it easy for them
+
+One page, right after they say yes:
+
+- Colleges and **deadlines**
+- What you want to study
+- Three moments from their class: "the essay I rewrote four times"
+- Something they may not know about you
+
+Remind them two weeks before. Then a **handwritten thank-you**, and tell them where you got in. Almost nobody does.
+
+## Your counselor writes one too
+
+At a big school they may barely know you. Drop in, and fill in their form *properly*.
+
+## Interviews
+
+Usually a chat with a former student. It rarely decides anything, so relax. It can help a little, and you can learn a lot.
+
+| They'll ask | Have ready |
+|---|---|
+| Tell me about yourself | 60 seconds: where from, what you love, what you're looking for |
+| Why here? | Your two real details |
+| What do you do for fun? | The truth |
+| A challenge? | What *you did* about it |
+| **Questions for me?** | Three: "What surprised you there?" "What would you do again?" |
+
+Be five minutes early, phone away, listen as much as you talk. Send a two-line thank-you that night.
+=== Unit 6 Money/Paying for College
+![[net-price.svg|Never cross a college off because of the listed price]]
+
+## Kinds of money
+
+| | Pay it back? | From |
 |---|---|---|
-| Early Decision | November | **Yes** |
-| Early Action | November | No |
-| Regular | Early January | No |
-| Rolling | As you apply | No |
+| **Grants** (such as Pell) | **No** | Government, college; by need |
+| **Scholarships** | **No** | College, organizations; by merit or need |
+| **Work-study** | No, you earn it | Job on campus |
+| **Federal student loans** | **Yes** | Lower risk, limits each year |
+| **Private loans** | **Yes** | Last choice. Often need a parent to sign. |
 
-Only apply Early Decision if it's your clear first choice **and** you've looked at the cost, because you're agreeing to go.
+## Forms
 
-## A balanced list
-Around 8 to 10: a couple of long shots, several that fit, and at least two you'd be **happy** at, can afford, and will very likely get into.
-=== Unit 6 Deciding/Paying for It
-- **FAFSA:** the form for federal aid. It usually opens in October.
-- **CSS Profile:** some private colleges want this as well
-- **Grants and scholarships:** you keep them
-- **Loans:** you pay them back
-- **Work-study:** a part-time job on campus
+- **FAFSA:** free, at [studentaid.gov](https://studentaid.gov/). Usually opens around **October 1**. Everyone should file it, even if you think you earn too much. It gives a **Student Aid Index (SAI)**: lower means more need.
+- **CSS Profile:** some private colleges want this too. It costs money, but there are fee waivers.
+- State forms, with their own deadlines
 
-**Net price** is what matters: cost minus grants. A college with a high sticker price can end up cheaper than one nearby.
+*Rules and amounts change yearly, so check the official site.* File early, because some money runs out. **Never pay anyone to file the FAFSA.**
 
-Every college has a net price calculator on its site. Do it with a parent **before** you apply. If an offer isn't enough, you can politely ask for another look.
+## Comparing offers
+
+Letters look different on purpose. Put them in one table:
+
+| | College A | College B |
+|---|---|---|
+| Total cost (tuition, housing, food, books, travel) | | |
+| − Grants and scholarships | | |
+| **= What we pay** | | |
+| Loans in the offer *(not a discount!)* | | |
+| Is the scholarship for all 4 years? What GPA keeps it? | | |
+
+## You can ask for more
+
+Politely, with a reason: a parent lost a job, medical bills, or a better offer from a similar college.
+
+> "College X is my first choice. We've received an offer that's $6,000 lower from College Y, attached. Is there any way to review my aid?"
+
+## How much to borrow?
+
+A common guide: **total** loans under what you expect to earn in your first year of work.
+=== Unit 6 Money/Finding Scholarships
+## Where the real money is
+
+1. **The colleges themselves.** By far the biggest. Some give automatic awards for certain grades.
+2. **Local:** community foundation, your parents' work, credit union, clubs, religious groups. *Ten people apply, not ten thousand.*
+3. **National contests:** big prizes, long odds
+
+Ask your counselor for the local list. Do those first.
+
+## Work smart
+
+- Keep one folder: transcript, activities list, two essays, a photo, recommendation contacts
+- Most ask the same three questions: *goals, community, challenge*. Adapt, don't rewrite.
+- Two hours every Sunday from September to March
+- Small ones add up: $500 is a semester of books
+
+## Smell a scam
+
+- You must **pay to apply**
+- "You've won!" and you never entered
+- They ask for your Social Security or bank number early
+- "Guaranteed"
+
+## Cheaper roads to the same degree
+
+- **Community college, then transfer.** Often about a third of the cost, with *guaranteed* transfer in many states. The final diploma's the same.
+- **AP and dual-enrollment credits.** Check what each college accepts.
+- **In-state public universities**, and regional exchange programs with nearby states
+- Living at home for a year
+- Colleges that promise to meet **full need**, sometimes without loans. They're hard to get into, but can be cheaper than your state school.
+- **ROTC**, apprenticeships, employers who pay tuition
+
+Not going straight away is a real option as well. Work, service, training: college will still be there.
+=== Unit 7 Deciding/Waiting, Choosing, and After
+## Decisions
+
+| Answer | Do |
+|---|---|
+| **Yes** | Celebrate! Then look at the money. |
+| **No** | Be sad for a day. It isn't a grade on you: they turned away thousands who'd have done well. |
+| **Deferred** (from early) | One short letter: still interested, one or two *new* things. Send new grades. |
+| **Waitlist** | Accept the place on the list if you want, write that letter, and **pay a deposit somewhere else by May 1**. Most waitlists move very little. |
+
+## Choosing by May 1
+
+1. What will each **really** cost for four years?
+2. Go back, or talk to two students there
+3. Imagine a rainy Tuesday in February, not move-in day
+4. Flip a coin. *Notice what you hoped for while it was in the air.*
+
+Then pay one deposit, and tell the others no, kindly. Someone's waiting for your place.
+
+## Keep going
+
+Colleges do take back offers if grades collapse. Finish well.
+
+## Look after yourself
+
+This year can get heavy. Agree on **one evening a week** when nobody in your family may say the word "college". If you feel low for more than a couple of weeks, talk to someone: a parent, a counselor, a doctor. In the US you can call or text **988** at any time.
+
+## Watch and read
+
+| | Good for |
+|---|---|
+| [College Essay Guy](https://www.youtube.com/results?search_query=College+Essay+Guy) | Finding a topic, essay examples, free worksheets |
+| [Khan Academy, college admissions](https://www.youtube.com/results?search_query=Khan+Academy+college+admissions) | The whole process, simply |
+| [Common App channel](https://www.youtube.com/results?search_query=Common+App+how+to+fill+out+application) | Filling in the form |
+| [Federal Student Aid](https://www.youtube.com/results?search_query=Federal+Student+Aid+FAFSA+how+to) | FAFSA, from the people who run it |
+| [Khan Academy, Digital SAT](https://www.youtube.com/results?search_query=Khan+Academy+digital+SAT) | Practice |
+
+- [College Scorecard](https://collegescorecard.ed.gov/), [BigFuture](https://bigfuture.collegeboard.org/), [Common App](https://www.commonapp.org/)
+- Book: *Who Gets In and Why* (Selingo)
+
+Be careful with videos titled "How I got into Harvard". One person's story isn't a method.

@@ -314,7 +314,7 @@ A short quotation or idea, and you say how far you agree. 40 minutes, no sources
 - Make up statistics. Graders can tell, and it isn't needed.
 - Repeat "this proves that X is important" after each example. *How* does it?
 === Unit 4 The Argument Essay/Example and Prompts
-> **Prompt:** The writer Ursula K. Le Guin and others have suggested that being uncomfortable is necessary for growth. Argue your position on the value of discomfort.
+> **Prompt:** It's often said that being uncomfortable is necessary for growth. Argue your position on the value of discomfort.
 
 ## A body paragraph
 
