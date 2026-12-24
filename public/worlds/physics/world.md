@@ -863,3 +863,13 @@ Twelve questions, 24 minutes. Use g = 10 m/s². Answers and reasons at the end.
 10. **d.** Less of its energy goes into spinning. Total energies are equal.
 11. **d.** Amplitude doesn't matter.
 12. **c.** 3/4 of water's 1000.
+=== Unit 9 The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Pound-coin-floating-in-mercury](https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg) | Alby | CC BY-SA 3.0 |
+| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
+| [ParabolicWaterTrajectory](https://commons.wikimedia.org/wiki/File:ParabolicWaterTrajectory.jpg) | GuidoB | CC BY-SA 3.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

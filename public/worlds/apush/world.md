@@ -137,7 +137,7 @@ Britain won the **French and Indian War** (1754-63), and a huge debt. So it ende
 - **Common Sense** (Paine, January 1776): plain words, why should an island rule a continent?
 - **Declaration of Independence:** natural rights, consent of the governed, straight from Locke
 
-![[declaration.jpg|The committee presents its draft]]
+![[declaration.jpg|The committee presents its draft, painted by John Trumbull in 1819, more than 40 years later]]
 
 ## Who won, and how?
 
@@ -353,7 +353,7 @@ Preachers like **Finney** taught that people can choose to be saved, and can per
 - **Radical Republicans:** army in the South, protect rights, impeach Johnson
 - **Freedmen's Bureau:** schools, food, help with contracts
 
-![[freedmen-voting.jpg|Men voting in New Orleans, 1867. About 2,000 Black men held office in these years.]]
+![[freedmen-voting.jpg|Freedmen voting in New Orleans, in an 1867 engraving. About 2,000 Black men held office in these years.]]
 
 ## Why it ended
 
@@ -908,3 +908,17 @@ Real exam questions come with a source. These are quicker, for checking what you
 10. **c.** Aid to stop communism from spreading in Europe.
 11. **a.** March 1965. (b) has the wrong date: it was 1964.
 12. **a.**
+=== Unit Review The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [The able doctor, or America swallowing the bitter draught (NYPL Hades-](https://commons.wikimedia.org/wiki/File:The_able_doctor%2C_or_America_swallowing_the_bitter_draught_%28NYPL_Hades-248165-425086%29_%28cropped%29.jpg) | Scan by NYPL | Public domain |
+| [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
+| [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
+| [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
+| [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
+| [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
+| [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

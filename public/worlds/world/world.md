@@ -793,3 +793,14 @@ Quick checks, without sources. Twelve questions, 12 minutes. On the real exam ea
 ## Answers
 
 1. **a.** 2. **b.** 3. **a.** The Pax Mongolica. 4. **d.** 5. **a.** Through Manila and Europe, since China collected taxes in silver. 6. **d.** 7. **c.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **c.** 11. **d.** 12. **c.**
+=== Unit Review The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
+| [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
+| [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
+| [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

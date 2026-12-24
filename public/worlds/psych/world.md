@@ -705,3 +705,11 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
 12. **c.** Something *added*.
 13. **a.** Strong, but a correlation. It never shows cause.
 14. **b.** (a) is random *sampling*.
+=== Unit 6 Research/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
