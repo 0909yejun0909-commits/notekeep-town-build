@@ -4,6 +4,7 @@ import { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef, us
 import { createRoot } from 'react-dom/client';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { remarkCallouts } from '@/lib/noteCallouts';
 import { remarkMarks } from '@/lib/noteMarks';
 import { safeUrl } from '@/lib/safeUrl';
 import { matchCommands, type SlashCommand } from '@/lib/slashCommands';
@@ -97,7 +98,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
       renderRaw: (el, src) => {
         const r = createRoot(el);
         r.render(
-          <ReactMarkdown remarkPlugins={[remarkGfm, remarkMarks]} urlTransform={safeUrl}>
+          <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl}>
             {src}
           </ReactMarkdown>,
         );

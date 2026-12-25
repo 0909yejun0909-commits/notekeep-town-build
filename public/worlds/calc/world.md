@@ -104,41 +104,577 @@ Cover the answers. Do them with a pencil.
 - Dropping "lim" too soon. Keep writing lim x→a until you've plugged in.
 - Writing "= ∞/∞". Never put that in an answer; graders take it as wrong notation.
 - Confusing f(2) with the limit at 2
-=== Unit 2 Derivatives/The Idea and the Definition
-A derivative is a **rate of change at one instant**: the slope of the tangent line.
+=== Unit 2 Derivatives/Lesson 1, How Fast Right Now
+A ball rolls down a ramp. After t seconds it has gone **t²** meters. So after 1 second it's gone 1 meter, after 2 seconds 4 meters, after 3 seconds 9 meters.
 
-![[tangent.svg|Slide the second point toward the first and the red line becomes the green one]]
+**How fast is it going at exactly t = 3?**
 
-## Two forms of the definition
+It's a strange question. Speed is distance over time, but at one instant no time passes and it covers no distance. That's 0 over 0. Yet a car's speedometer gives an answer every moment. In this lesson you'll work out how.
 
-- f ′(x) = lim h→0 of **[f(x + h) − f(x)] / h**
-- f ′(a) = lim x→a of **[f(x) − f(a)] / (x − a)**
+## Start with something you can do
 
-You'll mostly be asked to **recognize** them:
+You can find an *average* speed. From t = 3 to t = 4 the ball goes from 9 m to 16 m:
 
-> lim h→0 of [(2 + h)⁵ − 32]/h = ?
-> It's f ′(2) for f(x) = x⁵. So 5·2⁴ = **80**. No expanding.
+(16 − 9) / (4 − 3) = **7 m/s**
 
-## Average and instantaneous
+> [!question] Think first
+> Is 7 too fast or too slow for its speed at the instant t = 3?
 
-- **Average rate** on [a, b]: [f(b) − f(a)]/(b − a), a secant line
-- **Instantaneous rate** at a: f ′(a), a tangent line
+> [!answer]- Check
+> **Too fast.** The ball keeps speeding up, so over that second it was mostly going faster than it was at the start.
 
-> **From a table:** R(0) = 90, R(2) = 100. Estimate R′(1).
-> R′(1) ≈ (100 − 90)/(2 − 0) = **5 words per minute per minute**.
->
-> Show the subtraction *and* the division, and give units: **units of y over units of x**. If R is already "words per minute", R′ is "words per minute **per minute**". Many students lost this point in 2025.
+## Shrink the gap
 
-## Differentiable or not?
+One second is a long time. Try half a second. At t = 3.5 the ball's at 12.25 m:
 
-A function has **no derivative** at a corner, a cusp, a vertical tangent, or any break.
+(12.25 − 9) / 0.5 = **6.5 m/s**
 
-**Differentiable means continuous. Continuous does *not* mean differentiable** (think of |x| at 0).
+> [!question] Your turn
+> Do the same from t = 3 to t = 3.1. (3.1² = 9.61)
 
-## Tangent line
+> [!answer]- Check
+> (9.61 − 9) / 0.1 = 0.61 / 0.1 = **6.1 m/s**
 
-**y − f(a) = f ′(a)(x − a).** Leave it like this. You never need to simplify it.
-=== Unit 2 Derivatives/Rules to Know Cold
+| Gap | Average speed |
+|---|---|
+| 1 | 7 |
+| 0.5 | 6.5 |
+| 0.1 | 6.1 |
+| 0.01 | 6.01 |
+
+> [!question] What do you notice?
+> What number are these heading for? And look closely: how is each speed related to its gap?
+
+> [!answer]- Check
+> They're heading for **6**. And each one is **6 + the gap**: 6 + 1, 6 + 0.5, 6 + 0.1. Now we'll see why.
+
+## Do it for *any* gap
+
+Instead of picking gaps, call the gap **h**. The ball goes from 3² to (3 + h)²:
+
+[(3 + h)² − 9] / h
+
+1. Multiply out: (9 + 6h + h² − 9) / h
+2. The 9s cancel: (6h + h²) / h. *They have to: at zero gap the ball hasn't moved.*
+3. Divide by h: **6 + h**
+
+There's the pattern from the table. Now let the gap shrink to nothing, and 6 + h becomes **6**.
+
+We never divided by zero. We divided by h while it was still *something*, and only then asked where the answer was heading. That's all a limit is for.
+
+![[tangent.svg|On a graph: the red line through two points swings toward the green line, which touches at one]]
+
+> [!key] What you just found
+> The **derivative** at a point is what the average rate of change heads toward as the gap shrinks to 0.
+> In symbols: f ′(a) = lim h→0 of [f(a + h) − f(a)] / h
+> Read it aloud: "*change in f, over the gap, as the gap disappears.*"
+
+## Now you
+
+> [!question] Your turn
+> Same ball. How fast is it going at t = 5? Go through the three steps, don't guess from the pattern yet.
+
+> [!hint]- Stuck on the first line?
+> The ball goes from 25 to (5 + h)². Write [(5 + h)² − 25] / h and multiply out the square.
+
+> [!answer]- Check
+> [(5 + h)² − 25]/h = (25 + 10h + h² − 25)/h = (10h + h²)/h = 10 + h → **10 m/s**
+
+At t = 3 the speed was 6. At t = 5 it's 10. Do you see it? The speed is always **double the time**. Next lesson we'll prove that in one go.
+
+## Find the mistake
+
+> [!mistake] Sam writes:
+> "At h = 0 the formula gives 0/0, and you can't divide by zero, so the ball has no speed at t = 3."
+
+> [!answer]- What would you tell Sam?
+> Sam put in h = 0 **too early**. 0/0 doesn't mean "no answer". It means "simplify first". Once it's 6 + h, letting h go to 0 is easy.
+
+## Before you go
+
+Close the book for a minute and explain to someone, or to the wall: *how can something have a speed at a single instant?* If you get stuck partway, that's the part to reread.
+=== Unit 2 Derivatives/Lesson 2, A Shortcut and Why It Works
+> [!question] Warm up, from last time
+> Without looking: what does [f(x + h) − f(x)] / h measure, and what do we do with h?
+
+> [!answer]- Check
+> The average rate of change over a gap of h. We simplify, then let h shrink to 0.
+
+## All the points at once
+
+Last time you did t = 3, then started over for t = 5. Do it once with **x** in place of the number:
+
+[(x + h)² − x²] / h = (2xh + h²) / h = 2x + h → **2x**
+
+So the slope of x² at *any* x is 2x. That's a whole new function, written **f ′(x) = 2x** or **dy/dx = 2x**.
+
+## Look for the pattern
+
+> [!question] Your turn
+> Find the derivative of x³ the same way. You'll need (x + h)³ = x³ + 3x²h + 3xh² + h³.
+
+> [!hint]- What cancels?
+> The x³ goes. Then every term left has an h in it, so you can divide by h.
+
+> [!answer]- Check
+> (3x²h + 3xh² + h³)/h = 3x² + 3xh + h² → **3x²**
+
+So far: x² gives 2x, and x³ gives 3x².
+
+> [!question] Predict
+> What will x⁴ give? And xⁿ?
+
+> [!answer]- Check
+> **4x³**, and **n·xⁿ⁻¹**. The power comes down in front, and the power drops by one.
+
+## But *why* does the power come down?
+
+Think of (x + h)⁴ as four brackets multiplied: (x + h)(x + h)(x + h)(x + h).
+
+To get a term with exactly **one** h, take h from one bracket and x from the other three: h·x³. You can choose that bracket in **4 ways**. So there are four of them: 4x³h.
+
+Terms with two or more h's still have an h left after dividing, so they vanish. Only the "one h" terms survive.
+
+**That's where the 4 and the 3 come from:** four ways to choose, three x's left over.
+
+## Two rules you can see without proof
+
+- **5x²** is 5 times as tall as x² everywhere, so it's 5 times as steep: 5·2x = 10x
+- **x² + 7** is x² slid up. Sliding a hill doesn't change how steep it is. The 7 disappears.
+
+## Together, then alone
+
+**One done for you.** y = 4x³ − 5x + 9
+
+- 4x³ → 4·3x² = 12x²
+- −5x is −5x¹ → −5·1·x⁰ = −5. *(A line with slope −5 has slope −5!)*
+- 9 → 0
+- y′ = **12x² − 5**
+
+**One half done.** y = 2x⁵ + 3x² − x
+
+> [!question] Fill the gaps
+> 2x⁵ → __·x⁴  ·  3x² → __  ·  −x → __
+
+> [!answer]- Check
+> 10x⁴, 6x, −1. So y′ = 10x⁴ + 6x − 1.
+
+**One to do alone.** y = √x + 4/x²
+
+> [!hint]- There are no powers here!
+> There are, in disguise. √x = x^(1/2), and 4/x² = 4x⁻². Rewrite *first*, then use the rule.
+
+> [!answer]- Check
+> y = x^(1/2) + 4x⁻²
+> y′ = ½·x^(−1/2) + 4·(−2)·x⁻³ = **1/(2√x) − 8/x³**
+> Watch the last power: one less than −2 is −3, not −1.
+
+## Find the mistake
+
+> [!mistake] Priya writes:
+> "The derivative of 3ˣ is x·3ˣ⁻¹, by the power rule."
+
+> [!answer]- What went wrong?
+> The power rule needs a **variable base** and a **constant power**, like x³. Here it's the other way around: the *power* changes. That "four brackets" argument makes no sense for 3ˣ, so the rule doesn't apply. You'll meet these in Lesson 4.
+
+## Practice, getting harder
+
+> [!question] 1.
+> y = x⁶ − 2x³ + x − 8
+
+> [!answer]- Check
+> 6x⁵ − 6x² + 1
+
+> [!question] 2.
+> y = (x² + 1)/x
+
+> [!answer]- Check
+> Split the fraction first: x + x⁻¹. Then y′ = **1 − 1/x²**.
+> If you reached for a complicated rule, notice that dividing first made it easy.
+
+> [!question] 3.
+> Where does y = x³ − 12x have a flat tangent line?
+
+> [!answer]- Check
+> "Flat" means slope 0. y′ = 3x² − 12 = 0 → x² = 4 → **x = 2 and x = −2**.
+
+> [!question] 4. Exam style
+> lim h→0 of [(2 + h)⁵ − 32] / h = ?
+
+> [!hint]- Don't multiply it out
+> Compare it with the definition in Lesson 1. What's f? What's a?
+
+> [!answer]- Check
+> It's the definition with f(x) = x⁵ and a = 2, since 2⁵ = 32. So it equals f ′(2) = 5·2⁴ = **80**.
+=== Unit 2 Derivatives/Lesson 3, Products and Quotients
+> [!question] Warm up
+> Differentiate 7x⁴ − 3/x.
+
+> [!answer]- Check
+> 28x³ + 3/x². *(−3x⁻¹ → +3x⁻²)*
+
+## A tempting idea
+
+The derivative of a *sum* is the sum of the derivatives. So maybe the derivative of a *product* is the product of the derivatives?
+
+Don't trust it. **Test it** on something you already know. Take x · x², which is x³.
+
+> [!question] Your turn
+> What's the derivative of x³? What do you get by multiplying the derivatives of x and x² instead?
+
+> [!answer]- Check
+> The truth is 3x². Multiplying gives 1 · 2x = **2x**. Not the same, so the idea is wrong.
+
+This is a good habit for life in math: when unsure of a rule, try it on an easy case.
+
+## What really happens
+
+Picture a rectangle with sides f and g. Its area is f × g. Now both sides grow a little.
+
+![[product-strips.svg|Where does the new area come from?]]
+
+> [!question] Look at the picture
+> Name the pieces of *new* area. Which one hardly matters when the growth is tiny?
+
+> [!answer]- Check
+> A strip g × Δf on the side, a strip f × Δg along the bottom, and a corner Δf × Δg. If each side grows by 0.001, the corner is 0.000001. It vanishes.
+
+So the rate the area grows is made of the two strips:
+
+> [!key] Product rule
+> (f·g)′ = **f ′·g + f·g′**
+> "One changes while the other stands still, then swap."
+
+Check it on x · x²: 1·x² + x·2x = 3x² ✓
+
+## Together, then alone
+
+**Done for you.** y = x²·(3x + 1)
+
+- f = x², so f ′ = 2x. g = 3x + 1, so g′ = 3.
+- y′ = 2x(3x + 1) + x²·3 = 6x² + 2x + 3x² = **9x² + 2x**
+- *Check:* multiply out first: 3x³ + x² → 9x² + 2x ✓
+
+> [!question] Your turn
+> y = (x³ + 2)(5x − 4). Write f, f ′, g and g′ before anything else. Don't simplify at the end.
+
+> [!answer]- Check
+> f ′ = 3x², g′ = 5. y′ = **3x²(5x − 4) + (x³ + 2)·5**. On the exam you can stop right there.
+
+## Quotients, without memorizing anything new
+
+Let q = f/g. Then **q·g = f**. That's a product, and you know what to do:
+
+1. q′g + qg′ = f ′
+2. q′ = (f ′ − q·g′)/g
+3. Put q = f/g back in, and tidy up:
+
+> [!key] Quotient rule
+> (f/g)′ = **(f ′·g − f·g′) / g²**
+> It's the product rule with a minus sign, over g². The order matters, because of that minus.
+
+> [!question] Your turn
+> y = x/(x + 1)
+
+> [!hint]- Set it out
+> f = x, f ′ = 1. g = x + 1, g′ = 1. Put brackets around everything.
+
+> [!answer]- Check
+> [1·(x + 1) − x·1]/(x + 1)² = **1/(x + 1)²**
+> It's always positive. Does that make sense? As x grows, x/(x + 1) creeps up toward 1, so yes.
+
+## Find the mistake
+
+> [!mistake] Leo differentiates (3x − 1)/(x² + 2):
+> [3·x² + 2 − 3x − 1·2x] / (x² + 2)²
+
+> [!answer]- Two things are missing. Which?
+> **Brackets.** It should be [3**(**x² + 2**)** − **(**3x − 1**)**(2x)]/(x² + 2)². Without them, the 3 only multiplies x², and the minus sign only reaches 3x. This is the most common way to lose this point.
+
+## The way it's really tested
+
+No formulas this time, only a table:
+
+| x | f | f ′ | g | g′ |
+|---|---|---|---|---|
+| 3 | 2 | 5 | −1 | 4 |
+
+> [!question] Exam style
+> (a) If h = f·g, find h′(3). (b) If k = f/g, find k′(3).
+
+> [!hint]- How to start
+> Write the rule in letters first. Then replace each letter with its number.
+
+> [!answer]- Check
+> (a) f ′g + fg′ = 5(−1) + 2(4) = **3**
+> (b) (f ′g − fg′)/g² = [5(−1) − 2(4)]/(−1)² = **−13**
+
+> [!question] One step further
+> If m(x) = x²·f(x), find m′(3).
+
+> [!answer]- Check
+> The product is x² times f. m′ = 2x·f + x²·f ′ = 6·2 + 9·5 = **57**
+
+## Before you go
+
+Draw the growing rectangle from memory and use it to explain the product rule. If you can draw it, you never have to memorize it.
+=== Unit 2 Derivatives/Lesson 4, Sines and Exponentials
+> [!question] Warm up
+> If f(2) = 3, f ′(2) = −1, g(2) = 4 and g′(2) = 6, what's (f·g)′(2)?
+
+> [!answer]- Check
+> (−1)(4) + (3)(6) = **14**
+
+## Read a derivative off a graph
+
+You can't use brackets and powers on sin x. But you can *look* at its slope.
+
+![[sine-slopes.svg|Top: sin x with its slope marked. Bottom: those slopes, plotted.]]
+
+> [!question] Look at the green dots
+> At x = 0 the slope is 1. At the top of the hill it's 0. Then −1, 0, and 1 again. Which function goes 1, 0, −1, 0, 1?
+
+> [!answer]- Check
+> **cos x.** So the derivative of sin x is **cos x**.
+
+> [!question] Now without a picture
+> cos x starts at the top of a hill at x = 0, then goes *down*. So is its derivative sin x or −sin x?
+
+> [!answer]- Check
+> **−sin x.** Just after 0, cos is falling, so its slope must be negative, and sin x is positive there. You need the minus.
+
+That picture is worth more than the rule. If you ever forget which one has the minus sign, ask: *is it going up or down just after 0?*
+
+## The function that is its own slope
+
+Try 2ˣ. The gap formula gives:
+
+(2^(x+h) − 2ˣ)/h = 2ˣ · **(2ʰ − 1)/h**
+
+The part in bold has no x in it. It's just a number. With a calculator and h = 0.001:
+
+| Base | (baseʰ − 1)/h |
+|---|---|
+| 2 | about 0.69 |
+| 3 | about 1.10 |
+
+So the slope of 2ˣ is 0.69 times its height, and the slope of 3ˣ is 1.10 times its height.
+
+> [!question] Think
+> Somewhere between 2 and 3 there must be a base where the number is *exactly 1*. What would be special about it?
+
+> [!answer]- Check
+> Its slope would **equal its height**, everywhere. That base is **e ≈ 2.718**, and that's what e is *for*. The derivative of eˣ is eˣ.
+
+And 0.69 and 1.10? They're ln 2 and ln 3. So the derivative of **aˣ is aˣ · ln a**.
+
+## The logarithm
+
+ln x undoes eˣ, so its graph is the same curve flipped over the line y = x. Flipping swaps "up" and "across", so it turns a slope of m into 1/m.
+
+At the point where ln x is at (x, y), eˣ had height x, so it had slope x. Flipped, that's **1/x**.
+
+> [!key] The ones to know
+> sin x → cos x  ·  cos x → −sin x  ·  eˣ → eˣ  ·  ln x → 1/x  ·  aˣ → aˣ ln a
+
+## Where tan comes from
+
+> [!question] Your turn
+> tan x = sin x / cos x. Use the quotient rule. (sin²x + cos²x = 1)
+
+> [!answer]- Check
+> [cos x·cos x − sin x·(−sin x)]/cos²x = (cos²x + sin²x)/cos²x = 1/cos²x = **sec²x**
+> You've just *made* a rule other people memorize.
+
+## Practice, getting harder
+
+> [!question] 1.
+> y = 3 sin x − 2eˣ + ln x
+
+> [!answer]- Check
+> 3 cos x − 2eˣ + 1/x
+
+> [!question] 2.
+> y = x²·eˣ
+
+> [!answer]- Check
+> Product: 2x·eˣ + x²·eˣ, or eˣ(x² + 2x)
+
+> [!question] 3.
+> y = ln x / x
+
+> [!answer]- Check
+> [(1/x)·x − ln x·1]/x² = **(1 − ln x)/x²**
+
+> [!question] 4. Exam style
+> Find the tangent line to y = eˣ·cos x at x = 0.
+
+> [!hint]- What does a line need?
+> A point and a slope. Find y at 0, then y′ at 0.
+
+> [!answer]- Check
+> Point: e⁰·cos 0 = 1, so (0, 1).
+> y′ = eˣ cos x − eˣ sin x. At 0: 1 − 0 = 1.
+> Line: **y − 1 = 1(x − 0)**, or y = x + 1.
+=== Unit 2 Derivatives/Lesson 5, What It Means
+You can calculate derivatives. This lesson is about *understanding* them, which is what the free-response questions ask for.
+
+> [!question] Warm up
+> Derivative of x·sin x?
+
+> [!answer]- Check
+> sin x + x cos x
+
+## A tank with a leak
+
+W(t) is the liters of water in a tank after t minutes. You don't get a formula, only this:
+
+| t (min) | 0 | 4 | 10 | 12 |
+|---|---|---|---|---|
+| W (L) | 80 | 68 | 41 | 35 |
+
+> [!question] Before calculating
+> Will W′(7) be positive or negative? What are its units?
+
+> [!answer]- Check
+> **Negative**, since the water's going down. Units: **liters per minute**, always "units of the output per unit of the input".
+
+> [!question] Your turn
+> Estimate W′(7) as well as the table allows.
+
+> [!hint]- Which two columns?
+> The closest ones on each side of 7.
+
+> [!answer]- Check
+> (41 − 68)/(10 − 4) = −27/6 = **−4.5 liters per minute**
+> Show the subtraction *and* the division. On the exam, "−4.5" alone gets no credit.
+
+## Say it in words
+
+A good sentence has four parts: **when, what, which way, how fast**.
+
+> "At t = 7 minutes, the amount of water in the tank is **decreasing** at a rate of about 4.5 liters per minute."
+
+> [!question] Your turn
+> T(h) is the temperature in °C at a height of h kilometers. What does T ′(3) = −6.5 mean?
+
+> [!answer]- Check
+> "At a height of 3 km, the temperature is **falling by about 6.5 °C for each kilometer** you go up." Not "per hour": time isn't in this problem.
+
+> [!mistake] Ana writes:
+> "W′(7) = −4.5 means there are −4.5 liters in the tank at 7 minutes."
+
+> [!answer]- What did Ana mix up?
+> The **amount** and the **rate**. W(7) is how much there is. W′(7) is how quickly that's changing.
+
+## Using a slope to look ahead
+
+> [!question] Think it through
+> At t = 10 there are 41 liters, and suppose W′(10) = −3. About how much is left at t = 10.5?
+
+> [!answer]- Check
+> Half a minute at −3 liters a minute is −1.5. So about 41 − 1.5 = **39.5 liters**.
+> You just used the **tangent line**: W ≈ 41 + (−3)(t − 10).
+
+> [!key] Tangent line at x = a
+> y − f(a) = f ′(a)(x − a)
+> "Start at the point, then move along the slope."
+
+## When there is no derivative
+
+Zoom in on a smooth curve and it starts to look like a straight line. That line's slope is the derivative. So ask: *if I zoom in here, do I see a line?*
+
+> [!question] Your turn
+> Zoom in on y = |x| at x = 0. What do you see? Is it continuous there?
+
+> [!answer]- Check
+> Still a **corner**, however far you zoom. The slope is −1 on the left and +1 on the right, so there's **no derivative**. But the graph has no break, so it *is* continuous.
+
+So: having a derivative means it's continuous, but not the other way around. There's also no derivative at a break, or where the graph goes straight up.
+
+## Exam style
+
+> [!question] Make it smooth
+> f(x) = x² for x ≤ 1, and f(x) = mx + b for x > 1. Find m and b so that f has a derivative at x = 1.
+
+> [!hint]- Two things have to match
+> The pieces must meet (same height), and be equally steep (same slope).
+
+> [!answer]- Check
+> Same slope at 1: 2x = 2, so **m = 2**.
+> Same height at 1: 1 = m + b = 2 + b, so **b = −1**.
+> The line is y = 2x − 1, which is the *tangent line* to x² at 1. Of course it is!
+=== Unit 2 Derivatives/Unit 2 Check
+Ten questions, mixed on purpose. On the exam nobody tells you which rule to use, so choosing *is* the skill. Do each on paper before opening it.
+
+> [!question] 1.
+> y = 6√x − 2/x
+
+> [!answer]- Check
+> 6x^(1/2) − 2x⁻¹ → **3/√x + 2/x²**. Missed it? Lesson 2, rewriting powers.
+
+> [!question] 2.
+> y = eˣ sin x
+
+> [!answer]- Check
+> **eˣ sin x + eˣ cos x**. Missed it? Lesson 3.
+
+> [!question] 3.
+> y = (2x + 1)/(x − 3)
+
+> [!answer]- Check
+> [2(x − 3) − (2x + 1)]/(x − 3)² = **−7/(x − 3)²**. If you got −5, you lost the brackets.
+
+> [!question] 4.
+> lim h→0 of [ln(3 + h) − ln 3]/h
+
+> [!answer]- Check
+> It's the derivative of ln x at 3: **1/3**. Lesson 1, "what you just found".
+
+> [!question] 5.
+> f(1) = 4 and f ′(1) = −2. If h(x) = f(x)/x, find h′(1).
+
+> [!answer]- Check
+> (f ′·x − f·1)/x² = (−2·1 − 4)/1 = **−6**
+
+> [!question] 6.
+> P(t) is the number of people in line t minutes after opening. Explain P′(20) = 3.
+
+> [!answer]- Check
+> "20 minutes after opening, the line is **growing by about 3 people per minute**." Did you say when, what, which way, and how fast?
+
+> [!question] 7.
+> At which x is the tangent to y = x³ − 3x² parallel to the line y = 9x + 2?
+
+> [!answer]- Check
+> Parallel means the same slope. 3x² − 6x = 9 → x² − 2x − 3 = 0 → (x − 3)(x + 1) = 0 → **x = 3 and x = −1**
+
+> [!question] 8.
+> Use the tangent line to y = √x at x = 25 to estimate √26.
+
+> [!answer]- Check
+> Slope 1/(2·5) = 0.1. So √26 ≈ 5 + 0.1(1) = **5.1**. (Really 5.099.)
+
+> [!question] 9. True or false
+> If f is continuous at 2, then f ′(2) exists.
+
+> [!answer]- Check
+> **False.** |x − 2| is continuous with a corner at 2.
+
+> [!question] 10. The hard one
+> f(x) = x² + 1 for x < 2, and ax + b for x ≥ 2. Find a and b so f ′(2) exists.
+
+> [!answer]- Check
+> Slopes: 2x at 2 is 4, so **a = 4**. Heights: 5 = 4·2 + b, so **b = −3**.
+
+## How did it go?
+
+- **9 or 10:** go on to Unit 3. Come back and redo three of these in a week.
+- **6 to 8:** redo the lessons named beside what you missed, then those questions again *tomorrow*.
+- **5 or fewer:** no problem, go through Lessons 2 and 3 again with a pencil. Reading them isn't enough.
+=== Unit 2 Derivatives/One-Page Summary
+For looking things up, after the lessons.
+
 | f | f ′ |
 |---|---|
 | xⁿ | n·xⁿ⁻¹ |
@@ -179,35 +715,6 @@ A function has **no derivative** at a corner, a cusp, a vertical tangent, or any
 > f ′g + fg′ = 5(−1) + 2(4) = **3**
 
 These come up every year. Write the rule first, then the numbers.
-=== Unit 2 Derivatives/Practice and Answers
-1. y = 4x³ − 2x + 7
-2. y = eˣ·cos x
-3. y = (3x − 1)/(x² + 2)
-4. y = 6√x − 2/x
-5. Tangent line to y = x³ at x = 2
-6. lim h→0 of [ln(3 + h) − ln 3]/h
-7. Where does y = x³ − 12x have a horizontal tangent?
-8. f(1) = 4, f ′(1) = −2. If h(x) = x²·f(x), find h′(1).
-9. Is f(x) = |x − 3| differentiable at 3? Why?
-
-## Answers
-
-1. 12x² − 2
-2. eˣ cos x − eˣ sin x
-3. [3(x² + 2) − (3x − 1)(2x)]/(x² + 2)²
-4. 3/√x + 2/x²
-5. Point (2, 8), slope 12: y − 8 = 12(x − 2)
-6. The derivative of ln x at 3: **1/3**
-7. 3x² − 12 = 0: x = ±2
-8. 2x·f + x²·f ′ = 2(4) + 1(−2) = **6**
-9. No. The slope is −1 from the left and +1 from the right: a corner.
-
-## Common mistakes
-
-- (fg)′ = f ′g′. It's **not**.
-- Forgetting parentheses in the quotient rule, so the minus sign only hits one term
-- Differentiating eˣ as x·eˣ⁻¹. The power rule is for a *variable base*.
-- Giving a slope when they ask for a **line**, or the other way around
 === Unit 3 Chain Rule and Friends/The Chain Rule
 For a function inside a function: **derivative of the outside (leave the inside alone), times derivative of the inside.**
 

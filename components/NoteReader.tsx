@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { remarkCallouts } from '@/lib/noteCallouts';
 import type { Element, ElementContent } from 'hast';
 import { safeUrl } from '@/lib/safeUrl';
 import type { NoteRef, VaultHandle } from '@/lib/types';
@@ -272,6 +273,23 @@ const READER_CSS = `
     margin: 4px 0 12px; padding: 6px 12px; border-left: 3px solid ${INK_LINE}; background: rgba(120, 80, 30, 0.07); break-inside: avoid;
   }
   .note-prose blockquote > :last-child { margin-bottom: 0; }
+  .callout { margin: 6px 0 14px; padding: 7px 12px 8px; border: 2px solid ${INK_LINE}; background: rgba(255, 250, 235, 0.6); break-inside: avoid; }
+  .callout > :last-child { margin-bottom: 0; }
+  .callout-title { font-weight: 700; margin-bottom: 4px; break-after: avoid; }
+  .callout-question { border-color: #3d6fb4; background: rgba(61, 111, 180, 0.1); }
+  .callout-question > .callout-title { color: #2f5a96; }
+  .callout-mistake, .callout-warning { border-color: #bf4338; background: rgba(191, 67, 56, 0.09); }
+  .callout-mistake > .callout-title, .callout-warning > .callout-title { color: #9d3027; }
+  .callout-tip, .callout-key { border-color: #3f8a46; background: rgba(63, 138, 70, 0.1); }
+  .callout-tip > .callout-title, .callout-key > .callout-title { color: #2f6b35; }
+  details.callout { padding: 0; border-style: dashed; background: none; }
+  details.callout > :not(summary) { margin-left: 12px; margin-right: 12px; }
+  details.callout > :last-child:not(summary) { margin-bottom: 9px; }
+  details.callout > summary { margin: 0; padding: 6px 12px; cursor: pointer; user-select: none; list-style: none; }
+  details.callout > summary::before { content: '▸ '; }
+  details.callout[open] > summary::before { content: '▾ '; }
+  details.callout[open] > summary { margin-bottom: 4px; }
+  details.callout > summary:hover { background: rgba(120, 80, 30, 0.12); }
   .note-prose table { border-collapse: collapse; margin: 4px 0 12px; font-size: 14px; line-height: 1.4; break-inside: avoid; max-width: 100%; }
   .note-prose th, .note-prose td { border: 1px solid ${INK_LINE}; padding: 3px 8px; text-align: left; vertical-align: top; }
   .note-prose th { background: ${INK_WASH}; font-weight: 700; }
@@ -481,6 +499,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   const overlayRef = useRef<HTMLDivElement>(null);
   const pagesRef = useRef<HTMLDivElement>(null);
   const [page, setPage] = useState(0);
+  const [folds, setFolds] = useState(0);
   const [pageCount, setPageCount] = useState(1);
 
   // Editing pages: one page is one screenful of the editor, a whole number of lines.
@@ -721,7 +740,16 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     const p = Math.min(page, count - 1);
     if (p !== page) setPage(p);
     el.style.transform = `translateX(${-p * PAGE_STRIDE}px)`;
-  }, [content, page, editing]);
+  }, [content, page, editing, folds]);
+
+  // Opening a folded answer makes the note longer, so its pages are counted again.
+  useEffect(() => {
+    const el = pagesRef.current;
+    if (!el || editing) return;
+    const onFold = () => setFolds((n) => n + 1);
+    el.addEventListener('toggle', onFold, true);
+    return () => el.removeEventListener('toggle', onFold, true);
+  }, [content, editing]);
 
   // ---- Highlight and underline while reading ----
 
@@ -1126,7 +1154,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                 {status === 'loading' && <p style={{ color: INK_SOFT }}>Opening…</p>}
                 {status === 'error' && <p style={{ color: INK_SOFT }}>{errorText ?? 'Could not read this note.'}</p>}
                 {content && (
-                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkMarks]} urlTransform={safeUrl} components={components}>
+                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
                     {content}
                   </ReactMarkdown>
                 )}
@@ -1324,7 +1352,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                 </div>
                 <div ref={previewRef} className="note-scroll note-prose">
                   <NoteTitle title={note.title} rename={vault?.renameNote ? renameTo : undefined} />
-                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkMarks]} urlTransform={safeUrl} components={components}>
+                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
                     {previewMap.text}
                   </ReactMarkdown>
                 </div>

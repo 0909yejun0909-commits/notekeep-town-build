@@ -504,6 +504,148 @@ One button for "get ready to score", one for "score". Behind them the code raise
 ## Git, the short version
 
 Commit when something works. Make a tag before each event (`event1-ready`). Never "just quickly" change the main branch in the queue without running it on blocks.
+=== Unit 6 Programming/Lesson, Be the Controller
+Most people meet PID as a formula, change numbers until the robot stops shaking, and never learn why it worked. Here you'll do the controller's job by hand for a few steps. Each part of PID will turn up because you *need* it.
+
+You'll want paper and a calculator.
+
+## The job
+
+An elevator is at **0 cm**. You want it at **100 cm**. You choose the motor power, from −1 to 1. At full power it rises **20 cm per step**, at half power 10 cm, and so on.
+
+> [!question] Think first
+> The simplest plan: full power until it reaches 100, then off. What goes wrong on a real robot?
+
+> [!answer]- Check
+> It arrives at top speed, and a heavy carriage doesn't stop at once, so it sails past. Then what? Full power down, past again... This is called *bang-bang* control, and it shakes itself to pieces.
+
+## A better idea: ease off as you get close
+
+Let the power depend on how far you still have to go. That distance is the **error**:
+
+error = target − where you are
+
+power = 0.01 × error
+
+At 0 cm the error is 100, so power is 1.0. It moves 20 cm.
+
+> [!question] Your turn
+> Now it's at 20 cm. Work out the error, the power, and where it ends up. Then do one more step.
+
+> [!answer]- Check
+> | At | Error | Power | Moves | Ends at |
+> |---|---|---|---|---|
+> | 0 | 100 | 1.00 | 20 | 20 |
+> | 20 | 80 | 0.80 | 16 | 36 |
+> | 36 | 64 | 0.64 | 12.8 | 48.8 |
+> | 48.8 | 51.2 | 0.51 | 10.2 | 59 |
+
+Quick at first, gentle at the end. That's **P**, for *proportional*, and the 0.01 is called **kP**.
+
+> [!question] Predict
+> What if kP were 0.02? What about 0.002?
+
+> [!answer]- Check
+> **0.02:** stronger, so it gets there sooner. (Power can't go above 1, so the first steps look the same.) **0.002:** full of good intentions, but only 0.2 power at the very start. It crawls.
+
+## Now add gravity
+
+We forgot something. An elevator is heavy. Say it takes **0.2 power just to hold it still**. With less than that, it sinks.
+
+> [!question] Think it through
+> Same rule, power = 0.01 × error. At what height does it *stop rising*?
+
+> [!hint]- When does it stop?
+> When the power is exactly enough to hold it, and no more: 0.01 × error = 0.2.
+
+> [!answer]- Check
+> error = 20, so it stops at **80 cm**. Twenty short, and it stays there.
+> It can't do better: any closer, and P asks for less power than gravity needs.
+
+This happens on real robots constantly: "*It always stops a bit low.*"
+
+> [!question] What would you try?
+> Your teammate says, "Raise kP." If kP were 0.1, how far short would it stop? Is there a catch?
+
+> [!answer]- Check
+> 0.1 × error = 0.2 → error = **2 cm**. Better! But now 10 cm away it already uses full power, so it races in and overshoots, then drops, then races up again. Raising P to beat gravity swaps "too low" for "shaking".
+
+## The right fix
+
+You already *know* gravity needs 0.2. So don't wait for an error to tell you. Just add it, always:
+
+power = **0.2** + 0.01 × error
+
+> [!question] Check it
+> What's the power at 100 cm, when the error is 0?
+
+> [!answer]- Check
+> 0.2 + 0 = **0.2**, exactly enough to hold it. It stays at 100.
+
+> [!key] Feedforward and feedback
+> **Feedforward** is what you know beforehand (gravity, friction, the speed you want). **Feedback** (PID) fixes what you couldn't know. Let feedforward do most of the work.
+> The 0.2 is called **kG**.
+
+![[ff-pid.svg|Your 0.2 is the top path. Your 0.01 × error is the bottom path.]]
+
+## Where D comes in
+
+A real carriage has weight, so it keeps moving after the power drops. Suppose it's 5 cm from the target and rising fast.
+
+> [!question] Think
+> P only sees "5 cm to go" and says *push up a little*. What would *you* do, seeing how fast it's moving?
+
+> [!answer]- Check
+> Brake. You looked at the **speed**, not only the distance. That's **D**: it pushes against fast movement, and does nothing when it's still.
+
+And **I**? It adds up error over time, to beat a small leftover error. You fixed that properly with kG. Most FRC teams leave I at zero, since it keeps pushing after it should have stopped.
+
+## Now diagnose
+
+Each of these comes from a real kind of problem. Decide *what you'd change first, and why*, then check.
+
+> [!question] 1.
+> The arm rises smoothly, stops 4 degrees low, and stays there.
+
+> [!answer]- Check
+> Holding still with an error means it lacks steady power: **kG is too small**. Not P.
+
+> [!question] 2.
+> It reaches the target, goes past, comes back, goes past, in smaller and smaller swings.
+
+> [!answer]- Check
+> Arriving too fast. **Lower P**, or add **a little D**.
+
+> [!question] 3.
+> When enabled, it slams *down* at full power, away from the target.
+
+> [!answer]- Check
+> **Disable!** The motor or the sensor is reversed. Error grows, so power grows, so error grows. No gain can fix a wrong sign. Move it by hand and watch the sensor's number.
+
+> [!question] 4.
+> It sits at the target, but buzzes.
+
+> [!answer]- Check
+> Too much **D** on a noisy sensor, or P so high that tiny errors matter. Halve D first.
+
+> [!question] 5. The tricky one
+> Perfect all morning. After lunch it stops 3 cm low, and nobody touched the code.
+
+> [!answer]- Check
+> The code didn't change, but the robot did. A tired **battery** gives less push for the same power, or something's rubbing. Check the battery first. (Better: ask for **volts**, not a fraction of whatever the battery has.)
+
+## Try it for real
+
+1. All gains at zero. Raise **kG** until the elevator floats when you let go
+2. Raise **P** until it arrives briskly
+3. Overshoots? A little **D**
+4. **Before each change, say what you expect to happen.** If you're wrong, stop and find out why. That sentence is the difference between tuning and guessing.
+
+Then use [[Tuning PID]] as your checklist in the pit.
+
+## Before you go
+
+Explain to a teammate, without the words P, I or D: *why does an elevator stop low, and why isn't "turn it up" the answer?*
 === Unit 6 Programming/Tuning PID
 PID moves something to a target and holds it there. Each loop it looks at the **error**: target minus where you are.
 
