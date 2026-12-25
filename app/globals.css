@@ -72,3 +72,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Formulas in notes (lib/noteMath.ts): the browser's own math, in STIX Two Math on every computer. */
+@font-face {
+  font-family: 'Note Math';
+  src: url('/fonts/STIXTwoMath.woff2') format('woff2');
+  font-display: swap;
+}
+.note-math { font-style: normal; white-space: normal; }
+.note-math math { font-family: 'Note Math', 'STIX Two Math', 'Cambria Math', math; font-size: 1.06em; }
+.note-math math.tall { padding-block: 0.22em; }
+.note-math-block { display: block; text-align: center; margin: 6px 0; }

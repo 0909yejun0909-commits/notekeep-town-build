@@ -3,6 +3,7 @@ import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import type { Nodes, Parent } from 'mdast';
 import { markTag, PHRASING_PARENTS, remarkMarks, type Range } from './noteMarks';
+import { remarkMath } from './noteMath';
 
 // The note editor shows a note without its highlight and underline tags (<mark ...>, <u>):
 // they're drawn as colour behind the words instead. Everything else, Markdown included, shows
@@ -19,7 +20,7 @@ export type Layout = {
   marks: { kind: 'hl' | 'u'; start: number; end: number; hl?: string; hex?: string }[]; // shown text marked, in the note
 };
 
-const parser = unified().use(remarkParse).use(remarkGfm);
+const parser = unified().use(remarkParse).use(remarkGfm).use(remarkMath);
 const applyMarks = remarkMarks();
 
 // The same tags the note never shows as text (lib/noteMarks.ts tokenize()): inline HTML in

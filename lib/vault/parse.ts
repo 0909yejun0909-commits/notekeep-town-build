@@ -1,3 +1,4 @@
+import { plainMath } from '@/lib/noteMath';
 import type { House, NoteRef, Region, Room, WorldModel } from '@/lib/types';
 import { BIOMES, FOOTPRINT, FURNITURE, hash } from '@/lib/types';
 import {
@@ -260,7 +261,7 @@ export async function parseVault(
       title: titleOf(path),
       furniture: FURNITURE[hash(path) % FURNITURE.length],
       gx: 0, gy: 0,
-      preview: plainPreview(heads[i]),
+      preview: plainPreview(plainMath(heads[i])),
     });
   });
 

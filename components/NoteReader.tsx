@@ -4,11 +4,13 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { remarkCallouts } from '@/lib/noteCallouts';
+import { remarkMath } from '@/lib/noteMath';
 import type { Element, ElementContent } from 'hast';
 import { safeUrl } from '@/lib/safeUrl';
 import type { NoteRef, VaultHandle } from '@/lib/types';
 import { useVault } from '@/lib/vault/open';
 import { bus } from '@/game/bus';
+import { fitPage } from '@/lib/fitPage';
 import { noteProgress, noteSaved } from '@/lib/walletStore';
 import {
   HIGHLIGHTS,
@@ -43,28 +45,39 @@ import type { EditorState } from './richNote/editor';
 
 const VIDEO_EXT = ['mp4', 'webm', 'ogg', 'mov'];
 
-// Book art geometry. The panel is the 224x144 book rect scaled 4x; these are the
-// text-safe areas inside the two pages' printed ornaments, in panel pixels.
-const PANEL_W = 896;
-const PANEL_H = 576;
-const PAGES_LEFT = 68;
-const PAGES_TOP = 76;
-const PAGES_W = 754;
-const PAGES_H = 400;
-const SPINE_GAP = 140;
-const PAGE_STRIDE = PAGES_W + SPINE_GAP; // one "turn" = two columns + one gap
-const BAR_GAP = 10;
+const BAR_GAP = 8;
 const BAR_H = 50;
 const EDIT_LINE = 21; // .note-editor's line-height: edit pages turn by whole lines
 
-// The panel is laid out at 4x and then scaled to the biggest whole multiple of the art that
-// fits the window, so every art pixel stays square.
+// The book is drawn as big as the window allows, in quarter steps of a screen pixel so its art
+// stays crisp, and the text keeps an ordinary reading size: a bigger book holds more, not bigger, words.
 const ART_W = 224;
 const ART_H = 144;
-function bookZoom(): number {
+type Book = { k: number; w: number; h: number; left: number; top: number; pagesW: number; pagesH: number; gap: number; stride: number; text: number };
+
+// Measured on the art, in its own pixels: the room for text inside the two pages' printed ornaments.
+function bookAt(k: number): Book {
+  const pagesW = Math.round(197.5 * k);
+  const gap = Math.round(23.5 * k);
+  return {
+    k,
+    w: ART_W * k,
+    h: ART_H * k,
+    left: Math.round(13.5 * k),
+    top: Math.round(16.5 * k),
+    pagesW,
+    pagesH: Math.round(105.5 * k),
+    gap,
+    stride: pagesW + gap, // one "turn" = two columns + one gap
+    text: k < 4.5 ? 14.5 : k < 6 ? 15 : 16,
+  };
+}
+
+function bookFit(): Book {
   // The control plank hangs below the book, so it counts towards the height.
-  const fit = Math.floor(Math.min((window.innerWidth - 32) / ART_W, (window.innerHeight - 32) / (ART_H + (BAR_GAP + BAR_H) / 4)));
-  return Math.min(6, Math.max(4, fit)) / 4;
+  const fit = Math.min((window.innerWidth - 20) / ART_W, (window.innerHeight - 20 - BAR_GAP - BAR_H) / ART_H);
+  const step = 4 * (window.devicePixelRatio || 1);
+  return bookAt(Math.min(9, Math.max(3.5, Math.floor(fit * step) / step)));
 }
 
 const INK = '#3b2a20';
@@ -228,23 +241,24 @@ const READER_CSS = `
   /* Two pages a spread, the rest of the note running on to the right; a spread is turned by
      sliding it into the frame (which clips but can't scroll, so nothing slides it half a spread). */
   .note-pages {
-    column-count: 2; column-gap: ${SPINE_GAP}px; column-fill: auto;
+    column-count: 2; column-gap: var(--spine-gap); column-fill: auto;
     height: 100%; overflow: visible;
   }
   .note-frame { overflow: clip; }
-  .note-prose { font-family: ${BODY_FONT}; font-size: 16px; line-height: 25px; color: ${INK}; word-wrap: break-word; }
+  .note-prose { font-family: ${BODY_FONT}; font-size: var(--note-size, 15px); line-height: 1.5; color: ${INK}; word-wrap: break-word; }
+  :root[data-font='pixel'] .note-prose { font-size: 16px; }
   .note-prose > :first-child { margin-top: 0; }
   /* A line break in the text is a line break on the page, as in Obsidian. */
-  .note-prose p { margin: 0 0 11px; white-space: pre-line; }
+  .note-prose p { margin: 0 0 9px; white-space: pre-line; }
   .note-prose h1, .note-prose h2, .note-prose h3, .note-prose h4 {
-    font-family: ${BODY_FONT}; font-weight: 700; color: ${INK}; margin: 16px 0 8px; line-height: 1.25; break-after: avoid;
+    font-family: ${BODY_FONT}; font-weight: 700; color: ${INK}; margin: 14px 0 7px; line-height: 1.25; break-after: avoid;
   }
-  .note-prose h1 { font-size: 23px; border-bottom: 2px solid ${INK_LINE}; padding-bottom: 4px; }
-  .note-prose h2 { font-size: 20px; border-bottom: 1px dashed ${INK_LINE}; padding-bottom: 3px; }
-  .note-prose h3 { font-size: 18px; }
-  .note-prose h4 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .note-prose h1 { font-size: 1.42em; border-bottom: 2px solid ${INK_LINE}; padding-bottom: 4px; }
+  .note-prose h2 { font-size: 1.24em; border-bottom: 1px dashed ${INK_LINE}; padding-bottom: 3px; }
+  .note-prose h3 { font-size: 1.12em; }
+  .note-prose h4 { font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.06em; }
   .note-prose strong { font-weight: 700; color: #2a1a12; }
-  .note-prose ul, .note-prose ol { margin: 0 0 11px; padding-left: 24px; }
+  .note-prose ul, .note-prose ol { margin: 0 0 9px; padding-left: 22px; }
   .note-prose ul { list-style: disc; }
   .note-prose ol { list-style: decimal; }
   .note-prose li { margin: 2px 0; break-inside: avoid; }
@@ -273,7 +287,7 @@ const READER_CSS = `
     margin: 4px 0 12px; padding: 6px 12px; border-left: 3px solid ${INK_LINE}; background: rgba(120, 80, 30, 0.07); break-inside: avoid;
   }
   .note-prose blockquote > :last-child { margin-bottom: 0; }
-  .callout { margin: 6px 0 14px; padding: 7px 12px 8px; border: 2px solid ${INK_LINE}; background: rgba(255, 250, 235, 0.6); break-inside: avoid; }
+  .callout { margin: 5px 0 11px; padding: 6px 11px 7px; border: 2px solid ${INK_LINE}; background: rgba(255, 250, 235, 0.6); break-inside: avoid; }
   .callout > :last-child { margin-bottom: 0; }
   .callout-title { font-weight: 700; margin-bottom: 4px; break-after: avoid; }
   .callout-question { border-color: #3d6fb4; background: rgba(61, 111, 180, 0.1); }
@@ -290,18 +304,20 @@ const READER_CSS = `
   details.callout[open] > summary::before { content: '▾ '; }
   details.callout[open] > summary { margin-bottom: 4px; }
   details.callout > summary:hover { background: rgba(120, 80, 30, 0.12); }
-  .note-prose table { border-collapse: collapse; margin: 4px 0 12px; font-size: 14px; line-height: 1.4; break-inside: avoid; max-width: 100%; }
+  .note-prose table { border-collapse: collapse; margin: 4px 0 11px; font-size: 0.92em; line-height: 1.4; break-inside: avoid; max-width: 100%; }
+  .note-prose table.note-tight { overflow-wrap: anywhere; }
+  .note-prose table.note-tight :is(th, td) { padding: 2px 4px; }
   .note-prose th, .note-prose td { border: 1px solid ${INK_LINE}; padding: 3px 8px; text-align: left; vertical-align: top; }
   .note-prose th { background: ${INK_WASH}; font-weight: 700; }
   .note-prose hr { border: 0; border-top: 2px dashed ${INK_LINE}; margin: 12px 0; }
   .note-prose img, .note-prose video {
-    display: block; max-width: 100%; max-height: 260px; margin: 4px 0 12px; break-inside: avoid;
+    display: block; max-width: 100%; max-height: calc(var(--page-h, 580px) * 0.52); margin: 4px 0 12px; break-inside: avoid;
     border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.25);
   }
   .note-prose img { cursor: zoom-in; }
   .note-fig { display: block; break-inside: avoid; margin: 4px 0 12px; }
   .note-fig img { margin: 0; }
-  .note-cap { display: block; margin-top: 5px; font-size: 13px; line-height: 1.35; font-style: italic; color: ${INK_SOFT}; }
+  .note-cap { display: block; margin-top: 5px; font-size: 0.87em; line-height: 1.35; font-style: italic; color: ${INK_SOFT}; }
   .note-prose mark.hl {
     background: var(--hl); color: inherit; border-radius: 3px; padding: 0 2px;
     -webkit-box-decoration-break: clone; box-decoration-break: clone;
@@ -323,7 +339,7 @@ const READER_CSS = `
   /* The note edited on the page (components/richNote): the reading view's look, with a caret. */
   .rn-root { outline: none; caret-color: #8a3b12; }
   .rn-root .rn-t { white-space: pre-wrap; outline: none; }
-  .rn-root p.rn-b, .rn-root h1.rn-b, .rn-root h2.rn-b, .rn-root h3.rn-b, .rn-root h4.rn-b, .rn-root h5.rn-b, .rn-root h6.rn-b { min-height: 25px; }
+  .rn-root p.rn-b, .rn-root h1.rn-b, .rn-root h2.rn-b, .rn-root h3.rn-b, .rn-root h4.rn-b, .rn-root h5.rn-b, .rn-root h6.rn-b { min-height: 1.5em; }
   .rn-root > p.rn-b:nth-child(2):last-child:has(> br:only-child)::before {
     content: 'Type here, or / for headings, lists, to-dos and more'; position: absolute; color: ${INK_SOFT}; font-style: italic; pointer-events: none;
   }
@@ -507,7 +523,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   const [editPage, setEditPage] = useState(0);
   const [editPageCount, setEditPageCount] = useState(1);
 
-  const [zoom, setZoom] = useState(1);
+  const [book, setBook] = useState(() => bookAt(4));
   const [bookUrl, setBookUrl] = useState(BOOK_SRC);
   const [floatAt, setFloatAt] = useState<{ x: number; y: number; below: boolean } | null>(null);
   const lastColorRef = useRef<HighlightId>('yellow');
@@ -632,7 +648,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   useEffect(() => {
     let live = true;
     void paperBookUrl().then((url) => live && setBookUrl(url));
-    const onResize = () => setZoom(bookZoom());
+    const onResize = () => setBook(bookFit());
     onResize();
     window.addEventListener('resize', onResize);
     return () => {
@@ -735,12 +751,13 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   useLayoutEffect(() => {
     const el = pagesRef.current;
     if (!el || editing) return;
-    const count = Math.max(1, Math.ceil((el.scrollWidth - 1) / PAGE_STRIDE));
+    fitPage(el);
+    const count = Math.max(1, Math.ceil((el.scrollWidth - 1) / book.stride));
     setPageCount(count);
     const p = Math.min(page, count - 1);
     if (p !== page) setPage(p);
-    el.style.transform = `translateX(${-p * PAGE_STRIDE}px)`;
-  }, [content, page, editing, folds]);
+    el.style.transform = `translateX(${-p * book.stride}px)`;
+  }, [content, page, editing, folds, book]);
 
   // Opening a folded answer makes the note longer, so its pages are counted again.
   useEffect(() => {
@@ -1132,29 +1149,29 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
           data-panel="note"
           onClick={(e) => e.stopPropagation()}
           style={{
-            width: PANEL_W,
-            height: PANEL_H,
+            ...({ '--spine-gap': `${book.gap}px`, '--note-size': `${book.text}px`, '--page-h': `${book.pagesH}px` } as React.CSSProperties),
+            width: book.w,
+            height: book.h,
             flex: 'none',
-            scale: zoom,
-            // Room for the control plank hung below (scaled with the book), so the two centre together.
-            marginBottom: (BAR_GAP + BAR_H) * zoom,
+            // Room for the control plank hung below, so the two centre together.
+            marginBottom: BAR_GAP + BAR_H,
             backgroundImage: `url('${bookUrl}')`,
-            backgroundPosition: '-32px 0px',
-            backgroundSize: '6720px 1728px',
+            backgroundPosition: `${-8 * book.k}px 0px`,
+            backgroundSize: `${1680 * book.k}px ${432 * book.k}px`,
             backgroundRepeat: 'no-repeat',
             imageRendering: 'pixelated',
             filter: 'drop-shadow(0 12px 24px rgba(0,0,0,0.45))',
           }}
         >
           {/* Text area spanning both pages */}
-          <div className="note-frame" style={{ position: 'absolute', left: PAGES_LEFT, top: PAGES_TOP, width: PAGES_W, height: PAGES_H }}>
+          <div className="note-frame" style={{ position: 'absolute', left: book.left, top: book.top, width: book.pagesW, height: book.pagesH }}>
             {!editing && (
               <div ref={pagesRef} className="note-pages note-prose">
                 <NoteTitle title={note.title} rename={vault?.renameNote ? renameTo : undefined} />
                 {status === 'loading' && <p style={{ color: INK_SOFT }}>Opening…</p>}
                 {status === 'error' && <p style={{ color: INK_SOFT }}>{errorText ?? 'Could not read this note.'}</p>}
                 {content && (
-                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
+                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
                     {content}
                   </ReactMarkdown>
                 )}
@@ -1181,8 +1198,8 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                   if (url) urlsRef.current.push(url);
                   return url;
                 }}
-                pagesWidth={PAGES_W}
-                spineGap={SPINE_GAP}
+                pagesWidth={book.pagesW}
+                spineGap={book.gap}
                 onTitle={vault?.renameNote ? renameTo : undefined}
               />
             )}
@@ -1192,7 +1209,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                 style={{
                   display: 'grid',
                   gridTemplateColumns: '1fr 1fr',
-                  columnGap: SPINE_GAP,
+                  columnGap: book.gap,
                   height: '100%',
                 }}
               >
@@ -1327,10 +1344,10 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                     className="slash-menu"
                     data-tour="slash-menu"
                     style={{
-                      left: Math.max(0, Math.min(slash.x, (PAGES_W - SPINE_GAP) / 2 - 230)),
+                      left: Math.max(0, Math.min(slash.x, (book.pagesW - book.gap) / 2 - 230)),
                       // Under the caret, or just above it near the bottom of the page.
-                      ...(slash.y + EDIT_LINE + 240 > PAGES_H
-                        ? { bottom: PAGES_H - slash.y + 2 }
+                      ...(slash.y + EDIT_LINE + 240 > book.pagesH
+                        ? { bottom: book.pagesH - slash.y + 2 }
                         : { top: slash.y + EDIT_LINE + 2 }),
                     }}
                     onMouseDown={(e) => e.preventDefault()}
@@ -1352,7 +1369,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                 </div>
                 <div ref={previewRef} className="note-scroll note-prose">
                   <NoteTitle title={note.title} rename={vault?.renameNote ? renameTo : undefined} />
-                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
+                  <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath, remarkCallouts, remarkMarks]} urlTransform={safeUrl} components={components}>
                     {previewMap.text}
                   </ReactMarkdown>
                 </div>
@@ -1365,9 +1382,9 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
             <div
               style={{
                 position: 'absolute',
-                left: PAGES_LEFT,
-                width: (PAGES_W - SPINE_GAP) / 2,
-                top: PAGES_TOP - 40,
+                left: book.left,
+                width: (book.pagesW - book.gap) / 2,
+                top: book.top - 40,
                 display: 'flex',
                 justifyContent: 'center',
               }}
@@ -1396,9 +1413,9 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
             <div
               style={{
                 position: 'absolute',
-                left: PAGES_LEFT + (PAGES_W + SPINE_GAP) / 2,
-                width: (PAGES_W - SPINE_GAP) / 2,
-                top: PAGES_TOP - 40,
+                left: book.left + (book.pagesW + book.gap) / 2,
+                width: (book.pagesW - book.gap) / 2,
+                top: book.top - 40,
                 display: 'flex',
                 justifyContent: 'center',
               }}
@@ -1422,7 +1439,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
           <div
             data-tour="note-controls"
             className="note-bar"
-            style={{ position: 'absolute', left: 0, top: PANEL_H + BAR_GAP, width: PANEL_W, boxSizing: 'border-box' }}
+            style={{ position: 'absolute', left: 0, top: book.h + BAR_GAP, width: book.w, boxSizing: 'border-box' }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
               {!editing ? (
@@ -1536,7 +1553,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
 
         {floatAt && !editing && (
           <div className={`note-float${floatAt.below ? ' below' : ''}`} style={{ left: floatAt.x, top: floatAt.y }}>
-            <div style={{ zoom }}>
+            <div>
               <MarkTools
                 onHighlight={(c) => void markWhileReading(pick(c))}
                 onBold={() => void markWhileReading(boldOp)}

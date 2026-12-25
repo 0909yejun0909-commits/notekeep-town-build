@@ -2,6 +2,8 @@
 // `- term: definition` bullets, ==highlights== (fill in the blank), and a heading with no other
 // cards under it paired with the first sentence of its paragraph. No AI.
 
+import { MATH_IN_TEXT, plainMath } from './noteMath';
+
 export type Card = {
   id: string;
   noteId: string;
@@ -40,7 +42,10 @@ function body(md: string): string[] {
   return out;
 }
 
-function clean(s: string): string {
+function clean(text: string): string {
+  // Formulas are kept as they are: a * or _ in one isn't formatting.
+  const math: string[] = [];
+  const s = text.replace(MATH_IN_TEXT, (m) => `\u0001${math.push(m) - 1}\u0001`);
   return s
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/!\[\[[^\]]*\]\]/g, '')
@@ -53,7 +58,8 @@ function clean(s: string): string {
     .replace(/(\*\*|__|~~)(.+?)\1/g, '$2')
     .replace(/(^|[^\w*])[*_]([^*_]+)[*_](?=[^\w*]|$)/g, '$1$2')
     .replace(/\s+/g, ' ')
-    .trim();
+    .trim()
+    .replace(/\u0001(\d+)\u0001/g, (_, n: string) => math[+n]);
 }
 
 function firstSentence(para: string): string {
@@ -64,7 +70,7 @@ function firstSentence(para: string): string {
 function pairOf(front: string, back: string): [string, string] | null {
   const f = clean(front);
   const b = clean(back);
-  if (!f || !b || f.length > MAX_FRONT || f.toLowerCase() === b.toLowerCase() || /^https?:\/\/\S+$/i.test(b)) return null;
+  if (!f || !b || plainMath(f).length > MAX_FRONT || f.toLowerCase() === b.toLowerCase() || /^https?:\/\/\S+$/i.test(b)) return null;
   return [f, b];
 }
 

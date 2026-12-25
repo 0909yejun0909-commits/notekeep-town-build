@@ -1,3 +1,4 @@
+import { plainMath } from './noteMath';
 import type { Card } from './flashcards';
 
 export type Question =
@@ -40,9 +41,9 @@ function distractors(card: Card, pool: Card[], rng: () => number): string[] {
 
 export function buildQuiz(cards: Card[], rng: () => number = Math.random, n = QUIZ_LENGTH): Question[] {
   return shuffle(cards, rng).slice(0, n).map((card): Question => {
-    if (card.kind === 'cloze') return { card, kind: 'type', prompt: card.front, answer: card.back };
+    if (card.kind === 'cloze') return { card, kind: 'type', prompt: card.front, answer: plainMath(card.back) };
     const wrong = distractors(card, cards, rng);
-    if (wrong.length < 3) return { card, kind: 'type', prompt: card.back, answer: card.front };
+    if (wrong.length < 3) return { card, kind: 'type', prompt: card.back, answer: plainMath(card.front) };
     const options = shuffle([card.back, ...wrong], rng);
     return { card, kind: 'choice', prompt: card.front, options, answer: options.indexOf(card.back) };
   });

@@ -136,3 +136,6 @@
 @keyframes fade {
   to { opacity: 0; }
 }
+
+/* An open book reaches up beside the purse; the streak would lie across its corner. */
+:global(body:has(.note-book)) .streak { visibility: hidden; }

@@ -3,6 +3,7 @@ import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import type { Nodes, Parent } from 'mdast';
 import { HIGHLIGHTS, remarkMarks } from '../noteMarks';
+import { remarkMath } from '../noteMath';
 
 // The text of one block (a paragraph, a heading, a list item...) as runs: stretches of text
 // with the same formatting. The editor shows and edits runs; they're turned back into
@@ -21,11 +22,11 @@ export type Marks = {
 // An atom is a piece of the note the editor shows but doesn't edit inside: a [[wikilink]], an
 // embed, a footnote, raw HTML. It's kept exactly as written.
 export type Run = { text: string; m: Marks } | { atom: string; text: string; kind: AtomKind; m: Marks };
-export type AtomKind = 'wikilink' | 'embed' | 'image' | 'other';
+export type AtomKind = 'wikilink' | 'embed' | 'image' | 'math' | 'other';
 
 export const isAtom = (r: Run): r is Extract<Run, { atom: string }> => 'atom' in r;
 
-const parser = unified().use(remarkParse).use(remarkGfm);
+const parser = unified().use(remarkParse).use(remarkGfm).use(remarkMath);
 const pairMarks = remarkMarks();
 
 const WIKI = /(!?)\[\[([^[\]\n]+)\]\]/g;
@@ -119,6 +120,9 @@ function walk(nodes: Nodes[], m: Marks, md: string, out: Run[]) {
         else walk(link.children, { ...m, link: link.url }, md, out);
         break;
       }
+      case 'noteMath':
+        out.push(atomOf(slice(md, node) ?? '', 'math', m));
+        break;
       case 'image':
         out.push(atomOf(slice(md, node) ?? '', 'image', m));
         break;

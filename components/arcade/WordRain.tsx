@@ -1,5 +1,6 @@
 'use client';
 
+import MathText from '../MathText';
 import { useEffect, useRef, useState } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { normalizeAnswer, shuffle } from '@/lib/quiz';
@@ -119,7 +120,7 @@ export default function WordRain({ cards, best, onEnd }: GameProps) {
         ))}
         <div className={styles.ground} />
       </div>
-      <p className={styles.definition}>{round.definition}</p>
+      <p className={styles.definition}><MathText text={round.definition} /></p>
       <form
         onSubmit={(e) => {
           e.preventDefault();

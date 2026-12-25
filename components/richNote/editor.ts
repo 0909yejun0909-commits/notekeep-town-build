@@ -1,3 +1,5 @@
+import type { ElementContent } from 'hast';
+import { isBlockMath, mathHast } from '@/lib/noteMath';
 import { isAtom, normalize, parseInline, serializeInline, type AtomKind, type Marks, type Run } from '@/lib/richNote/inline';
 import { makeTitleEditable } from './titleEdit';
 import { newId, parseNote, serializeNote, type Block, type Note } from '@/lib/richNote/blocks';
@@ -77,6 +79,21 @@ function wrapRun(text: string, m: Marks): Node {
   return node;
 }
 
+// A formula, drawn; its source shows when it's pointed at.
+function mathNode(src: string): HTMLElement {
+  const span = el('span', `note-math${isBlockMath(src) ? ' note-math-block' : ''}`);
+  span.title = src;
+  const build = (n: ElementContent): Node => {
+    if (n.type !== 'element') return document.createTextNode(n.type === 'text' ? n.value : '');
+    const node = document.createElementNS('http://www.w3.org/1998/Math/MathML', n.tagName);
+    for (const [k, v] of Object.entries(n.properties)) node.setAttribute(k === 'className' ? 'class' : k, String(v));
+    node.append(...n.children.map(build));
+    return node;
+  };
+  span.append(...mathHast(src).map(build));
+  return span;
+}
+
 function atomNode(r: Extract<Run, { atom: string }>, resolve: EditorHooks['resolveImage']): HTMLElement {
   const span = el('span', `rn-atom rn-atom-${r.kind}`);
   span.contentEditable = 'false';
@@ -98,7 +115,8 @@ function atomNode(r: Extract<Run, { atom: string }>, resolve: EditorHooks['resol
     }
     if (/^(https?:|data:|blob:)/.test(target)) img.src = target;
     else void resolve(target).then((url) => url && (img.src = url));
-  } else span.textContent = r.text;
+  } else if (r.kind === 'math') span.appendChild(mathNode(r.atom));
+  else span.textContent = r.text;
   return span;
 }
 

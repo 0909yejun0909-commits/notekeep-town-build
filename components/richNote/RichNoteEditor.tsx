@@ -5,6 +5,8 @@ import { createRoot } from 'react-dom/client';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { remarkCallouts } from '@/lib/noteCallouts';
+import { remarkMath } from '@/lib/noteMath';
+import { fitPage } from '@/lib/fitPage';
 import { remarkMarks } from '@/lib/noteMarks';
 import { safeUrl } from '@/lib/safeUrl';
 import { matchCommands, type SlashCommand } from '@/lib/slashCommands';
@@ -66,7 +68,10 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
   useLayoutEffect(() => {
     const root = rootRef.current!;
     const editor = new NoteEditor(root, live.current.markdown, live.current.title, {
-      onChange: (md) => live.current.onChange(md),
+      onChange: (md) => {
+        live.current.onChange(md);
+        requestAnimationFrame(() => fitPage(root));
+      },
       onState: (s) => live.current.onState(s),
       onSlash: (s) => {
         setSlash((prev) => (s ? { ...s, index: prev && prev.query === s.query ? prev.index : 0 } : null));
@@ -98,7 +103,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
       renderRaw: (el, src) => {
         const r = createRoot(el);
         r.render(
-          <ReactMarkdown remarkPlugins={[remarkGfm, remarkCallouts, remarkMarks]} urlTransform={safeUrl}>
+          <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath, remarkCallouts, remarkMarks]} urlTransform={safeUrl}>
             {src}
           </ReactMarkdown>,
         );
@@ -107,12 +112,14 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
       },
     });
     editorRef.current = editor;
+    const fit = requestAnimationFrame(() => fitPage(root));
     (root as HTMLDivElement & { __noteEditor?: NoteEditor }).__noteEditor = editor;
     if (live.current.canWrite) {
       root.focus({ preventScroll: true });
       editor.focusEnd();
     }
     return () => {
+      cancelAnimationFrame(fit);
       editor.destroy();
       editorRef.current = null;
     };
@@ -130,6 +137,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
 
   useEffect(() => () => live.current.onSlashOpen(false), []);
 
+  const pageHeight = rootRef.current?.parentElement?.clientHeight || 400;
   const pick = (cmd: SlashCommand) => editorRef.current?.applySlash(cmd);
 
   return (
@@ -152,7 +160,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
               ? { left: Math.max(0, Math.min(slash.x, props.pagesWidth - 230)), top: slash.y + 4 }
               : {
                   left: Math.max(0, Math.min(slash.x % (props.pagesWidth + props.spineGap), props.pagesWidth - 230)),
-                  ...(slash.y + 240 > 400 ? { bottom: 400 - slash.y + 24 } : { top: slash.y + 4 }),
+                  ...(slash.y + 240 > pageHeight ? { bottom: pageHeight - slash.y + 24 } : { top: slash.y + 4 }),
                 }
           }
           onMouseDown={(e) => e.preventDefault()}

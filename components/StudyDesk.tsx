@@ -1,5 +1,6 @@
 'use client';
 
+import MathText from './MathText';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { bus } from '@/game/bus';
 import { sfx } from '@/game/audio/sfx';
@@ -206,7 +207,7 @@ function Flashcards({ cards, houseId, onDone }: { cards: Card[]; houseId: string
       <p className={styles.count}>{deck.length} left</p>
       <button className={`${styles.card} ${flipped ? styles.flipped : ''}`} onClick={flip}>
         <span className={styles.side}>{flipped ? 'answer' : card.kind === 'cloze' ? 'fill the blank' : 'question'}</span>
-        <span className={styles.face}>{flipped ? card.back : card.front}</span>
+        <span className={styles.face}><MathText text={flipped ? card.back : card.front} /></span>
       </button>
       <p className={styles.source}>from <SourceLink card={card} houseId={houseId} /></p>
       {flipped ? (
@@ -285,7 +286,7 @@ function Quiz({ cards, houseId, onDone }: { cards: Card[]; houseId: string; onDo
       {q.kind === 'type' && (
         <p className={styles.side}>{q.card.kind === 'cloze' ? 'Fill in the blank' : 'Which term is this?'}</p>
       )}
-      <p className={styles.prompt}>{q.prompt}</p>
+      <p className={styles.prompt}><MathText text={q.prompt} /></p>
       {q.kind === 'choice' ? (
         <ol className={styles.options}>
           {q.options.map((o, n) => (

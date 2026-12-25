@@ -123,6 +123,13 @@ const INLINE_RULES: { re: RegExp; delim: number; apply: (m: Marks) => Marks }[] 
 
 export function inlineShortcut(runs: Run[], caret: number): { runs: Run[]; caret: number } | null {
   const before = visibleText(runs).slice(0, caret);
+  // $...$ with some algebra in it is a formula. (Prices aren't: "$5-$" has none.)
+  const math = /(?<![\\$\w])\$(?![\s$])([^$\n￼]*?(?:[A-Za-z\\^_=][^$\n￼]*?)?)(?<!\s)\$$/.exec(before);
+  if (math && /[A-Za-z\\^_=]/.test(math[1]) && !sliceRuns(runs, math.index, caret).some((r) => isAtom(r) || r.m.code)) {
+    const m = sliceRuns(runs, math.index, caret)[0].m;
+    const atom: Run = { atom: math[0], text: math[0], kind: 'math', m };
+    return { runs: normalize([...sliceRuns(runs, 0, math.index), atom, ...sliceRuns(runs, caret, Infinity)]), caret: math.index + 1 };
+  }
   for (const rule of INLINE_RULES) {
     const m = rule.re.exec(before);
     if (!m) continue;
