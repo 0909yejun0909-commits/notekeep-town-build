@@ -25,7 +25,7 @@ export default function AchievementToast() {
     <div key={head.id} className={styles.toast} onClick={() => dismissToast(head.id)}>
       <span className={styles.toastTitle}>{a.name}</span>
       <span className={styles.toastBody}>
-        Unlocked {a.reward.kind === 'skin' ? 'outfit' : 'pet'}: {rewardName(a.reward.kind, a.reward.id)}
+        Unlocked {a.reward.kind === 'skin' ? 'outfit' : 'pet'}: {rewardName(a.reward.kind, a.reward.id)}. {a.coins} coins to collect!
       </span>
     </div>
   );

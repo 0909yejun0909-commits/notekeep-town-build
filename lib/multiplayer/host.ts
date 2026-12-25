@@ -8,6 +8,7 @@ import { emptyTownEdits, loadTownEdits, saveTownEdits, type TownEdits } from '@/
 import type { InteriorLayout, TownBiome, VaultHandle, WorldModel } from '@/lib/types';
 import { available } from '@/lib/wallet';
 import { computeDefaultLayout } from '@/lib/interiorLayout';
+import { boardId, lifetimeCoins, metPlayer } from '@/lib/coinLedger';
 import { buy, commitLayoutChange, creditReturned, noteSaved, purseNow, spend, subscribeWallet, unlockAll, walletNow } from '@/lib/walletStore';
 import { bytesToBase64 } from './crypto.ts';
 import { noteIdsOf, resolveNoteRequest } from './noteAccess.ts';
@@ -183,7 +184,7 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
 
   const sendYou = (peerId: string) => {
     const perms = permsOf(peers.get(peerId) ?? '');
-    room.send(peerId, { t: 'you', perms, hostName: getSession().name, purse: perms.build && perms.hostCoins ? purseNow() : null }).catch(() => {});
+    room.send(peerId, { t: 'you', perms, hostName: getSession().name, purse: perms.build && perms.hostCoins ? purseNow() : null, board: { id: boardId(), total: lifetimeCoins() } }).catch(() => {});
   };
   const sendWorld = (peerId: string) => {
     const perms = permsOf(peers.get(peerId) ?? '');
@@ -290,6 +291,7 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
         return;
       }
       peers.set(e.from, msg.playerId);
+      if (msg.board) metPlayer(msg.board.id, msg.name, msg.board.total);
       sendYou(e.from);
       sendWorld(e.from);
       return;
@@ -299,6 +301,7 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
     if (!playerId || visitor(playerId)?.blocked) return;
     if (msg.t === 'status') {
       recordVisitor(playerId, { coins: msg.coins, add: { spentOwn: msg.spent } });
+      if (msg.board) metPlayer(msg.board.id, visitor(playerId)?.name ?? 'Guest', msg.board.total);
     } else if (msg.t === 'note-req') {
       const { reqId } = msg;
       const reply = await resolveNoteRequest(vault, share(permsOf(playerId)), noteIdsOf(liveWorld()), allowedMedia, msg);

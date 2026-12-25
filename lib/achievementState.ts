@@ -16,17 +16,19 @@ export type Achievement = {
   stat: StatKey;
   target: number;
   reward: Reward;
+  coins: number; // collected by tapping it once it's done
 };
 
 export type AchievementState = {
   stats: Partial<Record<StatKey, number>>;
   seen: Partial<Record<StatKey, string[]>>;
   unlocked: Record<string, number>;
+  collected: Record<string, number>;
 };
 
 export type Change = { state: AchievementState; newly: Achievement[] };
 
-export const emptyState = (): AchievementState => ({ stats: {}, seen: {}, unlocked: {} });
+export const emptyState = (): AchievementState => ({ stats: {}, seen: {}, unlocked: {}, collected: {} });
 
 function settle(
   prev: AchievementState,
@@ -43,7 +45,7 @@ function settle(
       newly.push(a);
     }
   }
-  return { state: { stats, seen, unlocked }, newly };
+  return { state: { stats, seen, unlocked, collected: prev.collected }, newly };
 }
 
 export function bump(
@@ -68,6 +70,10 @@ export function bumpMax(
   if (!Number.isFinite(value) || value <= (state.stats[stat] ?? 0)) return { state, newly: [] };
   return settle(state, { ...state.stats, [stat]: value }, state.seen, now, list);
 }
+
+// Done, with its coins still waiting.
+export const waiting = (state: AchievementState, a: Achievement): boolean =>
+  state.unlocked[a.id] !== undefined && state.collected[a.id] === undefined;
 
 export const current = (state: AchievementState, a: Achievement): number => state.stats[a.stat] ?? 0;
 
@@ -94,6 +100,11 @@ export function parseState(raw: unknown): AchievementState {
   if (isRecord(raw.unlocked)) {
     for (const [k, v] of Object.entries(raw.unlocked)) {
       if (typeof v === 'number' && Number.isFinite(v)) out.unlocked[k] = v;
+    }
+  }
+  if (isRecord(raw.collected)) {
+    for (const [k, v] of Object.entries(raw.collected)) {
+      if (typeof v === 'number' && Number.isFinite(v)) out.collected[k] = v;
     }
   }
   return out;

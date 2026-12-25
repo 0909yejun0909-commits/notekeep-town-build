@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { track } from './achievementStore';
+import { coinsGained, countWallet, walletCounted } from './coinLedger';
 import type { CatalogItemId } from './types';
 import {
   HEAD_BYTES, MIN_WORDS, MORE_WORDS, NOTE_REWARD, STARTER_GRANT, applyLayoutChange, currentStreak, localDay, nextMilestone, priceOf, rewardUnits, settle,
@@ -107,6 +108,26 @@ function notice(amount: number, text: string): Notice {
   return { id: nextNoticeId++, amount, text };
 }
 
+// Coins that came in are counted for good (lib/coinLedger.ts), except in a town that isn't saved.
+function gained(amount: number) {
+  if (session?.key && amount > 0) coinsGained(amount);
+}
+
+// What a wallet from before coins were counted had been given: what's left plus what its things
+// cost, or what its achievements counted as earned, whichever is more.
+function hadSoFar(vaultName: string, saved: WalletData, grant: number, ready: boolean): number {
+  let earned = 0;
+  try {
+    earned = Number(JSON.parse(localStorage.getItem(`achievements:${vaultName}`) ?? 'null')?.stats?.coinsEarned) || 0;
+  } catch {
+    earned = 0;
+  }
+  if (ready) return earned;
+  const things = Object.entries(saved.inventory).reduce((n, [item, k]) => n + (priceOf(item) ?? 0) * k, 0);
+  const looks = (saved.unlocks ?? []).reduce((n, id) => n + unlockPrice(id, DEFAULT_APPEARANCE), 0);
+  return Math.max(saved.balance + things + looks, grant + earned);
+}
+
 // Coins to test with: once per browser, and only under `npm run dev`. A built game never gives them.
 const TEST_COINS = 500;
 const TEST_COINS_KEY = 'notekeep:test-coins';
@@ -141,10 +162,14 @@ export function startWallet(vaultName: string, persist: boolean, heads: Map<stri
       // Storage unavailable: there's just no purse to take visiting.
     }
   }
-  const { data, earned, fresh } = settle(key ? load(key) : null, total(session), notes, grant);
+  const saved = key ? load(key) : null;
+  const { data, earned, fresh } = settle(saved, total(session), notes, grant);
   session.data = data;
+  // The coins a ready-made world starts with don't count, or just opening them all would.
+  if (key && !walletCounted(key)) countWallet(key, saved ? hadSoFar(vaultName, saved, grant, !forTesting) : forTesting ? grant : 0);
   if (earned > 0) track('coinsEarned', earned);
   const extra = key && forTesting ? testCoins() : 0;
+  gained(earned + extra);
   if (extra > 0) session.data = { ...session.data, balance: session.data.balance + extra };
   publish(
     extra > 0 ? notice(extra, 'Coins for testing. Only when the game runs with npm run dev.')
@@ -283,6 +308,7 @@ export function noteSaved(id: string, content: string, title: string) {
   const { data, earned } = settle(session.data, total(session));
   session.data = data;
   if (earned > 0) track('coinsEarned', earned);
+  gained(earned);
   publish(earned > 0 ? notice(earned, `You wrote "${title}"!`) : undefined);
 }
 
@@ -304,6 +330,7 @@ export function studyPassed(): number {
   if (!session || session.mode === 'host') return 0;
   const { data, earned } = settleStudy(session.data, localDay(new Date()));
   session.data = data;
+  gained(earned);
   if (earned > 0) {
     const days = data.streak.days;
     publish(notice(earned, days === 1 ? 'Studied today! Come back tomorrow to start a streak.' : `Study streak: ${days} days!`));
@@ -372,7 +399,18 @@ export function reward(amount: number, text: string) {
   if (!session || session.mode === 'host' || amount <= 0) return;
   session.data = { ...session.data, balance: session.data.balance + amount };
   track('coinsEarned', amount);
+  gained(amount);
   publish(notice(amount, text));
+}
+
+// An achievement's coins, collected. Not counted as earned by writing, which has achievements of
+// its own. False without a wallet of one's own to put them in.
+export function payAchievement(amount: number, name: string): boolean {
+  if (!session || session.mode !== 'own') return false;
+  session.data = { ...session.data, balance: session.data.balance + amount };
+  gained(amount);
+  publish(notice(amount, `${name} collected!`));
+  return true;
 }
 
 // Pays for something with no inventory of its own (village building). False, and nothing

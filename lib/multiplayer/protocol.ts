@@ -3,6 +3,7 @@ import type { InteriorLayout, MaterialId, RoofColor, TownBiome, WallColor, World
 import { TOWN_BIOMES } from '@/lib/biome';
 import { parseTownEdits, type TownEdits } from '@/lib/townEdits';
 import { HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, WALL_COLORS } from '@/lib/houseCatalog';
+import { BOARD_ID } from '@/lib/coinLedger';
 
 // Everything peers say to each other, inside the encryption. Every inbound message goes
 // through parseAppMessage, because other players' clients are not ours.
@@ -60,22 +61,25 @@ export type HostOp =
 
 export type HostResult = { ok: true; noteId?: string } | { ok: false; error: string };
 
+// A player's place on another's leaderboard (lib/coinLedger.ts). Absent from an older game.
+export type Standing = { id: string; total: number };
+
 export type AppMessage =
   // A visitor introduces itself to the host: who it is, and what's in its own purse.
-  | { t: 'hello'; playerId: string; name: string; coins: number | null }
+  | { t: 'hello'; playerId: string; name: string; coins: number | null; board?: Standing }
   | ({ t: 'world' } & WorldPayload)
   | ({ t: 'presence' } & Presence)
   | { t: 'chat'; text: string }
   | ({ t: 'note-req' } & NoteRequest)
   | NoteResponse
   // The host tells a visitor what it may do here, and shows it the host's purse if it may spend from it.
-  | { t: 'you'; perms: Perms; hostName: string; purse: PurseView | null }
+  | { t: 'you'; perms: Perms; hostName: string; purse: PurseView | null; board?: Standing }
   // The host sends a visitor away.
   | { t: 'bye'; reason: 'blocked' | 'sent-home' }
   | ({ t: 'req'; reqId: string } & HostOp)
   | ({ t: 'res'; reqId: string } & HostResult)
   // A visitor's own purse and what it has spent here since it last said, for the host's records.
-  | { t: 'status'; coins: number | null; spent: number };
+  | { t: 'status'; coins: number | null; spent: number; board?: Standing };
 
 export const MAX_CHAT = 500;
 export const MAX_NAME = 24;
@@ -87,6 +91,7 @@ export function cleanName(name: string): string {
 
 const str = (v: unknown) => (typeof v === 'string' ? v : undefined);
 const coins = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? Math.floor(v) : null);
+const board = (v: any): { board?: Standing } => (typeof v?.id === 'string' && BOARD_ID.test(v.id) && coins(v.total) !== null ? { board: { id: v.id, total: coins(v.total)! } } : {});
 const PLAYER_ID = /^[A-Za-z0-9_-]{22}$/;
 export const MAX_NOTE_BYTES = 4 * 1024 * 1024;
 
@@ -156,11 +161,11 @@ export function parseAppMessage(raw: string): AppMessage | null {
   switch (m.t) {
     case 'hello':
       if (typeof m.playerId !== 'string' || !PLAYER_ID.test(m.playerId)) return null;
-      return { t: 'hello', playerId: m.playerId, name: cleanName(str(m.name) ?? ''), coins: coins(m.coins) };
+      return { t: 'hello', playerId: m.playerId, name: cleanName(str(m.name) ?? ''), coins: coins(m.coins), ...board(m.board) };
     case 'you': {
       const perms = parsePerms(m.perms);
       if (!perms) return null;
-      return { t: 'you', perms, hostName: cleanName(str(m.hostName) ?? ''), purse: parsePurse(m.purse) };
+      return { t: 'you', perms, hostName: cleanName(str(m.hostName) ?? ''), purse: parsePurse(m.purse), ...board(m.board) };
     }
     case 'bye':
       return { t: 'bye', reason: m.reason === 'blocked' ? 'blocked' : 'sent-home' };
@@ -173,7 +178,7 @@ export function parseAppMessage(raw: string): AppMessage | null {
       if (m.ok === true) return { t: 'res', reqId: m.reqId, ok: true, ...(typeof m.noteId === 'string' ? { noteId: m.noteId } : {}) };
       return { t: 'res', reqId: m.reqId, ok: false, error: str(m.error) ?? 'The host said no.' };
     case 'status':
-      return { t: 'status', coins: coins(m.coins), spent: coins(m.spent) ?? 0 };
+      return { t: 'status', coins: coins(m.coins), spent: coins(m.spent) ?? 0, ...board(m.board) };
     case 'world':
       if (!m.world || !Array.isArray(m.world.regions) || !m.layouts || typeof m.layouts !== 'object') return null;
       return {

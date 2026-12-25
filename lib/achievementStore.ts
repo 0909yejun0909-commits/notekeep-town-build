@@ -1,6 +1,6 @@
 import { ACHIEVEMENTS } from './achievements';
 import {
-  bump, bumpDistinct, bumpMax, emptyState, parseState,
+  bump, bumpDistinct, bumpMax, emptyState, parseState, waiting,
   type Achievement, type AchievementState, type Change, type StatKey,
 } from './achievementState';
 import { PETS, SKINS, type PetId, type SkinId } from './rewards';
@@ -96,6 +96,17 @@ export function trackDistinct(stat: StatKey, value: string) {
 
 export function trackMax(stat: StatKey, value: number) {
   if (session) apply(bumpMax(session.state, stat, value, Date.now(), ACHIEVEMENTS));
+}
+
+// Takes a finished achievement's coins, once. `pay` puts them in the wallet (walletStore.ts) and says
+// whether it could; nothing is marked collected unless it did.
+export function collect(id: string, pay: (coins: number, name: string) => boolean): boolean {
+  const a = ACHIEVEMENTS.find((x) => x.id === id);
+  if (!session || !a || !waiting(session.state, a) || !pay(a.coins, a.name)) return false;
+  session.state = { ...session.state, collected: { ...session.state.collected, [id]: Date.now() } };
+  flush();
+  publish(view.toasts);
+  return true;
 }
 
 export function dismissToast(id: number) {

@@ -10,6 +10,7 @@ import { base64ToBytes, importRoomKey } from './crypto.ts';
 import { NO_PERMS, type HostOp, type HostResult, type NoteResponse, type Perms, type PurseView, type WorldPayload } from './protocol.ts';
 import { Room, RoomError } from './room.ts';
 import { RELAY_URL, endSession, setGuestAccess, setHostRequester, setSessionShare, startSession, type SessionEnd } from './session.ts';
+import { boardId, lifetimeCoins, metPlayer } from '@/lib/coinLedger';
 import { deriveRoom, normalizeCode, playerId } from './worldCode.ts';
 
 // A visit to someone else's world. The visitor finds the world's relay room by its code, says
@@ -290,10 +291,10 @@ async function enter(
     if (lastBalance === w.balance) return;
     const spent = lastBalance !== null && w.balance < lastBalance ? lastBalance - w.balance : 0;
     lastBalance = w.balance;
-    room.send('host', { t: 'status', coins: w.balance, spent }).catch(() => {});
+    room.send('host', { t: 'status', coins: w.balance, spent, board: { id: boardId(), total: lifetimeCoins() } }).catch(() => {});
   });
 
-  const hello = () => room.send('host', { t: 'hello', playerId: playerId(), name, coins: homeBalance() }).catch(() => {});
+  const hello = () => room.send('host', { t: 'hello', playerId: playerId(), name, coins: homeBalance(), board: { id: boardId(), total: lifetimeCoins() } }).catch(() => {});
 
   let first: (p: WorldPayload) => void = () => {};
   let failed: (reason: SessionEnd) => void = () => {};
@@ -328,6 +329,7 @@ async function enter(
       waiting.resolve(result as HostResult);
     } else if (e.msg.t === 'you') {
       access(e.msg.perms, e.msg.hostName, e.msg.purse);
+      if (e.msg.board) metPlayer(e.msg.board.id, e.msg.hostName, e.msg.board.total);
     } else if (e.msg.t === 'bye') {
       if (joined) endSession(e.msg.reason);
       else failed(e.msg.reason);
