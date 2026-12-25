@@ -188,423 +188,961 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
-=== Unit 1 Foundations/Ideas Behind the Constitution
+=== Unit 1 Foundations/Notes 1, Why We Have a Government at All
+**How to use these notes.** Every rule in this course was somebody's answer to a problem. Find the problem first, and the rule is easy to remember. Read, then answer each question *before* you open the line under it.
+
+> [!question] Warm up
+> Imagine a town with no police, no courts and no laws. You're free to do anything. Would you feel free?
+
+> [!answer]- Check
+> Not for long. Anyone stronger could take what's yours. So people **give up some freedom to be safe in the rest**. That trade is where the course begins.
+
 ![[we-the-people.jpg|The opening words of the Constitution, 1787]]
 
-| Idea | Means | Found in |
+## Locke's argument, step by step
+
+1. People are born with **natural rights**: life, liberty, property. No king gave them, so no king may take them.
+2. But alone, you can't protect them. So people agree to set up a government: the **social contract**.
+3. The government's power comes *from them*: **popular sovereignty**.
+4. If it stops protecting their rights, it has broken the deal, and they may replace it.
+
+Jefferson put those four steps into the **Declaration of Independence** (1776), and then a long list of ways in which the king had broken the deal. It's an *argument*. It has no legal power. The **Constitution** (1787) is the *law* that came later. Mixing them up is one of the most common mistakes.
+
+> [!why] Why not just let everyone vote on everything?
+> The founders feared two things at once: a **king** who takes your rights, and a **crowd** that does the same. 51% could vote to take the property of the other 49%. So they chose a **republic**: you elect people to decide, with rules that even a majority can't break.
+
+## Three ideas of who should decide
+
+| Model | It says | You can see it in |
 |---|---|---|
-| **Natural rights** | Life, liberty, property. Born with them. | Declaration (from Locke) |
-| **Social contract** | People give up some freedom for protection | Declaration |
-| **Popular sovereignty** | Power comes from the people | "We the People" |
-| **Limited government** | Rules bind the rulers | Constitution |
-| **Republicanism** | Elect people to decide | |
+| **Participatory** | As many people as possible, directly | town meetings, state ballot measures |
+| **Pluralist** | Groups compete, and none wins everything | interest groups |
+| **Elite** | The educated or well placed decide | the Electoral College, judges |
 
-## Three models of democracy
+> [!question] Try it
+> In 1787, voters chose only the House directly. Senators were picked by state legislatures, and judges by the president. Which model fits best?
 
-- **Participatory:** everyone joins in (town meetings, state ballot measures)
-- **Pluralist:** groups compete (interest groups)
-- **Elite:** the educated or powerful decide (Electoral College, appointed judges)
+> [!answer]- Check
+> **Elite.** Since then the country has moved toward *participatory*: more people may vote, and since 1913 they elect senators.
+=== Unit 1 Foundations/Notes 2, Building the Constitution
+> [!question] Warm up
+> Your class elects a leader who isn't allowed to do anything unless 9 of 13 students agree, and who can't collect money. How well will the class trip go?
 
-> **Which one?** The Constitution of 1787 mostly fits *elite*: only the House was elected directly. *Brutus No. 1* wanted participatory. *Federalist No. 10* argues for pluralist.
+> [!answer]- Check
+> **There won't be one.** That was the United States from 1781 to 1789.
 
-## Articles of Confederation: too weak
+## The first try was weak on purpose
 
-No power to tax, no president, no national courts, 9 of 13 states to pass laws, all 13 to change anything. **Shays' Rebellion** proved it.
+They'd just fought a king, so under the **Articles of Confederation** Congress could *ask* for taxes, not collect them. There was no president and no national court. To change anything, all 13 states had to agree. When indebted farmers took up arms in **Shays' Rebellion**, Congress had no money to send an army. That frightened enough leaders to meet in Philadelphia.
 
 ![[signing.jpg|The signing, September 17, 1787, painted in 1940. The painter is showing how later Americans wanted to remember it.]]
 
-## Compromises
+## Each compromise solved a fight
 
-- **Great:** House by population, Senate equal
-- **Three-Fifths**, slave trade until 1808
-- **Electoral College**
-- **Bill of Rights**, promised to win over Anti-Federalists
+- **Big states wanted votes by population, small ones wanted equal votes.** → One house of each kind: the **Great Compromise**.
+- **The South wanted enslaved people counted for seats, but not for taxes.** → **Three-fifths**, for both. It gave slave states extra power.
+- **Should Congress or the people pick the president?** → Neither: **electors**, chosen by the states
+- **"Where are our rights?"** asked the Anti-Federalists. → The **Bill of Rights**, added right after
 
-**To amend (Article V):** two thirds to propose, three quarters of states to approve. Hard on purpose: 27 times in over 230 years.
-=== Unit 1 Foundations/The Nine Documents
-You must **use at least one in the argument essay**. For each, know: *who, main claim, one fact you can use*.
+> [!why] Why make it so hard to change?
+> If it were easy, every new majority would rewrite the rules in its own favor. If it were impossible, people would one day throw it out. So Article V asks for *two thirds* to propose and *three quarters of the states* to approve: only a change that nearly everyone wants, for a long time, gets through. It has happened 27 times.
 
-| Document | Claim | Use it to argue |
-|---|---|---|
-| **Declaration of Independence** | Government comes from the people, who may change it | Popular sovereignty |
-| **Articles of Confederation** | States first | What too little power looks like |
-| **Constitution** (and Bill of Rights) | Divided, limited power | Almost anything. Name the clause. |
-| **Federalist No. 10** (Madison) | **Factions** are natural. A **large republic** with many groups stops any one from winning. | Pluralism; big government is safe |
-| **Brutus No. 1** | A large republic will crush the states. **Necessary and proper** and **supremacy** clauses are dangerous. | Local control, participation |
-| **Federalist No. 51** (Madison) | "**Ambition must be made to counteract ambition**." | Checks and balances |
-| **Federalist No. 70** (Hamilton) | **One** energetic president: quick, and you know whom to blame | Presidential power |
-| **Federalist No. 78** (Hamilton) | Courts are the "**least dangerous**" branch. **Life terms** keep them independent. | Judicial review |
-| **Letter from Birmingham Jail** (King) | "**Injustice anywhere is a threat to justice everywhere**." Unjust laws may be broken, openly. | Equal protection, participation |
+## Splitting the power
 
-## Two pairs to compare
+James Madison didn't trust people to be good. "If men were angels, no government would be necessary." So he built a machine that works even with selfish people. Give each branch a way to **block** the others. Then each one's hunger for power holds back the next one's: "**Ambition must be made to counteract ambition.**" (*Federalist 51*)
 
-- **Fed 10 and Brutus 1:** *is a big country dangerous?*
-- **Fed 51 and 70:** *should power be divided or energetic?*
+- **Separation of powers:** three branches, three jobs
+- **Checks and balances:** each has a hand on the other's brake
 
-## Common mistakes
+> [!question] Try it
+> People complain that Washington is slow and gridlocked. What might Madison answer?
 
-Mixing up the Declaration (1776, no legal power) and the Constitution. Saying Federalist 10 wants to **remove** factions. Madison says you can't; you **control their effects**.
-=== Unit 1 Foundations/Federalism
+> [!answer]- Check
+> "**It's meant to be.** A government that can act quickly can also take your rights quickly." Critics answer that some problems can't wait. That's *Federalist 70's* point.
+=== Unit 1 Foundations/Notes 3, The Nine Documents
+> [!question] Warm up
+> In the argument essay you must use one of nine documents. What's the best way to learn them: by heart, or as a conversation?
+
+> [!answer]- Check
+> As a **conversation**. They answer each other.
+
+## Argument 1: Is a big country dangerous?
+
+**Brutus No. 1** (against the Constitution): *Yes.* In a huge republic, the leaders are far away and don't know you. The words "necessary and proper" and "supreme law" will let them swallow the states.
+
+**Federalist No. 10** (Madison): *No, it's safer.* The real danger is a **faction**: a group that wants its own way at others' cost. You can't get rid of factions without getting rid of freedom. So **control their effects**. In a small place, one group can easily be the majority. In a big one there are so many groups that none can win alone.
+
+> [!mistake] What's wrong?
+> "In Federalist 10, Madison wants to remove factions."
+
+> [!answer]- Check
+> He says that you **can't**. "Liberty is to faction what air is to fire." You wouldn't get rid of air to stop fires. You control the *effects*.
+
+## Argument 2: Should power be slow or quick?
+
+**Federalist No. 51** (Madison): *Slow.* Split it up, so that each part checks the others.
+
+**Federalist No. 70** (Hamilton): *Quick, at least in one place.* A single president can act in a crisis. And if things go wrong, you know **whom to blame**. With three presidents, each would point at the others.
+
+## Argument 3: Who guards the Constitution?
+
+**Federalist No. 78** (Hamilton): Judges. The courts have neither soldiers nor money, only judgment, so they're the "**least dangerous**" branch. But they can only be brave if nobody can fire them: **life terms**.
+
+## Argument 4: When may you break the law?
+
+**The Declaration:** when a government destroys the rights it was made to protect.
+
+**Letter from Birmingham Jail** (King, 1963): White ministers had told him to wait. He answers that "wait" has almost always meant "never". An unjust law is one that a majority forces on a minority, but doesn't obey itself. You may break it **openly, lovingly, and willing to accept the punishment**. That shows the highest respect for law.
+
+The last two are the **Articles** (what too little power looks like) and the **Constitution** itself (name the clause).
+
+> [!question] Try it
+> *Should the president have more power in a crisis?* Which document would you use for "yes", and which to answer the other side?
+
+> [!answer]- Check
+> Yes: **Federalist 70**, one person acts quickly and can be held responsible. Other side: **Federalist 51** warns that power without checks grows. Then *answer* it: "**However**, Congress still controls the money, so..."
+=== Unit 1 Foundations/Notes 4, Federalism
+> [!question] Warm up
+> Marijuana is legal in some states, and yet it's a federal crime. How can both be true?
+
+> [!answer]- Check
+> There are **two governments over you at once**, each with its own laws. Where they meet, there's a fight.
+
 ![[federalism.svg|Most fights in American politics are about where these circles cross]]
 
-| Clause | Gives power to |
-|---|---|
-| **Necessary and proper** (Art. I, 8) | National: *implied* powers |
-| **Commerce** (Art. I, 8) | National: trade between states |
-| **Supremacy** (Art. VI) | National law wins |
-| **10th Amendment** | **States:** whatever's left |
-| **14th Amendment** | National: protects rights *from* states |
-| **Full faith and credit** (Art. IV) | States respect each other's records |
+## Why have two?
 
-## Money is power
+After the king, people trusted their states more than any faraway capital. But 13 separate countries would have been weak. So power was *shared*. It also has uses: states can try different things, and others can copy what works.
 
-- **Categorical grant:** for one purpose, with strings
-- **Block grant:** broad purpose. **States prefer it.**
-- **Mandate:** you must. *Unfunded mandate:* and pay for it yourself.
+**What gives power to the nation?**
 
-> Congress couldn't order a drinking age of 21, so it threatened to cut highway money.
+- **Commerce clause:** Congress may regulate trade between states. (Today almost everything touches trade.)
+- **Necessary and proper:** it may do what it needs to carry out its other powers: **implied** powers
+- **Supremacy:** if national and state law clash, the national one wins
 
-## Three cases
+**What gives power to the states?** The **10th Amendment**: whatever isn't given to the nation is left to them, such as schools, police and elections.
 
-- ***McCulloch v. Maryland* (1819):** Congress may create a bank (*implied powers*), and states can't tax it (*supremacy*). **→ stronger national government**
-- ***US v. Lopez* (1995):** carrying a gun at school isn't interstate commerce. **→ stronger states**
-- Compare with ***Wickard v. Filburn* (1942):** a farmer's own wheat *did* affect trade. In 2025 the exam gave students *Wickard* and asked them to compare it with *Lopez*.
+## Money: the quiet way to rule
 
-> **Good answer:** "**Both** involve the **commerce clause**. **In *Lopez***, guns near schools had no real effect on trade between states, **whereas in *Wickard***, wheat grown at home affected the national wheat market, **so** the Court let Congress regulate it."
+Congress couldn't order states to set the drinking age at 21. So it said: *fine, but then you lose part of your highway money.* They all did it.
 
-## Practice
+- **Categorical grant:** money for one purpose, with strings attached
+- **Block grant:** a lump sum for a broad purpose. States love these, because they decide.
+- **Mandate:** you *must* do it. If no money comes with it: *unfunded*.
 
-1. Which does a governor prefer, a block or a categorical grant? Why?
-2. Marijuana is legal in some states but not under federal law. Which clause could the national government use?
-3. Is the drinking age example cooperative or coercive?
+## Three cases that moved the line
 
-**Answers:** 1. **Block**: fewer strings, more choice. 2. **Supremacy** (and commerce). 3. Both views are argued. It uses money to push states, so many call it coercive.
-=== Unit 2 Branches/Congress
+- ***McCulloch v. Maryland* (1819).** Congress started a bank. Maryland tried to tax it to death. The Court asked: may Congress have a bank? It's not in the text, but it helps with taxing and borrowing, so **yes** (necessary and proper). May a state tax it? No, since "the power to tax is the power to destroy" (supremacy). **Nation wins.**
+- ***US v. Lopez* (1995).** Congress banned guns near schools, and said that it's about commerce. The Court: *if that's commerce, then everything is, and there are no limits left.* **States win.**
+
+> [!question] Try it
+> In *Wickard v. Filburn* (1942) a farmer grew extra wheat for his own use. The Court let Congress limit it. Why did he lose, and Lopez win?
+
+> [!answer]- Check
+> "**Both** cases are about the **commerce clause**. In *Wickard*, wheat grown at home, added up over all farmers, **changes the national wheat market**. In *Lopez*, carrying a gun near a school **isn't an economic activity**, so the link to trade was too weak."
+=== Unit 1 Foundations/Practice
+> [!question] 1.
+> Which would a governor rather have, a block grant or a categorical one? Why?
+
+> [!answer]- Check
+> **Block**: fewer rules, so the state can spend it as it thinks best
+
+> [!question] 2.
+> Name the principle: "We the People".
+
+> [!answer]- Check
+> **Popular sovereignty**
+
+> [!question] 3.
+> Explain how the veto shows the idea of *Federalist 51*.
+
+> [!answer]- Check
+> "The veto lets the president's **ambition counteract** Congress's, *so* neither can control lawmaking alone."
+
+> [!question] 4.
+> How would Brutus feel about *McCulloch*?
+
+> [!answer]- Check
+> "**I warned you.**" It used just the two clauses he'd feared.
+
+> [!question] 5.
+> A state lets its citizens pass laws by voting on them directly. Which model of democracy?
+
+> [!answer]- Check
+> **Participatory**
+
+> [!question] 6. Explain
+> Why did small states insist on equal votes in the Senate, and who gains from it today?
+
+> [!answer]- Check
+> They feared being ruled by the big ones. Today it gives people in **small states** far more weight: Wyoming, with under 600,000 people, has as many senators as California, with 39 million.
+=== Unit 1 Foundations/Quiz, 9 Points
+**15 minutes. Notes closed.** Use the words from the question, and always link back to it.
+
+> [!question] 1. Concept application (3 points)
+> The national government offers states money to repair roads, but only if they ban phones while driving. Several governors complain.
+> (a) Describe the type of grant. (b) Explain why the governors object. (c) Explain why the national government used money instead of a law.
+
+> [!answer]- Solutions
+> (a) 1 point: **categorical**: for one purpose, with conditions. (b) 1 point: it pushes them into a policy in an area that the 10th Amendment leaves to states. (c) 1 point: it may lack the power to order it directly, but it can attach conditions to its money
+
+> [!question] 2. (3 points)
+> Compare what *Brutus 1* and *Federalist 10* say about a large republic.
+
+> [!answer]- Solutions
+> 1 point: Brutus: leaders would be too far away and would crush the states. 1 point: Madison: more groups means no single one can win. 1 point: so they disagree on whether **size protects liberty or threatens it**
+
+> [!question] 3. (3 points)
+> Give one weakness of the Articles, one event that showed it, and the part of the Constitution that fixed it.
+
+> [!answer]- Solutions
+> 1 point: Congress couldn't tax. 1 point: it couldn't pay for an army in Shays' Rebellion. 1 point: Article I gives Congress the power to tax
+
+**8 or 9:** go on. **6 or 7:** redo what you missed tomorrow. **Under 6:** for each document, say who's arguing, with whom, and about what.
+=== Unit 2 Branches/Notes 1, Congress
+> [!question] Warm up
+> Two rooms full of people have to agree on every word of a law. Why would anyone design it that way?
+
+> [!answer]- Check
+> To make it **hard**. A bad idea has to fool both.
+
 ![[capitol.jpg|The Capitol: Senate on one side, House on the other]]
+
+## Two houses, two personalities
+
+The **House** was meant to feel every mood of the people: small districts, and an election every *two* years. The **Senate** was meant to cool things down: *six* years, so a senator can do something unpopular and hope that you'll see the point later.
+
+Everything else follows:
 
 | | House | Senate |
 |---|---|---|
 | Members | 435, by population | 100, two each |
-| Term | 2 years, all at once | 6 years, a third at a time |
-| Style | Strict rules, **time limits** | Looser, **filibuster** |
-| Only it can | Start **tax** bills, **impeach** | **Confirm** judges and cabinet, approve **treaties**, **try** impeachments |
-| Leader | **Speaker** (powerful) | Majority Leader |
+| Because it's so big... | strict rules, time limits | loose rules, long debates |
+| Leader | the **Speaker**, very powerful | Majority Leader, who must bargain |
+| Special power | starts tax bills, **impeaches** | confirms judges, approves treaties, **holds the trial** |
+
+> [!why] Why can one senator stop a bill?
+> With 435 members, the House must limit talking, so its **Rules Committee** sets the clock. The Senate never made such a rule. So a group can go on debating forever: the **filibuster**. It takes 60 votes to stop it (**cloture**). So in practice most laws need 60 senators, not 51. Defenders say that it forces the parties to work together. Critics say that it lets a minority rule.
+
+## Where bills go to die
 
 ![[bill.svg|About 2 to 3 in every 100 bills become law]]
 
-## Words that show up
+Nobody can read thousands of bills. So they're sent to **committees**, where a few members really know the subject. The chair can simply not put a bill on the list. Most die there, and nobody ever votes.
 
-- **Filibuster:** talk to delay a vote in the Senate. **Cloture:** 60 votes to stop it.
-- **Rules Committee (House):** sets time and amendments for each bill
-- **Discharge petition:** 218 signatures force a bill out of committee
-- **Pork barrel**, **logrolling** (I'll vote for yours if you vote for mine)
-- **Oversight:** hearings and budgets that watch agencies
+**How do they get votes?** *Logrolling:* I'll vote for your bridge if you vote for my dam. *Pork:* money for a project back home, which looks good at the next election.
 
-> **2025 exam:** *describe the filibuster, and explain how it makes passing bills harder in the Senate than in the House.* Many described only one chamber. **"Compared with" means write about both:** "In the House, debate has a time limit set by the Rules Committee, **but** senators can speak without limit unless 60 vote to stop."
+## Whom does a member listen to?
 
-## How members decide
+- **Delegate:** "I do what my voters want."
+- **Trustee:** "They chose me for my judgment."
+- **Politico:** a delegate when voters are watching, and a trustee when they aren't
 
-- **Delegate:** do what voters want. **Trustee:** use my judgment. **Politico:** mix.
-- **Incumbents** win over 90% of the time: name recognition, money, helping voters (**casework**)
+> [!why] Why do people hate Congress but re-elect their own member?
+> Over 90% of those who run again win. Everybody knows their name. They have money. They've helped people with a lost pension or passport (**casework**). And many districts are safe for one party anyway.
 
-## Drawing districts
+> [!question] Try it
+> *Explain how the filibuster makes passing bills harder in the Senate than in the House.*
 
-**Gerrymandering:** drawing lines to help a party (**packing** and **cracking**).
+> [!answer]- Check
+> "In the **House**, the Rules Committee sets a time limit for debate, **but** in the **Senate** members can speak without limit unless 60 vote to stop, *so* a minority of 41 can block a bill that a majority supports." Compare means: write about **both**.
+=== Unit 2 Branches/Notes 2, Drawing Lines and Spending Money
+> [!question] Warm up
+> 50 voters: 30 Blue, 20 Red. Five districts of ten. Could Red win most of them?
 
-- ***Baker v. Carr* (1962):** courts can hear these cases → "one person, one vote"
-- ***Shaw v. Reno* (1993):** districts drawn *mainly by race* must face strict review
+> [!answer]- Check
+> **Yes.** Pack 18 Blue voters into two districts (9 to 1 each). That leaves 12 Blue and 18 Red for the other three, so Red wins each 6 to 4. Red has 40% of the voters, and 60% of the seats.
 
-## The budget
+## Gerrymandering
+
+![[gerry.svg|The same 50 voters, three ways to draw the lines]]
+
+**Packing** wastes the other side's votes by giving it huge wins in a few places. **Cracking** splits its voters so that they lose everywhere.
+
+Every ten years, after the census, most state legislatures draw the lines. So the people who gain from the map also *draw* it.
+
+- ***Baker v. Carr* (1962).** Tennessee hadn't redrawn its lines in 60 years. Cities had grown, so a rural vote was worth many times a city one. The Court said: *yes, judges can look at this.* It led to "**one person, one vote**".
+- ***Shaw v. Reno* (1993).** North Carolina drew a long, thin district to elect a Black representative. White voters sued. The Court: lines drawn *mainly by race* need a very strong reason (**strict scrutiny**), even with a good aim, since the 14th Amendment protects everyone equally.
+
+> [!question] Think
+> And lines drawn to help a *party*?
+
+> [!answer]- Check
+> In 2019 the Court said that **federal courts can't decide that**. It's a political question, for states and Congress.
+
+## The budget: most of it is already decided
 
 ![[budget.svg|Most spending is automatic unless Congress changes the law]]
 
-**Mandatory** (Social Security, Medicare) or **discretionary** (defense, education). As mandatory grows, less is left to choose.
-=== Unit 2 Branches/The Presidency and the Bureaucracy
-## Powers
+- **Mandatory:** the law says who gets it, and how much: Social Security, Medicare. If more people turn 65, more is spent, without any vote.
+- **Discretionary:** Congress decides every year: defense, schools, parks
 
-| Formal (in the Constitution) | Informal |
+> [!why] Why is it so hard to balance the budget?
+> The population is getting older, so mandatory spending grows by itself. Cutting it hurts millions of people who vote. Raising taxes hurts others. And the part that's easy to cut is small. Everyone wants *less spending in general* and *none of it cut in particular*.
+
+> [!question] Try it
+> Explain how growing mandatory spending affects discretionary spending.
+
+> [!answer]- Check
+> "As more money goes automatically to Social Security and Medicare, **less is left** for programs such as education, *unless* Congress raises taxes or borrows more."
+=== Unit 2 Branches/Notes 3, The President
+> [!question] Warm up
+> The Constitution gives the president a short list of powers. Yet presidents seem to run everything. Where does the rest come from?
+
+> [!answer]- Check
+> From **acting first**. Congress is 535 people who must agree. The president is one.
+
+## On the list, and off it
+
+| In the Constitution (**formal**) | Grown over time (**informal**) |
 |---|---|
-| Veto, **pocket veto** | **Executive orders** |
-| Commander in chief | **Executive agreements** (like treaties, no Senate) |
-| Treaties, with 2/3 of the Senate | **Signing statements** |
-| Appoint, with the Senate | **Bully pulpit**: speak to the people |
-| Pardon | Executive privilege |
+| Veto | **Executive orders:** instructions to the government that work like laws |
+| Commander in chief | **Executive agreements:** deals with countries, without the Senate |
+| Treaties, *with 2/3 of the Senate* | **Signing statements:** "here's how I read this law" |
+| Appoint judges, *with the Senate* | **Bully pulpit:** speak straight to the people |
 
-**Limits:** **22nd Amendment** (two terms), War Powers Resolution (60 days), Congress's money, courts, impeachment, a new president undoing orders.
+> [!why] Why would a president use an executive order instead of asking for a law?
+> It's quick, and needs no votes. But it's written in pencil: **the next president can erase it the next day**, courts can strike it down, and Congress can refuse the money. A law is harder to get, and harder to lose.
 
-**Federalist 70:** one person acts quickly *and* can be held responsible.
+## War: who decides?
 
-> **When's a president strongest?** In a crisis, early in the term ("honeymoon"), and with their party in charge of Congress. **Divided government** → gridlock.
+The Constitution gives Congress the power to *declare* war, and makes the president commander of the troops. In the age of missiles, presidents say that there's no time to ask. After Vietnam, Congress passed the **War Powers Resolution (1973)**: tell us within 48 hours, and bring them home in 60 days unless we agree. Presidents of both parties have said that it goes too far, and mostly gone around it.
 
-## Bureaucracy: who does the work
+## When is a president strong?
 
-About two million civilian workers.
+Early in the term, in a crisis, and when their own party runs Congress. With a **divided government** you mostly get orders and vetoes.
 
-- **Cabinet departments:** State, Defense, Education...
-- **Independent agencies:** NASA. **Regulatory commissions:** FCC, SEC. **Government corporations:** Postal Service, Amtrak.
-- **Merit system** (Pendleton Act, 1883) replaced **patronage**
+**Two views.** *Federalist 70:* we need one energetic person who's clearly responsible. The other side: more and more power has moved to one office that the founders meant to be checked. You can defend either. The exam gives points for the *reasoning*, not for the side.
 
-**Their real power is discretion:** Congress writes "keep the air clean", and the **EPA** decides the numbers. That's **rule-making**.
+> [!question] Try it
+> The Senate won't approve a treaty on fishing. What can the president do, and what's the drawback?
+
+> [!answer]- Check
+> Sign an **executive agreement**. It needs no Senate vote, but the next president can **drop it** more easily.
+=== Unit 2 Branches/Notes 4, The Bureaucracy
+> [!question] Warm up
+> Congress passes a law: "The air must be clean." What does *clean* mean? Who decides how many grams?
+
+> [!answer]- Check
+> **An agency.** Members of Congress aren't chemists, so they leave the details to people who are.
+
+## The people who really carry it out
+
+About two million civilians: they check planes, send pensions, forecast the weather. Their power lies in **discretion**. Laws are vague, partly since details take expertise and partly because vague words get more votes. So agencies write **rules** that have the force of law.
+
+> [!why] Why can't a new president fire them all?
+> Once, they could: "to the victor belong the spoils." Jobs went to friends, whether they could do them or not. In 1881, a man who'd been refused a job shot President Garfield. Two years later the **Pendleton Act** brought in the **merit system**: you're hired by exam. Good for skill. But it also means that nobody elected them. How much a president should control them is a live argument today.
+
+## The iron triangle
 
 ![[triangle.svg|Everyone inside wins. Who's left out?]]
 
-**Issue networks** are looser and wider: experts, media, many groups.
+Follow the favors. A farm group gives a committee member votes and money. The committee gives the farm agency its budget. The agency makes rules that the farmers like. All three are happy, for years. *Who pays?* Everybody who isn't in the room.
 
-## Who controls the bureaucracy?
+**Issue networks** are looser: experts, journalists and many groups that gather around a topic and then drift apart.
 
-| Who | How |
-|---|---|
-| **Congress** | Money, hearings, new laws |
-| **President** | Appoint heads, executive orders |
-| **Courts** | Strike down rules |
-=== Unit 2 Branches/The Courts and Checks
+## Who watches them?
+
+- **Congress:** money, hearings, new laws
+- **President:** picks the heads, gives orders
+- **Courts:** strike down rules that go beyond the law
+
+> [!question] Try it
+> The EPA sets a new limit on car fumes. Car makers hate it. Give one way that they could fight it in each branch.
+
+> [!answer]- Check
+> Congress: lobby for a law that changes it, or cuts the budget. President: ask for a new head or an order. Courts: sue, saying that the agency **went beyond the law**.
+=== Unit 2 Branches/Notes 5, The Courts
+> [!question] Warm up
+> Nine people nobody elected can throw out a law that millions wanted. How can that be right in a democracy?
+
+> [!answer]- Check
+> The question is as old as the country. One answer: **somebody has to protect the rules, even from the majority.** Another: then who protects us from *them*?
+
 ![[supreme-court.jpg|The Supreme Court. Nine justices, appointed for life.]]
 
-***Marbury v. Madison* (1803)** gave the Court **judicial review**: it can strike down laws. The power isn't written in the Constitution, but Federalist 78 describes it.
+## How the Court gave itself its greatest power
+
+The Constitution doesn't say who decides what's constitutional. In ***Marbury v. Madison* (1803)**, Chief Justice Marshall faced a trap. If he ordered Jefferson's government to hand over a job, it would ignore him and show how weak the Court was. So he said: Marbury deserves it, *but* the law that lets us order it is unconstitutional. He gave up a small power, and claimed a huge one: **judicial review**. And Jefferson couldn't object, because he'd *won*.
 
 ## How a case gets there
 
-District courts → Courts of Appeals → Supreme Court. Four justices must agree to hear it (**writ of certiorari**), and they take about 1 in 100.
+District court (facts, a jury) → appeals court (was the law applied correctly?) → Supreme Court. It chooses which cases it takes: if four justices agree, it sends for the papers (**writ of certiorari**). About 1 in 100 gets in, mostly when lower courts disagree.
 
-- **Majority** opinion: the law. **Concurring:** agree, other reasons. **Dissenting:** disagree.
-- ***Stare decisis*:** follow earlier decisions (**precedent**)
-- **Amicus curiae** briefs: outside groups give advice
+- **Majority** opinion: now it's the law
+- **Dissent:** "we disagree". It changes nothing today, but may become tomorrow's majority.
 
-## Two styles
+> [!why] Why do judges follow old decisions, even ones they don't like?
+> ***Stare decisis***: let it stand. People need to be able to *rely* on the law. If it changed with every new judge, it would only be opinion. But it isn't absolute. *Brown* overturned *Plessy*, and *Dobbs* overturned *Roe*. The fight is always about *when*.
 
-- **Judicial activism:** willing to strike down laws and change policy
-- **Judicial restraint:** leave it to elected branches
+## Two ways to judge
 
-Also **originalism** (what it meant then) and **living Constitution** (apply it to today).
+- **Restraint:** let elected people decide, unless they clearly break the Constitution
+- **Activism:** step in when rights are at stake
 
-## Keeping the Court in check
+It isn't the same as left and right. Each side has cheered and booed both. In the same way, **originalism** asks what the words meant when they were written, and the **living Constitution** view asks what they mean for today.
+
+## Who checks the Court?
 
 ![[checks.svg|Trace one arrow at a time: who can do what, to whom?]]
 
-- Congress can pass a new law or propose an amendment, change the number of justices, limit some appeals
-- The president chooses nominees, and the Senate confirms them
-- **The Court has no army.** After *Brown*, many schools simply refused.
+It has **no army and no money**. After *Brown*, many schools simply refused. Congress can pass a new law, propose an amendment, or change the number of judges. Presidents choose new ones, and the Senate confirms them.
 
-## Practice
+> [!question] Try it
+> The Court strikes down a law. Give two things that Congress can do.
 
-1. Congress passes a ban, and the Court strikes it down. Give two things Congress could do.
-2. How could a president get around a Senate that won't approve a treaty?
-3. Explain one way Federalist 51's idea appears in the veto.
-4. Why do life terms matter, according to Hamilton?
+> [!answer]- Check
+> **Rewrite** the law so that it fixes the problem, or **propose an amendment** (hard: two thirds, and three quarters of the states)
+=== Unit 2 Branches/Practice
+> [!question] 1.
+> Why do life terms matter, according to Hamilton?
 
-**Answers:** 1. Rewrite the law to fix the problem; propose an amendment; confirm different justices over time. 2. An **executive agreement**. 3. "The veto lets the president's *ambition counteract* Congress's, so neither can control lawmaking alone." 4. Judges needn't please voters or politicians, so they can protect the Constitution.
-=== Unit 3 Rights/First and Second Amendment
-**Civil liberties** protect you *from* the government. **Civil rights** are protections *by* the government, for equal treatment.
+> [!answer]- Check
+> Judges needn't please voters or politicians, *so* they can protect the Constitution **even when that's unpopular**.
 
-**Selective incorporation:** the Bill of Rights once limited only the national government. Using the **14th Amendment's due process clause**, the Court applied it to the **states**, right by right.
+> [!question] 2.
+> Which branch does which? Impeach, hold the trial, pardon, override a veto.
 
-## Cases: the amendment, the facts, the ruling
+> [!answer]- Check
+> **House, Senate, president, Congress** (two thirds of both houses)
 
-| Case | Issue | Ruling |
-|---|---|---|
-| ***Engel v. Vitale*** (1962) | School writes a prayer | Not allowed. **Establishment clause.** |
-| ***Wisconsin v. Yoder*** (1972) | Amish leave school after 8th grade | Allowed. **Free exercise.** |
-| ***Schenck v. US*** (1919) | Leaflets against the draft | Speech can be limited if there's a "**clear and present danger**" |
-| ***Tinker v. Des Moines*** (1969) | Black armbands at school | Protected. **Symbolic speech**, unless it disrupts. |
-| ***NYT v. US*** (1971) | Pentagon Papers | No **prior restraint**: the government can't stop publication beforehand |
-| ***McDonald v. Chicago*** (2010) | City handgun ban | The **2nd Amendment** applies to states |
+> [!question] 3.
+> A president's party loses the House. Predict two effects.
 
-**Establishment or free exercise?** Is the government *promoting* religion, or *blocking* it?
+> [!answer]- Check
+> **Fewer laws** and more gridlock, *so* more **executive orders**. And more investigations, since the other party now runs the committees.
 
-**Time, place and manner:** you can protest, but not at 3 a.m. with a loudspeaker outside homes.
+> [!question] 4.
+> What's the difference between an iron triangle and an issue network?
 
-**Not protected:** defamation, obscenity, true threats, inciting immediate violence.
+> [!answer]- Check
+> A triangle has **three fixed partners** for the long run. A network is **open and changing**, with many people who often disagree.
 
-> **Comparing two free speech cases:** "In *Schenck*, speech during a **war** that urged breaking the law could be limited. In *Tinker*, silent armbands caused no **disruption**, so they were protected. The difference is how much **harm** the speech caused."
-=== Unit 3 Rights/Fair Trials, Equality and Movements
-## Rights of the accused
+> [!question] 5.
+> A member votes for a tax that voters hate, "because it's right". Delegate or trustee?
 
-- **4th:** no unreasonable searches. **Exclusionary rule:** illegal evidence can't be used.
-- **5th:** no self-incrimination, **due process**. *Miranda* warnings.
-- **6th:** lawyer, speedy trial. ***Gideon v. Wainwright* (1963):** states must **provide a lawyer** to those who can't pay.
-- **8th:** no cruel and unusual punishment
+> [!answer]- Check
+> **Trustee**
 
-**Privacy** isn't written down. The Court found it implied in *Griswold* (1965). In *Dobbs* (2022) it ruled that the Constitution doesn't protect abortion, returning that question to the states.
+> [!question] 6. Explain
+> Why is it easier to stop something in Washington than to do something?
 
-**Safety against liberty:** after 9/11, the Patriot Act widened surveillance.
+> [!answer]- Check
+> A new law must pass **every** gate: committee, both houses, 60 senators, the president, and the courts. To stop it, you need to win at only **one**.
+=== Unit 2 Branches/Quiz, 11 Points
+**20 minutes. Notes closed.** This unit is a quarter to a third of the exam.
 
-## Equality
+> [!question] 1. Concept application (3 points)
+> A senator speaks against a health bill for 12 hours, and the bill is dropped, though 54 senators support it.
+> (a) Describe the tactic. (b) Explain why 54 votes weren't enough. (c) Explain one thing that the president could do to reach a similar goal.
 
-**14th Amendment equal protection clause.** ***Brown v. Board* (1954):** separate schools are "**inherently unequal**". It overturned *Plessy* (1896).
+> [!answer]- Solutions
+> (a) 1 point: a **filibuster**: talking to delay a vote. (b) 1 point: ending it takes **60** votes for cloture. (c) 1 point: an **executive order** telling health agencies to change how they apply present law
+
+> [!question] 2. Compare two cases (4 points)
+> In a new case, a state draws a district winding for 150 miles to connect Latino neighborhoods.
+> (a) Name the clause shared with *Shaw v. Reno*. (b) Explain the facts and ruling of *Shaw*, and why this case might come out the same (2 points). (c) Explain one way that the state could respond.
+
+> [!answer]- Solutions
+> (a) 1 point: the **equal protection clause** of the 14th. (b) 1 point: a strangely shaped district drawn mainly by race had to pass strict scrutiny. 1 point: here too, only race seems to explain the shape. (c) 1 point: redraw it, using towns and county lines
+
+> [!question] 3. (4 points)
+> Give one check that each of these has on the president: the House, the Senate, the courts. Then explain one of them.
+
+> [!answer]- Solutions
+> 3 points: refuse money or impeach; refuse to confirm; strike down an order. 1 point: such as: without money an order can't be carried out, *so* the president must bargain
+
+**10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** take one news story a day and ask: which branch acted, with which power, and who can stop it?
+=== Unit 3 Rights/Notes 1, How the Bill of Rights Reached Your Town
+> [!question] Warm up
+> The First Amendment begins "**Congress** shall make no law..." So could your *state* ban a newspaper in 1850?
+
+> [!answer]- Check
+> As far as the Bill of Rights went, **yes**. It limited only the national government. Your own state's constitution was your only protection.
+
+## Two words to keep apart
+
+- **Civil liberties:** what the government may *not do to you* (stop you speaking)
+- **Civil rights:** what it must *do for you*, so that you're treated equally (stop others shutting you out)
+
+## Why the 14th Amendment changed everything
+
+After the Civil War, southern states were trampling on freed people's rights. So the 14th Amendment (1868) says that no **state** may take away your life, liberty or property without **due process of law**.
+
+Much later, the Court asked: what's in that word "liberty"? Surely free speech. Then a free press. Then a lawyer. One right at a time, it applied the Bill of Rights to the states. That's **selective incorporation**.
+
+> [!why] Why *selective*? Why not all at once?
+> The Court only decides the case in front of it. So each right had to wait until somebody was wronged, and fought all the way up. Gun rights got there only in 2010: ***McDonald v. Chicago***.
+
+***Gideon v. Wainwright* (1963).** Clarence Gideon was accused of breaking into a pool hall. He asked for a lawyer and was told no. He lost, and wrote to the Supreme Court in pencil from his cell. The Court agreed: a poor man facing a trained prosecutor alone hasn't had a fair trial. States must **provide a lawyer**. At his new trial, with one, he was found not guilty.
+
+> [!question] Try it
+> Explain how *Gideon* shows selective incorporation.
+
+> [!answer]- Check
+> "It applied the **6th Amendment** right to a lawyer to the **states**, through the **due process clause of the 14th Amendment**."
+=== Unit 3 Rights/Notes 2, Speech, Press and Religion
+> [!question] Warm up
+> Should people be allowed to say things that are wrong, hurtful or stupid?
+
+> [!answer]- Check
+> The usual American answer is **yes, mostly**. Popular speech needs no protection. And if the government may ban what's "wrong", then whoever's in power decides what that is.
+
+## Speech: how much harm?
+
+Speech isn't unlimited. The question is always how much *harm* it does, and how soon.
+
+- ***Schenck v. US* (1919).** In wartime, he sent out leaflets urging men to resist the draft. The Court: speech that makes a "**clear and present danger**" can be punished. *(Later cases made it much harder to punish: the speech has to aim at, and be likely to cause, lawless action right away.)*
+- ***Tinker v. Des Moines* (1969).** Mary Beth Tinker, 13, wore a black armband to school against the Vietnam War, and was suspended. The Court: students don't "shed their constitutional rights at the schoolhouse gate". It was **symbolic speech**, and it hadn't disrupted anything.
+
+> [!question] Try it 1
+> Why did Schenck lose, and Tinker win?
+
+> [!answer]- Check
+> "In *Schenck*, the speech urged people to **break the law in wartime**. In *Tinker*, silent armbands caused **no disruption**. The difference is how much harm the government could show."
+
+The government may still set the **time, place and manner**: you can protest, but not at 3 a.m. with a loudspeaker. The rule must be the same *whatever* you're saying.
+
+## Press: publish first, argue later
+
+***New York Times v. US* (1971).** A secret study showed that leaders had misled the public about Vietnam. Nixon's government went to court to stop the paper from printing it. The Court refused: stopping something *before* it's published (**prior restraint**) is almost never allowed.
+
+> [!why] Why is stopping it beforehand worse than punishing it afterward?
+> If the government can block a story, nobody ever learns what was blocked. So nobody could judge whether it was a danger, or only embarrassing.
+
+## Religion: two promises that pull against each other
+
+- **Establishment clause:** the government may not *push* religion
+- **Free exercise clause:** the government may not *block* it
+
+***Engel v. Vitale* (1962).** New York wrote a short prayer for schools. It was voluntary, and named no church. Still not allowed: it's not the government's business to write prayers. (Students may pray on their own.)
+
+***Wisconsin v. Yoder* (1972).** Amish parents kept their children home after eighth grade, against the law. The Court let them: two more years of school weren't worth destroying a way of life with 300 years behind it.
+
+> [!question] Try it 2
+> A town puts up a cross in its courthouse. Which clause, and which case would you compare?
+
+> [!answer]- Check
+> **Establishment.** Compare *Engel*: there too, the government seemed to **support** a religion.
+=== Unit 3 Rights/Notes 3, Fair Trials and Privacy
+> [!question] Warm up
+> The police find a murder weapon by breaking into a house without a warrant. Should the jury hear about it?
+
+> [!answer]- Check
+> Under the **exclusionary rule**, mostly not. It hurts, but if illegal searches *worked*, police would have every reason to do them, in *your* house too.
+
+## Why protect the accused?
+
+Because you don't yet know if they did it. The founders had seen a king use the courts against his enemies. So each amendment closes one door that a tyrant would use.
+
+| Amendment | The door it closes |
+|---|---|
+| **4th** | Searching you without a good reason (and usually a warrant) |
+| **5th** | Making you testify against yourself, or trying you twice. *Miranda*: you must be told. |
+| **6th** | Locking you up without a quick trial, a jury and a lawyer |
+| **8th** | Cruel punishment, or bail that nobody could pay |
+
+## Privacy: a right that isn't written down
+
+The word "privacy" appears nowhere. In *Griswold* (1965), the Court found it *between the lines* of several amendments. In *Roe v. Wade* (1973) it built a right to abortion on that. In ***Dobbs* (2022)** it overturned *Roe*, and returned the question to the states.
+
+> [!why] Why do people argue about *how* the Court decides, and not only what?
+> One side says: if it isn't in the text or in our history, then nine judges have no right to invent it, so let voters decide. The other says: the founders wrote broad words like "liberty" on purpose, and the 9th Amendment says that the list isn't complete. Know both arguments. The exam never asks which one you prefer.
+
+**Safety against liberty.** After September 11, the **Patriot Act** let the government collect far more data. How much privacy would you trade for how much safety? That question comes back in every generation.
+
+> [!question] Try it
+> A school searches a student's phone without asking. Which amendment would the student use? What would the school say?
+
+> [!answer]- Check
+> The **4th**. The school would say that it had a **reasonable suspicion** and must keep others safe. In schools, the bar is lower than for the police.
+=== Unit 3 Rights/Notes 4, Equality and Movements
+> [!question] Warm up
+> Two schools have the same books and the same buildings. One is for Black children, and one for white. Are they equal?
+
+> [!answer]- Check
+> In 1954 the Court said **no, never**. Separating children tells one group that it isn't good enough, "in a way unlikely ever to be undone".
+
+## The clause behind it all
+
+**Equal protection** (14th Amendment): a state must treat people equally under the law. It had been there since 1868. In *Plessy* (1896), the Court had read it as "separate but equal". ***Brown v. Board of Education* (1954)** threw that out for schools.
+
+> [!why] Why did it take so long after *Brown* for schools to change?
+> The Court has no army. Southern governors refused, and some towns closed *all* their schools rather than mix them. Ten years later, only about 1 in 100 Black children in the South sat in a class with white ones. What moved it was Congress: from 1964 on, segregated schools **lost their federal money**.
+
+## The path that movements take
+
+1. **People organize** and make the problem visible
+2. They win a **court case** or a **law**
+3. The government must **enforce** it
+4. There's a **backlash**, and the fight goes on
 
 ![[selma.jpg|Alabama troopers wait for marchers in Selma, March 7, 1965. Television pictures of what followed helped pass the Voting Rights Act.]]
 
-| Law | Did |
+| Law | What it answered |
 |---|---|
-| **Civil Rights Act 1964** | No discrimination in public places or jobs |
-| **Voting Rights Act 1965** | Ends literacy tests, federal watch over some states (weakened by *Shelby County*, 2013) |
-| **Title IX, 1972** | No sex discrimination in schools |
-| **ADA, 1990** | Rights for disabled people |
+| **Civil Rights Act, 1964** | Hotels, restaurants and bosses that turned people away |
+| **Voting Rights Act, 1965** | Tests and terror that kept Black southerners from voting (partly undone by *Shelby County*, 2013) |
+| **Title IX, 1972** | Schools that shut out women |
+| **ADA, 1990** | A world built without thinking of disabled people |
 
-**Letter from Birmingham Jail:** why wait? "Justice too long delayed is justice denied."
+Women's groups such as **NOW** used the same path. So did the **pro-life movement**, which worked for 49 years on laws, elections and judges before *Dobbs*. The path belongs to no side.
 
-**The usual path:** movement → court case or law → enforcement → pushback. NOW and the pro-life movement both used it.
+**Affirmative action.** Should colleges count race, to make up for the past? For decades the Court allowed it in part. In 2023 it said that this breaks equal protection. Some call that fair, since everybody is treated alike. Others say that ignoring race keeps old gaps in place.
 
-**Affirmative action:** *Students for Fair Admissions* (2023) ended race-based college admissions.
+> [!question] Try it
+> Which clause do *Brown* and *Shaw v. Reno* share? How was it used differently?
 
-## Practice
+> [!answer]- Check
+> **Equal protection.** In *Brown*, it ended a policy that **harmed** Black students. In *Shaw*, it limited a plan meant to **help** elect Black representatives, since any line drawn mainly by race must pass strict scrutiny.
+=== Unit 3 Rights/Practice
+> [!question] 1.
+> Liberty or right? (a) The police may not search you without cause. (b) A restaurant may not refuse you because of your race.
 
-1. A town pays for a Christian statue in its courthouse. Which clause? Which case would you compare?
-2. How does *Gideon* show selective incorporation?
-3. Which clause is common to *Brown* and *Shaw v. Reno*?
+> [!answer]- Check
+> (a) **civil liberty** (b) **civil right**
 
-**Answers:** 1. **Establishment**, *Engel v. Vitale*. 2. It applied the **6th Amendment** right to a lawyer to **states** through the **14th Amendment**. 3. **Equal protection** (14th).
-=== Unit 4 Beliefs/Ideology and Public Opinion
+> [!question] 2.
+> A paper gets secret documents about a military mistake. Can the government stop it from printing them? Which case?
+
+> [!answer]- Check
+> **Almost never.** *New York Times v. US*: no prior restraint without a very grave danger.
+
+> [!question] 3.
+> A city bans *all* marches after midnight. Another bans marches *against the mayor*. Which is allowed?
+
+> [!answer]- Check
+> **The first**: time, place and manner, the same for everyone. The second picks on what's being said.
+
+> [!question] 4.
+> Why did King say that "wait" almost always means "never"?
+
+> [!answer]- Check
+> Those with power **have no reason to hurry**. It takes a tension that can't be ignored to make them talk.
+
+> [!question] 5.
+> A public school leads a prayer before games. A student quietly prays alone in the hall. Which one is a problem, and why?
+
+> [!answer]- Check
+> The first: **establishment**. The second is the student's own **free exercise**.
+
+> [!question] 6. Explain
+> Why did the civil rights movement need both the Court and Congress?
+
+> [!answer]- Check
+> The Court could say that segregation was **wrong**, but couldn't **enforce** it. Congress had the money, and the power to punish.
+=== Unit 3 Rights/Quiz, 8 Points
+**15 minutes. Notes closed.**
+
+> [!question] 1. Compare two cases (4 points)
+> In a new case, a student wears a shirt criticizing the government and is sent home. Nobody had complained, and classes went on as usual.
+> (a) Name the clause shared with *Tinker*. (b) Explain the facts and ruling of *Tinker*, and why this case should come out the same (2 points). (c) Explain how the ruling limits the power of school officials.
+
+> [!answer]- Solutions
+> (a) 1 point: **freedom of speech**, 1st Amendment. (b) 1 point: students wore armbands against the war, and the Court protected it as symbolic speech. 1 point: here too there was **no disruption**. (c) 1 point: they can't punish an opinion only because they dislike it. They must show that it disrupts school
+
+> [!question] 2. Concept application (4 points)
+> A group of deaf voters says that polling places have no one who can sign. It protests, then sues, and then asks Congress for a law.
+> (a) Name a law that it could use. (b) Explain how the 14th Amendment helps it. (c) Explain one reason to go to court, and one reason to go to Congress.
+
+> [!answer]- Solutions
+> (a) 1 point: the **ADA**. (b) 1 point: **equal protection**: a state must treat voters equally. (c) 1 point: courts can protect a small group that loses elections. 1 point: Congress can pay for it and make it apply everywhere
+
+**7 or 8:** go on. **5 or 6:** redo what you missed tomorrow. **Under 5:** tell each case as a two-line story: who did what, and what the Court said.
+=== Unit 4 Beliefs/Notes 1, Where Opinions Come From
+> [!question] Warm up
+> Do you and your parents mostly agree about politics? Why might that be?
+
+> [!answer]- Check
+> For most people, yes. You heard their opinions **before you had any of your own**.
+
+## Political socialization
+
+You weren't born with opinions. You picked them up.
+
+- **Family** comes first, and is strongest
+- **School and friends** come next, and may pull you away
+- **Religion, media, work** follow
+- **Big events** mark a whole generation
+
+> [!why] Why do people of different ages think so differently?
+> There are two explanations, and they're easy to mix up.
+> **Generational effect:** what happened when you were young *stays* with you. People who grew up in the Depression saved string all their lives.
+> **Life-cycle effect:** your concerns change *as you age*. At 20 you worry about tuition, at 70 about Medicare.
+
+## Shared words, different meanings
+
+Nearly all Americans say that they believe in individualism, equal opportunity, free enterprise, the rule of law and limited government. So what's the fight about? What the words *mean*. "Equal opportunity" for one person means: no one stands in your way. For another: everyone gets a fair start, which may need the government's help.
+
 ![[ideology.svg|Real people are often a mix]]
 
-## Where beliefs come from: political socialization
+## The economy: two theories
 
-**Family** (strongest), school, friends, religion, media, big events.
+In a recession, people stop buying, so firms stop hiring. What should the government do?
 
-- **Generational effect:** what happened when you were young (the Depression, 9/11)
-- **Life-cycle effect:** age and concerns, such as Medicare later on
+- **Keynesian:** *Spend.* If nobody else is buying, the government must, even with borrowed money. Those wages get things going. (Liberals tend to like this.)
+- **Supply-side:** *Get out of the way.* Cut taxes and rules, so that businesses invest and hire. (Conservatives tend to like this.)
 
-> 2025 exam: a line graph on climate worry, then *how might an agent of socialization affect this trend?*
-> "Schools teach climate science to more students, *so* young adults are more likely to see it as a threat, *which fits* the **overall increase** from 1997 to 2015."
-> You need the **agent**, the **action**, and the **direction of the trend**.
-
-## Core values
-
-Individualism, equality of opportunity, free enterprise, rule of law, limited government. Both sides share them and *interpret* them differently.
-
-## Economic policy
-
-| | **Keynesian** | **Supply-side** |
-|---|---|---|
-| In a recession | **Spend** more, even with debt | **Cut taxes**, fewer rules |
-| Liked by | Liberals | Conservatives |
+And there are two tools, in different hands:
 
 - **Fiscal policy:** taxes and spending. *Congress and the president.*
-- **Monetary policy:** interest rates and money. *The **Federal Reserve**.*
+- **Monetary policy:** interest rates. *The **Federal Reserve**.*
 
-## A good poll
+> [!why] Why is the Fed kept away from politicians?
+> Low interest rates feel wonderful before an election. Prices rise only later. So a politician would always want them low. The Fed's leaders have long terms, so that they can do what's unpopular. Critics ask whether so much power should be so far from the voters.
 
-- **Random sample:** everyone has an equal chance
-- About 1,000 people → **margin of error** about ±3
-- Neutral wording, a good sample frame
-- **Types:** benchmark, tracking, entrance, **exit** poll
+> [!question] Try it
+> Prices are rising quickly. What could the Fed do? What could Congress do?
 
-> Candidate A 48%, B 46%, ±3. **Statistically tied.**
+> [!answer]- Check
+> The Fed: **raise interest rates**, so people borrow and spend less. Congress: **raise taxes or cut spending**, which nobody likes to vote for.
+=== Unit 4 Beliefs/Notes 2, Polls and Charts
+> [!question] Warm up
+> A TV show asks viewers to text their opinion, and 40,000 do. A pollster calls 1000 people at random. Whom do you believe?
 
-**Why polls miss:** people who won't answer, people unsure, those who say what sounds good, and guesses about who'll vote.
-=== Unit 4 Beliefs/Reading Charts and Polls
-One free response is always about a chart, and a third or more of the multiple choice uses data. This is the easiest place to gain points quickly.
+> [!answer]- Check
+> **The pollster.** The 40,000 chose themselves. They're the ones who care, and who watch that show.
 
-## Four steps
+## Why 1000 people are enough
+
+To taste a pot of soup, you need one spoonful, *if it's well stirred*. It doesn't matter how big the pot is. **Random** means stirred: everyone has an equal chance to be picked. With 1000 people you're usually within about 3 points: the **margin of error**.
+
+> A 48%, B 46%, ±3. A could be anywhere from 45 to 51. So it's **too close to call**.
+
+> [!why] Why do polls still miss?
+> Some people never answer. Some say what sounds good. Some change their minds. And the hardest question of all isn't *whom do you like?*, but *will you really vote?*
+
+**Watch the wording.** "Do you support helping the poor?" and "Do you support more welfare?" get very different answers.
+
+## Reading a chart on the exam
 
 1. **Title and axes.** Percent of *whom*? Which years?
 2. **Biggest and smallest**
-3. **Direction:** up, down, flat, or up then down
-4. **Then** politics: who'd care about this, and what would they do?
+3. **Direction:** a trend needs *at least two* points, and a direction
+4. **Then** the politics: who'd care, and what would they do?
 
-## Practice *(numbers made up)*
-
-> | Trust the federal government "most of the time" | 2004 | 2012 | 2020 |
+> [!question] Practice (numbers made up)
+> | Trust the government "most of the time" | 2004 | 2012 | 2020 |
 > |---|---|---|---|
 > | Democrats | 34% | 38% | 18% |
 > | Republicans | 55% | 13% | 36% |
 > | Independents | 31% | 17% | 19% |
-
-a) Which group had the lowest trust in 2012?
-b) Describe the difference in how Democrats and Republicans changed from 2004 to 2020
-c) Draw a conclusion about the cause
-d) Explain how this could affect Congress
-
-**Answers**
-
-a) **Republicans**, 13%.
-b) "Republicans' trust **fell sharply** by 2012 then **rose** by 2020, while Democrats' trust rose slightly and then **fell**. They moved in **opposite** directions."
-c) "People trust government more when **their own party holds the White House**: a Republican was president in 2004 and 2020, and a Democrat in 2012."
-d) "Members of the party out of power represent voters who distrust Washington, *so* they gain by **opposing** the president's bills, which makes gridlock more likely."
-
-## Is this poll any good?
-
-> A TV show asks viewers to text their opinion. 40,000 answer.
-
-**Bad.** Only viewers who cared enough took part (**self-selected**, not random). A random 1,000 beats 40,000 volunteers.
-
-> "Do you support the **wasteful** new tax?" → **Loaded wording**
 >
-> "Do you support the plan? 47% yes, 45% no, margin of error ±4" → **Too close to call**
+> (a) Who trusted it least in 2012? (b) Describe how Democrats and Republicans changed. (c) Draw a conclusion about why. (d) How could it affect Congress?
 
-## Policy cards
+> [!answer]- Check
+> (a) **Republicans**, 13%.
+> (b) "Republicans' trust **fell sharply** by 2012, then **rose**, while Democrats' rose slightly and then **fell**: they moved in **opposite** directions."
+> (c) "People trust the government more when **their own party holds the White House**": a Republican in 2004 and 2020, a Democrat in 2012.
+> (d) "Members of the party out of power represent voters who distrust Washington, *so* they gain by **opposing** the president's bills, which makes gridlock more likely."
+=== Unit 4 Beliefs/Practice
+> [!question] 1.
+> People who were young on September 11, 2001 worry more about terrorism all their lives. Which effect?
 
-- **Fiscal policy:** taxing and spending, by Congress and the president
-- **Monetary policy:** interest rates and the money supply, by the Federal Reserve
-- **Keynesian economics:** government spending lifts demand in a recession
-- **Supply-side economics:** lower taxes encourage business and growth
-- **Tracking poll:** repeated often, to follow change during a campaign
-- **Exit poll:** asks people as they leave after voting
-=== Unit 5 Participation/Voting and Elections
+> [!answer]- Check
+> **Generational**
+
+> [!question] 2.
+> Fiscal or monetary? (a) The Fed cuts interest rates. (b) Congress sends everyone a check.
+
+> [!answer]- Check
+> (a) **monetary** (b) **fiscal**, and quite Keynesian
+
+> [!question] 3.
+> What's wrong with "Do you support the *wasteful* new tax?"
+
+> [!answer]- Check
+> **Loaded wording**: it tells you the answer
+
+> [!question] 4.
+> A poll finds 51% for a law, ±4. Can you say that most people support it?
+
+> [!answer]- Check
+> **No.** The truth could be anywhere from 47 to 55.
+
+> [!question] 5.
+> A libertarian and a liberal both oppose a ban on some private behavior. What would they disagree about?
+
+> [!answer]- Check
+> **The economy.** The liberal wants more rules and programs there, and the libertarian fewer.
+
+> [!question] 6. Explain
+> Why might a member of Congress ignore a national poll?
+
+> [!answer]- Check
+> They're elected by **one district**. If it's very different from the country, following the nation could cost them their seat.
+=== Unit 4 Beliefs/Quiz, 7 Points
+**12 minutes. Notes closed.**
+
+> [!question] 1. Quantitative (4 points)
+> Say that climate change is a serious threat (numbers made up): 1997: 25%, 2005: 38%, 2010: 32%, 2015: 45%.
+> (a) What was it in 2005? (b) Describe the trend. (c) Explain how one agent of socialization could have caused it. (d) Explain how it might change a candidate's behavior.
+
+> [!answer]- Solutions
+> (a) 1 point: 38%. (b) 1 point: it **rose overall** from 1997 to 2015, with a dip in 2010. (c) 1 point: **schools** taught climate science to more students, *so* more young adults see it as a threat, *which fits* the rise. (d) 1 point: with more voters worried, a candidate gains by adding it to the platform
+
+> [!question] 2. (3 points)
+> Explain why a random sample of 1000 beats 100,000 clicks on a website.
+
+> [!answer]- Solutions
+> 1 point: in a random sample, everyone has an equal chance. 1 point: those who click chose themselves, and care more than most. 1 point: so the big sample is biased, and size doesn't fix that
+
+**6 or 7:** go on. **4 or 5:** redo what you missed tomorrow. **Under 4:** find one poll in the news and ask four questions: who, how many, how chosen, what wording?
+=== Unit 5 Participation/Notes 1, Who Votes, and How They Choose
+> [!question] Warm up
+> Your vote will almost never decide a national election. So why do people vote at all?
+
+> [!answer]- Check
+> Because it's **their duty**, because they care, because friends do. If you judge only by the odds, staying home makes sense. That's just why turnout is a puzzle.
+
 ## Growing the vote
 
-**15th** (race), **17th** (elect senators), **19th** (women), **24th** (no poll tax), **26th** (18-year-olds), Voting Rights Act.
+The Constitution hardly said who may vote. The list grew after fights: **15th** (race), **19th** (women), **24th** (no poll tax), **26th** (18-year-olds: "old enough to fight, old enough to vote"). The **17th** let people elect senators.
 
 ![[turnout.svg|More people vote when the presidency is on the ballot]]
 
-**Who votes more?** Older, more educated, richer. **Why don't others?** Registration, long lines, weekday voting, feeling it won't matter (**political efficacy**).
+> [!why] Why don't more people vote?
+> **Obstacles:** in most states you must register first. Election day is a workday. A student who has just moved must register again.
+> **Feelings:** if you think that nobody listens (low **political efficacy**), why stand in line?
+> **Safe states:** if your state always goes one way, it feels pointless.
+> Older, richer and more educated people vote more. So politicians listen more to them, and the others feel ignored. It's a circle.
 
-## How people choose
+## How people decide
 
-| Model | Asks |
-|---|---|
-| **Rational choice** | What's best for me? |
-| **Retrospective** | How did they do? |
-| **Prospective** | What will they do? |
-| **Party-line** | Which party? |
+- **Rational choice:** what's best for me?
+- **Retrospective:** how did they do? *(looking back)*
+- **Prospective:** what will they do? *(looking ahead)*
+- **Party-line:** I vote for my party
 
-## Presidential elections
+> [!question] Try it
+> "Are you better off than you were four years ago?" Which kind of voting is the candidate asking for?
 
-**Primaries** (closed: members only; open: anyone) and **caucuses** → **national convention** → general election → **Electoral College**: 538 votes, **270** to win. Nearly every state is **winner-take-all**, so candidates live in **swing states**.
+> [!answer]- Check
+> **Retrospective**
+=== Unit 5 Participation/Notes 2, Elections and Money
+> [!question] Warm up
+> A candidate gets nearly three million more votes than the other, and loses. How?
 
-> **Keep it?** It gives small states a voice and usually a clear winner. **Change it?** The popular vote winner lost in 2000 and 2016, and most states are ignored.
+> [!answer]- Check
+> It happened in 2016 (and in 2000, by less). It's not the *people's* total that counts, but the **states'**.
 
-**Midterms:** turnout falls, and the president's party usually loses seats.
+## The road to the White House
+
+**Primaries** choose each party's candidate. In a *closed* one only members vote, and in an *open* one anyone may. Those who turn up are the keenest, so candidates run to the edges first and move back to the middle later. Then the convention, then November.
+
+**The Electoral College.** Each state has as many electors as it has members of Congress. In 48 states, the winner takes *all* of them, even with 50.1%. So 538 votes, and 270 to win.
+
+> [!why] Why do candidates spend all their time in seven states?
+> If California is sure to go one way, another million votes there change nothing. In a **swing state**, a few thousand can move everything. So that's where the money and the promises go.
+
+**Keep it?** It makes candidates build support across many states, gives small ones a voice, and usually gives a clear winner. **Change it?** Most states are ignored, and the loser of the popular vote can win.
+
+**Midterms.** Without a president on the ballot, fewer people vote. Those who do are often angry, so the president's party nearly always loses seats.
 
 ## Money
 
-- **Hard money:** to candidates, limited
-- **PACs:** limited gifts to candidates. **Super PACs:** unlimited, but **no coordinating** with the candidate.
-- ***Citizens United v. FEC* (2010):** limiting independent spending by corporations and unions violates **free speech**. Supporters: more speech. Critics: more power for the wealthy.
-=== Unit 5 Participation/Parties, Groups and Media
-**Linkage institutions** connect people to government: **parties, interest groups, elections, media**.
+- To candidates: **limited**, because a big gift looks like a bribe
+- **PACs** collect money from members for candidates, with limits
+- **Super PACs** may spend *without* limit, but may not plan it with the candidate
 
-## Parties
+***Citizens United v. FEC* (2010).** A group made a film against Hillary Clinton. The law banned corporations and unions from paying for such things near an election. The Court struck that down: spending money to speak *is* speech, and the government may not decide who speaks too much.
 
-Recruit candidates, raise money, get out the vote, write **platforms**, organize Congress.
+> [!question] Try it
+> Give the best argument on each side.
 
-- **Realignment:** voter groups switch sides for a long time (1932: New Deal coalition; 1960s: the South)
-- **Candidate-centered campaigns** weaken parties
-- **Third parties** rarely win: **winner-take-all districts**, big parties borrow their ideas, ballot rules. They can still **raise issues** or "spoil".
+> [!answer]- Check
+> For: more voices, and the government shouldn't **limit political speech**, the kind the First Amendment protects most. Against: the wealthy speak so loudly that **others can't be heard**, and officials will listen to those who pay.
+=== Unit 5 Participation/Notes 3, Parties, Groups and Media
+> [!question] Warm up
+> You want a safer crossing by your school. Name three ways to make the government care.
 
-## Interest groups
+> [!answer]- Check
+> Vote, join a group, call a reporter, work for a candidate. Those are the **linkage institutions**: the wires between people and government.
 
-They want **policy**. Parties want to **win elections**.
+## Parties: they want to *win*
 
-- **Lobbying** with information, drafting bills, **amicus** briefs, lawsuits, grassroots, donations, ratings
-- **Free rider problem:** why join if you benefit anyway? So groups offer member magazines and discounts.
+They find candidates, raise money, get people to vote, and write a platform.
 
-**Compare:** a movement (civil rights) is broad and loosely organized. An interest group (NAACP) has members, staff and money.
+> [!why] Why only two?
+> In each district, **one** person wins, and second place gets nothing. If a new party takes 10% everywhere, it wins no seats at all. So voters think: "I'd be wasting my vote", and pick the less bad of the big two. Countries that give seats by *share* of the votes have many parties.
+> And when a small party's idea gets popular, a big one steals it. So third parties lose elections, but sometimes win the argument.
+
+**Realignment:** once in a while, whole groups change sides for good. In the Depression, workers and Black voters joined the Democrats. After the 1960s, the white South moved to the Republicans.
+
+## Interest groups: they want *policy*
+
+They don't run for office. They **lobby**: they bring information, help to write bills, send **amicus** briefs to courts, sue, rate members, and get their people to call.
+
+> [!why] Why are small groups often stronger than big ones?
+> If a rule brings a thousand farmers $50,000 each, they'll fight for it. If it costs 300 million shoppers 20 cents each, nobody will notice. And why should you pay to join a group fighting for clean air, when you'll breathe it anyway? That's the **free rider problem**. So groups offer magazines, discounts and calendars.
+
+A **movement** is broad and loose: marches, and no membership card. A **group** has an office, staff and a budget.
 
 ## Media
 
-- **Agenda setting:** not what to think, but what to think *about*
-- **Gatekeeper, scorekeeper** (**horse-race** coverage), **watchdog**
-- Echo chambers, algorithms, and doubts about what's true
+They can't tell you *what to think*, but they do tell you what to think **about** (agenda setting). They decide what gets in (**gatekeeper**), who's ahead (**scorekeeper**) and what's rotten (**watchdog**).
 
-## Practice
+> [!why] Why so much about who's winning, and so little about plans?
+> A race has a new score every day. A health plan is the same as yesterday, and hard to explain. **Horse-race** coverage is cheap and exciting. And on your phone, the app shows you more of what you already like, so each side lives in its own news.
 
-1. Give one way an interest group influences the courts
-2. Why do winner-take-all elections lead to two parties?
-3. One argument that *Citizens United* helps democracy, one that it harms it
-4. A graph shows 18 to 24-year-olds voting least. Give a structural reason.
+> [!question] Try it
+> A graph shows that 18 to 24-year-olds vote least. Give a *structural* reason.
 
-**Answers:** 1. Filing an **amicus brief** or paying for a lawsuit. 2. Second place wins nothing, so voters avoid small parties and groups merge into two big ones. 3. More voices and information before an election; the wealthy speak louder than ordinary voters. 4. **Registration** rules: they move often, for college, and must register each time.
+> [!answer]- Check
+> **Registration rules**: they move often, for college or work, and must register again each time
+=== Unit 5 Participation/Practice
+> [!question] 1.
+> Give one way that an interest group can influence the *courts*.
+
+> [!answer]- Check
+> Filing an **amicus brief**, or paying for a lawsuit, as the NAACP did in *Brown*
+
+> [!question] 2.
+> Party or interest group? (a) wants its candidate elected (b) wants one law passed and works with both sides
+
+> [!answer]- Check
+> (a) **party** (b) **interest group**
+
+> [!question] 3.
+> Why might a candidate change tone between the primary and November?
+
+> [!answer]- Check
+> Primary voters are more **ideological**. In November the candidate needs the **middle** too.
+
+> [!question] 4.
+> A state gives its electors to whoever wins the *national* popular vote. What would change?
+
+> [!answer]- Check
+> If states with 270 votes joined, candidates would look for votes **everywhere**, not only in swing states.
+
+> [!question] 5.
+> What's the difference between a PAC and a Super PAC?
+
+> [!answer]- Check
+> A PAC gives **limited** money *to candidates*. A Super PAC spends **unlimited** money, but not together with them.
+
+> [!question] 6. Explain
+> How does the free rider problem explain why unions want everyone to pay?
+
+> [!answer]- Check
+> All workers get the higher wages that the union wins, *so* each is tempted not to pay. If enough do that, the union is **too weak** to win anything.
+=== Unit 5 Participation/Quiz, 9 Points
+**15 minutes. Notes closed.**
+
+> [!question] 1. Concept application (3 points)
+> A new party wants free public transport. It gets 12% of the vote across the state, but no seats.
+> (a) Describe the electoral rule that explains it. (b) Explain how that rule affects third parties. (c) Explain how the party could still succeed.
+
+> [!answer]- Solutions
+> (a) 1 point: **winner-take-all** districts with one seat each. (b) 1 point: voters fear wasting their vote, so they choose a big party. (c) 1 point: a big party may **take over its idea** to win those voters
+
+> [!question] 2. Plan an argument (6 points)
+> *Should the Electoral College be replaced by a national popular vote?* Write a claim with a reason, two pieces of evidence (one from a required document), reasoning for each, and an answer to the other side.
+
+> [!answer]- Solutions
+> 1 point: a claim **with a reason**. 3 points: two accurate pieces that support it, such as *Brutus 1* (leaders grow distant from the people) or *Federalist 10* (a large republic balances many groups), and the elections of 2000 and 2016. 1 point: "this shows... because...". 1 point: name another view **and answer it**. Either side can get all six.
+
+**8 or 9:** you've finished the course. Drill the cards in the next house, then take the mixed test in the exam house. **6 or 7:** redo what you missed tomorrow. **Under 6:** for every rule in this unit ask: who gains from it, and who'd like to change it?
 === Unit 6 Cards/Required Cases
 Say the **clause or amendment** and the **ruling** before you look. These work at your study desk.
 
