@@ -35,6 +35,53 @@ A calculator is allowed throughout, and there's an equation sheet. You handwrite
 3. For circuits, redraw at **$t = 0$** and after a **long time**
 4. Show the limits on integrals, and what $dq$, $dA$ or $dl$ becomes
 5. For Lenz's law, say all three: the flux's direction, how it's changing, and what the loop does about it
+=== The Exam/How to Answer the Free Response
+Four questions, about 24 minutes each. Most E&M points are for **choosing the right surface, loop or slice**, and saying why.
+
+## A derivation, scored
+
+> A long solid cylinder of radius $R$ has charge spread evenly through it, $\rho$ in each cubic meter. Derive $E$ at a distance $r < R$ from its axis.
+
+> [!question] Try it first
+> Eight minutes.
+
+> [!answer]- The answer, with its points
+> $\oint \vec{E}\cdot d\vec{A} = \frac{Q_{\text{enc}}}{\varepsilon_0}$ **[1: the law]**
+> A cylinder of radius $r$ and length $L$ around the axis. By symmetry $E$ is the same all over its side and points straight out: $E(2\pi rL)$ **[1: surface, with the reason]**
+> $Q_{\text{enc}} = \rho\pi r^2L$ **[1: only the charge inside]**
+> $E = \frac{\rho r}{2\varepsilon_0}$ **[1]**
+
+> [!mistake] The same question, 1 point
+> "$E = \frac{\lambda}{2\pi\varepsilon_0r}$, from the equation for a line of charge."
+
+> [!answer]- What went wrong?
+> That's for **outside**. Inside, only *part* of the charge counts. "Derive" also means: begin with Gauss's law, not with a remembered result.
+
+## Which tool?
+
+| You see | Reach for |
+|---|---|
+| A ball, a long wire, a big sheet | **Gauss**: $\oint \vec{E}\cdot d\vec{A}$ |
+| A ring, an arc, a short rod | **slices**: $dE = \frac{k\,dq}{r^2}$, symmetry first |
+| Current in a long wire or a coil | **Ampere**: $\oint \vec{B}\cdot d\vec{l}$ |
+| Something about flux *changing* | **Faraday**, then **Lenz** for the direction |
+| A switch that closes | the two moments: *just after* and *long after* |
+| "Show that the charge follows..." | loop rule → separate → integrate |
+
+## Saying which way
+
+A direction without a reason earns half at most. Use three steps: *the flux points..., and it's growing/shrinking, so the loop's own field points..., which needs a current...*
+
+> [!why] Why do they ask "is it bigger, smaller or the same?" so often?
+> To see if you know **what stays the same**. Battery connected: $V$. Taken off: $Q$. In series: $Q$ or $I$. In parallel: $V$. Say that first, and the rest follows.
+
+## The other three kinds
+
+- **Translation:** graphs that agree with equations. Give the starting value, the end value and the shape.
+- **Experimental design:** see [[The Lab Question]]
+- **Qualitative and quantitative:** words, then algebra, then point at the *part of the equation* that proves your words
+
+**Stuck?** Write the law with its integral, name the surface, and use a letter for the answer in the next part.
 === The Exam/The Lab Question
 The trick is nearly always the same: **get a straight line**, then say what its slope means.
 
@@ -101,18 +148,25 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Energy in an inductor:** $U = \frac{1}{2}LI^{2}$
 - **Time constant of an RL circuit:** $\tau= \frac{L}{R}$
 - **$LC$ circuit:** $\omega= \frac{1}{\sqrt{LC}}$
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Watch
+| Source | Best for | Use it when |
+|---|---|---|
+| [Flipping Physics, E&M](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+electricity+magnetism) | Careful AP reviews with calculus | every unit |
+| [Dan Fullerton, APlusPhysics](https://aplusphysics.com) | A full set of E&M lessons with guide sheets | you want a second course |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+Gauss+law+electricity) | Many short problems on Gauss, Ampere and circuits | the integrals won't set up |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+RC+circuits+capacitors) | Circuits and capacitors, step by step | the basics are shaky |
+| [Walter Lewin, 8.02](https://www.youtube.com/results?search_query=Walter+Lewin+8.02+lectures) | Famous MIT lectures with real sparks | you want to *see* it |
+| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+divergence+curl) | Flux and fields as moving pictures | Gauss's law feels like magic |
+| [MIT OpenCourseWare](https://ocw.mit.edu) | Problem sets with solutions, harder than AP | you want a challenge |
+| [PhET](https://phet.colorado.edu) | Fields, circuits and Faraday's magnet | you can't picture it |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+E+and+M+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax University Physics 2](https://openstax.org/details/books/university-physics-volume-2) | A free textbook with calculus | you need more problems |
 
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Electricity+and+Magnetism) | Short, clear, made for this exam |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+Gauss+law+electricity) | Hundreds of worked problems |
-| [Walter Lewin, 8.02](https://www.youtube.com/results?search_query=Walter+Lewin+8.02+lectures) | Real university lectures, with demonstrations |
-| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+divergence+curl) | *Seeing* flux and circulation |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Electricity+Magnetism+review) | Review by AP teachers |
+**Do real ones:** the [College Board's E&M page](https://apcentral.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism/exam) has many years of past questions, and old ones are still excellent.
 
-Pause before they solve it, and try first.
+**Try before you watch.** Pause, choose your surface or loop, and only then press play.
 === The Exam/Mixed Practice Test
 Ten questions, 20 minutes. Do each on paper, then open it.
 

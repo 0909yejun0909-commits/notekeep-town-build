@@ -35,6 +35,55 @@ Graph, solve an equation, find a derivative at a point, evaluate a definite inte
 - [ ] Fresh batteries or a full charge, and a spare if you can
 - [ ] Bluebook installed and tried at least once
 - [ ] Rules in Unit 2 written from memory without a miss
+=== The Exam/How to Answer the Free Response
+Each question is worth **9 points**, handed out one at a time by people reading your booklet. They *want* to give them to you. Your job is to make each point easy to see.
+
+## Five habits for every question
+
+1. **Write the setup before the answer.** $\int_0^4 E(t)\,dt$ earns a point even if you press the wrong button afterward.
+2. **Say what you used.** $E(2) = 10 > L(2) = 4$, not just "yes".
+3. **Finish with a sentence** when the question is about something real: number, unit, time.
+4. **Three decimals**, or leave it exact. Never round in the middle.
+5. **Move on after 15 minutes.** The easy points are in part (a) of the *next* question.
+
+## One question, scored
+
+> Water enters a tank at $E(t) = 6 + 2t$ gallons per hour and leaves at $L(t) = t^2$, for $0 \le t \le 4$. At $t = 0$ there are 10 gallons.
+> (a) How much water enters from $t = 0$ to $t = 4$? (b) Is the amount rising or falling at $t = 2$? Give a reason. (c) When is the amount greatest? Justify.
+
+> [!question] Try it first
+> Give yourself 12 minutes. Then score yourself, strictly.
+
+> [!answer]- The answer, with its points
+> **(a)** $\int_0^4 (6 + 2t)\,dt$ **[1]** $= 40$ gallons **[1]**
+> **(b)** $E(2) = 10$ and $L(2) = 4$ **[1]**. Since $E(2) > L(2)$, the amount is **rising** **[1]**
+> **(c)** $E(t) = L(t)$ **[1]** at $t = 1 + \sqrt{7} = 3.646$ **[1]**. The amount is $A(t) = 10 + \int_0^t (E - L)\,dx$ **[1]**. Check the ends too: $A(0) = 10$, $A(3.646) = 29.014$, $A(4) = 28.667$ **[1]**. Greatest at **$t = 3.646$ hours** **[1]**
+
+> [!mistake] The same question, 3 points out of 9
+> "(a) 40 (b) Rising, because water is coming in. (c) $t = 3.646$ because the derivative changes sign."
+
+> [!answer]- Where did the points go?
+> (a) No integral shown, no unit. (b) Water is *also* going out. Compare the two. (c) A sign change shows a *relative* maximum. For the greatest of all, you must **check the endpoints**.
+
+## Sentences that earn the "reason" point
+
+| They ask | Write |
+|---|---|
+| Why is $f$ increasing? | "because $f'(x) > 0$ on (2, 5)" |
+| Why a relative max? | "because $f'$ changes from positive to negative at $x = 3$" |
+| Why an absolute max? | a table with both ends and every critical point |
+| Why must such a $c$ exist? | "$f$ is continuous on [1, 4], and 5 is between $f(1)$ and $f(4)$, so by the IVT..." |
+| Why is the estimate too big? | "because $f'' < 0$, the curve lies below its tangent" |
+| Is it speeding up? | "yes, $v(2)$ and $a(2)$ are both negative" |
+
+> [!why] Why is "it" worth nothing?
+> "It's increasing because it's positive" could be about $f$, $f'$ or $f''$. The grader isn't allowed to guess in your favor. **Name the function every time.**
+
+## Multiple choice
+
+- About two minutes each. No penalty for guessing, so leave nothing blank.
+- Look at the four answers *first*. If they differ by a sign or a factor of 2, that's where the trap is.
+- Stuck? Put in an easy number, or draw a quick graph.
 === The Exam/What Loses Points
 From the College Board's own report on the 2025 exam, by the person in charge of grading.
 
@@ -118,7 +167,7 @@ Cover the right side and say it aloud. These also work as flashcards.
 | $\tan$ | 0 | $\frac{\sqrt{3}}{3}$ | 1 | $\sqrt{3}$ | none |
 
 $\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^{2} x$.
-=== The Exam/Six-Week Plan and Channels
+=== The Exam/Six-Week Plan
 | Week | Topics | Do |
 |---|---|---|
 | 1 | Units 1 to 3 | All three quizzes. 20 derivatives a day until they're automatic. |
@@ -129,24 +178,30 @@ $\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^
 | 6 | Mixed | One full practice exam, timed, **graded with the real rubric**. Fix only what you missed. |
 
 **The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides ([BC ones](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) too). Grade yourself strictly. You'll learn exactly what earns a point.
+=== The Exam/Where Else to Study
+Nobody learns from ten sources at once. Pick **one to explain** and **one to practice**, and use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it's true, in moving pictures | before you start a unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind | you get the idea but not the problems |
+| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Every topic in small steps, with exercises on its site | you missed a lesson |
+| [Professor Leonard](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, patient lectures ([series and integration](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) for BC) | nothing else has worked |
+| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to one question | you're stuck on one step |
+| [Flipped Math](https://calculus.flippedmath.com) | Notes to fill in, a video and practice for each AP topic | you want a second class |
+| [Paul's Online Math Notes](https://tutorial.math.lamar.edu) | Clear written notes with full solutions | you'd rather read than watch |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Free-response practice with AP teachers | April and May |
+| [Desmos](https://www.desmos.com/calculator) | Graphing anything | always |
+| [OpenStax Calculus](https://openstax.org/details/books/calculus-volume-1) | A free textbook | you need more exercises |
 
-| Watch | Good for |
-|---|---|
-| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it all works. Watch first. |
-| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Patient, step by step, for any one topic |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind |
-| [Professor Leonard, Calculus 1](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, clear lectures if you missed class |
-| [Professor Leonard, Calculus 2](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) | **BC:** series and integration, slowly and fully |
-| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to "how do I do this one?" |
-| [AP Daily, from the College Board](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Exam review by AP teachers |
+**The best source of all** is free: [real AB questions](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions) with the graders' own scoring sheets. BC has [its own page](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam).
 
-## How to watch
+> [!why] Why does watching feel like learning, when it isn't?
+> When someone else does the work, every step looks obvious. The test is a blank page. So **pause before each step and do it yourself**. Ten minutes like that beats an hour of nodding.
 
-Pause **before** they solve it and try. Then compare. Ten minutes like this beats an hour of nodding along.
+## A week that works
 
-[Desmos](https://www.desmos.com/calculator) is free. Whenever something confuses you, graph it.
+Monday to Thursday: one topic a day, one video if you need it, ten problems. Friday: one free response, timed. Weekend: score it with the real sheet, and redo only what you missed.
 === The Exam/Mixed Practice Test (AB)
 Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
 

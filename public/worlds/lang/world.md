@@ -27,7 +27,53 @@ Thesis, one body paragraph with one good example and three sentences of commenta
 - [ ] Practice highlighting and notes in the app
 - [ ] Type one whole essay a week in the last month
 - [ ] Leave two minutes to reread. Fix missing words, not style.
-=== The Exam/What Loses Points, Plan, Channels
+=== The Exam/How to Write the Three Essays
+They look different, but all three are scored the same way: **thesis 1, evidence and commentary 4, sophistication 1**. So the skill is the same too: say something, prove it, explain why it proves it.
+
+| | They give you | You bring | The trap |
+|---|---|---|---|
+| **Synthesis** | six sources | your own position | summing up the sources |
+| **Rhetorical analysis** | one passage | *how* it works on its audience | listing devices |
+| **Argument** | one idea | everything you know | vague examples |
+
+## Forty minutes, for any of them
+
+| Minutes | Do |
+|---|---|
+| 0 to 8 | Read and mark. Write the thesis. Choose two or three points *in an order*. |
+| 8 to 12 | Two or three sentences of opening, ending in the thesis |
+| 12 to 34 | Body paragraphs |
+| 34 to 38 | Two sentences to end: *so what?* |
+| 38 to 40 | Reread for missing words |
+
+## A body paragraph, step by step
+
+1. **A claim about strategy** (not "she uses imagery")
+2. **A few quoted words**, inside your own sentence
+3. **What it does** to these readers
+4. **Why** it would work on *them*
+5. Another short quote that takes it further
+6. **Back to the thesis**
+
+> [!question] Turn this into a real one
+> "The author uses repetition. She says 'we waited' three times. This emphasizes her point."
+
+> [!answer]- One that would score well
+> "She makes the reader wait, too. '**We waited**' opens three sentences in a row, and each time nothing follows but another reason for delay. A city council used to asking for patience has to feel, for a few lines, what patience costs. By the fourth sentence, when she writes 'We are done waiting,' the end of the pattern *is* the argument."
+
+> [!why] Why does a longer explanation beat a third quote?
+> The row for evidence and commentary has four points, and what separates a 2 from a 4 isn't *more* evidence. It's whether you **explain how each piece supports your line of reasoning**. One quote explained well is worth more than three dropped in.
+
+## If you freeze
+
+- **Rhetorical analysis:** ask *what would be lost if this line weren't there?*
+- **Argument:** start with "It depends on what we mean by..."
+- **Synthesis:** make two sources argue: "Source B would answer that..."
+
+## Ten minutes left and nothing written
+
+A thesis, one paragraph with one good example, and four sentences of explaining. That can still earn 3 of 6. A blank earns 0.
+=== The Exam/What Loses Points and Plan
 ## From the 2025 graders
 
 | Essay | Weak responses | Strong responses |
@@ -50,18 +96,23 @@ Thesis, one body paragraph with one good example and three sentences of commenta
 | 6 | A full practice exam | Sleep |
 
 [Past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Read a 6 and a 3 on the same prompt side by side. It's the fastest way to improve.
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Every essay step by step, with live scoring of real student work | all year. Start here. |
+| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication | one skill at a time |
+| [Purdue OWL](https://owl.purdue.edu) | Grammar, commas, quoting, clearly explained | you're not sure of a rule |
+| [American Rhetoric](https://www.americanrhetoric.com) | Hundreds of speeches, as text and sound | practicing analysis |
+| [Famous speeches on video](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hearing the pauses | a passage feels flat |
+| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun | you wonder what "analysis" even is |
+| [Crash Course: how to argue](https://www.youtube.com/results?search_query=Crash+Course+Philosophy+how+to+argue) | How arguments hold together | your essays are lists |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official practice for each essay | April and May |
 
-| Watch | Good for |
-|---|---|
-| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Step-by-step for each essay, with live scoring |
-| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official |
-| [American Rhetoric speeches](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hear the pauses |
-| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun |
+**The best source is free and boring:** [past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Cover the score, guess it, then read the grader's reason. After ten of these you'll hear a grader in your head while you write.
 
-Read: [American Rhetoric](https://www.americanrhetoric.com/) (speech texts and recordings) and any newspaper's opinion page.
+**Read one opinion column a day.** Any paper. Ask three things: *who's this for, what does the writer want them to do, and where does it turn?* Three minutes, every day, beats any review book.
 === The Exam/Picture Credits
 The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
 

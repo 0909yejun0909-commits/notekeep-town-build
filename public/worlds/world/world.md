@@ -27,6 +27,62 @@ Environment, Culture, Government, Economy, Social structure, Technology. Wheneve
 > **Comparison:** "**Both** ... **however** ... **because** ..."
 >
 > **Change:** "From X to Y, A changed ... **while** B stayed ..."
+=== The Exam/How to Answer an SAQ and an LEQ
+SAQ means *short-answer question*. No thesis, no introduction. Parts (a), (b) and (c) are worth **one point each**, and you either get it or you don't.
+
+## A.C.E., every time
+
+- **A**nswer in one sentence, using the question's own words
+- **C**ite one specific thing you could look up
+- **E**xplain how it proves your answer: *because, which, so*
+
+It's half of an [[A C E C E Paragraphs|A C E C E paragraph]]: one piece of evidence, not two.
+
+> *(a) Identify and explain ONE way that rulers used art or architecture to legitimize their power, 1450 to 1750.*
+
+> [!mistake] No point
+> "Rulers built big beautiful buildings to show everyone how powerful and rich they were."
+
+> [!answer]- Why not, and what would earn it?
+> No ruler, no building, no place. It could be any century.
+> "**(A)** The Mughals used grand tombs to show that God favored them. **(C)** Shah Jahan built the **Taj Mahal** with gardens laid out like the paradise in the Quran, **(E)** *which* presented the emperor as close to God, *so* that obeying him seemed right even to subjects who'd never see him." **One point.**
+
+> [!why] Why do good students lose points here?
+> They answer a *nearby* question. Underline three things first: the **task** (cause? effect? difference?), the **place** and the **dates**. An answer about Africa when they asked about the Americas earns nothing, however good it is.
+
+## When there's a historian's text
+
+*(a)* is often "explain the historian's claim". Say it **in your own words**. For *(b)* and *(c)*, bring evidence from *outside* the passage.
+
+## When there's a source or picture
+
+Look at who made it, when and for whom. A useful sentence: "**Because** the author was ..., they would ..., **which** explains why the source ..."
+
+## The long essay (LEQ), step by step
+
+One prompt, 40 minutes, 6 points.
+
+| Minutes | Do | Points |
+|---|---|---|
+| 0 to 6 | List what you know. Sort it by SPICE-T, and choose two groups. | |
+| 6 to 10 | **Context:** three sentences on what came just before | 1 |
+| | **Thesis:** "Although..., ... because... and..." | 1 |
+| 10 to 35 | Two or three A C E C E paragraphs | 2 for evidence, 1 for reasoning |
+| 35 to 40 | The other side, or another place or time that compares | 1, hard to get |
+
+> *Evaluate the extent to which industrialization changed societies from 1750 to 1900.*
+
+> [!question] Write the context and the thesis
+> Eight minutes.
+
+> [!answer]- One that earns both
+> "Before 1750 most people everywhere were farmers, and cloth was made by hand in homes. In Britain, new farming methods, coal and money from overseas trade then came together. **[context]** **Although** most of the world still farmed in 1900 and women still had few political rights, industrialization greatly changed the societies it reached, **because** it created a working class and a middle class in crowded cities **and** pushed industrial states to take over much of Africa and Asia. **[thesis]**"
+
+**"To what extent"** always means: *it did, and it also didn't.* The "although" is where you say so.
+
+## The DBQ in one breath
+
+Read (15), group, thesis, and in every paragraph: *what the document says → what it proves → for two of them, why the author would say so*. See [[The DBQ With an Example]].
 === The Exam/A C E C E Paragraphs
 A body paragraph has one job: make **one claim**, prove it **twice**, and explain each time *why the proof proves it*. This shape does that every time.
 
@@ -112,7 +168,7 @@ That one paragraph uses the document, sources it, *and* argues.
 > "Before 1850, trade within Africa moved mostly by foot, camel and river, and Europeans held only coastal forts. After the Industrial Revolution, factories in Britain and France demanded raw materials, and steamships and quinine let them move inland. In 1884-85 the Berlin Conference divided the continent."
 
 **Right before, and connected.** Not "since the beginning of time".
-=== The Exam/Mistakes, Plan and Channels
+=== The Exam/Mistakes and Plan
 ## What the 2025 graders saw
 
 - **Wrong place:** asked about the Americas, answered about Africa
@@ -137,18 +193,29 @@ That one paragraph uses the document, sources it, *and* argues.
 | 6 | All | A full practice exam |
 
 [Past questions and sample essays](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions)
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
+| [Freemanpedia](https://www.freeman-pedia.com) | Maps and one-page charts that show a whole period at a glance | you're lost in the details |
+| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Fast and funny overviews | the first look at a topic |
+| [Khan Academy, World History](https://www.youtube.com/results?search_query=Khan+Academy+AP+World+History) | Slower lessons, with articles and questions on its site | you missed a class |
+| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | Wars and revolutions as comedy. Check the facts elsewhere. | you need a reason to care |
+| [World History Encyclopedia](https://www.worldhistory.org) | Short, reliable articles on one person or place | you need *one good example* |
+| [OER Project](https://www.oerproject.com) | A whole free course with videos and readings | you want a second textbook |
+| [OpenStax World History 2](https://openstax.org/details/books/world-history-volume-2) | A free textbook | reading for real |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Writing practice with AP teachers | April and May |
 
-| Watch | Good for |
-|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and essay how-to's |
-| [Freemanpedia](https://www.youtube.com/results?search_query=Freeman-pedia+AP+World+History) | Clear charts and comparisons |
-| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Overviews, fun |
-| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | The wars and revolutions, told as comedy. Check facts elsewhere. |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Official review |
+**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
 
-Anything filmed before 2026 may describe the old essay choices.
+> [!why] Why not only watch videos?
+> 60% of this exam is **writing**. For every two videos, write one SAQ. It takes twelve minutes, and it shows you at once what you can't yet explain.
+
+**Make the chart yourself.** Before you look at Freemanpedia's, fill in the SPICE-T chart from memory. Then compare.
+
+Check a video's date. Those from before 2026 may describe the old choice of essays.
 === The Exam/Mixed Practice Test
 Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
 

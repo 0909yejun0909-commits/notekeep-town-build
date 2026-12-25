@@ -147,7 +147,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
 // (lib/vault/open.ts), keeping any the player changed or added.
-export const WORLDS_VERSION = 19;
+export const WORLDS_VERSION = 20;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

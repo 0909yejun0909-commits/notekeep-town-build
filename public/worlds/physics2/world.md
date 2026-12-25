@@ -38,6 +38,51 @@ Claim, evidence, reason. Use *because* and *so*, and name what stays the same.
 > "Bulb $C$ gets brighter **because** taking out $B$ raises the total resistance, **so** the current through A drops and A takes less voltage, **leaving** more of the battery's voltage for $C$."
 
 Never write "it". Name the thing: *the capacitor's charge*, *the gas's temperature*.
+=== The Exam/How to Answer the Free Response
+There are always the same four kinds of question. Here's what each one wants, with a small example.
+
+## 1. Mathematical routines
+
+> A gas expands at a steady pressure $P$ from $V$ to $3V$ while taking in heat $Q$. Derive its change in internal energy.
+
+> [!answer]- The answer, with its points
+> $\Delta U = Q + W$ **[1: a law from the sheet]**. $W = -P(3V - V) = -2PV$ **[1]**. So $\Delta U = Q - 2PV$ **[1: allowed letters only]**
+
+## 2. Translation between representations
+
+You draw (field lines, rays, a PV path), derive, then check that they agree.
+
+> [!why] Why do they ask whether two answers "are consistent"?
+> A physicist trusts a result when two different ways give the same thing. So point at *one feature* of each: "my ray diagram shows the image **farther** than the object, and my equation gives $d_i > d_o$."
+
+## 3. Experimental design
+
+What, with which tool, what's kept the same, several values. Then make a straight line and use its slope. See [[The Lab Question]].
+
+## 4. Qualitative and quantitative
+
+> A capacitor is charged and taken off its battery. The plates are then pulled apart to twice the distance. (a) Without equations, does its stored energy go up or down? (b) Derive the new energy in terms of the old one, $U$. (c) Connect the two.
+
+> [!question] Try it first
+
+> [!answer]- The answer, with its points
+> **(a)** **Up.** The plates attract, so pulling them apart takes work, and that energy is stored **[2]**
+> **(b)** $Q$ stays the same and $C$ halves. $U = \frac{Q^2}{2C}$, so it becomes **$2U$** **[2]**
+> **(c)** $C$ is in the bottom of the fraction. Halving it doubles the energy, and the extra $U$ is the work I described **[1]**
+
+> [!mistake] The same question, 0 points
+> "(a) Down, because the charges are farther apart. (b) $U = \frac{1}{2}CV^2$, so half. (c) Both say down."
+
+> [!answer]- What went wrong?
+> $\frac{1}{2}CV^2$ is right, but $V$ **changed** too. Before you choose a formula, ask: *what stays the same?* Off the battery it's $Q$, so use the formula with $Q$ in it.
+
+## Three questions to ask before you write
+
+1. **What stays the same?** (charge, voltage, temperature, frequency)
+2. **Which way does it point?** (field, force, current, image)
+3. **Compared with what?** "Brighter" than *before*, or than *bulb B*? Say it.
+
+**Time:** about 24 minutes each. If you can't do (a), make up a value, say so, and use it in (b).
 === The Exam/The Lab Question
 The trick is nearly always the same: **get a straight line**, then say what its slope means.
 
@@ -108,18 +153,25 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Photoelectric effect:** $K_{\text{max}} = hf - \varphi$
 - **Wavelength of a particle:** $\lambda= \frac{h}{p}$
 - **Mass and energy:** $E = mc^{2}$
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Watch
+| Source | Best for | Use it when |
+|---|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Careful lessons made for AP | every unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+circuits+magnetism+optics) | Long lists of worked circuits, lenses and fields | you need practice |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Small steps with exercises | you missed a lesson |
+| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading on circuits, light and waves | you'd rather read |
+| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+2) | Compact AP lessons | review week |
+| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A fast overview | the first look |
+| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Experiments that surprise you | you're curious |
+| [PhET](https://phet.colorado.edu) | The circuit kit, lenses, gases and photons | you can't picture it |
+| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one formula |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Free-response practice with AP teachers | April and May |
 
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Short, clear, made for AP |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Patient, step by step |
-| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A quick first look at a topic |
-| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Surprising experiments that test what you *think* you know |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Review by AP teachers |
+**Do real ones:** the [College Board's Physics 2 page](https://apcentral.collegeboard.org/courses/ap-physics-2/exam) has past questions with scoring guides.
 
-Pause before they solve it, and try first. The free [PhET simulations](https://phet.colorado.edu) are perfect for circuits, lenses and gases.
+**Try before you watch.** Pause as soon as the problem is on the screen. Say what stays the same, and only then press play.
 === The Exam/Mixed Practice Test
 Ten questions, 20 minutes. Do each on paper, then open it.
 

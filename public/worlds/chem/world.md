@@ -28,6 +28,57 @@ Calculators are allowed throughout, and you get a periodic table and formula she
 > "Compound Y has the higher boiling point (**claim**). It has 74 electrons and X has 58 (**evidence**). More electrons make the cloud more polarizable, so dispersion forces between molecules are stronger and take more energy to overcome (**reason**)."
 
 Two or three sentences. Stop when you've answered. Extra wrong statements can cancel a right one.
+=== The Exam/How to Answer the Free Response
+Three long questions (10 points each) and four short ones (4 points each). A question nearly always mixes four kinds of task. Learn to spot which one you're looking at.
+
+| Task | What the grader looks for |
+|---|---|
+| **Calculate** | setup with numbers and units, then the answer with sensible digits |
+| **Explain** | particles and attractions, for *both* substances |
+| **Draw** | the right number of particles, the right way round |
+| **Lab** | which way an error pushes the result, and why |
+
+## One short question, scored
+
+> (a) CH₃OH boils at 65 °C, and CH₃SH at 6 °C. Explain. (2 points)
+> (b) 1.60 g of CH₃OH (32.0 g/mol) burns completely: 2CH₃OH + 3O₂ → 2CO₂ + 4H₂O. How many moles of CO₂ form? (1 point)
+> (c) A student catches less CO₂ than expected. Suggest one cause that isn't "human error". (1 point)
+
+> [!question] Try it first
+> Nine minutes.
+
+> [!answer]- The answer, with its points
+> **(a)** Both have dispersion and dipole-dipole forces, but only CH₃OH has **H bonded to O**, so its molecules form **hydrogen bonds** with each other **[1]**. Those attractions are stronger, so **more energy is needed to separate the molecules** **[1]**
+> **(b)** 1.60/32.0 = 0.0500 mol CH₃OH × (2 mol CO₂/2 mol CH₃OH) = **0.0500 mol** **[1]**
+> **(c)** Some of the CH₃OH **evaporated before it burned**, so less of it became CO₂ **[1]**
+
+> [!mistake] The same question, 1 point out of 4
+> "(a) CH₃OH has stronger bonds so it takes more energy to break them. (b) 0.05 (c) The student made a mistake measuring."
+
+> [!answer]- Where did the points go?
+> (a) Boiling doesn't break *bonds*. It separates **molecules**. And it never mentions CH₃SH. (c) *Which* measurement, and **which way** did it push the result? (b) earns its point here, but with nothing shown a slip would cost everything.
+
+## Explaining: four sentences you can always use
+
+1. "Both have ..." (what they share)
+2. "But only ... has ..." (the difference)
+3. "This makes the attraction between ... **stronger**"
+4. "so more energy is needed to ..."
+
+For **ionic** solids: compare the *charges*, then the *sizes*. For **atoms**: *which shell*, then *how many protons*. For **rates**: *how often* they collide, or *how many have enough energy*. For **equilibrium**: write Q, and compare it with K.
+
+> [!why] Why is "more stable" or "wants to" worth nothing?
+> Atoms don't want anything, and "stable" only says that it happens. The question is *what force* makes it happen.
+
+## Calculating
+
+- Write the formula, put the numbers in **with units**, and *cross the units out*. If the wrong unit is left over, you've found your mistake.
+- Use an earlier wrong answer properly, and you still get the later points. So never stop at (a).
+- When in doubt, three significant figures
+
+## Drawing particles
+
+Count them. If 4 molecules go in, 4 molecules' worth of atoms come out. Leftover reactant must be in the picture. Water turns its **O** toward a positive ion, and its **H** toward a negative one.
 === The Exam/What Loses Points
 Straight from the College Board's report on the 2025 exam.
 
@@ -59,7 +110,7 @@ Know these tools and why you'd choose them:
 | Beaker | Holding, never measuring |
 
 **For any error question:** which measurement's wrong $\to$ which way $\to$ follow it through the formula to the answer.
-=== The Exam/Six Weeks and Channels
+=== The Exam/Six Weeks
 | Week | Topics | Every day |
 |---|---|---|
 | 1 | Units 1 and 2 | 5 mole problems, 3 Lewis structures |
@@ -72,19 +123,27 @@ Know these tools and why you'd choose them:
 Units 3 and 8 are among the biggest parts of the exam. Give them extra.
 
 Real questions with scoring guides: [AP Central](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions).
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [Jeremy Krug](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam | the week before a unit test |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one kind | moles, equilibrium or buffers won't go in |
+| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The friendliest start from zero | you're lost |
+| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute ideas, topic by topic | you need the *idea*, not the numbers |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Chemistry) | Steps and quick exercises | you missed a lesson |
+| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | A fast overview | the first look at a topic |
+| [Professor Dave Explains](https://www.youtube.com/results?search_query=Professor+Dave+Explains+general+chemistry) | Short, tidy explanations | bonding and orbitals |
+| [Chemguide](https://www.chemguide.co.uk) | The clearest *written* explanations of why | you'd rather read |
+| [PhET](https://phet.colorado.edu) | Playing with molecules, gases and pH | you can't picture it |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) | A free textbook with problems | you need more exercises |
 
-| Watch | Good for |
-|---|---|
-| [Jeremy Krug, AP Chemistry](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam |
-| [Bozeman Science, AP Chemistry](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute concept videos |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one type |
-| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The clearest start if you're lost |
-| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | Quick overviews |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Official review |
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions). Read the guide's exact words for "explain" questions. They repeat from year to year.
 
-A free textbook: [OpenStax Chemistry 2e](https://openstax.org/details/books/chemistry-2e). Free experiments on screen: [PhET](https://phet.colorado.edu/).
+> [!why] Why grade yourself with the real guide?
+> You'll find that your answer was "right" but earned nothing, because it left out one step. That surprise, in March, is worth ten videos.
 === The Exam/Mixed Practice Test
 Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the end.
 

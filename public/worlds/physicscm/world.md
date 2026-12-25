@@ -34,6 +34,47 @@ A calculator is allowed throughout, and there's an equation sheet. You handwrite
 3. Show the **limits** on your integrals
 4. Finish using **only the letters you were given**
 5. Check the extremes: what if the angle is 0? What if one mass is huge?
+=== The Exam/How to Answer the Free Response
+Four questions, about 24 minutes each. In Physics C the calculus itself is rarely hard. **Setting it up** is where points are won and lost.
+
+## A derivation, scored
+
+> A block of mass $m$ moves with speed $v_0$ into a fluid that pushes back with $F = -bv$. Derive $v(t)$, and find how far it goes before it stops.
+
+> [!question] Try it first
+> Ten minutes.
+
+> [!answer]- The answer, with its points
+> $-bv = m\frac{dv}{dt}$ **[1: Newton's second law, with a derivative]**
+> $\int_{v_0}^{v} \frac{dv}{v} = -\frac{b}{m}\int_0^t dt$ **[1: separated, with limits]**
+> $v = v_0e^{-bt/m}$ **[1]**
+> $x = \int_0^\infty v\,dt$ **[1]** $= \frac{mv_0}{b}$ **[1]**
+
+> [!mistake] The same question, 1 point
+> "$a = \frac{bv}{m}$, so $v = v_0 - \frac{bv}{m}t$ and it stops at $t = \frac{m}{b}$."
+
+> [!answer]- What went wrong?
+> $v = v_0 + at$ is only for a **constant** $a$. Here $a$ changes with $v$. The moment you see a force that depends on $v$, $x$ or $t$, you need an integral. (And the sign: the force points *against* the motion.)
+
+## The four kinds
+
+1. **Mathematical routines:** derive like the one above
+2. **Translation:** a diagram, an equation and a graph that agree. Say *how* they agree: "the slope of my graph at $t = 0$ is $-\frac{bv_0}{m}$, which is what my equation gives."
+3. **Experimental design:** see [[The Lab Question]]
+4. **Qualitative and quantitative:** answer in words first, derive, then point at the *part of the equation* that proves your words
+
+## What the grader checks first
+
+- Is there a **law** at the start, or did a formula fall from the sky?
+- Are the **limits** on the integral? They replace "+ C".
+- Is $dm$ written with the right **density**? ($dm = \lambda\,dx$)
+- Are the **signs** the same all the way through?
+- Is the answer in the **allowed letters** only?
+
+> [!why] Why check $t = 0$ and $t \to \infty$ at the end?
+> It takes ten seconds. At $t = 0$ your answer must give $v_0$, and after a long time 0. If it doesn't, you've caught the mistake before the grader does.
+
+**Stuck on a part?** Write the law and the integral you *would* do. That's often half the points. Then use a letter for the answer and go on.
 === The Exam/The Lab Question
 You'll plan an experiment and work with data. The trick is nearly always the same: **get a straight line**.
 
@@ -98,17 +139,25 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Escape speed:** $v = \sqrt{\frac{2GM}{R}}$
 - **Energy in a circular orbit:** $E = -\frac{GMm}{2r}$
 - **Stable equilibrium:** $\frac{dU}{dx} = 0$ and $\frac{d^{2}U}{dx^{2}} > 0$
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Watch
+| Source | Best for | Use it when |
+|---|---|---|
+| [Flipping Physics, Physics C](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+mechanics) | Topic reviews with calculus. More on [its site](https://www.flippingphysics.com/ap-physics-C-review.html). | every unit |
+| [Dan Fullerton, APlusPhysics](https://aplusphysics.com) | A full set of C lessons with guide sheets | you want a second course |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of short problems | rotation or inertia won't work |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+rotational+motion) | Worked examples, mostly without calculus | the basics are shaky |
+| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Famous MIT lectures with real demonstrations | you want to love it |
+| [MIT OpenCourseWare](https://ocw.mit.edu) | Problem sets with solutions, harder than AP | you're aiming for a 5 with room to spare |
+| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+differential+equations) | The calculus behind it, in pictures | the math feels like magic |
+| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax University Physics 1](https://openstax.org/details/books/university-physics-volume-1) | A free textbook with calculus | you need more problems |
 
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Mechanics) | Short, clear, made for this exam |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of worked problems |
-| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Real university lectures, with demonstrations |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Review by AP teachers |
+**Do real ones:** the [College Board's Mechanics page](https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics/exam) has many years of past questions. The physics hasn't changed, so old ones are still excellent.
 
-Pause before they solve it, and try first.
+**Try before you watch.** Pause, name the law, set up the integral, and only then press play.
 === The Exam/Mixed Practice Test
 Ten questions, 20 minutes. Do each on paper, then open it.
 

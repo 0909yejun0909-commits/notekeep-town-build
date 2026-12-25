@@ -29,6 +29,56 @@ Calculators are allowed throughout, and there's an equation sheet. You handwrite
 Claim, evidence, reason. Use words like *because* and *therefore*, and compare both cases.
 
 > "Block $B$ goes farther **because** both have the same kinetic energy at the bottom, but friction on $B$ is smaller **since** its normal force is smaller, **so** it takes more distance to do the same work."
+=== The Exam/How to Answer the Free Response
+There are always the same four kinds of question. If you know what each one *wants*, half the work is done.
+
+## 1. Mathematical routines: derive
+
+Start with a law from the sheet, put in this problem's letters, and stop when only the allowed letters are left.
+
+> A block slides from rest down a smooth ramp of height $h$, then across a rough floor ($\mu$). Derive how far it slides on the floor, in terms of $h$ and $\mu$.
+
+> [!answer]- The answer, with its points
+> $E_1 + W = E_2$ **[1: starts from a law]**
+> $mgh - \mu mg d = 0$ **[1: right terms]**
+> $d = \frac{h}{\mu}$ **[1: allowed letters only]**
+
+> [!why] Why write the law first, if it's obvious?
+> Because it's a point by itself. And if your algebra goes wrong after that, the grader can see that your *physics* was right.
+
+## 2. Translation: pictures, equations and graphs that agree
+
+You draw a diagram or bars, derive something, sketch a graph, and then say how two of them fit together.
+
+- Forces: arrows that **start on the dot**, touch nothing else, and are longer when the force is bigger
+- "Is your graph consistent with your equation?" Answer with the *shape*: "my equation says that $v^2$ grows with $h$, so the graph of $v$ against $h$ rises but flattens, as I drew it."
+
+## 3. Experimental design
+
+What to measure, **with what tool**; what to change; what to keep the same; several values and several tries. Then a graph, a best-fit line, and its slope. See [[The Lab Question]].
+
+## 4. Qualitative and quantitative
+
+First words, then algebra, then the link between them.
+
+> Two carts, $m$ and $2m$, are pushed from rest by equal forces for equal **times**. (a) Without equations, which has more kinetic energy? (b) Derive $K$ in terms of $F$, $t$ and the mass. (c) How does (b) support (a)?
+
+> [!answer]- The answer, with its points
+> **(a)** The **light one**. Both get the same momentum, but the light one moves faster, so it travels **farther** while being pushed, and more work is done on it **[2]**
+> **(b)** $p = Ft$, and $K = \frac{p^2}{2m} = \frac{F^2t^2}{2m}$ **[2]**
+> **(c)** The mass is in the **bottom** of the fraction, so a smaller mass gives a larger $K$, as I said **[1]**
+
+> [!mistake] The same question, 1 point
+> "(a) They're the same because the forces are equal. (b) $K = \frac{1}{2}mv^2$. (c) It supports it."
+
+> [!answer]- Where did the points go?
+> (a) Equal force and time give equal *momentum*, not energy. (b) Never uses $F$ and $t$. (c) Must point at a *part of the equation* and say what it means.
+
+## Words that earn points
+
+"**Because** the net force is zero...", "**since** the system has no outside force...", "**therefore** the final speed is less". And name the system: *the two carts*, *the block and the Earth*.
+
+**Time:** about 24 minutes each. Read all four first, and do your best kind first. If (a) beats you, make up an answer, write "using $v = 5$ m/s", and go on. You can still earn the rest.
 === The Exam/The Lab Question
 ## Design an experiment
 
@@ -69,7 +119,7 @@ Use **two points on your line**, far apart, not data points. Show the subtractio
 ## Common errors to name
 
 Friction, air resistance, reaction time, the string's stretch. Say **which way** it changes the answer.
-=== The Exam/What Loses Points and Channels
+=== The Exam/What Loses Points
 ## From the 2025 report
 
 - Drew momentum changing during a collision. For the system it's **constant**.
@@ -100,19 +150,6 @@ Friction, air resistance, reaction time, the string's stretch. Say **which way**
 | 6 | Two full practice exams |
 
 [Past questions](https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions). Those from 2025 on match today's format.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+1) | Funny, careful, and made for AP Physics 1 |
-| [AP Physics 1 unit reviews](https://www.youtube.com/results?search_query=AP+Physics+1+review+unit) | Short unit reviews |
-| [Khan Academy, AP Physics 1](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+1) | Slow and clear |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+physics+mechanics) | Hundreds of worked problems |
-| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+physics+misconceptions) | Why intuition gets it wrong |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+1+review) | Official review |
-
-Play with it: [PhET simulations](https://phet.colorado.edu/). Free textbook: [OpenStax College Physics for AP](https://openstax.org/details/books/college-physics-ap-courses-2e).
 === The Exam/Quick Cards
 Say the answer before you look. These work at your study desk too.
 
@@ -134,6 +171,25 @@ Say the answer before you look. These work at your study desk too.
 - **Double the speed, kinetic energy is:** four times as much
 - **Speed of an orbiting satellite farther out:** slower
 - **Work done by the normal force on a sliding block:** zero
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+1) | Made for AP, funny and careful. More on [its site](https://www.flippingphysics.com). | every unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+mechanics) | Yes, he does physics too: long lists of worked problems | you need practice, not theory |
+| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading with quick questions | you'd rather read |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+1) | Small steps with exercises | you missed a lesson |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+physics+mechanics) | Hundreds of short problems | one kind of problem won't work |
+| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+1) | Compact AP lessons | review week |
+| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+physics+misconceptions) | Why your intuition is wrong | you're curious |
+| [PhET](https://phet.colorado.edu) | Ramps, springs and collisions to play with | you can't picture it |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+1+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax for AP](https://openstax.org/details/books/college-physics-ap-courses-2e) | A free textbook | you need more exercises |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions). Those from 2025 on match today's four kinds.
+
+**Try before you watch.** Pause as soon as the problem is on the screen. Draw it, name the law, and only then press play.
 === The Exam/Mixed Practice Test
 Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end.
 

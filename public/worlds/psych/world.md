@@ -34,7 +34,55 @@ Three studies, one question.
 > **Reasoning:** The **Yerkes-Dodson law** explains this: hard tasks need lower arousal, so extra arousal from being watched pushed people past their best.
 
 **Use findings, not methods, as evidence.** Different concept each time. No introduction needed.
-=== The Exam/Practice Article, Plan and Channels
+=== The Exam/How to Answer the AAQ and the EBQ
+Two questions, 70 minutes, 7 points each. Neither is an essay. Both reward people who **read carefully and use a term correctly**.
+
+## A plan for the time
+
+| Question | Read | Write | Check |
+|---|---|---|---|
+| **AAQ:** one article | 10 min | 13 min | 2 min |
+| **EBQ:** three sources | 15 min | 26 min | 4 min |
+
+## AAQ: think before each part
+
+- **Method.** Did they *change* something and put people in groups by chance? Experiment. Only measured two things? Correlation.
+- **Variable.** Find the *number*: score out of 40, seconds, times per hour. That's the operational definition.
+- **Statistic.** Say what it means about *people*: "those without a phone nearby solved more".
+- **Ethics.** Put your finger on the sentence in the article. If you can't, choose another.
+- **Generalize.** Look at the sample: age, place, how they were found
+- **Argument.** Result → "**this supports... because...**" → the concept
+
+> [!mistake] Two answers that sound fine and earn nothing
+> *Statistic:* "Group A's mean was 24 and Group B's was 28." *Generalize:* "No, because the sample was too small."
+
+> [!answer]- Fix them
+> "The group **without** a phone nearby answered more questions correctly, so a phone in sight seems to hurt reasoning." And: "Not to older adults, **because everyone in the sample was a student aged 18 to 24**." Size isn't about generalizing. *Who* they were is.
+
+## EBQ: build it in this order
+
+> *Does sleep improve learning?* Source A: students who slept eight hours recalled 20% more words. Source B: a nap after practice improved a typing task. Source C: missing one night didn't change scores on an easy quiz.
+
+> [!question] Try it first
+> Write a claim, then evidence and reasoning twice. Fifteen minutes.
+
+> [!answer]- One that would score well
+> "Sleep improves learning, above all for new material. **[claim]** Students who slept eight hours recalled 20% more words than those who didn't (Source A). **[evidence]** This supports the claim because sleep helps **consolidation**: during the night the hippocampus replays new memories, and they become long-term ones. **[reasoning and a concept]** A nap also made people better at a typing task (Source B). **[evidence, another source]** Typing is a **procedural memory**, stored without needing to be put into words, so sleep strengthens skills as well as facts. **[reasoning and a different concept]**"
+
+> [!why] Why not use Source C?
+> It seems to disagree. You *can* use it to limit your claim ("above all for new material"). But the points are for two pieces that **support** what you say. Choose the two you can explain best.
+
+## Checklist
+
+- [ ] Every piece of evidence has its **(Source A)**
+- [ ] Two **different** sources and two **different** concepts
+- [ ] The concept is *used*, not only named
+- [ ] A result is quoted, not how the study was done
+
+## Multiple choice
+
+75 questions in 90 minutes. Many give you a little story: **find the behavior first**, name it in your head, and then look at the answers.
+=== The Exam/Practice Article and Plan
 ## Try an article analysis
 
 > **Researchers** wanted to know if phones nearby affect concentration. 120 university students (ages 18 to 24) gave signed consent and were **randomly assigned** to leave their phone on the desk or in another room. All took the same 40-question reasoning test. **Phone on desk:** mean 24.1 correct (SD 5). **Other room:** mean 28.3 (SD 5), p < .01.
@@ -62,18 +110,6 @@ f) Yes. The desk group got about 4 fewer right **although no phone was used**. I
 | 6 | Two full practice exams |
 
 This course is about 60% vocabulary **in action**. For each term, write an example *from your own life*.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the new course |
-| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Quick and fun |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain and senses |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | Official, including the AAQ and EBQ |
-| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained |
-
-The course changed in 2024-25, so older videos may cover things no longer tested. Free textbook: [OpenStax Psychology 2e](https://openstax.org/details/books/psychology-2e).
 === The Exam/Quick Cards
 Cover the right side and say it aloud. These also work as flashcards.
 
@@ -105,6 +141,23 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Systematic desensitization:** facing a fear step by step while relaxed
 - **Random assignment:** chance puts people into groups, so you can speak of cause
 - **Operational definition:** exactly how something is measured
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the *new* course, and AAQ and EBQ tips | all year. Start here. |
+| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Fast and funny overviews | the first look at a topic |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain, senses and memory, slowly | biology isn't your thing |
+| [Mr. Duez's AP Psych site](https://appsych.mrduez.com) | Handouts, videos and review sheets by a teacher | April |
+| [Simply Psychology](https://www.simplypsychology.org) | Clear articles on the famous studies | you need to know *what they really did* |
+| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained | you're curious |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | The official walk-through of both questions | April and May |
+| [OpenStax Psychology](https://openstax.org/details/books/psychology-2e) | A free textbook | you'd rather read |
+
+**Careful with old material.** The course changed in 2024-25: the units and both written questions are new. Older videos are fine for *ideas*, but not for the exam.
+
+**The best practice is your own life.** For each new term, write one thing that happened to *you* this week. You'll never forget *negative reinforcement* once it's your seat belt.
 === The Exam/Mixed Practice Test
 Fourteen questions, 16 minutes. Answers and reasons at the end.
 

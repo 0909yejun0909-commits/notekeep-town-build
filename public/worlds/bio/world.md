@@ -33,6 +33,53 @@ Leave ten minutes to check.
 | **Calculate** | Show the setup and units |
 
 Label parts (a), (b), (c). Write in sentences, not lists of words. No introduction and no repeating the question.
+=== The Exam/How to Answer the Free Response
+Six questions, and no essays. Each part is a small job with its own point, and the **verb** tells you the job.
+
+| Verb | Do this | Length |
+|---|---|---|
+| **Identify, state** | name it | a few words |
+| **Describe** | say what it's like, or the trend | a sentence |
+| **Explain** | say *how or why*, with **because** | two sentences |
+| **Predict** | say which way it will change | one sentence |
+| **Justify** | give the reason for that prediction | one or two |
+| **Support a claim** | use a number from *their* data | one sentence |
+
+## One question, scored
+
+> Yeast cells are grown with sugar at 25 °C. One group also gets chemical X, which makes the inner mitochondrial membrane leak H⁺. After an hour, the group with X has used **more** oxygen but has **half** as much ATP.
+> (a) Identify the control group. (b) Describe the role of the H⁺ gradient. (c) Explain why ATP falls. (d) Predict what happens to the temperature of the culture, and justify it.
+
+> [!question] Try it first
+> Nine minutes. One or two sentences each.
+
+> [!answer]- The answer, with its points
+> **(a)** The yeast with sugar but **without X** **[1]**
+> **(b)** H⁺ flowing back into the matrix through **ATP synthase** provides the energy to make ATP **[1]**
+> **(c)** X lets H⁺ go back **without passing through ATP synthase**, so less ATP is made, though electrons still move along the chain **[1]**
+> **(d)** It **rises** **[1]**, **because** the energy of the gradient is released as heat instead of being stored in ATP **[1]**
+
+> [!mistake] The same question, 1 point out of 5
+> "(a) The temperature was kept at 25 °C. (b) It's important for the mitochondria. (c) Because X damages the cell. (d) It goes up."
+
+> [!answer]- Where did the points go?
+> (a) That's a **controlled variable**, not the control *group*. (b) Important *how*? (c) Damages *what*, with *what result*? Give the chain. (d) The prediction earns its point, but there's no **because**.
+
+## The chain answer
+
+Most "explain" points go to people who don't skip a step: **change → what it does to the shape or the gradient → what that does to the process → what you'd see**. If your answer has only one arrow, it's too short.
+
+## Questions about data
+
+- "Describe the trend" needs a **direction** and usually **two numbers**
+- Error bars overlap: "there's **no significant difference**"
+- "Support the claim" means: quote *their* number, and say what it shows
+- **The null hypothesis** always says *no effect* or *no difference*
+
+> [!why] Why can a true sentence earn nothing?
+> The point is for answering *this* question about *this* organism. A lovely paragraph on mitochondria in general doesn't say what happened to the yeast.
+
+Label (a), (b), (c). No introduction. If you write two answers and one is wrong, you can lose the point, so choose.
 === The Exam/Experiments and Graphs
 This skill is on *every* free response.
 
@@ -70,7 +117,7 @@ This skill is on *every* free response.
 ## Describing data
 
 Use numbers: "Enzyme activity rose from 5 to 20 units between 10 and 30°C, then fell to 2 by 60°C."
-=== The Exam/What Loses Points and Channels
+=== The Exam/What Loses Points
 ## From the College Board's report on 2025
 
 | They wrote | Should be |
@@ -97,19 +144,6 @@ Also: read **which figure** they tell you to use. Many answers used the wrong on
 | 6 | Two full practice exams, graded with the real rubrics |
 
 Past free-response questions with answers: [AP Central](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions).
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons. The best first look at a topic. |
-| [Bozeman Science, AP Biology](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by a teacher |
-| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | Quick overviews |
-| [HHMI BioInteractive](https://www.youtube.com/results?search_query=HHMI+BioInteractive) | Beautiful films on real evolution and ecology |
-| [Khan Academy, AP Biology](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Step-by-step practice |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Official review sessions |
-
-A free textbook: [OpenStax Biology for AP Courses](https://openstax.org/details/books/biology-ap-courses).
 === The Exam/Quick Cards
 Cover the right side and say it aloud. These also work as flashcards.
 
@@ -141,6 +175,25 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Homologous structures:** the same plan from a shared ancestor, with different jobs
 - **Carrying capacity:** the most individuals a place can support
 - **Keystone species:** one with an effect far bigger than its numbers
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons that make it stick | the first look at any topic |
+| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by an AP teacher | you need AP depth |
+| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | A fast overview | reviewing a unit in ten minutes |
+| [AP Bio Penguins](https://apbiopenguins.weebly.com) | Review sheets and practice made for this exam | April |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Small steps with exercises | you missed a lesson |
+| [Ninja Nerd](https://www.youtube.com/results?search_query=Ninja+Nerd+cellular+respiration) | Huge, detailed whiteboards | you want *more* than the exam needs |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+genetics+punnett+squares) | Punnett squares, chi-square, Hardy-Weinberg | the math parts |
+| [HHMI BioInteractive](https://www.biointeractive.org) | Real experiments and data, as short films | practicing data questions |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax Biology for AP](https://openstax.org/details/books/biology-ap-courses) | A free textbook | you'd rather read |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions). Do the *data* questions first: that skill is in every one of the six.
+
+**Draw it.** Take a blank page and draw respiration from memory, then photosynthesis, then translation. What you can't draw is what you don't know yet.
 === The Exam/Mixed Practice Test
 Twelve questions, 18 minutes. Answers and reasons at the end.
 

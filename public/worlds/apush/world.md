@@ -27,6 +27,57 @@ Each has a, b and c, one point each. **No thesis.** Two or three sentences for e
 1. Read the **source line** first: who, when
 2. Ask *what period, what theme?*
 3. Wrong answers are often **true but from the wrong time**
+=== The Exam/How to Answer an SAQ and an LEQ
+SAQ means *short-answer question*. There's no thesis, no introduction and no essay. Each of the three parts, (a), (b) and (c), is worth **one point**, and you either get it or you don't.
+
+## A.C.E., every time
+
+- **A**nswer the question in one sentence, using its own words
+- **C**ite one specific thing: a name, a law, an event, a date
+- **E**xplain how that thing proves your answer: *because, which, so*
+
+> *(b) Briefly explain ONE effect of the Market Revolution on women.*
+
+> [!mistake] No point
+> "The Market Revolution affected women a lot because it changed how they worked and lived."
+
+> [!answer]- Why not, and what would earn it?
+> There's nothing in it that you could look up. *Which* women? *What* work?
+> "**(A)** Some young women gained a small measure of independence. **(C)** In mills like those at **Lowell**, farm girls earned their own wages, **(E)** *which* let them save money or help their families, *though* strict rules still controlled their days." **One point.**
+
+> [!why] Why two or three sentences, and not one, or six?
+> One rarely holds an answer, evidence *and* an explanation. Six cost you time you need for part (c). About **four minutes a part** is right.
+
+## When there are two historians
+
+1. *(a)* One difference: "Smith argues..., **while** Jones argues..."
+2. *(b), (c)* Evidence for each: from the *period*, and **not from the passage**. Then: "this supports Smith's view, *because*..."
+
+## When there's a picture or a map
+
+Read the caption first: who made it, when, for whom? Then use *one detail you can point at*.
+
+## The long essay (LEQ), step by step
+
+One prompt, 40 minutes, 6 points.
+
+| Minutes | Do | Points |
+|---|---|---|
+| 0 to 6 | List everything you know. Group it in two. | |
+| 6 to 10 | **Context:** three sentences on what came just before | 1 |
+| | **Thesis:** "Although..., ... because... and..." | 1 |
+| 10 to 35 | Two or three paragraphs: claim, *two named things*, why they prove it | 2 for evidence, 1 for reasoning |
+| 35 to 40 | A paragraph on the other side, or what didn't change | 1, hard to get |
+
+> *Evaluate the extent to which the New Deal changed the role of the federal government.*
+
+> [!question] Write the context and the thesis
+> Eight minutes.
+
+> [!answer]- One that earns both
+> "In the 1920s Republican presidents kept taxes low and left business alone. When the economy collapsed after 1929, Hoover relied on charity and local help, and by 1933 a quarter of workers had no job. **[context]** **Although** the New Deal left private business in place and excluded many Black workers, it greatly changed the federal government's role, **because** it made Washington responsible for people's security **and** gave it lasting power over banks and labor. **[thesis]**"
+
+**"To what extent"** always means: *it did, and it also didn't.* Say how much.
 === The Exam/Writing the DBQ
 ![[dbq.svg|You can earn five or six without anything fancy]]
 
@@ -67,7 +118,7 @@ One specific thing that's in **no** document, *explained*, not just dropped in.
 ## Complexity: more reachable than people think
 
 The Chief Reader says too many skip it. Ways to earn it: explain **both** change and continuity; use **all seven** documents well; source **four**; connect to another period and *explain* it. A single sentence at the end isn't enough.
-=== The Exam/Long Essay, Mistakes and Channels
+=== The Exam/Long Essay and Mistakes
 ## Long essay: 6 points
 
 Thesis 1, context 1, evidence 2 (two specific pieces, used to support), reasoning 1, complexity 1.
@@ -103,18 +154,27 @@ The three types, and their words:
 | 6 | All | A full practice exam |
 
 [Past questions with real student answers](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Reading a top-scoring essay is worth ten videos.
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic in order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
+| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter | the night before a unit test |
+| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | More detail, with humor | you want the whole story |
+| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | A fast overview | the first look at a period |
+| [Gilder Lehrman APUSH guide](https://ap.gilderlehrman.org) | Short videos, essays and real documents for each period | practicing documents |
+| [Bill of Rights Institute](https://billofrightsinstitute.org/apush-resources-for-teachers-and-students/) | Review videos and practice documents | DBQ practice |
+| [The American Yawp](https://www.americanyawp.com) | A free textbook by historians | reading for real |
+| [OpenStax US History](https://openstax.org/details/books/us-history) | Another free one, a bit simpler | you missed a chapter |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Writing practice with AP teachers | April and May |
 
-| Watch | Good for |
-|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic, plus how to write each essay. Start here. |
-| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter |
-| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | Detailed, with humor |
-| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | Overviews |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Official review |
+**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
 
-Check a video's date. Anything before 2026 may describe the old essay choices.
+> [!why] Why not only watch videos?
+> 60% of this exam is **writing**. A video gives you the facts, but it can't write for you. For every two videos, write one SAQ. It takes twelve minutes.
+
+Check a video's date. Those from before 2026 may describe the old choice of essays.
 === The Exam/Mixed Practice Test
 Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
 

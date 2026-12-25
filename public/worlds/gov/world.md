@@ -32,6 +32,51 @@ Link **everything** back to the scenario. "Partisanship means..." is a definitio
 - (a) **One** clause or amendment both share
 - (b) Facts and ruling of the **required** case, *then* why the new one came out the same or different (2 points)
 - (c) How it connects to a bigger principle, or what people could do in response
+=== The Exam/How to Answer the First Three Questions
+The argument essay has its own note. These three are shorter, need **no thesis**, and are where most points are thrown away by answering in general.
+
+## 1. Concept application (3 points)
+
+A short news story, then (a), (b), (c). **Every sentence must mention the story.**
+
+> *A senator promises to block every nominee for a health agency until the president withdraws a new rule on hospitals. (a) Describe the power the senator is using. (b) Explain how the president could respond. (c) Explain how this shows checks and balances.*
+
+> [!question] Try it first
+> Eight minutes.
+
+> [!answer]- The answer, with its points
+> **(a)** The Senate's power to **confirm** presidential appointments, here the heads of the *health agency* **[1]**
+> **(b)** The president could appoint an **acting** head who needs no vote for a time, *so* the agency can still carry out the *hospital rule* **[1]**
+> **(c)** The president makes rules through the agency, *but* the Senate can hold up its leaders, *so* neither branch controls *health policy* alone **[1]**
+
+> [!mistake] No points
+> "(a) Checks and balances. (b) He could try to convince them. (c) It shows that the branches check each other."
+
+> [!answer]- Why not?
+> (a) names a principle, not a power. (b) *How?* With which tool? (c) repeats the question. **Name the tool, name the actor, name the result.**
+
+## 2. Quantitative analysis (4 points)
+
+- (a) Read *one* number, with its label: "In 2012, 13% of Republicans..."
+- (b) A trend needs **two dates and a direction**
+- (c) A conclusion: *why* might it look like that?
+- (d) What would some political actor **do** about it?
+
+## 3. SCOTUS comparison (4 points)
+
+They tell you about a new case, and give you everything you need. You bring the **required** one.
+
+> *In a new case, a state ends its program of free lawyers to save money, and a man who couldn't pay is convicted. (a) Identify the amendment shared with* Gideon v. Wainwright*. (b) Explain why the ruling would be the same. (c) Explain how it affects the balance between nation and states.*
+
+> [!answer]- The answer, with its points
+> **(a)** The **6th Amendment** right to a lawyer, applied through the 14th **[1]**
+> **(b)** In *Gideon*, a man too poor to pay was tried without a lawyer, and the Court ruled that states must provide one **[1]**. Here, too, a state left a poor man without one, *so* the trial wasn't fair **[1]**
+> **(c)** The national Constitution limits what a **state** may do in its own courts, even to save money **[1]**
+
+> [!why] Why tell the facts of *Gideon* if the grader knows them?
+> Because the point is for showing that **you** do. Two sentences: who did what, and what the Court said.
+
+**Time:** 20 minutes each. Label (a), (b), (c). Write in sentences, but don't write an introduction.
 === The Exam/The Argument Essay
 | Point | How |
 |---|---|
@@ -58,7 +103,7 @@ Link **everything** back to the scenario. "Partisanship means..." is a definitio
 - Getting a document **wrong**, or listing it without using it
 - Evidence with no "this shows that..."
 - Mentioning another view but **never answering it**
-=== The Exam/Plan and Channels
+=== The Exam/Six-Week Plan
 | Week | Do |
 |---|---|
 | 1 | Unit 1, nine documents: main claim of each from memory |
@@ -75,18 +120,25 @@ Link **everything** back to the scenario. "Partisanship means..." is a definitio
 ## Turn the news into practice
 
 Once a week, take one headline and answer in three sentences: *Which branch acted? Which power did it use? Who can check it?*
+=== The Exam/Where Else to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
-## Channels
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case, and how to write each answer | all year. Start here. |
+| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents | the week before the exam |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Experts on both sides of each case | writing "the other view" |
+| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Fast overviews | the first look at a topic |
+| [Bill of Rights Institute, the required cases](https://billofrightsinstitute.org/playlists/ap-government-required-supreme-court-cases/) | One short video for each case | learning the fourteen |
+| [Oyez](https://www.oyez.org) | Plain summaries, and the real voices of the justices | you mix up the facts |
+| [Interactive Constitution](https://constitutioncenter.org/the-constitution) | Two scholars who disagree explain each clause | the argument essay |
+| [Pew Research Center](https://www.pewresearch.org) | Real charts on what Americans think | practicing question 2 |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax American Government](https://openstax.org/details/books/american-government-3e) | A free textbook | you'd rather read |
 
-| Watch | Good for |
-|---|---|
-| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case |
-| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents |
-| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Overviews |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Interviews with experts on both sides of each case |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Official |
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam/past-exam-questions).
 
-Read: [Oyez](https://www.oyez.org/) for short, fair case summaries, and the [Constitution Center's Interactive Constitution](https://constitutioncenter.org/the-constitution), where two scholars who disagree explain each clause.
+**Five minutes a day with the news.** One headline: *which branch acted, with which power, and who can stop it?* Read about it in two papers that lean different ways, and note what each one leaves out.
 === The Exam/Mixed Practice Test
 Twelve questions, 18 minutes. Answers and reasons at the end.
 
