@@ -1,0 +1,1231 @@
+=== Unit 1 Fields and Gauss's Law/Notes 1, Charge, Force and Field
+**How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. On the College Board's list, this course is Units 8 to 13. Here it starts at 1.
+
+> [!question] Warm up
+> You rub a balloon on your hair and it sticks to a wall, though the wall isn't charged. How?
+
+> [!answer]- Check
+> The balloon pushes the wall's electrons slightly away. The nearer side is left with the opposite charge, and closer means stronger, so it pulls. That's **polarization**.
+
+> [!key] Coulomb's law
+> $F = \frac{kq_{1}q_{2}}{r^{2}}$, with $k = \frac{1}{4\pi\varepsilon_{0}} = 9.0 \times10^{9}$. Like charges push apart, unlike pull together.
+
+> [!question] Fill in the gaps
+> The electric field is the force on each ______ of charge: $E =$ ______ . It points ______ positive charge and ______ negative charge.
+> For a point charge, $E =$ ______ .
+
+> [!answer]- Check
+> **coulomb** · **$\frac{F}{q}$** · **away from** · **toward** · **$\frac{kq}{r^{2}}$**
+
+![[field-lines.svg|Lines leave plus and end on minus. Closer together means stronger.]]
+
+**Example 1 (worked).** Charges of $+4$ μC and $+1$ μC are 3.0 m apart. Where is the field zero?
+
+It must be between them, since only there do the fields point opposite ways. Let $x$ be the distance from the 4 μC:
+
+$\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x =$ **2.0 m**
+
+*Closer to the smaller charge. That makes sense.*
+
+> [!question] Example 2
+> $+q$ sits at $(0,\, a)$ and another $+q$ at $(0,\, -a)$. Find $E$ on the $x$-axis at $x$.
+
+> [!hint]- Symmetry first
+> The up and down parts cancel. Only the $x$ parts add, each with $\cos\theta= \frac{x}{\sqrt{x^{2} + a^{2}}}$.
+
+> [!answer]- Check
+> $E = 2 \cdot\frac{kq}{x^{2} + a^{2}} \cdot\frac{x}{\sqrt{x^{2} + a^{2}}} =$ **$\frac{2kqx}{(x^{2} + a^{2})^{3/2}}$**, along $+x$
+
+> [!question] Example 3
+> Where on the $x$-axis is that field biggest?
+
+> [!answer]- Check
+> $\frac{dE}{dx} = 0$ gives $x^{2} + a^{2} - 3x^{2} = 0 \to$ **$x = \frac{a}{\sqrt{2}}$**
+
+## Fields of solid shapes
+
+> [!key] The method
+> 1. Cut the shape into tiny charges $dq$
+> 2. Write $dE = k\,\frac{dq}{r^{2}}$
+> 3. Use **symmetry** to keep only one direction
+> 4. Write $dq$ with $\lambda$, $\sigma$ or $\rho$, and integrate
+
+**Example 4 (worked).** A ring (radius $R$, charge $Q$), at a point $x$ along its axis
+
+- Every bit is the same distance away: $r = \sqrt{x^{2} + R^{2}}$
+- Sideways parts cancel. Along the axis: $dE = \left(k\,\frac{dq}{r^{2}}\right)\left(\frac{x}{r}\right)$
+- Nothing else changes around the ring, so $\int\,dq = Q$: **$E = \frac{kQx}{(x^{2} + R^{2})^{3/2}}$**
+
+> [!question] Example 5
+> A rod of length $L$ and charge $Q$ lies on the $x$-axis from 0 to $L$. Find $E$ at a point a distance $d$ past its end.
+
+> [!answer]- Check
+> $E = \int_{d}^{d + L} \frac{k\left(\dfrac{Q}{L}\right)}{r^{2}}\,dr = \frac{kQ}{L}\left[\frac{1}{d} - \frac{1}{d + L}\right] =$ **$\frac{kQ}{d(d + L)}$**
+
+> [!question] Check the extreme
+> What does that become when $d$ is much bigger than $L$?
+
+> [!answer]- Check
+> **$\frac{kQ}{d^{2}}$**, a point charge. From far away, everything looks like one.
+=== Unit 1 Fields and Gauss's Law/Notes 2, Gauss's Law
+> [!question] Warm up
+> Rain falls straight down. How do you hold a hoop so the most rain goes through it? The least?
+
+> [!answer]- Check
+> Flat gives the most. On its edge gives none. **Flux** counts how much *goes through*.
+
+> [!question] Fill in the gaps
+> For a flat surface, $\Phi=$ ______ , where $\theta$ is between the field and the line ______ to the surface.
+
+> [!answer]- Check
+> **$EA \cos\theta$** · **straight out of (normal)**
+
+> [!key] Gauss's law
+> **$\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$**
+> The total flux out of any *closed* surface depends only on the charge **inside**.
+
+> [!question] Think
+> A point charge sits outside a closed box. What's the total flux through the box?
+
+> [!answer]- Check
+> **Zero.** Every line that goes in comes out. $E$ isn't zero there, but the *flux* is.
+
+## Using it
+
+> [!key] It only gives you $E$ when there's symmetry
+> Choose a surface where $E$ is the **same size** all over and **straight through** (or runs along it, giving no flux).
+> Ball: a sphere. Long wire: a cylinder. Big sheet: a box or pillbox.
+
+**Example 1 (worked).** A long wire with charge $\lambda$ on each meter
+
+- Surface: a cylinder of radius $r$ and length $L$. No flux through the ends.
+- $E$($2\pi$rL) $= \frac{\lambda L}{\varepsilon_{0}}$
+- **$E = \frac{\lambda}{2\pi\varepsilon_{0}r}$**
+
+> [!question] Example 2
+> A big flat sheet with charge $\sigma$ on each square meter
+
+> [!hint]- Pillbox
+> A small box through the sheet. Flux leaves through *two* faces.
+
+> [!answer]- Check
+> $2EA = \frac{\sigma A}{\varepsilon_{0}} \to$ **$E = \frac{\sigma}{2\varepsilon_{0}}$**, the same at any distance
+
+**Example 3.** A solid ball (R) with charge $Q$ spread evenly through it
+
+> [!question] Do both parts
+> Find $E$ (a) outside, $r > R$ (b) inside, $r < R$.
+
+> [!hint]- For (b)
+> The charge inside $r$ is the same share as the volume: $Q_{\text{enc}} = Q\left(\frac{r^{3}}{R^{3}}\right)$.
+
+> [!answer]- Check
+> (a) $E(4\pi r^{2}) = \frac{Q}{\varepsilon_{0}} \to$ **$E = \frac{kQ}{r^{2}}$**
+> (b) $E(4\pi r^{2}) = \frac{Qr^{3}}{\varepsilon_{0}R^{3}} \to$ **$E = \frac{kQr}{R^{3}}$**
+> At $r = R$ both give $\frac{kQ}{R^{2}}$ ✓
+
+![[gauss-sphere.svg|Inside, E grows with r. Outside, it falls off like a point charge.]]
+
+> [!question] Example 4. When the charge isn't even
+> A ball of radius $R$ has $\rho(r) = br$. Find $E$ inside.
+
+> [!hint]- Shells
+> $dq = \rho\,dV$, with $dV = 4\pi r^{2}\,dr$.
+
+> [!answer]- Check
+> $Q_{\text{enc}} = \int_{0}^{r} (bs)(4\pi s^{2})\,ds = \pi br^{4}$. $E(4\pi r^{2}) = \frac{\pi br^{4}}{\varepsilon_{0}} \to$ **$E = \frac{br^{2}}{4\varepsilon_{0}}$**
+
+> [!mistake] What's wrong?
+> "$Q_{\text{enc}} = \rho V$, so for $\rho= br$, $Q_{\text{enc}} = (br)\left(\frac{4}{3}\right)\pi r^{3}$."
+
+> [!answer]- Check
+> That works only when $\rho$ is **constant**. When it changes, you must integrate over shells.
+=== Unit 1 Fields and Gauss's Law/Practice
+> [!question] 1.
+> An electron and a proton are a distance $r$ apart. Compare the electric and gravitational pull, if $r$ doubles.
+
+> [!answer]- Check
+> Both become **4 times smaller**, so their ratio doesn't change. (The electric one is about $10^{39}$ times bigger.)
+
+> [!question] 2.
+> An electron enters a uniform field $E$, moving at right angles to it. What path does it follow?
+
+> [!answer]- Check
+> **A parabola**, like a projectile. It bends *against* $E$, with $a =$ eE/m.
+
+> [!question] 3.
+> Two big sheets have $+\sigma$ and $-\sigma$. Find $E$ between them, and outside.
+
+> [!answer]- Check
+> Between: they add, **$\frac{\sigma}{\varepsilon_{0}}$**. Outside: they cancel, **$0$**.
+
+> [!question] 4.
+> A cube has a charge $q$ at its center. What's the flux through one face?
+
+> [!answer]- Check
+> Six equal faces: **$\frac{q}{6\varepsilon_{0}}$**
+
+> [!question] 5.
+> A half circle of radius $R$ has charge $Q$ spread evenly. Find $E$ at its center.
+
+> [!hint]- Angles
+> $dq = \frac{Q}{\pi}\,d\theta$. Keep the part with $\sin\theta$.
+
+> [!answer]- Check
+> $E = \int_{0}^{\pi} k\left(\frac{Q}{\pi}\right) \frac{\sin\theta}{R^{2}}\,d\theta=$ **$\frac{2kQ}{\pi R^{2}}$**
+
+> [!question] 6.
+> A thin hollow ball (R) has charge $Q$ on it. Find $E$ inside and outside.
+
+> [!answer]- Check
+> Inside: no charge enclosed, **$0$**. Outside: **$\frac{kQ}{r^{2}}$**.
+
+> [!question] 7. Explain
+> Can two electric field lines cross?
+
+> [!answer]- Check
+> **No.** At the crossing, the field would point two ways at once.
+=== Unit 1 Fields and Gauss's Law/Quiz, 13 Points
+**25 minutes. Notes closed.** Only count points for what's on your paper.
+
+> [!question] 1. (6 points)
+> A very long solid cylinder of radius $R$ has a constant charge density $\rho$.
+> (a) Find $E$ for $r < R$. (b) Find $E$ for $r > R$. (c) Sketch $E$ against $r$.
+
+> [!answer]- Solutions
+> (a) 1 point: $E$($2\pi$rL). 1 point: $Q_{\text{enc}} = \rho\pi r^{2}L$. 1 point: **$E = \frac{\rho r}{2\varepsilon_{0}}$**
+> (b) 1 point: $Q_{\text{enc}} = \rho\pi R^{2}L$. 1 point: **$E = \frac{\rho R^{2}}{2\varepsilon_{0}r}$**
+> (c) 1 point: a straight line up to $R$, then falling like $\frac{1}{r}$, with no jump
+
+> [!question] 2. (4 points)
+> A rod of length $L$, charge $Q$, lies along the $y$-axis with its middle at the origin. Set up the integral for $E$ at a point $(x,\, 0)$. Say which part cancels, and why.
+
+> [!answer]- Solutions
+> 1 point: $dq = \frac{Q}{L}\,dy$. 1 point: $r = \sqrt{x^{2} + y^{2}}$. 1 point: the $y$ parts cancel by symmetry.
+> 1 point: **$E = \int_{-L/2}^{L/2} \frac{k\left(\dfrac{Q}{L}\right)x}{(x^{2} + y^{2})^{3/2}}\,dy$**
+
+> [!question] 3. (3 points)
+> A charge $Q$ sits at the center of an uncharged metal shell. What are the charges on its inner and outer surfaces? Why?
+
+> [!answer]- Solutions
+> 1 point: $E = 0$ inside the metal, so the charge enclosed there is 0. 1 point: **inner $-Q$**. 1 point: **outer $+Q$**
+
+**12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** practice only the first step: draw the surface, and say why $E$ is the same all over it.
+=== Unit 2 Electric Potential/Notes 1, Energy and Voltage
+> [!question] Warm up
+> You push two positive charges together. Where does your work go?
+
+> [!answer]- Check
+> Into **potential energy**. Let go, and it turns into kinetic energy. It's like lifting a stone.
+
+> [!question] Fill in the gaps
+> Potential is the potential energy of each ______ : $V =$ ______ . It's measured in ______ . It has ______ direction.
+
+> [!answer]- Check
+> **coulomb** · **$\frac{U}{q}$** · **volts $\left(\frac{J}{C}\right)$** · **no**. It's just a number, so potentials simply add.
+
+> [!key] Two pairs to keep apart
+> Point charge: **$V = \frac{kq}{r}$** and $E = \frac{kq}{r^{2}}$
+> Two charges: **$U = \frac{kq_{1}q_{2}}{r}$** and $F = \frac{kq_{1}q_{2}}{r^{2}}$
+> Keep the *signs* of the charges in $V$ and $U$.
+
+**Example 1 (worked).** $+2.0$ μC and $-2.0$ μC sit at two corners of a triangle with 3.0 m sides. Find $V$ at the third corner.
+
+$V = 9 \times\frac{10^{9}(2 \times10^{-6})}{3} - 9 \times\frac{10^{9}(2 \times10^{-6})}{3} =$ **$0$**
+
+*$V$ is zero there, but $E$ isn't.*
+
+> [!question] Example 2
+> Four charges $+q$ sit at the corners of a square with side $s$. Find $V$ at the center, and $E$ at the center.
+
+> [!answer]- Check
+> Each is $\frac{s}{\sqrt{2}}$ away: **$V = 4\sqrt{2} \cdot\frac{kq}{s}$**. The fields cancel: **$E = 0$**.
+
+> [!question] Example 3
+> A proton is let go from rest and moves through a drop of 500 V. How fast is it going? ($m = 1.67 \times10^{-27}$ kg, $e = 1.6 \times10^{-19} C$)
+
+> [!answer]- Check
+> $q\Delta V = \frac{1}{2}mv^{2} \to v = \sqrt{\frac{2(1.6 \times10^{-19})(500)}{1.67 \times10^{-27}}} \approx$ **$3.1 \times10^{5} \frac{m}{s}$**
+
+> [!question] Example 4
+> How much work does it take to bring three charges $+q$ to the corners of a triangle with side $s$?
+
+> [!answer]- Check
+> One term for each *pair*: **$\frac{3kq^{2}}{s}$**
+=== Unit 2 Electric Potential/Notes 2, From E to V and Back
+> [!question] Warm up
+> On a map, the lines of equal height are close together. What does that tell you?
+
+> [!answer]- Check
+> It's **steep** there. In the same way, equal-potential lines close together mean a **strong field**.
+
+> [!key] The bridge
+> **$\Delta V = -\int E\,dr$** and **$E = -\frac{dV}{dx}$**
+> $E$ points *downhill*, from high $V$ to low $V$, and meets the equipotentials at a right angle.
+
+![[equipotentials.svg|Field lines cross the lines of equal potential at right angles]]
+
+> [!question] Fill in the gaps
+> Between flat plates $E$ is the same everywhere, so $V =$ ______ .
+> Moving along an equipotential takes ______ work.
+
+> [!answer]- Check
+> **Ed** · **no**
+
+**Example 1 (worked).** $V(x) = 3x^{2} - 12x$ (in volts). Find $E$, and where it's zero.
+
+$E = -\frac{dV}{dx} =$ **$12 - 6x$**, zero at **$x = 2$ m**
+
+> [!question] Example 2. A ring
+> Find $V$ on the axis of a ring $(Q,\, R)$, at a distance $x$. Then get $E$ from it.
+
+> [!answer]- Check
+> Every $dq$ is the same distance away: **$V = \frac{kQ}{\sqrt{x^{2} + R^{2}}}$**
+> $E = -\frac{dV}{dx} =$ **$\frac{kQx}{(x^{2} + R^{2})^{3/2}}$** ✓ the same as Unit 1, with no angles needed
+
+**Example 3.** The solid ball again ($Q$ spread evenly, radius $R$).
+
+> [!question] Work inward from infinity
+> Find $V$ at the surface, then at the center.
+
+> [!hint]- In two pieces
+> Outside $E = \frac{kQ}{r^{2}}$. Inside $E = \frac{kQr}{R^{3}}$. Going in, $V$ keeps rising.
+
+> [!answer]- Check
+> Surface: **$\frac{kQ}{R}$**
+> Center: $\frac{kQ}{R} + \int_{0}^{R} \left(\frac{kQr}{R^{3}}\right)\,dr = \frac{kQ}{R} + \frac{kQ}{2R} =$ **$\frac{3kQ}{2R}$**
+
+> [!question] Example 4
+> Find the potential difference between $r = a$ and $r = b$ outside a long wire $(\lambda)$.
+
+> [!answer]- Check
+> $\int_{a}^{b} \frac{\lambda}{2\pi\varepsilon_{0}r}\,dr =$ **$\left[\frac{\lambda}{2\pi\varepsilon_{0}}\right] \ln\left(\frac{b}{a}\right)$**
+
+> [!mistake] What's wrong?
+> "$E = 0$ at that point, so $V = 0$ there."
+
+> [!answer]- Check
+> $E$ is the *slope* of $V$. A flat place can be at any height. In the middle of the square, $E = 0$ but $V$ isn't.
+=== Unit 2 Electric Potential/Practice
+> [!question] 1.
+> An electron is let go from rest in a field. Does it move toward higher or lower potential?
+
+> [!answer]- Check
+> **Higher.** It's negative, so its potential *energy* goes down as $V$ goes up.
+
+> [!question] 2.
+> Plates 2.0 mm apart are at 100 V and 0 V. Find $E$ between them.
+
+> [!answer]- Check
+> $\frac{100}{0.002} =$ **50,000 V/m**
+
+> [!question] 3.
+> $V = 5xy$ (in volts). Find $E_{x}$ and $E_{y}$ at $(2,\, 1)$.
+
+> [!answer]- Check
+> $E_{x} = -5y =$ **$-5$ V/m**, $E_{y} = -5x =$ **$-10$ V/m**
+
+> [!question] 4.
+> Two protons start very far apart, each moving at $v$ toward the other. How close do they get?
+
+> [!answer]- Check
+> $2\left(\frac{1}{2}mv^{2}\right) = \frac{ke^{2}}{r} \to$ **$r = \frac{ke^{2}}{mv^{2}}$**
+
+> [!question] 5.
+> A rod of length $L$ (charge $Q$) lies on the $x$-axis from 0 to $L$. Find $V$ at a distance $d$ past its end.
+
+> [!answer]- Check
+> $\int_{d}^{d + L} \frac{k\left(\dfrac{Q}{L}\right)}{r}\,dr =$ **$\frac{kQ}{L} \ln\left[\frac{d + L}{d}\right]$**
+
+> [!question] 6.
+> Which has more potential energy: $+q$ near $+Q$, or $-q$ near $+Q$?
+
+> [!answer]- Check
+> **$+q$ near $+Q$** (positive). The other pair's energy is negative: you'd have to *add* energy to pull them apart.
+
+> [!question] 7. Explain
+> A bird sits on one high-voltage wire and isn't hurt. Why?
+
+> [!answer]- Check
+> Both feet are at almost the **same potential**. Current needs a *difference*.
+=== Unit 2 Electric Potential/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (6 points)
+> A hollow ball of radius $R$ carries charge $Q$ on its surface.
+> (a) Find $V$ for $r > R$. (b) Find $V$ inside. (c) Sketch $V$ and $E$ against $r$.
+
+> [!answer]- Solutions
+> (a) 1 point: integrating $E$ from infinity. 1 point: **$\frac{kQ}{r}$**
+> (b) 1 point: $E = 0$ inside, so $V$ doesn't change. 1 point: **$\frac{kQ}{R}$ everywhere inside**
+> (c) 1 point: $V$ flat, then falling like $\frac{1}{r}$, with no jump. 1 point: $E$ zero, then a jump to $\frac{kQ}{R^{2}}$, then falling like $\frac{1}{r^{2}}$
+
+> [!question] 2. (3 points)
+> $V(x) = 6 - 2x^{3}$ (in volts). A charge of $-3.0$ μC is at $x = 1$ m. Find the force on it.
+
+> [!answer]- Solutions
+> 1 point: $E = -\frac{dV}{dx} = 6x^{2}$. 1 point: $E = 6$ V/m. 1 point: **$1.8 \times10^{-5} N$, in the $-x$ direction**
+
+> [!question] 3. (3 points)
+> A particle $(m,\, +q)$ moves straight at a fixed charge $+Q$ from far away at $v_{0}$. How close does it get?
+
+> [!answer]- Solutions
+> 1 point: energy is kept. 1 point: $\frac{1}{2}mv_{0}^{2} = \frac{kQq}{r}$. 1 point: **$r = \frac{2kQq}{mv_{0}^{2}}$**
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** make a table of $E$ and $V$ for a point, a ball, a ring, a wire and a sheet, from memory.
+=== Unit 3 Conductors and Capacitors/Notes 1, Conductors
+> [!question] Warm up
+> Why is a car a safe place in a lightning storm?
+
+> [!answer]- Check
+> The charge stays on the **outside** of the metal, and the field inside is zero.
+
+> [!question] Fill in the gaps, for a conductor with charges at rest
+> 1. Inside the metal, $E =$ ______ .
+> 2. Any extra charge sits on the ______ .
+> 3. The whole conductor is at ______ potential.
+> 4. Just outside, $E$ points ______ out, with size ______ .
+
+> [!answer]- Check
+> **$0$** · **surface** · **one** · **straight** · **$\frac{\sigma}{\varepsilon_{0}}$**
+
+> [!question] Why must $E$ be zero inside?
+> Say what would happen if it weren't.
+
+> [!answer]- Check
+> The free electrons would feel a force and **move**, until they'd cancelled it. "At rest" means they've finished.
+
+**Example 1 (worked).** A metal ball with charge $+Q$ sits inside a thick metal shell (inner radius a, outer radius $b$) with charge $-3Q$.
+
+- In the shell's metal $E = 0$, so a surface there encloses 0
+- Inner surface: **$-Q$**. Outer surface: $-3Q + Q =$ **$-2Q$**
+- Outside: $E = \frac{k(2Q)}{r^{2}}$, pointing **inward**
+
+> [!question] Example 2
+> Two metal balls (radii $R$ and $2R$) are joined by a long thin wire. Total charge $3Q$. How does it split? Which has the stronger field at its surface?
+
+> [!hint]- What's equal?
+> Joined conductors have the same *potential*.
+
+> [!answer]- Check
+> $\frac{kQ_{1}}{R} = \frac{kQ_{2}}{2R} \to Q_{2} = 2Q_{1}$: **$Q$ and $2Q$**
+> $E = \frac{V}{R}$, so the **smaller** one's is twice as strong. That's why sparks jump from sharp points.
+=== Unit 3 Conductors and Capacitors/Notes 2, Capacitors
+> [!question] Warm up
+> A camera flash needs a lot of energy in a thousandth of a second. A battery can't do that. What can?
+
+> [!answer]- Check
+> A **capacitor**: it fills slowly and empties at once.
+
+> [!key] Capacitance
+> **$C = \frac{Q}{V}$**. It depends on the *shape*, not on the charge or the voltage.
+> Flat plates: **$C = \frac{\kappa\varepsilon_{0}A}{d}$**
+
+**Example 1 (worked).** Derive $C$ for flat plates (area A, distance $d$).
+
+1. Put $\pm Q$ on the plates: $\sigma= \frac{Q}{A}$
+2. $E = \frac{\sigma}{\varepsilon_{0}} = \frac{Q}{\varepsilon_{0}A}$
+3. $V =$ Ed $=$ Qd/$(\varepsilon_{0}A)$
+4. $C = \frac{Q}{V} =$ **$\frac{\varepsilon_{0}A}{d}$**
+
+*Every "derive $C$" question has these four steps: charge, field, voltage, divide.*
+
+> [!question] Example 2
+> Two long cylinders, one inside the other (radii $a$ and $b$, length $L$). Find $C$.
+
+> [!answer]- Check
+> $E = Q$/($2\pi\varepsilon_{0}$Lr). $V = \left[\frac{Q}{2\pi\varepsilon_{0}L}\right] \ln\left(\frac{b}{a}\right)$. **$C = \frac{2\pi\varepsilon_{0}L}{\ln\left(\dfrac{b}{a}\right)}$**
+
+> [!question] Fill in the gaps
+> In parallel, the ______ is the same, and $C =$ ______ .
+> In series, the ______ is the same, and $\frac{1}{C} =$ ______ .
+
+> [!answer]- Check
+> **voltage** · **$C_{1} + C_{2}$** · **charge** · **$\frac{1}{C_{1}} + \frac{1}{C_{2}}$**
+
+> [!question] Example 3
+> 3.0 μF and 6.0 μF are in series on a 12 V battery. Find the charge and voltage of each.
+
+> [!answer]- Check
+> $C = 2.0$ μF, so $Q =$ **24 μC** on each. $V = \frac{24}{3} =$ **8.0 V** and $\frac{24}{6} =$ **4.0 V**.
+
+## Energy
+
+> [!key] Stored energy
+> **$U = \frac{1}{2}QV = \frac{1}{2}CV^{2} = \frac{Q^{2}}{2C}$**. In each cubic meter of field: $u = \frac{1}{2}\varepsilon_{0}E^{2}$
+
+> [!question] Example 4. Battery on or off?
+> The plates are pulled twice as far apart. What happens to $C$, $Q$, $V$ and $U$ if (a) the battery stays connected (b) it was taken off first?
+
+> [!answer]- Check
+> $C$ halves in both.
+> (a) $V$ stays. **$Q$ halves, $U$ halves.** $\left(U = \frac{1}{2}CV^{2}\right)$
+> (b) $Q$ stays. **$V$ doubles, $U$ doubles.** $\left(U = \frac{Q^{2}}{2C}\right)$ You did work pulling them apart.
+
+> [!question] Example 5
+> A slab with $\kappa= 3$ fills a charged capacitor that isn't connected to anything. What happens to $E$, $V$ and $U$?
+
+> [!answer]- Check
+> $Q$ stays and $C$ triples: **$E$, $V$ and $U$ are all 3 times smaller**. The slab gets pulled in.
+=== Unit 3 Conductors and Capacitors/Practice
+> [!question] 1.
+> A metal shell has a charge of $+5Q$, with a charge $-2Q$ at the center of its hollow. Find the charge on each surface.
+
+> [!answer]- Check
+> Inner **$+2Q$**, outer **$+3Q$**
+
+> [!question] 2.
+> A 10 μF capacitor is charged to 100 V. How much energy does it store?
+
+> [!answer]- Check
+> $\frac{1}{2}(10^{-5})(10^{4}) =$ **0.050 J**
+
+> [!question] 3.
+> Find the capacitance of a single metal ball of radius $R$. (The other "plate" is infinitely far away.)
+
+> [!answer]- Check
+> $V = \frac{kQ}{R} \to C = \frac{R}{k} =$ **$4\pi\varepsilon_{0}R$**
+
+> [!question] 4.
+> A 4.0 μF capacitor at 50 V is joined to an empty 1.0 μF one. Find the final voltage.
+
+> [!answer]- Check
+> The charge is kept: 200 μC over 5.0 μF $=$ **40 V**
+
+> [!question] 5.
+> How much energy was lost in question 4?
+
+> [!answer]- Check
+> 5.0 mJ $-4.0$ mJ $=$ **1.0 mJ**, as heat in the wires
+
+> [!question] 6.
+> A metal slab of thickness $\frac{d}{2}$ slides between the plates, touching neither. What happens to $C$?
+
+> [!answer]- Check
+> $E = 0$ in the metal, so the gap is really $\frac{d}{2}$: $C$ **doubles**.
+
+> [!question] 7. Explain
+> Why can't you put as much charge as you like on a capacitor?
+
+> [!answer]- Check
+> Past a certain $E$, the material between the plates **breaks down** and conducts: a spark.
+=== Unit 3 Conductors and Capacitors/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> Two metal spheres share a center: radius a inside, radius $b$ outside. Derive $C$.
+
+> [!answer]- Solutions
+> 1 point: charges $\pm Q$. 1 point: $E = \frac{kQ}{r^{2}}$ from Gauss's law. 1 point: $V = \int_{a}^{b} \frac{kQ}{r^{2}}\,dr$. 1 point: $V = kQ\left(\frac{1}{a} - \frac{1}{b}\right)$. 1 point: **$C = \frac{ab}{k(b - a)}$**
+
+> [!question] 2. (4 points)
+> 2.0 μF is in series with a pair in parallel (3.0 μF and 1.0 μF), on 12 V. Find the total capacitance and the charge on the 3.0 μF.
+
+> [!answer]- Solutions
+> 1 point: the pair is 4.0 μF. 1 point: total **$\frac{4}{3}$ μF**. 1 point: $Q = 16$ μC, so the pair is at 4.0 V. 1 point: **12 μC**
+
+> [!question] 3. (3 points)
+> A capacitor stays connected to its battery while a dielectric $(\kappa= 2)$ is put in. What happens to $V$, $Q$ and $U$?
+
+> [!answer]- Solutions
+> 1 point: **$V$ stays**. 1 point: **$Q$ doubles**. 1 point: **$U$ doubles** (the battery supplies it)
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** for each question, first ask: "what can't change here, $Q$ or $V$?"
+=== Unit 4 Circuits/Notes 1, Current and Resistance
+> [!question] Warm up
+> Two bulbs are in series. Is the current smaller after the first bulb?
+
+> [!answer]- Check
+> **No, it's the same.** Charge isn't used up. *Energy* is.
+
+> [!question] Fill in the gaps
+> $I =$ ______ . Ohm's law: ______ . A wire's resistance: $R =$ ______ . Power: $P =$ ______ $=$ ______ $=$ ______ .
+
+> [!answer]- Check
+> **$\frac{dQ}{dt}$** · **$V = IR$** · **$\frac{\rho L}{A}$** · **IV** · **$I^{2}R$** · **$\frac{V^{2}}{R}$**
+
+> [!key] What the electrons do
+> $I = nqAv_{\text{d}}$. The drift speed $v_{\text{d}}$ is tiny, under a millimeter a second, but the field that pushes them starts everywhere at once.
+
+**Example 1 (worked).** $Q(t) = 4t^{2} - t^{3}$ (in $C$) has passed a point by time $t$. When is the current greatest?
+
+$I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
+
+> [!question] Example 2
+> A wire is stretched to twice its length. What happens to its resistance?
+
+> [!answer]- Check
+> The volume stays the same, so A halves: $R = \frac{\rho(2L)}{\dfrac{A}{2}} =$ **4 times**
+
+## Series and parallel
+
+> [!question] Fill in the gaps
+> Series: the same ______ , $R =$ ______ . Parallel: the same ______ , $\frac{1}{R} =$ ______ .
+
+> [!answer]- Check
+> **current** · **$R_{1} + R_{2}$** · **voltage** · **$\frac{1}{R_{1}} + \frac{1}{R_{2}}$**. (The opposite of capacitors.)
+
+> [!question] Example 3
+> A 12 V battery feeds 2.0 Ω in series with a pair in parallel: 6.0 Ω and 3.0 Ω. Find the current in each.
+
+> [!answer]- Check
+> The pair is 2.0 Ω, so 4.0 Ω in all: **3.0 A** from the battery. The pair is at 6.0 V: **1.0 A** and **2.0 A**.
+
+> [!question] Example 4. A real battery
+> A battery ($\mathcal{E} = 9.0$ V, inside resistance $r = 0.50$ Ω) feeds a 4.0 Ω resistor. What's the voltage across its ends?
+
+> [!answer]- Check
+> $I = \frac{9}{4.5} = 2.0$ A. $V = \mathcal{E} - Ir = 9 - 1 =$ **8.0 V**
+
+## Kirchhoff's rules
+
+> [!key] For anything you can't simplify
+> **Junction:** current in $=$ current out (charge is kept)
+> **Loop:** the voltage changes around any loop add up to 0 (energy is kept)
+> Going *with* the current through a resistor: $-IR$. From − to + through a battery: $+\mathcal{E}$.
+
+> [!question] Example 5
+> Two batteries, 10 V and 4 V, face each other in one loop with 2.0 Ω and 1.0 Ω. Find the current.
+
+> [!answer]- Check
+> $10 - 2I - 4 - I = 0 \to$ **2.0 A**, the way the 10 V battery pushes
+=== Unit 4 Circuits/Notes 2, RC Circuits
+> [!question] Warm up
+> An empty capacitor is joined to a battery through a resistor. What's the current the very first instant? And after a long time?
+
+> [!answer]- Check
+> At first the capacitor acts like a **plain wire**: $I = \frac{\mathcal{E}}{R}$. In the end it's full and acts like a **break**: $I = 0$.
+
+![[rc-curves.svg|Quick at first, then slower and slower]]
+
+**Example 1 (worked).** Charging. Find $Q(t)$.
+
+1. Loop: $\mathcal{E} - IR - \frac{Q}{C} = 0$, and $I = \frac{dQ}{dt}$
+2. $R\left(\frac{dQ}{dt}\right) = \mathcal{E} - \frac{Q}{C}$
+3. Separate: $\frac{dQ}{C\mathcal{E} - Q} = \frac{dt}{RC}$
+4. Integrate from 0: $-\ln\left[\frac{C\mathcal{E} - Q}{C\mathcal{E}}\right] = \frac{t}{RC}$
+5. **$Q = C\mathcal{E}(1 - e^{-t/RC})$**
+
+> [!question] Example 2
+> Find $I(t)$ from that. Then do the discharging case: a capacitor starts with $Q_{0}$ and empties through $R$.
+
+> [!answer]- Check
+> Charging: $I = \frac{dQ}{dt} =$ **$\left(\frac{\mathcal{E}}{R}\right)e^{-t/RC}$**
+> Discharging: $-\frac{Q}{C} = R\left(\frac{dQ}{dt}\right) \to$ **$Q = Q_{0}e^{-t/RC}$**
+
+> [!key] The time constant
+> **$\tau= RC$.** After one $\tau$, charging is 63% done, and discharging has 37% left. After 5τ it's as good as finished.
+
+> [!question] Example 3
+> $R = 2.0 M$Ω and $C = 3.0$ μF. How long until the capacitor is half full?
+
+> [!answer]- Check
+> $\tau= 6.0$ s. $\frac{1}{2} = e^{-t/\tau} \to t = \tau\ln2 =$ **4.2 s**
+
+> [!question] Example 4. No calculus needed
+> A 12 V battery and a 2.0 kΩ resistor feed a 4.0 kΩ resistor and a capacitor, in parallel with each other. Find the battery's current (a) right after the switch closes (b) after a long time. (c) What's the capacitor's final voltage?
+
+> [!hint]- Redraw it twice
+> First with the capacitor as a wire, then as a break.
+
+> [!answer]- Check
+> (a) The capacitor short-circuits the 4.0 kΩ: $\frac{12}{2.0} =$ **6.0 mA**
+> (b) No current in the capacitor: $\frac{12}{6.0} =$ **2.0 mA**
+> (c) The same as the 4.0 kΩ: **8.0 V**
+
+> [!question] Example 5
+> A capacitor is charged through a resistor. How much of the battery's energy ends up as heat?
+
+> [!answer]- Check
+> The battery gives $Q\mathcal{E} = C\mathcal{E}^{2}$. The capacitor keeps $\frac{1}{2}C\mathcal{E}^{2}$. So **exactly half**, whatever $R$ is.
+=== Unit 4 Circuits/Practice
+> [!question] 1.
+> A 60 W bulb and a 100 W bulb are made for the same voltage. Which has more resistance?
+
+> [!answer]- Check
+> $P = \frac{V^{2}}{R}$: the **60 W** one
+
+> [!question] 2.
+> Those bulbs are put in *series*. Which is brighter?
+
+> [!answer]- Check
+> The same current, so $P = I^{2}R$: the **60 W** one
+
+> [!question] 3.
+> Three equal bulbs: A in series with $B$ and $C$ in parallel. $B$ burns out. What happens to A and $C$?
+
+> [!answer]- Check
+> The total resistance goes up, so **A dims**. $C$ now gets half the voltage instead of a third: **$C$ gets brighter**.
+
+> [!question] 4.
+> How do you connect an ammeter? A voltmeter? What should the resistance of each be?
+
+> [!answer]- Check
+> Ammeter in **series**, close to **$0$**. Voltmeter in **parallel**, very **large**.
+
+> [!question] 5.
+> After how many time constants does a discharging capacitor have a quarter of its *energy*?
+
+> [!answer]- Check
+> $U \propto Q^{2}$, so $Q$ is half: **$\ln2 \approx0.69 \tau$**
+
+> [!question] 6.
+> Which outside resistance $R$ takes the most power from a battery with inside resistance $r$?
+
+> [!answer]- Check
+> $P = \frac{\mathcal{E}^{2}R}{(R + r)^{2}}$. $\frac{dP}{dR} = 0 \to$ **$R = r$**
+
+> [!question] 7.
+> $I(t) = 3e^{-2t}$ (in A). How much charge flows in all?
+
+> [!answer]- Check
+> $\int_{0}^{\infty} 3e^{-2t}\,dt =$ **1.5 C**
+=== Unit 4 Circuits/Quiz, 13 Points
+**25 minutes. Notes closed.**
+
+> [!question] 1. (6 points)
+> A capacitor $C$, charged to $V_{0}$, is joined to a resistor $R$ at $t = 0$.
+> (a) Write the differential equation for $Q$. (b) Solve it. (c) Find the total heat made in the resistor by integrating.
+
+> [!answer]- Solutions
+> (a) 1 point: loop rule. 1 point: **$\frac{dQ}{dt} = -\frac{Q}{RC}$**
+> (b) 1 point: separating. 1 point: **$Q = CV_{0}e^{-t/RC}$**
+> (c) 1 point: $\int_{0}^{\infty} \left(\frac{V_{0}^{2}}{R}\right)e^{-2t/RC}\,dt$. 1 point: **$\frac{1}{2}CV_{0}^{2}$**, all the stored energy
+
+> [!question] 2. (4 points)
+> A 24 V battery, 4.0 Ω and 8.0 Ω are in series. A capacitor of 5.0 μF is in parallel with the 8.0 Ω. After a long time, find the current and the charge on the capacitor.
+
+> [!answer]- Solutions
+> 1 point: no current in the capacitor. 1 point: **2.0 A**. 1 point: its voltage is 16 V. 1 point: **80 μC**
+
+> [!question] 3. (3 points)
+> The switch in question 2 is opened, cutting off the battery. Find the time constant now, and the first instant's current in the 8.0 Ω.
+
+> [!answer]- Solutions
+> 1 point: it empties through the 8.0 Ω only. 1 point: **$\tau= 40 \mu s$**. 1 point: $\frac{16}{8} =$ **2.0 A**
+
+**12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** for ten circuits, just redraw them at $t = 0$ and after a long time.
+=== Unit 5 Magnetic Fields/Notes 1, Magnetic Force
+> [!question] Warm up
+> A charge sits still next to a strong magnet. What force does it feel?
+
+> [!answer]- Check
+> **None.** Magnetic fields only push on *moving* charges.
+
+> [!key] Magnetic force
+> On a charge: **$F = qvB \sin\theta$**. On a wire: **$F = ILB \sin\theta$**.
+> It's always at a right angle to *both* $v$ and $B$.
+
+![[right-hand.svg|Fingers along v, curl toward B, thumb gives F. Flip it for a negative charge.]]
+
+> [!question] Fill in the gap
+> Because $F$ is always at a right angle to $v$, a magnetic field does ______ work. It can turn a charge, but never change its ______ .
+
+> [!answer]- Check
+> **no** · **speed**
+
+**Example 1 (worked).** A charge $q$ moves at a right angle to a uniform $B$. Find its path.
+
+- $qvB = \frac{mv^{2}}{r} \to a$ circle with **$r = \frac{mv}{qB}$**
+- $T = \frac{2\pi r}{v} =$ **$\frac{2\pi m}{qB}$**, the same at any speed
+
+> [!question] Example 2
+> In a velocity selector, $E$ and $B$ are at right angles, and only some charges go straight. Which speed?
+
+> [!answer]- Check
+> $qE = qvB \to$ **$v = \frac{E}{B}$**, whatever the charge or mass
+
+> [!question] Example 3
+> A 0.20 m wire with 5.0 A and mass 0.010 kg floats in a sideways field. How big is $B$?
+
+> [!answer]- Check
+> $ILB = mg \to B = \frac{0.1}{5 \times0.2} =$ **0.10 T**
+
+> [!question] Example 4. A loop
+> A square loop (side a, current I) lies *in* the plane of a uniform $B$. Find the torque.
+
+> [!answer]- Check
+> Two sides feel IaB, in opposite directions, each with arm $\frac{a}{2}$: **$\tau= Ia^{2}B$**. In general **$\tau= NIAB \sin\theta$**. That's an electric motor.
+=== Unit 5 Magnetic Fields/Notes 2, Where Fields Come From
+> [!question] Warm up
+> What did Oersted see when he turned on a current near a compass?
+
+> [!answer]- Check
+> The needle turned. **Currents make magnetic fields**, in circles around the wire.
+
+> [!key] Ampere's law
+> **$\oint B \cdot dl = \mu_{0}I_{\text{enc}}$**, with $\mu_{0} = 4\pi\times10^{-7}$
+> Like Gauss's law, it needs symmetry. Choose a loop where $B$ is the same all along it.
+
+**Example 1 (worked).** A long straight wire. The loop is a circle of radius $r$: $B(2\pi r) = \mu_{0}I \to$ **$B = \frac{\mu_{0}I}{2\pi r}$**
+
+> [!question] Example 2
+> A thick wire (radius $R$) carries I spread evenly. Find $B$ *inside*, at $r < R$.
+
+> [!hint]- How much current is inside?
+> The same share as the area: $\frac{r^{2}}{R^{2}}$.
+
+> [!answer]- Check
+> $B(2\pi r) = \mu_{0}I\left(\frac{r^{2}}{R^{2}}\right) \to$ **$B = \frac{\mu_{0}Ir}{2\pi R^{2}}$**
+
+> [!question] Example 3
+> A long solenoid with $n$ turns on each meter. Find $B$ inside.
+
+> [!hint]- A rectangle
+> One side inside, one outside, where $B$ is about 0.
+
+> [!answer]- Check
+> BL $= \mu_{0}$(nL)I $\to$ **$B = \mu_{0}$nI**, the same everywhere inside
+
+## Biot-Savart
+
+When there's no symmetry, add up the pieces: $dB = \left(\frac{\mu_{0}}{4\pi}\right) \cdot I\,dl \frac{\sin\theta}{r^{2}}$
+
+> [!question] Example 4
+> Find $B$ at the center of a circular loop of radius $R$.
+
+> [!answer]- Check
+> Every piece is $R$ away, at $90^{\circ}$: $B = \left(\frac{\mu_{0}I}{4\pi R^{2}}\right)(2\pi R) =$ **$\frac{\mu_{0}I}{2R}$**
+
+> [!question] Example 5. Two wires
+> Parallel wires a distance $d$ apart carry $I_{1}$ and $I_{2}$ the same way. Find the force on each meter. Do they pull or push?
+
+> [!answer]- Check
+> $B$ at wire 2 is $\frac{\mu_{0}I_{1}}{2\pi d}$, so **$\frac{F}{L} = \frac{\mu_{0}I_{1}I_{2}}{2\pi d}$**. The same way: they **pull together**.
+
+> [!mistake] What's wrong?
+> "Like charges push apart, so currents the same way push apart."
+
+> [!answer]- Check
+> The wires are neutral. This is a *magnetic* force. Use the right-hand rule: they attract.
+=== Unit 5 Magnetic Fields/Practice
+> [!question] 1.
+> A proton and an electron enter the same field at the same speed. Compare their paths.
+
+> [!answer]- Check
+> They curve **opposite ways**, and the electron's circle is about **1800 times smaller**.
+
+> [!question] 2.
+> A charge enters a field at an angle, not at $90^{\circ}$. What's its path?
+
+> [!answer]- Check
+> **A spiral (helix)**: the part along $B$ doesn't change, and the rest goes in a circle.
+
+> [!question] 3.
+> A particle goes through 1000 V, then into a field $B$, making a circle of radius $r$. Find $\frac{m}{q}$.
+
+> [!answer]- Check
+> $qV = \frac{1}{2}mv^{2}$ and $r = \frac{mv}{qB} \to$ **$\frac{m}{q} = \frac{B^{2}r^{2}}{2V}$**. That's a mass spectrometer.
+
+> [!question] 4.
+> Two long wires 0.10 m apart each carry 10 A, in opposite directions. Find $B$ midway between them.
+
+> [!answer]- Check
+> They add: $\frac{2(4\pi\times10^{-7})(10)}{2\pi(0.05)} =$ **$8.0 \times10^{-5} T$**
+
+> [!question] 5.
+> Find $B$ at the center of a *half* circle of wire, with straight leads pointing at the center.
+
+> [!answer]- Check
+> The leads give nothing $(\sin0 = 0)$. Half a loop: **$\frac{\mu_{0}I}{4R}$**
+
+> [!question] 6.
+> A coaxial cable carries I out in the middle and I back in the outer shell. Find $B$ outside.
+
+> [!answer]- Check
+> $I_{\text{enc}} = 0$, so **$0$**. That's why it's built that way.
+
+> [!question] 7.
+> A wire has $J = br$ (current for each square meter), radius $R$. Find the total current.
+
+> [!answer]- Check
+> $\int_{0}^{R} (br)(2\pi r)\,dr =$ **$\frac{2}{3}\pi bR^{3}$**
+=== Unit 5 Magnetic Fields/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> A long hollow wire has inner radius a and outer radius $b$, and carries I spread evenly. Find $B$ for (a) $r < a$ (b) a $< r < b$ (c) $r > b$.
+
+> [!answer]- Solutions
+> (a) 1 point: **$0$**
+> (b) 1 point: Ampere's law. 1 point: $I_{\text{enc}} = \frac{I(r^{2} - a^{2})}{b^{2} - a^{2}}$. 1 point: **$B = \frac{\mu_{0}I(r^{2} - a^{2})}{2\pi r(b^{2} - a^{2})}$**
+> (c) 1 point: **$\frac{\mu_{0}I}{2\pi r}$**
+
+> [!question] 2. (4 points)
+> An ion $(q,\, m)$ enters a field $B$ at a right angle, at speed $v$, and leaves after half a circle. Find how far it lands from where it entered, and how long it takes.
+
+> [!answer]- Solutions
+> 1 point: $qvB = \frac{mv^{2}}{r}$. 1 point: **$\frac{2mv}{qB}$**. 1 point: half a period. 1 point: **$\frac{\pi m}{qB}$**
+
+> [!question] 3. (3 points)
+> A square loop (side $s$, current $I_{2}$) lies a distance $s$ from a long wire with $I_{1}$, near side parallel to it. Find the net force on the loop.
+
+> [!answer]- Solutions
+> 1 point: near side $\frac{\mu_{0}I_{1}I_{2}s}{2\pi s}$. 1 point: far side, half as big and opposite. 1 point: **$\frac{\mu_{0}I_{1}I_{2}}{4\pi}$**
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice the right-hand rule on twenty quick sketches. It's half of this unit.
+=== Unit 6 Induction/Notes 1, Faraday and Lenz
+> [!question] Warm up
+> You push a magnet into a coil, and a current flows. You hold it still inside. What happens?
+
+> [!answer]- Check
+> **Nothing.** Only a *changing* flux makes a current.
+
+> [!key] Faraday's law
+> **$\mathcal{E} = -N\left(\frac{d\Phi}{dt}\right)$**, with $\Phi= BA \cos\theta$
+> There are three ways to change the flux: change **$B$**, change **A**, or change the **angle**.
+
+> [!question] Fill in the gap
+> Lenz's law, the minus sign: the induced current makes its own field that fights the ______ in flux.
+
+> [!answer]- Check
+> **change**. Not the field itself!
+
+![[lenz.svg|The loop fights the change, not the field]]
+
+> [!question] Example 1. Which way?
+> A loop lies flat on a table. A field through it points up and is getting *weaker*. Seen from above, which way does the current flow?
+
+> [!hint]- Three steps
+> Which way is the flux? How is it changing? Which way must the loop's own field point?
+
+> [!answer]- Check
+> Up, and shrinking, so the loop adds *up*. Thumb up: **counterclockwise**.
+
+**Example 2 (worked).** A coil of 100 turns, area 0.020 m², is at right angles to $B(t) = 0.5t^{2}$ (in $T$). Its resistance is 4.0 Ω. Find the current at $t = 2$ s.
+
+$\mathcal{E} = 100(0.020)(t) = 2t = 4.0$ V $\to I =$ **1.0 A**
+
+> [!question] Example 3. The sliding bar
+> A bar of length $L$ slides at $v$ along two rails joined by a resistor $R$, in a field $B$ at right angles. Find the emf, the current, and the force you need to keep it moving.
+
+> [!answer]- Check
+> $\Phi=$ BLx, so **$\mathcal{E} = BLv$**. **$I = \frac{BLv}{R}$**. The field pulls back on the bar: **$F = ILB = \frac{B^{2}L^{2}v}{R}$**
+
+> [!question] Check the energy
+> Compare the power you put in with the heat in $R$.
+
+> [!answer]- Check
+> $Fv = \frac{B^{2}L^{2}v^{2}}{R}$, and $I^{2}R = \frac{B^{2}L^{2}v^{2}}{R}$. **The same.** Lenz's law is energy conservation.
+
+> [!question] Example 4
+> You let go of the bar (mass m) at speed $v_{0}$. Find $v(t)$.
+
+> [!answer]- Check
+> $m\left(\frac{dv}{dt}\right) = -\frac{B^{2}L^{2}v}{R} \to$ **$v = v_{0}e^{-B^{2}L^{2}t/mR}$**. It's the drag problem from Mechanics.
+
+> [!question] Example 5. A generator
+> A coil $(N,\, A)$ spins at $\omega$ in a uniform $B$. Find the emf.
+
+> [!answer]- Check
+> $\Phi= BA \cos(\omega t) \to$ **$\mathcal{E} = NBA\omega\sin(\omega t)$**
+=== Unit 6 Induction/Notes 2, Inductors
+> [!question] Warm up
+> A coil's own current changes. Does the coil feel a changing flux?
+
+> [!answer]- Check
+> **Yes, its own.** So it makes an emf that fights the change in its own current.
+
+> [!key] Inductance
+> **$\mathcal{E} = -L\left(\frac{dI}{dt}\right)$**, and **$U = \frac{1}{2}LI^{2}$**
+> For a solenoid, $L = \frac{\mu_{0}N^{2}A}{l}$
+
+> [!question] Fill in the gaps
+> The first instant after a switch closes, an inductor acts like a ______ . After a long time it acts like a ______ .
+
+> [!answer]- Check
+> **break** (its current can't jump) · **plain wire**. The opposite of a capacitor.
+
+**Example 1 (worked).** A battery, $R$ and $L$ in series. Find $I(t)$.
+
+1. $\mathcal{E} - IR - L\left(\frac{dI}{dt}\right) = 0$
+2. $\frac{dI}{\dfrac{\mathcal{E}}{R} - I} = \frac{R}{L}\,dt$
+3. **$I = \left(\frac{\mathcal{E}}{R}\right)(1 - e^{-Rt/L})$**, with **$\tau= \frac{L}{R}$**
+
+> [!question] Example 2
+> $\mathcal{E} = 12$ V, $R = 6.0$ Ω and $L = 3.0$ H. Find the final current, the time constant, and $\frac{dI}{dt}$ at the first instant.
+
+> [!answer]- Check
+> **2.0 A** · **0.50 s** $\cdot\mathcal{E} = L\left(\frac{dI}{dt}\right) \to$ **4.0 A/$s$**
+
+> [!question] Example 3
+> Two paths in parallel on a 10 V battery: a 5.0 Ω resistor alone, and 2.0 Ω in series with an inductor. Find the battery's current at the first instant, and after a long time.
+
+> [!answer]- Check
+> First: only the 5.0 Ω path, **2.0 A**. Later: $2.0 + 5.0 =$ **7.0 A**
+
+## $LC$ circuits
+
+> [!question] Example 4
+> A charged capacitor is joined to an inductor, with no resistance. Show that $Q$ swings like a spring.
+
+> [!answer]- Check
+> $\frac{Q}{C} + L\left(\frac{d^{2}Q}{dt^{2}}\right) = 0 \to\frac{d^{2}Q}{dt^{2}} = -\frac{1}{LC}Q$. Simple harmonic, with **$\omega= \frac{1}{\sqrt{LC}}$**
+
+| Spring | $LC$ circuit |
+|---|---|
+| $x$ | $Q$ |
+| $v$ | I |
+| m | $L$ |
+| $k$ | $\frac{1}{C}$ |
+| $\frac{1}{2}kx^{2}$ | $\frac{Q^{2}}{2C}$ |
+| $\frac{1}{2}mv^{2}$ | $\frac{1}{2}LI^{2}$ |
+
+> [!question] Example 5
+> $C = 4.0$ μF is charged to 100 V, then joined to $L = 1.0$ H. Find the greatest current.
+
+> [!answer]- Check
+> $\frac{1}{2}CV^{2} = \frac{1}{2}LI^{2} \to I = V\sqrt{\frac{C}{L}} = 100(2.0 \times10^{-3}) =$ **0.20 A**
+
+> [!mistake] What's wrong?
+> "The current through the inductor is zero, so the voltage across it is zero."
+
+> [!answer]- Check
+> The voltage depends on how fast I *changes*, not on I. At the first instant $I = 0$, but $\frac{dI}{dt}$ is at its greatest.
+=== Unit 6 Induction/Practice
+> [!question] 1.
+> A square loop moves at a steady speed through a region of uniform field. When does a current flow?
+
+> [!answer]- Check
+> Only while it's **going in** and **coming out**. Fully inside, the flux doesn't change.
+
+> [!question] 2.
+> Which way is the magnetic force on the loop, going in? And coming out?
+
+> [!answer]- Check
+> **Backward both times.** It always fights the motion.
+
+> [!question] 3.
+> A magnet falls through a copper pipe much slower than a piece of wood. Why?
+
+> [!answer]- Check
+> The changing flux makes currents in the copper, whose field **pushes back** on the magnet.
+
+> [!question] 4.
+> A loop of area A is next to a long wire. Its flux needs an integral. Set it up for a rectangle (height $h$) from $r = a$ to $r = b$.
+
+> [!answer]- Check
+> $\Phi= \int_{a}^{b} \left(\frac{\mu_{0}I}{2\pi r}\right)h\,dr =$ **($\mu_{0}$Ih/$(2\pi)$) $\ln\left(\frac{b}{a}\right)$**
+
+> [!question] 5.
+> In question 4 the current is $I = I_{0} \sin(\omega t)$. Find the emf's greatest value.
+
+> [!answer]- Check
+> **($\mu_{0}$hI₀$\frac{\omega}{2\pi}$) $\ln\left(\frac{b}{a}\right)$**
+
+> [!question] 6.
+> How long until an RL circuit has 90% of its final current?
+
+> [!answer]- Check
+> $0.1 = e^{-t/\tau} \to$ **$t = 2.3\tau$**
+
+> [!question] 7. Explain
+> You open the switch of a circuit with a big inductor, and a spark jumps. Why?
+
+> [!answer]- Check
+> The current drops very fast, so $\frac{dI}{dt}$ is huge, and so is **$L\left(\frac{dI}{dt}\right)$**: enough voltage to jump the gap.
+=== Unit 6 Induction/Quiz, 13 Points
+**25 minutes. Notes closed.**
+
+> [!question] 1. (7 points)
+> A bar (mass m, length $L$, resistance $R$) falls between two upright rails joined at the top, in a sideways field $B$.
+> (a) Find the current when its speed is $v$. (b) Write Newton's second law. (c) Find its terminal speed. (d) Solve for $v(t)$.
+
+> [!answer]- Solutions
+> (a) 1 point: $\mathcal{E} = BLv$. 1 point: **$I = \frac{BLv}{R}$**
+> (b) 1 point: magnetic force *up*. 1 point: **$mg - \frac{B^{2}L^{2}v}{R} = m\left(\frac{dv}{dt}\right)$**
+> (c) 1 point: **$v_{\text{T}} = \frac{mgR}{B^{2}L^{2}}$**
+> (d) 1 point: separating. 1 point: **$v = v_{\text{T}}(1 - e^{-B^{2}L^{2}t/mR})$**
+
+> [!question] 2. (3 points)
+> $B$ through a circular loop (radius $r$) grows as $B = bt$. Find the electric field in the wire.
+
+> [!answer]- Solutions
+> 1 point: $\oint E \cdot dl = -\frac{d\Phi}{dt}$. 1 point: $E(2\pi r) = \pi r^{2}b$. 1 point: **$E = \frac{br}{2}$**
+
+> [!question] 3. (3 points)
+> A 2.0 H inductor carries 3.0 A, and its battery is switched out, leaving a 10 Ω resistor. Find the heat made, and the current after 0.20 s.
+
+> [!answer]- Solutions
+> 1 point: $\frac{1}{2}LI^{2} =$ **9.0 J**. 1 point: $\tau= 0.20$ s. 1 point: $\frac{3.0}{e} =$ **1.1 A**
+
+**12 or 13:** you've finished the course. Go to the exam review. **9 to 11:** redo what you missed tomorrow. **Under 9:** do the sliding bar again, from the flux to $v(t)$. It has the whole unit in it.
+=== Unit Review The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Wednesday, May 5). The times and the number of questions are new this year, so older books are out of date.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 42 | **85 min** | 50% |
+| Free response | 4 | **95 min** | 50% |
+
+A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response. It's a separate exam from Mechanics, with its own score.
+
+## How much each unit counts
+
+| Unit here | On the College Board's list | Share of the multiple choice |
+|---|---|---|
+| 1 Fields and Gauss's law | Unit 8 | 15 to 25% |
+| 2 Potential | Unit 9 | 10 to 20% |
+| 3 Conductors and capacitors | Unit 10 | 10 to 15% |
+| 4 Circuits | Unit 11 | 15 to 25% |
+| 5 Magnetic fields | Unit 12 | 10 to 20% |
+| 6 Induction | Unit 13 | 10 to 20% |
+
+## The four free-response questions
+
+| Type | What you do |
+|---|---|
+| **Mathematical routines** | Derive with symbols and calculus, then calculate |
+| **Translation between representations** | Draw a field or a graph, derive, and check that they agree |
+| **Experimental design** | Plan an experiment, then graph data and use the line |
+| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
+
+## Habits that earn points
+
+1. **Start with a law**: write $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$, or $\mathcal{E} = -\frac{d\Phi}{dt}$, before anything else
+2. **Draw your surface or loop**, and say why the field is the same along it
+3. For circuits, redraw at **$t = 0$** and after a **long time**
+4. Show the limits on integrals, and what $dq$, $dA$ or $dl$ becomes
+5. For Lenz's law, say all three: the flux's direction, how it's changing, and what the loop does about it
+=== Unit Review The Exam/The Lab Question
+The trick is nearly always the same: **get a straight line**, then say what its slope means.
+
+> [!question] Example 1
+> You time how a capacitor's voltage falls as it empties through a known $R$. What do you plot to get $C$?
+
+> [!answer]- Check
+> $V = V_{0}e^{-t/RC} \to\ln V = \ln V_{0} - \frac{t}{RC}$. Plot **$\ln V$ against $t$**. The slope is $-\frac{1}{RC}$.
+
+> [!question] Example 2
+> You measure a battery's end voltage $V$ for several currents I. How do you get $\mathcal{E}$ and $r$?
+
+> [!answer]- Check
+> $V = \mathcal{E} - Ir$. Plot **$V$ against I**: the intercept is **$\mathcal{E}$**, the slope is **$-r$**.
+
+> [!question] Example 3
+> How do you find a metal's resistivity from wires of different length?
+
+> [!answer]- Check
+> $R = \frac{\rho L}{A}$. Measure $V$ and I for each length, with the same thickness. Plot **$R$ against $L$**: the slope is $\frac{\rho}{A}$. Measure the width with a micrometer.
+
+> [!question] Example 4
+> You measure $B$ at several distances $r$ from a long wire. What's straight?
+
+> [!answer]- Check
+> **$B$ against $\frac{1}{r}$**, with slope $\frac{\mu_{0}I}{2\pi}$
+
+> [!question] Example 5
+> You vary the distance $d$ between a capacitor's plates and measure $C$. How do you find $\varepsilon_{0}$?
+
+> [!answer]- Check
+> Plot **$C$ against $\frac{1}{d}$**. The slope is $\varepsilon_{0}A$.
+
+## Plan it so a stranger could do it
+
+- What you measure, **with which meter, connected how**
+- What you change, and what you keep the same
+- **Several values, and several tries of each**
+- One way to make the error smaller, and *why* it helps
+=== Unit Review The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Gauss's law:** $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$
+- **Field of a long wire of charge:** $E = \frac{\lambda}{2\pi\varepsilon_{0}r}$
+- **Field of a big sheet:** $E = \frac{\sigma}{2\varepsilon_{0}}$
+- **Field inside an evenly charged ball:** $E = \frac{kQr}{R^{3}}$
+- **Potential of a point charge:** $V = \frac{kq}{r}$
+- **Field from potential:** $E = -\frac{dV}{dx}$
+- **Potential from field:** $\Delta V = -\int E\,dr$
+- **Field just outside a conductor:** $E = \frac{\sigma}{\varepsilon_{0}}$
+- **Capacitance of flat plates:** $C = \frac{\kappa\varepsilon_{0}A}{d}$
+- **Energy in a capacitor:** $U = \frac{1}{2}CV^{2}$
+- **Current:** $I = \frac{dQ}{dt}$
+- **Resistance of a wire:** $R = \frac{\rho L}{A}$
+- **Charging a capacitor:** $Q = C\mathcal{E}(1 - e^{-t/RC})$
+- **Time constant of an $RC$ circuit:** $\tau= RC$
+- **Radius of a charge's circle in a magnetic field:** $r = \frac{mv}{qB}$
+- **Ampere's law:** $\oint B \cdot dl = \mu_{0}I_{\text{enc}}$
+- **Field of a long current:** $B = \frac{\mu_{0}I}{2\pi r}$
+- **Field in a solenoid:** $B = \mu_{0}$nI
+- **Faraday's law:** $\mathcal{E} = -N\left(\frac{d\Phi}{dt}\right)$
+- **Emf of a sliding bar:** $\mathcal{E} = BLv$
+- **Emf of an inductor:** $\mathcal{E} = -L\left(\frac{dI}{dt}\right)$
+- **Energy in an inductor:** $U = \frac{1}{2}LI^{2}$
+- **Time constant of an RL circuit:** $\tau= \frac{L}{R}$
+- **$LC$ circuit:** $\omega= \frac{1}{\sqrt{LC}}$
+
+## Watch
+
+| Channel | Good for |
+|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Electricity+and+Magnetism) | Short, clear, made for this exam |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+Gauss+law+electricity) | Hundreds of worked problems |
+| [Walter Lewin, 8.02](https://www.youtube.com/results?search_query=Walter+Lewin+8.02+lectures) | Real university lectures, with demonstrations |
+| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+divergence+curl) | *Seeing* flux and circulation |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Electricity+Magnetism+review) | Review by AP teachers |
+
+Pause before they solve it, and try first.
+=== Unit Review The Exam/Mixed Practice Test
+Ten questions, 20 minutes. Do each on paper, then open it.
+
+> [!question] 1.
+> $E = 0$ all over a closed surface. What do you know about the charge inside?
+
+> [!answer]- Check
+> The **net** charge is 0. There can still be equal + and − charges. (Unit 1)
+
+> [!question] 2.
+> An evenly charged ball: at which two radii is $E$ half its greatest value?
+
+> [!answer]- Check
+> Inside at **$\frac{R}{2}$**, outside at **$\sqrt{2} \cdot R$**. (Unit 1)
+
+> [!question] 3.
+> $V = 100 - 5x^{2}$ (in volts). Which way is a positive charge at $x = 2$ pushed?
+
+> [!answer]- Check
+> $E = 10x = 20$ V/m: **toward $+x$**, downhill in $V$. (Unit 2)
+
+> [!question] 4.
+> A capacitor is charged and unplugged. Its plates are pushed together to half the distance. What happens to the energy?
+
+> [!answer]- Check
+> $Q$ is fixed and $C$ doubles, so $U = \frac{Q^{2}}{2C}$ **halves**. (Unit 3)
+
+> [!question] 5.
+> A 6 Ω and a 12 Ω resistor are in parallel on a battery. Which makes more heat?
+
+> [!answer]- Check
+> The same $V$, so $P = \frac{V^{2}}{R}$: the **6 Ω**, twice as much. (Unit 4)
+
+> [!question] 6.
+> A capacitor is charging. When does it take in energy fastest: at the start, the end or in between?
+
+> [!answer]- Check
+> **In between.** $P =$ IV_$c$. At the start $V_{\text{c}} = 0$, at the end $I = 0$. (Unit 4)
+
+> [!question] 7.
+> An electron moves east in a field that points north. Which way is the force?
+
+> [!answer]- Check
+> For a positive charge, east × north is up. For an electron: **down**. (Unit 5)
+
+> [!question] 8.
+> A thick wire's current doubles, and so does its radius. What happens to $B$ at its surface?
+
+> [!answer]- Check
+> $\frac{\mu_{0}I}{2\pi R}$: **the same**. (Unit 5)
+
+> [!question] 9.
+> A bar slides on rails at a steady $v$. You double $B$. How does the force you need change?
+
+> [!answer]- Check
+> $F = \frac{B^{2}L^{2}v}{R}$: **4 times**. (Unit 6)
+
+> [!question] 10.
+> In an $LC$ circuit, the capacitor is empty for an instant. Where's all the energy?
+
+> [!answer]- Check
+> In the **inductor**, as $\frac{1}{2}LI^{2}$. The current is at its greatest. (Unit 6)
+
+**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.

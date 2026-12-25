@@ -3590,7 +3590,7 @@ A line can match the height and the slope. A parabola can match the *bend* too. 
 
 **Example 1 (worked).** Degree 3 for $f(x) = \ln x$, centered at 1
 
-| | at $x = 1$ | ÷ $n!$ |
+| | at $x = 1$ | $\div n!$ |
 |---|---|---|
 | $f = \ln x$ | 0 | 0 |
 | $f' = \frac{1}{x}$ | 1 | 1 |
@@ -4149,7 +4149,7 @@ From the College Board's own report on the 2025 exam, by the person in charge of
 ## Notation
 
 - Missing **$dx$**, or missing limits
-- Renaming a function without saying so. If they call it $x_H(t)$, so should you.
+- Renaming a function without saying so. If they call it $x_{\text{H}}(t)$, so should you.
 - Dropping parentheses: $2t - 4 \cdot e^{\dots}$ isn't $(2t - 4) \cdot e^{\dots}$
 - "$=$" between things that aren't equal. Use $\approx$ for estimates.
 - Fewer than three correct decimals
@@ -4245,75 +4245,75 @@ Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
 
 1. $\lim_{x\to0} \frac{\tan3x}{2x} =$
    a) $\frac{2}{3}$
-   $b$) 0
-   $c$) does not exist
-   $d$) $\frac{3}{2}$
+   b) 0
+   c) does not exist
+   d) $\frac{3}{2}$
 
 2. If $f(x) = x^{2} \cdot e^{2x}$, then $f'(1) =$
    a) $3e^{2}$
-   $b$) $2e^{2}$
-   $c$) $4e^{2}$
-   $d$) $e^{2}$
+   b) $2e^{2}$
+   c) $4e^{2}$
+   d) $e^{2}$
 
 3. The function $f$ is continuous on [1, 6] with $f(1) = 4$ and $f(6) = -2$. Which *must* be true?
    a) $f'(c) = -\frac{6}{5}$ for some $c$
-   $b$) $f$ is decreasing
-   $c$) $f$ has a maximum at $x = 1$
-   $d$) $f(c) = 0$ for some $c$
+   b) $f$ is decreasing
+   c) $f$ has a maximum at $x = 1$
+   d) $f(c) = 0$ for some $c$
 
 4. If $x^{2}y + y^{3} = 10$, then $\frac{dy}{dx}$ at $(3,\, 1) =$
    a) $-2$
-   $b$) $-\frac{1}{2}$
-   $c$) $-\frac{2}{3}$
-   $d$) $\frac{1}{2}$
+   b) $-\frac{1}{2}$
+   c) $-\frac{2}{3}$
+   d) $\frac{1}{2}$
 
 5. A function has $f'(x) = (x + 2)(x - 3)^{2}$. Where does $f$ have a relative minimum?
    a) $x = -2$ only
-   $b$) nowhere
-   $c$) $x = 3$ only
-   $d$) $x = -2$ and $x = 3$
+   b) nowhere
+   c) $x = 3$ only
+   d) $x = -2$ and $x = 3$
 
 6. $\int_{0}^{\pi/2} \cos x \cdot e^{\sin x}\,dx =$
    a) $e - 1$
-   $b$) 1
-   $c$) e
-   $d$) $1 - e$
+   b) 1
+   c) e
+   d) $1 - e$
 
 7. If $g(x) = \int_{2}^{x^{2}} \sqrt{1 + t^{3}}\,dt$, then $g'(1) =$
    a) $2\sqrt{2}$
-   $b$) $\sqrt{2}$
-   $c$) 3
-   $d$) 0
+   b) $\sqrt{2}$
+   c) 3
+   d) 0
 
 8. A particle has $v(t) = t^{2} - 4t + 3$. On which interval is it slowing down?
    a) $(0,\, 2)$
-   $b$) $(0,\, 1)$
-   $c$) $(1,\, 2)$
-   $d$) $(3,\, 5)$
+   b) $(0,\, 1)$
+   c) $(1,\, 2)$
+   d) $(3,\, 5)$
 
 9. The table shows $f$, which is increasing and concave up. Which estimate of $\int f$ is certainly too *small*?
    a) right Riemann sum
-   $b$) trapezoidal sum
-   $c$) left Riemann sum
-   $d$) none of them
+   b) trapezoidal sum
+   c) left Riemann sum
+   d) none of them
 
 10. The solution of $\frac{dy}{dx} = 2xy$ with $y(0) = 5$ is
     a) $y = e^{x^{2}} + 4$
-    $b$) $y = 5e^{2x}$
-    $c$) $y = 5e^{x^{2}}$
-    $d$) $y = x^{2} + 5$
+    b) $y = 5e^{2x}$
+    c) $y = 5e^{x^{2}}$
+    d) $y = x^{2} + 5$
 
 11. The region between $y = x^{2}$ and $y = 4$ is the base of a solid with square cross-sections perpendicular to the **$y$-axis**. Its volume is
     a) $\pi\int_{0}^{4} y\,dy$
-    $b$) $\int_{0}^{4} 4y\,dy$
-    $c$) $\int_{0}^{4} y\,dy$
-    $d$) $\int_{-2}^{2} (4 - x^{2})^{2}\,dx$
+    b) $\int_{0}^{4} 4y\,dy$
+    c) $\int_{0}^{4} y\,dy$
+    d) $\int_{-2}^{2} (4 - x^{2})^{2}\,dx$
 
 12. $f(3) = 2$, $f'(3) = 5$, and $f'' < 0$ everywhere. The tangent line estimate of $f(3.1)$ is
     a) 7.5, too small
-    $b$) 2.5, too small
-    $c$) 2.05, too big
-    $d$) 2.5, too big
+    b) 2.5, too small
+    c) 2.05, too big
+    d) 2.5, too big
 
 ## Answers
 

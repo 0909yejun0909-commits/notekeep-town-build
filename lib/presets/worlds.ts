@@ -83,9 +83,24 @@ export const PRESETS: Preset[] = [
     rooms: ['observatory', 'lab', 'lab', 'lab', 'workshop', 'cafe', 'council', 'lab', 'workshop', 'study'],
   },
   {
-    id: 'physics', code: 'AP-PHYSICS', name: 'AP Physics 1', group: 'course', biome: 'desert', style: 'oldtown',
-    blurb: 'Motion, forces, energy, momentum, rotation, oscillations and fluids.',
+    id: 'physics', code: 'AP-PHYSICS-1', name: 'AP Physics 1', group: 'course', biome: 'desert', style: 'oldtown',
+    blurb: 'Motion, forces, energy, momentum, rotation, oscillations and fluids, with algebra.',
     rooms: ['gym', 'workshop', 'lab', 'gym', 'workshop', 'observatory', 'music', 'lab', 'study'],
+  },
+  {
+    id: 'physics2', code: 'AP-PHYSICS-2', name: 'AP Physics 2', group: 'course', biome: 'forest', style: 'campus',
+    blurb: 'Heat, electricity, circuits, magnetism, light, waves and atoms, with algebra.',
+    rooms: ['lab', 'code', 'workshop', 'lab', 'observatory', 'music', 'museum', 'study'],
+  },
+  {
+    id: 'physicscm', code: 'AP-C-MECH', name: 'AP Physics C Mech', group: 'course', biome: 'snow', style: 'oldtown',
+    blurb: 'Mechanics with calculus: motion, forces, energy, momentum, rotation and oscillations.',
+    rooms: ['gym', 'workshop', 'lab', 'mathroom', 'workshop', 'observatory', 'music', 'study'],
+  },
+  {
+    id: 'physicsem', code: 'AP-C-EM', name: 'AP Physics C E&M', group: 'course', biome: 'desert', style: 'campus',
+    blurb: "Electricity and magnetism with calculus: Gauss's law, circuits, fields and induction.",
+    rooms: ['lab', 'mathroom', 'code', 'workshop', 'lab', 'observatory', 'study'],
   },
   {
     id: 'apush', code: 'APUSH', name: 'AP US History', group: 'course', biome: 'forest', style: 'oldtown',
@@ -122,6 +137,7 @@ const plain = (code: string) => code.toUpperCase().replace(/[^A-Z0-9]/g, '');
 // long as a player's own world code (lib/multiplayer/worldCode.ts), so the two never clash.
 export function presetByCode(code: string): Preset | undefined {
   const typed = plain(code);
+  if (typed === 'APPHYSICS') return presetById('physics'); // its code before there were four physics courses
   return typed ? PRESETS.find((p) => plain(p.code) === typed) : undefined;
 }
 
@@ -131,7 +147,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
 // (lib/vault/open.ts), keeping any the player changed or added.
-export const WORLDS_VERSION = 7;
+export const WORLDS_VERSION = 8;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

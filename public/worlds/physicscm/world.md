@@ -1,0 +1,1528 @@
+=== Unit 1 Kinematics/Notes 1, Motion with Calculus
+**How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. We use $g = 10$ m/s² to keep the numbers simple, and so may you on the exam.
+
+## Up and down the ladder
+
+> [!question] Fill in the gaps
+> $v$ is the ______ of $x$. a is the ______ of $v$.
+> Going back: $\Delta v =$ ______ and $\Delta x =$ ______ .
+
+> [!answer]- Check
+> **derivative**: $v = \frac{dx}{dt}$ · **derivative**: $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}}$
+> $\Delta v = \int a\,dt \cdot\Delta x = \int v\,dt$
+
+![[motion-graphs.svg|Slope takes you down a graph, area takes you back up]]
+
+> [!key] When to use what
+> a is **constant**: the four equations below. a **changes**: calculus, every time.
+> $v = v_{0}$ + at
+> $x = x_{0} + v_{0}t + \frac{1}{2}at^{2}$
+> $v^{2} = v_{0}^{2} + 2a(x - x_{0})$
+
+> [!question] Where do they come from?
+> Start with $a = \frac{dv}{dt}$, where a is constant. Integrate twice.
+
+> [!answer]- Check
+> $v = \int a\,dt =$ at $+C$, and at $t = 0$ that's $v_{0}$. So **$v = v_{0}$ + at**.
+> $x = \int$ ($v_{0}$ + at) $dt = v_{0}t + \frac{1}{2}at^{2} + C$, and $C = x_{0}$.
+
+**Example 1 (worked).** $x(t) = 2t^{3} - 9t^{2} + 12t$, in meters. When is the object at rest, and what's its acceleration then?
+
+- $v = 6t^{2} - 18t + 12 = 6(t - 1)(t - 2)$, so at rest at **$t = 1$ s and $t = 2$ s**
+- $a = 12t - 18$, so $a(1) = -6$ and $a(2) = 6$: **$-6$ m/s² and $+6$ m/s²**
+
+*At rest doesn't mean no acceleration. It's turning around.*
+
+> [!question] Example 2
+> $a(t) = 6t - 4$, with $v = 3$ m/s and $x = 0$ at $t = 0$. Find $v$ and $x$ at $t = 2$ s.
+
+> [!hint]- Integrate, then find $C$ each time
+
+> [!answer]- Check
+> $v = 3t^{2} - 4t + 3 \to v(2) =$ **7 m/s**
+> $x = t^{3} - 2t^{2} + 3t \to x(2) =$ **6 m**
+
+## When a depends on something else
+
+> [!key] Pick the right start
+> a depends on $t$: **$dv = a\,dt$**
+> a depends on $v$: **$\frac{dv}{a} = dt$** (separate the variables)
+> a depends on $x$: **$v\,dv = a\,dx$**
+
+> [!question] Where does $v\,dv = a\,dx$ come from?
+> Use the chain rule on $\frac{dv}{dt}$, going through $x$.
+
+> [!answer]- Check
+> $a = \frac{dv}{dt} = \frac{dv}{dx}\left(\frac{dx}{dt}\right) = v\left(\frac{dv}{dx}\right)$. So **$v\,dv = a\,dx$**.
+
+> [!question] Example 3
+> A boat's engine stops at $v_{0}$. The water slows it with $a = -kv$. Find $v(t)$.
+
+> [!answer]- Check
+> $\frac{dv}{v} = -k\,dt \to\ln v = -kt + \ln v_{0} \to$ **$v = v_{0}e^{-kt}$**
+
+> [!question] Example 4
+> Same boat. How far does it go before it stops?
+
+> [!hint]- Two ways
+> Integrate $v$ from 0 to $\infty$, or use $v\,dv = a\,dx$.
+
+> [!answer]- Check
+> $v\,dv = -kv\,dx \to dv = -k\,dx \to0 - v_{0} = -kx \to$ **$x = \frac{v_{0}}{k}$**. It takes forever, but covers a finite distance.
+
+> [!mistake] What's wrong?
+> "$a = 6t$, so $v = v_{0}$ + at $= v_{0} + 6t^{2}$."
+
+> [!answer]- Check
+> That equation is only for *constant* a. Integrate: $v = v_{0}$ + **$3t^{2}$**.
+=== Unit 1 Kinematics/Notes 2, Vectors and Projectiles
+> [!question] Warm up
+> A ball is dropped as another is thrown sideways from the same height. Which lands first?
+
+> [!answer]- Check
+> **Together.** Sideways motion does nothing to the fall.
+
+## Two motions at once
+
+> [!question] Fill in the gaps
+> For a projectile, $a_{x} =$ ______ and $a_{y} =$ ______ . The only thing $x$ and $y$ share is ______ .
+
+> [!answer]- Check
+> **$0$** · **$-g$** · **time**
+
+![[projectile.svg|Same sideways speed the whole way, changing speed up and down]]
+
+> [!key] Position as a vector
+> $r = x i + y j$, and $v = \frac{dr}{dt}$, one part at a time. **Speed** $= \sqrt{v_{x}^{2} + v_{y}^{2}}$
+
+**Example 1 (worked).** A ball leaves a 20 m cliff at 15 m/s, sideways.
+
+- Down: $20 = \frac{1}{2}(10)t^{2}$, so $t =$ **2.0 s**
+- Across: $x = 15(2.0) =$ **30 m**
+- Landing: $v_{x} = 15$ and $v_{y} = -20$, so the speed is $\sqrt{225 + 400} =$ **25 m/s**
+
+> [!question] Example 2
+> A ball is kicked at 25 m/s, with $\sin\theta= 0.6$ and $\cos\theta= 0.8$. Find (a) its time in the air (b) its range (c) its greatest height.
+
+> [!answer]- Check
+> $v_{0y} = 15$ and $v_{0x} = 20$.
+> (a) $t = \frac{2(15)}{10} =$ **3.0 s**
+> (b) $x = 20(3.0) =$ **60 m**
+> (c) $h = \frac{15^{2}}{2 \cdot10} =$ **11.25 m**
+
+> [!question] Example 3. With symbols
+> Show that the range on level ground is $R = v_{0}^{2} \frac{\sin(2\theta)}{g}$, and find the best angle.
+
+> [!answer]- Check
+> $t = 2v_{0} \frac{\sin\theta}{g}$, so $R = v_{0} \cos\theta\cdot t = 2v_{0}^{2} \sin\theta\frac{\cos\theta}{g} = v_{0}^{2} \frac{\sin(2\theta)}{g}$.
+> $\frac{dR}{d\theta} = 2v_{0}^{2} \frac{\cos(2\theta)}{g} = 0 \to2\theta= 90^{\circ} \to$ **$45^{\circ}$**
+
+> [!question] Example 4. Given as functions
+> $r(t) = (3t^{2}) i + (4t - t^{3}) j$. Find the velocity and speed at $t = 1$, and the acceleration at $t = 1$.
+
+> [!answer]- Check
+> $v = (6t) i + (4 - 3t^{2}) j =$ **$6 i + 1 j$**, speed $\sqrt{37} \approx$ **6.1 m/s**
+> $a = 6 i - 6t j =$ **$6 i - 6 j$**
+
+## Relative motion
+
+> [!key] Add the velocities
+> Velocity of A seen from the ground $=$ velocity of A seen from $B$ + velocity of $B$ seen from the ground
+
+> [!question] Example 5
+> A boat moves at 5.0 m/s through the water. The river flows east at 3.0 m/s. Which way must it point to go straight north, and how fast does it go?
+
+> [!answer]- Check
+> It points west of north with $\sin\theta= \frac{3}{5}$, so **$37^{\circ}$ west of north**. Its speed north is $\sqrt{25 - 9} =$ **4.0 m/s**.
+=== Unit 1 Kinematics/Practice
+> [!question] 1.
+> $v(t) = 4t - t^{2} \frac{m}{s}$. How far does the object travel from $t = 0$ to $t = 4$ s?
+
+> [!answer]- Check
+> $v \ge0$ the whole time. $\int_{0}^{4} (4t - t^{2})\,dt = 32 - \frac{64}{3} =$ **10.7 m**
+
+> [!question] 2.
+> For the same object, what's its greatest speed?
+
+> [!answer]- Check
+> $a = 4 - 2t = 0$ at $t = 2$, so $v =$ **4 m/s**
+
+> [!question] 3.
+> A car's $a(x) = 3x$ (in $\frac{m}{s^{2}}$), starting at rest at $x = 0$. How fast is it going at $x = 4$ m?
+
+> [!answer]- Check
+> $v\,dv = 3x\,dx \to\frac{1}{2}v^{2} = \frac{3}{2}(16) = 24 \to v = \sqrt{48} \approx$ **6.9 m/s**
+
+> [!question] 4.
+> A stone is thrown up at 20 m/s from a 25 m roof. When does it hit the ground?
+
+> [!answer]- Check
+> $0 = 25 + 20t - 5t^{2} \to t^{2} - 4t - 5 = 0 \to$ **5 s** ($-1$ makes no sense)
+
+> [!question] 5.
+> At the top of a projectile's path, what are its velocity and acceleration?
+
+> [!answer]- Check
+> Velocity is **horizontal, $v_{0} \cos\theta$**, not zero. Acceleration is still **$g$, downward**.
+
+> [!question] 6.
+> Two trains 300 m apart drive toward each other at 20 m/s and 10 m/s. When do they meet?
+
+> [!answer]- Check
+> They close in at 30 m/s: **10 s**
+
+> [!question] 7. Explain
+> A velocity-time graph is a curve that flattens out toward 30 m/s. What does the acceleration do?
+
+> [!answer]- Check
+> The slope starts large and shrinks **toward 0**. That's a falling object reaching terminal speed.
+=== Unit 1 Kinematics/Quiz, 12 Points
+**20 minutes. Notes closed.** Only count points for what's on your paper.
+
+> [!question] 1. (5 points)
+> A particle has $a(t) = 12 - 6t$, and starts from rest at $x = 0$.
+> (a) Find $v(t)$. (b) When does it turn around? (c) How far from the start is it then?
+
+> [!answer]- Solutions
+> (a) 1 point: integrating. 1 point: **$v = 12t - 3t^{2}$**
+> (b) 1 point: $v = 0$ at **$t = 4$ s**
+> (c) 1 point: $x = 6t^{2} - t^{3}$. 1 point: $96 - 64 =$ **32 m**
+
+> [!question] 2. (4 points)
+> A ball is thrown from the ground at 50 m/s with $\sin\theta= 0.8$. It hits a wall 120 m away. How high up?
+
+> [!answer]- Solutions
+> 1 point: $v_{0x} = 30$ and $v_{0y} = 40$. 1 point: $t = \frac{120}{30} = 4$ s.
+> 1 point: $y = 40(4) - 5(16)$. 1 point: **80 m**
+
+> [!question] 3. (3 points)
+> An object slows with $a = -bv^{2}$, starting at $v_{0}$. Find $v(t)$.
+
+> [!answer]- Solutions
+> 1 point: $\frac{dv}{v^{2}} = -b\,dt$. 1 point: $-\frac{1}{v} = -bt - \frac{1}{v_{0}}$. 1 point: **$v = \frac{v_{0}}{1 + bv_{0}t}$**
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** do Notes 1's examples again with the answers covered.
+=== Unit 2 Forces/Notes 1, Newton's Laws
+> [!question] Warm up
+> A hockey puck slides at a steady velocity on smooth ice. What's the net force on it?
+
+> [!answer]- Check
+> **Zero.** Forces don't keep things moving. They *change* motion.
+
+> [!question] Fill in the gaps
+> 1. With no net force, velocity is ______ .
+> 2. $\sum F =$ ______ , separately in $x$ and in $y$.
+> 3. If A pushes $B$, then $B$ pushes A with ______ force, ______ direction.
+
+> [!answer]- Check
+> **constant** · **$ma$** $\left(= \frac{dp}{dt}\right)$ · **an equal**, **the opposite**
+
+> [!key] Every force problem
+> 1. **One object at a time.** Draw it as a dot.
+> 2. Draw only *real* forces *on* it: gravity, normal, tension, friction, springs, pushes
+> 3. Point one axis **along the acceleration**
+> 4. $\sum F = ma$ for each axis
+> 5. Solve with letters, and put numbers in last
+
+**Example 1 (worked).** A 60 kg student stands on a scale in an elevator going up and speeding up at 2.0 m/s². What does the scale read?
+
+- Forces: $N$ up, $mg$ down. Acceleration up.
+- $N - mg = ma \to N = m(g + a) = 60(12) =$ **720 N**
+
+> [!question] Example 2
+> The same student: the elevator is going *up* but slowing down at 2.0 m/s². And if the cable snaps?
+
+> [!answer]- Check
+> Slowing while going up means a points *down*: $N = 60(10 - 2) =$ **480 N**. In free fall $a = g$, so $N =$ **$0$**.
+
+> [!question] Example 3
+> A lamp hangs from two strings, each $30^{\circ}$ above the horizontal. The lamp's weight is 40 N. Find each tension.
+
+> [!answer]- Check
+> $2T \sin30^{\circ} = 40 \to T =$ **40 N**. Each string pulls as hard as the lamp's whole weight, because they're so flat.
+
+> [!question] Example 4. A force that changes
+> A 2.0 kg cart starts from rest and feels $F(t) = 6t$ (in $N$). Find its velocity and position at $t = 2$ s.
+
+> [!answer]- Check
+> $a = 3t$, so $v = \frac{3}{2}t^{2} =$ **6 m/s** and $x = \frac{1}{2}t^{3} =$ **4 m**
+
+> [!mistake] Which of these isn't a force?
+> Weight, tension, "the force of motion", friction, normal
+
+> [!answer]- Check
+> "**The force of motion.**" If you can't say what object is doing the pushing, it isn't a force.
+=== Unit 2 Forces/Notes 2, Friction, Ramps and Systems
+> [!question] Warm up
+> A 10 kg box sits on a floor with $\mu_{s} = 0.5$. You push sideways with 30 N, and it doesn't move. How big is the friction?
+
+> [!answer]- Check
+> **30 N.** Static friction only pushes as hard as it needs to, *up to* $\mu_{s}N = 50$ N.
+
+> [!key] Friction
+> Static: **$f \le\mu_{s}N$**. Kinetic (sliding): **$f = \mu_{k}N$**.
+> $N$ isn't always $mg$. Find it from the axis where nothing accelerates.
+
+## Ramps
+
+![[ramp.svg|Tilt the axes: along the ramp, and straight out of it]]
+
+> [!question] Fill in the gaps
+> Along the ramp, gravity gives ______ . Into the ramp, it gives ______ , so $N =$ ______ .
+
+> [!answer]- Check
+> **$mg \sin\theta$** · **$mg \cos\theta$** · **$mg \cos\theta$**
+
+**Example 1 (worked).** A block slides down a ramp with friction $\mu_{k}$. Find a.
+
+$mg \sin\theta- \mu_{k}mg \cos\theta= ma \to$ **$a = g(\sin\theta- \mu_{k} \cos\theta)$**. The mass cancels.
+
+> [!question] Example 2
+> A ramp is tipped slowly. The block starts to slide at angle $\theta$. Find $\mu_{s}$.
+
+> [!answer]- Check
+> At the limit, $mg \sin\theta= \mu_{s}mg \cos\theta\to$ **$\mu_{s} = \tan\theta$**
+
+## Connected objects
+
+**Example 3 (worked).** $m_{1}$ sits on a smooth table, tied over a light pulley to a hanging $m_{2}$.
+
+- On $m_{1}$: $T = m_{1}a$
+- On $m_{2}$: $m_{2}g - T = m_{2}a$
+- Add them, and $T$ cancels: **$a = \frac{m_{2}g}{m_{1} + m_{2}}$**, and **$T = \frac{m_{1}m_{2}g}{m_{1} + m_{2}}$**
+
+> [!question] Example 4
+> Two masses hang on either side of a light pulley: 3.0 kg and 2.0 kg. Find a and $T$.
+
+> [!answer]- Check
+> $a = \frac{(3 - 2)(10)}{5} =$ **2.0 m/s²**. From the 2 kg side: $T = 2(10 + 2) =$ **24 N**
+
+> [!question] Check your answer
+> Why must $T$ be *between* 20 N and 30 N?
+
+> [!answer]- Check
+> More than 20, or the 2 kg wouldn't speed up upward. Less than 30, or the 3 kg wouldn't speed up downward. This check takes five seconds.
+
+> [!question] Example 5. Stacked
+> A 1 kg book rides on a 4 kg sled, on smooth ice. $\mu_{s} = 0.4$ between them. How hard can you pull the *sled* before the book slips?
+
+> [!hint]- What moves the book?
+> Only friction. So its acceleration can't be bigger than $\mu_{s}g$.
+
+> [!answer]- Check
+> $a = \mu_{s}g = 4$ m/s². $F = (1 + 4)(4) =$ **20 N**
+=== Unit 2 Forces/Notes 3, Drag, Circles and Gravity
+> [!question] Warm up
+> A skydiver falls faster and faster. Then what happens, and why?
+
+> [!answer]- Check
+> Air resistance grows with speed until it equals $mg$. Then the net force is 0, and the speed stays the same: **terminal speed**.
+
+## Drag: the classic Physics $C$ problem
+
+**Example 1 (worked).** A ball is dropped, and the air pushes back with $F = -bv$. Find $v(t)$.
+
+1. $mg - bv = m\left(\frac{dv}{dt}\right)$
+2. Terminal speed: set $\frac{dv}{dt} = 0$, so $v_{\text{T}} =$ **$\frac{mg}{b}$**
+3. Separate: $\frac{dv}{mg - bv} = \frac{dt}{m}$
+4. Integrate: $-\frac{1}{b} \ln\left[\frac{mg - bv}{mg}\right] = \frac{t}{m}$
+5. **$v = v_{\text{T}}(1 - e^{-bt/m})$**
+
+> [!question] Do the checks
+> What does the formula give at $t = 0$, and as $t \to\infty$? What's the acceleration at $t = 0$?
+
+> [!answer]- Check
+> **$0$** and **$v_{\text{T}}$**. $a = \frac{dv}{dt} = ge^{-bt/m}$, which is **$g$** at $t = 0$. Check the ends every time. It's quick, and it can earn a point.
+
+> [!question] Example 2
+> If the drag is $F = cv^{2}$ instead, what's the terminal speed?
+
+> [!answer]- Check
+> $mg = cv^{2} \to$ **$v_{\text{T}} = \sqrt{\frac{mg}{c}}$**
+
+## Circles
+
+> [!question] Fill in the gaps
+> Moving in a circle needs a net force pointing ______ , of size ______ . "Centripetal force" isn't a new force. It's the ______ of the real ones.
+
+> [!answer]- Check
+> **toward the center** · **$\frac{mv^{2}}{r}$** · **sum**
+
+**Example 3 (worked).** A 0.50 kg ball on a 0.80 m string swings in a vertical circle. What's the slowest speed at the top that keeps the string tight?
+
+At the top, both $T$ and $mg$ point to the center: $T + mg = \frac{mv^{2}}{r}$. Slowest means $T = 0$: $v = \sqrt{gr} = \sqrt{8} \approx$ **2.8 m/s**
+
+> [!question] Example 4
+> A road curve of radius 50 m is flat, with $\mu_{s} = 0.8$. What's the top speed? What if the car's mass doubles?
+
+> [!answer]- Check
+> $\mu_{s}mg = \frac{mv^{2}}{r} \to v = \sqrt{\mu_{s}gr} = \sqrt{400} =$ **20 m/s**. The mass cancels: **the same**.
+
+> [!question] Example 5
+> The curve is banked at $\theta$ and icy, with no friction. Which speed needs no friction?
+
+> [!answer]- Check
+> $N \cos\theta= mg$ and $N \sin\theta= \frac{mv^{2}}{r}$. Divide: $\tan\theta= \frac{v^{2}}{rg} \to$ **$v = \sqrt{rg \tan\theta}$**
+
+If the speed changes too, there's also a **tangential** part, $a_{\text{t}} = \frac{dv}{dt}$. The total is $\sqrt{a_{\text{c}}^{2} + a_{\text{t}}^{2}}$.
+
+## Gravity
+
+> [!key] Newton's law of gravity
+> $F = \frac{Gm_{1}m_{2}}{r^{2}}$, so **$g = \frac{GM}{r^{2}}$** outside a planet. $r$ is from the *center*.
+> Inside a uniform planet, only the mass *closer in* counts, so $g$ grows in proportion to $r$.
+
+> [!question] Example 6
+> How fast must a satellite go in a circular orbit of radius $r$? How long is one orbit?
+
+> [!answer]- Check
+> $\frac{GMm}{r^{2}} = \frac{mv^{2}}{r} \to$ **$v = \sqrt{\frac{GM}{r}}$**
+> $T = \frac{2\pi r}{v}$, so **$T^{2} = \frac{4\pi^{2}r^{3}}{GM}$**, Kepler's third law
+=== Unit 2 Forces/Practice
+> [!question] 1.
+> A 5.0 kg block is pulled along a floor by a 30 N rope angled up, with $\sin\theta= 0.6$. $\mu_{k} = 0.25$. Find a.
+
+> [!hint]- $N$ isn't $mg$ here
+> The rope lifts a little.
+
+> [!answer]- Check
+> $N = 50 - 18 = 32$. Friction $= 8$. $a = \frac{24 - 8}{5} =$ **3.2 m/s²**
+
+> [!question] 2.
+> Blocks of 2 kg and 3 kg touch on a smooth floor. You push the 2 kg one with 20 N. What force does it put on the 3 kg one?
+
+> [!answer]- Check
+> $a = \frac{20}{5} = 4$, so $3(4) =$ **12 N**
+
+> [!question] 3.
+> A 4 kg object has $v(t) = 3t^{2} - t$. Find the net force at $t = 2$ s.
+
+> [!answer]- Check
+> $a = 6t - 1 = 11 \to$ **44 N**
+
+> [!question] 4.
+> A car goes over a hill of radius 40 m. At what speed do the riders feel weightless at the top?
+
+> [!answer]- Check
+> $mg - N = \frac{mv^{2}}{r}$ with $N = 0$: $v = \sqrt{gr} =$ **20 m/s**
+
+> [!question] 5.
+> A satellite moves out to 4 times its orbit's radius. What happens to its speed and its period?
+
+> [!answer]- Check
+> Speed **halves**. $T^{2} \propto r^{3}$, so the period is **8 times** longer.
+
+> [!question] 6.
+> A bead falls through oil, with drag $F = bv$, $b = 0.20$ kg/s and $m = 0.010$ kg. Find its terminal speed, and the time constant.
+
+> [!answer]- Check
+> $v_{\text{T}} = \frac{mg}{b} = \frac{0.1}{0.2} =$ **0.50 m/s**. $\frac{m}{b} =$ **0.050 s**
+
+> [!question] 7. Explain
+> A book lies on a table. Are its weight and the normal force a third-law pair?
+
+> [!answer]- Check
+> **No.** Both act *on the book*. The partner of the book's weight is the book's pull on the Earth.
+=== Unit 2 Forces/Quiz, 14 Points
+**25 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> A block of mass $M$ on a ramp (angle $\theta$, friction $\mu$) is tied over a light pulley to a hanging mass m. The block slides *up*.
+> (a) Write Newton's second law for each. (b) Find a.
+
+> [!answer]- Solutions
+> (a) 1 point: $mg - T = ma$. 2 points: $T - Mg \sin\theta- \mu Mg \cos\theta= Ma$ (one for each of the last two forces)
+> (b) 1 point: adding to get rid of $T$. 1 point: **$a = \frac{g(m - M \sin\theta- \mu M \cos\theta)}{m + M}$**
+
+> [!question] 2. (5 points)
+> An object of mass m moves at $v_{0}$ when a force $F = -bv$ starts to act. There are no other forces.
+> (a) Write the differential equation. (b) Solve for $v(t)$. (c) Find the total distance it goes.
+
+> [!answer]- Solutions
+> (a) 1 point: **$m\left(\frac{dv}{dt}\right) = -bv$**
+> (b) 1 point: separating. 1 point: **$v = v_{0}e^{-bt/m}$**
+> (c) 1 point: $\int_{0}^{\infty} v\,dt$. 1 point: **$\frac{mv_{0}}{b}$**
+
+> [!question] 3. (4 points)
+> A 0.20 kg ball goes around a vertical circle of radius 0.90 m. At the bottom it moves at 6.0 m/s. Find the tension there, and say why it's more than $mg$.
+
+> [!answer]- Solutions
+> 1 point: $T - mg = \frac{mv^{2}}{r}$. 1 point: $T = 2 + \frac{0.2(36)}{0.9}$. 1 point: **10 N**
+> 1 point: **the net force must point up, toward the center, so $T$ has to be bigger than $mg$**
+
+**12 or more:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** draw ten free-body diagrams, nothing else. That's nearly always where it goes wrong.
+=== Unit 3 Energy/Notes 1, Work
+> [!question] Warm up
+> You hold a heavy bag still for a minute. How much work do you do on it?
+
+> [!answer]- Check
+> **None.** It doesn't move. (Your muscles use energy, but none goes into the bag.)
+
+> [!question] Fill in the gaps
+> A constant force does $W =$ ______ . A changing one does $W =$ ______ , which is the ______ under a force-position graph.
+> A force at $90^{\circ}$ to the motion does ______ work.
+
+> [!answer]- Check
+> **$Fd \cos\theta$** · **$\int F\,dx$** · **area** · **no**
+
+> [!key] Work-energy theorem
+> **$W_{\text{net}} = \Delta K$**, with $K = \frac{1}{2}mv^{2}$
+> Why: $\int ma\,dx = \int mv\,dv = \frac{1}{2}mv^{2} - \frac{1}{2}mv_{0}^{2}$. It's $v\,dv = a\,dx$ from Unit 1, times m.
+
+**Example 1 (worked).** A 2.0 kg cart at rest feels $F(x) = 6x + 2$ (in $N$) from $x = 0$ to $x = 3$ m. How fast is it going?
+
+- $W = \int_{0}^{3} (6x + 2)\,dx = 27 + 6 = 33$ J
+- $\frac{1}{2}(2)v^{2} = 33 \to v = \sqrt{33} \approx$ **5.7 m/s**
+
+> [!question] Example 2
+> How much work does it take to stretch a spring $(F = kx)$ from 0 to $x$? And from $x$ to $2x$?
+
+> [!answer]- Check
+> $\int_{0}^{x} kx\,dx =$ **$\frac{1}{2}kx^{2}$**. From $x$ to $2x$: $\frac{1}{2}k(4x^{2} - x^{2}) =$ **$\frac{3}{2}kx^{2}$**, three times as much.
+
+> [!question] Example 3
+> A 4.0 kg box moving at 5.0 m/s slides to a stop in 2.5 m. Find $\mu_{k}$.
+
+> [!answer]- Check
+> $-\mu_{k}mgd = -\frac{1}{2}mv^{2} \to\mu_{k} = \frac{v^{2}}{2gd} = \frac{25}{50} =$ **$0.50$**
+
+> [!question] Example 4. In two dimensions
+> $F = 3 i + 4 j$ (in $N$) acts while an object moves by $2 i - 1 j$ (in m). Find the work.
+
+> [!answer]- Check
+> Multiply matching parts: $3(2) + 4(-1) =$ **2 J**
+
+> [!mistake] What's wrong?
+> "The normal force holds the box up, so it does positive work as the box slides along the floor."
+
+> [!answer]- Check
+> It points straight up, and the box moves sideways. At $90^{\circ}$, the work is **zero**.
+=== Unit 3 Energy/Notes 2, Potential Energy and Conservation
+> [!question] Warm up
+> Two slides start at the same height, one steep and one gentle, with no friction. Where are you faster at the bottom?
+
+> [!answer]- Check
+> **The same.** Only the height matters: $mgh = \frac{1}{2}mv^{2}$.
+
+## Conservative forces
+
+> [!question] Fill in the gaps
+> For a conservative force, the work doesn't depend on the ______ . Gravity and springs are. ______ isn't.
+
+> [!answer]- Check
+> **path** · **Friction**
+
+> [!key] Force and potential energy
+> **$F = -\frac{dU}{dx}$**, and $\Delta U = -\int F\,dx$
+> Objects are pushed *downhill* on a graph of $U$.
+
+> [!question] Example 1. Check it on ones you know
+> Differentiate $U = mgy$, $U = \frac{1}{2}kx^{2}$ and $U = -\frac{Gm_{1}m_{2}}{r}$.
+
+> [!answer]- Check
+> $F =$ **$-mg$** $\cdot F =$ **$-kx$** $\cdot F =$ **$-\frac{Gm_{1}m_{2}}{r^{2}}$**. All three come back.
+
+**Example 2 (worked).** $U(x) = x^{3} - 3x$ (in J). Where is a particle in equilibrium? Which one is stable?
+
+- $F = -\frac{dU}{dx} = -(3x^{2} - 3) = 0$ at $x = 1$ and $x = -1$
+- $\frac{d^{2}U}{dx^{2}} = 6x$. At $x = 1$ it's positive, a valley: **stable**. At $x = -1$ it's a hilltop: **unstable**.
+
+![[potential-well.svg|A particle can only be where its total energy is above U]]
+
+> [!question] Example 3
+> A particle has total energy $E$ on that graph. What's true where $U = E$? Where is it fastest?
+
+> [!answer]- Check
+> Where $U = E$, $K = 0$: it stops and **turns around**. It's fastest where $U$ is **lowest**.
+
+## Conservation
+
+> [!key] The one equation
+> **$K_{1} + U_{1} + W_{\text{other}} = K_{2} + U_{2}$**, where $W_{\text{other}}$ is work by friction, motors and pushes
+
+> [!question] Example 4
+> A 2.0 kg block slides from rest down a rough ramp, dropping 3.0 m. It reaches the bottom at 6.0 m/s. How much energy went into heat?
+
+> [!answer]- Check
+> $mgh = 60$ J. $\frac{1}{2}mv^{2} = 36$ J. **24 J**
+
+> [!question] Example 5
+> A block is let go at height $h$ and goes around a loop of radius $R$. How big must $h$ be for it to stay on at the top?
+
+> [!hint]- Two ideas
+> At the top, the slowest speed is $v^{2} = gR$. Then use energy.
+
+> [!answer]- Check
+> $mgh = mg(2R) + \frac{1}{2}m(gR) \to$ **$h = \frac{5}{2}R$**
+
+> [!question] Example 6. Leaving a planet
+> How fast must you go to escape a planet of mass $M$ and radius $R$?
+
+> [!answer]- Check
+> $\frac{1}{2}mv^{2} - \frac{GMm}{R} = 0 \to$ **$v = \sqrt{\frac{2GM}{R}}$**
+
+## Power
+
+> [!key] Power
+> **$P = \frac{dW}{dt} = Fv$** (when $F$ points along $v$)
+
+> [!question] Example 7
+> A 1000 kg car climbs a hill at a steady 20 m/s, rising 1 m for every 10 m of road. Friction is 500 N. Find the engine's power.
+
+> [!answer]- Check
+> $F = mg(0.1) + 500 = 1500$ N. $P = 1500(20) = 30{,}000$ W $=$ **30 kW**
+=== Unit 3 Energy/Practice
+> [!question] 1.
+> $F(x) = 12 - 3x^{2}$ (in $N$) acts on a 1 kg object starting from rest at $x = 0$. Where is it fastest?
+
+> [!answer]- Check
+> It speeds up while $F > 0$, so it's fastest where $F = 0$: **$x = 2$ m**
+
+> [!question] 2.
+> How fast is the object in question 1 at that point?
+
+> [!answer]- Check
+> $W = \int_{0}^{2} (12 - 3x^{2})\,dx = 24 - 8 = 16 \to v = \sqrt{32} \approx$ **5.7 m/s**
+
+> [!question] 3.
+> A 0.50 kg block presses a spring ($k = 200$ N/m) in by 0.10 m and is let go on a smooth floor. How fast does it leave?
+
+> [!answer]- Check
+> $\frac{1}{2}(200)(0.01) = 1$ J $= \frac{1}{2}(0.5)v^{2} \to$ **2.0 m/s**
+
+> [!question] 4.
+> A pendulum of length 1.8 m swings down from horizontal. Find its speed at the bottom, and the tension in terms of $mg$.
+
+> [!answer]- Check
+> $v = \sqrt{2gL} =$ **6.0 m/s**. $T - mg = \frac{mv^{2}}{L} = 2mg \to$ **$T = 3mg$**
+
+> [!question] 5.
+> $U(r) = \frac{A}{r^{2}} - \frac{B}{r}$. At which $r$ is the force zero?
+
+> [!answer]- Check
+> $\frac{dU}{dr} = -\frac{2A}{r^{3}} + \frac{B}{r^{2}} = 0 \to$ **$r = \frac{2A}{B}$**
+
+> [!question] 6.
+> A constant power $P$ pushes a cart of mass m from rest, with no friction. Find $v(t)$.
+
+> [!answer]- Check
+> $Pt = \frac{1}{2}mv^{2} \to$ **$v = \sqrt{\frac{2Pt}{m}}$**. The force $F = \frac{P}{v}$ keeps shrinking.
+
+> [!question] 7. Explain
+> A satellite moves to a lower circular orbit. Does its kinetic energy go up or down? And its total energy?
+
+> [!answer]- Check
+> $K = \frac{GMm}{2r}$ goes **up**. $E = -\frac{GMm}{2r}$ goes **down** (more negative).
+=== Unit 3 Energy/Quiz, 13 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (6 points)
+> A particle of mass 2.0 kg moves along $x$ with $U(x) = 2x^{2} - 8x$ (in J). At $x = 0$ it moves at 1.0 m/s.
+> (a) Find $F(x)$. (b) Where is the equilibrium, and is it stable? (c) Find its greatest speed.
+
+> [!answer]- Solutions
+> (a) 1 point: $F = -\frac{dU}{dx}$. 1 point: **$F = 8 - 4x$**
+> (b) 1 point: **$x = 2$ m**. 1 point: **stable, because $\frac{d^{2}U}{dx^{2}} = 4 > 0$**
+> (c) 1 point: $E = 1 + 0 = 1$ J, and $U(2) = -8$ J. 1 point: $K = 9 = \frac{1}{2}(2)v^{2} \to$ **3.0 m/s**
+
+> [!question] 2. (4 points)
+> A block of mass m slides from height $h$ down a smooth curve, then across a rough floor $(\mu)$. A spring at distance $d$ stops it, pressed in by $x$. Friction acts under the spring too. Write the equation you'd solve for $x$.
+
+> [!answer]- Solutions
+> 1 point: mgh. 1 point: $\frac{1}{2}kx^{2}$. 2 points: friction over the *whole* path. **$mgh - \mu mg(d + x) = \frac{1}{2}kx^{2}$**
+
+> [!question] 3. (3 points)
+> A 1200 kg car goes from rest to 30 m/s in 9.0 s. Find its average power.
+
+> [!answer]- Solutions
+> 1 point: $\Delta K = \frac{1}{2}(1200)(900)$. 1 point: 540,000 J. 1 point: $\div9.0 =$ **60 kW**
+
+**11 or more:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** for each problem, first list the kinds of energy at the start and at the end. Then write the equation.
+=== Unit 4 Momentum/Notes 1, Impulse and Center of Mass
+> [!question] Warm up
+> Why do you bend your knees when you land?
+
+> [!answer]- Check
+> The change in momentum is the same, but it takes *longer*, so the force is smaller.
+
+> [!key] Impulse
+> **$J = \int F\,dt = \Delta p$**, with $p = mv$. In general, **$F = \frac{dp}{dt}$**.
+
+> [!question] Fill in the gap
+> On a force-time graph, the impulse is the ______ .
+
+> [!answer]- Check
+> **area**
+
+**Example 1 (worked).** A 0.15 kg ball comes in at 40 m/s and leaves the bat at 50 m/s the other way, after 1.0 ms of contact.
+
+$\Delta p = 0.15(-50 - 40) = -13.5$, so the average force is $\frac{13.5}{0.001} =$ **13,500 N**
+
+*It turns around, so the speeds add. Forgetting the sign is the classic mistake.*
+
+> [!question] Example 2
+> $F(t) = 12t - 3t^{2}$ (in $N$) acts on a 2.0 kg cart at rest, from $t = 0$ to 4 s. Find its final speed.
+
+> [!answer]- Check
+> $J = \int_{0}^{4} (12t - 3t^{2})\,dt = 96 - 64 = 32 \to v = \frac{32}{2} =$ **16 m/s**
+
+## Center of mass
+
+> [!question] Fill in the gaps
+> For separate masses, $x_{\text{cm}} =$ ______ . For a solid object, $x_{\text{cm}} =$ ______ .
+> With no outside force, the center of mass's velocity is ______ .
+
+> [!answer]- Check
+> **$\sum\frac{mx}{\sum}m$** · **$\frac{1}{M}\int x\,dm$** · **constant**
+
+**Example 3 (worked).** A rod of length $L$ gets heavier toward one end: $\lambda= cx$ (mass per length). Find $x_{\text{cm}}$.
+
+1. $dm = \lambda\,dx = cx\,dx$
+2. $M = \int_{0}^{L} cx\,dx = \frac{1}{2}cL^{2}$
+3. $\int_{0}^{L} x \cdot cx\,dx = \frac{cL^{3}}{3}$
+4. $x_{\text{cm}} = \frac{\dfrac{cL^{3}}{3}}{\dfrac{1}{2}cL^{2}} =$ **$\frac{2L}{3}$**
+
+*Past the middle, toward the heavy end. That makes sense.*
+
+> [!question] Example 4
+> Do the same for a uniform rod, $\lambda= \frac{M}{L}$.
+
+> [!answer]- Check
+> $\frac{1}{M}\int_{0}^{L} x\left(\frac{M}{L}\right)\,dx =$ **$\frac{L}{2}$**
+
+> [!question] Example 5
+> A 60 kg person stands at one end of a 40 kg, 5.0 m canoe on still water, and walks to the other end. How far does the canoe move?
+
+> [!hint]- What doesn't move?
+> The center of mass of person and canoe together.
+
+> [!answer]- Check
+> The canoe moves back $d$, and the person moves forward $5 - d$. $60(5 - d) = 40d \to$ **$d = 3.0$ m**
+=== Unit 4 Momentum/Notes 2, Collisions
+> [!question] Warm up
+> When is momentum conserved?
+
+> [!answer]- Check
+> When the net *outside* force is zero, or the crash is so quick that outside forces hardly matter.
+
+![[collisions.svg|Momentum is kept in both. Kinetic energy only in the elastic one.]]
+
+> [!question] Fill in the gaps
+> Elastic: ______ is kept as well. Perfectly inelastic: they ______ , and the *most* kinetic energy is lost.
+
+> [!answer]- Check
+> **kinetic energy** · **stick together**
+
+> [!key] A shortcut for elastic collisions
+> The *relative* speed just turns around: **$v_{1} - v_{2} = -(v_{1}' - v_{2}')$**
+> Use this with momentum, and you never need squares.
+
+**Example 1 (worked).** A 2.0 kg cart at 6.0 m/s hits a 1.0 kg cart at rest, elastically.
+
+- Momentum: $12 = 2v_{1} + v_{2}$
+- Relative speed: $v_{2} - v_{1} = 6$
+- So $12 = 2v_{1} + v_{1} + 6 \to v_{1} =$ **2.0 m/s**, $v_{2} =$ **8.0 m/s**
+
+> [!question] Example 2
+> The same carts stick together instead. Find the speed and the kinetic energy lost.
+
+> [!answer]- Check
+> $12 = 3v \to$ **4.0 m/s**. Before: 36 J. After: 24 J. Lost: **12 J**
+
+> [!question] Example 3. The ballistic pendulum
+> A bullet $(m,\, v)$ sticks in a hanging block (M), which swings up to height $h$. Find $v$.
+
+> [!hint]- Two stages
+> The crash keeps momentum, *not* energy. The swing keeps energy, *not* momentum.
+
+> [!answer]- Check
+> Swing: $V = \sqrt{2gh}$. Crash: $mv = (m + M)V$. So **$v = \left[\frac{m + M}{m}\right]\sqrt{2gh}$**
+
+> [!question] Example 4. In two dimensions
+> A 1.0 kg puck going east at 4.0 m/s hits an identical puck at rest. Afterward the first goes north at 1.0 m/s. Find the second puck's velocity.
+
+> [!answer]- Check
+> East: $4 = v_{2x}$. North: $0 = 1 + v_{2y}$. So **4.0 east and 1.0 south**, about 4.1 m/s
+
+> [!mistake] What's wrong?
+> In the ballistic pendulum: "$\frac{1}{2}mv^{2} = (m + M)gh$"
+
+> [!answer]- Check
+> That says no energy is lost when the bullet buries itself in wood. Most of it is. **Keep the two stages apart.**
+=== Unit 4 Momentum/Practice
+> [!question] 1.
+> A 0.40 kg ball drops from 1.8 m and bounces back up to 0.80 m. Find the impulse from the floor.
+
+> [!answer]- Check
+> Down at 6 m/s, up at 4 m/s: $0.4(4 + 6) =$ **4.0 N·s**, upward (leaving out gravity's tiny part)
+
+> [!question] 2.
+> A 3 kg object at rest explodes into 1 kg going left at 12 m/s, and 2 kg. How fast is the 2 kg piece?
+
+> [!answer]- Check
+> **6 m/s to the right**
+
+> [!question] 3.
+> For the explosion in question 2, how much energy was released?
+
+> [!answer]- Check
+> $\frac{1}{2}(1)(144) + \frac{1}{2}(2)(36) =$ **108 J**
+
+> [!question] 4.
+> A thin rod of length $L$ has $\lambda= \lambda_{0}\left(1 + \frac{x}{L}\right)$. Find its mass.
+
+> [!answer]- Check
+> $\int_{0}^{L} \lambda_{0}\left(1 + \frac{x}{L}\right)\,dx = \lambda_{0}\left(L + \frac{L}{2}\right) =$ **$\frac{3}{2}\lambda_{0}L$**
+
+> [!question] 5.
+> And its center of mass?
+
+> [!answer]- Check
+> $\int_{0}^{L} \lambda_{0}\left(x + \frac{x^{2}}{L}\right)\,dx = \lambda_{0}L^{2}\left(\frac{1}{2} + \frac{1}{3}\right) = \frac{5}{6}\lambda_{0}L^{2}$. Divide by the mass: **$\frac{5L}{9}$**
+
+> [!question] 6.
+> A shell explodes in mid-air. What path does its center of mass follow?
+
+> [!answer]- Check
+> **The same parabola** as before. The explosion's forces are inside the system.
+
+> [!question] 7. Explain
+> Two identical balls, one of clay and one of rubber, hit a wall at the same speed. Which gives the wall more impulse?
+
+> [!answer]- Check
+> **The rubber one.** Clay goes from $mv$ to 0. Rubber goes from $mv$ to nearly $-mv$, almost twice the change.
+=== Unit 4 Momentum/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (4 points)
+> $F(t) = F_{0} \sin\left(\frac{\pi t}{T}\right)$ acts on a mass m at rest, from $t = 0$ to $t = T$. Find its final speed.
+
+> [!answer]- Solutions
+> 1 point: $J = \int F\,dt$ with limits. 1 point: antiderivative $-\left(\frac{F_{0}T}{\pi}\right)\cos\left(\frac{\pi t}{T}\right)$. 1 point: $J = \frac{2F_{0}T}{\pi}$. 1 point: **$v = \frac{2F_{0}T}{\pi m}$**
+
+> [!question] 2. (5 points)
+> A block of mass m moving at $v_{0}$ on a smooth floor hits and sticks to a block of mass $3m$, which is attached to a spring $k$ at rest. Find (a) the speed just after (b) how far the spring is pressed in.
+
+> [!answer]- Solutions
+> (a) 1 point: $mv_{0} = 4mV$. 1 point: **$V = \frac{v_{0}}{4}$**
+> (b) 1 point: energy *after* the crash. 1 point: $\frac{1}{2}(4m)\left(\frac{v_{0}}{4}\right)^{2} = \frac{1}{2}kx^{2}$. 1 point: **$x = \left(\frac{v_{0}}{2}\right)\sqrt{\frac{m}{k}}$**
+
+> [!question] 3. (3 points)
+> Masses of 1, 2 and 3 kg sit at $x = 0$, 1 and 4 m. Find $x_{\text{cm}}$.
+
+> [!answer]- Solutions
+> 1 point: $(0 + 2 + 12)$. 1 point: $\div6$. 1 point: **2.3 m**
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** for each collision, first write "momentum is kept" and "energy is / isn't kept", and say why.
+=== Unit 5 Torque/Notes 1, Rotation and Inertia
+> [!question] Warm up
+> On a merry-go-round, who moves faster: someone near the center, or at the edge? Who has the greater $\omega$?
+
+> [!answer]- Check
+> The one at the **edge** moves faster, $v = r\omega$. $\omega$ is **the same** for both.
+
+## Everything has a twin
+
+| Straight | Turning | Link |
+|---|---|---|
+| $x$ | $\theta$ | $x = r\theta$ |
+| $v = \frac{dx}{dt}$ | $\omega= \frac{d\theta}{dt}$ | $v = r\omega$ |
+| $a = \frac{dv}{dt}$ | $\alpha= \frac{d\omega}{dt}$ | $a = r\alpha$ |
+| m | I | $I = \sum mr^{2}$ |
+| $F$ | $\tau$ | $\tau= rF \sin\theta$ |
+
+> [!question] Example 1
+> $\theta(t) = 2t^{3} - 6t$ (in rad). Find $\omega$ and $\alpha$ at $t = 2$ s. When is it at rest for an instant?
+
+> [!answer]- Check
+> $\omega= 6t^{2} - 6 =$ **18 rad/s**. $\alpha= 12t =$ **24 rad/s²**. At rest at **$t = 1$ s**.
+
+## Rotational inertia
+
+> [!key] For a solid object
+> **$I = \int r^{2}\,dm$**. Mass far from the axis counts the most.
+
+**Example 2 (worked).** A uniform rod $(M,\, L)$ turning around one *end*
+
+1. $dm = \frac{M}{L}\,dx$
+2. $I = \int_{0}^{L} x^{2}\left(\frac{M}{L}\right)\,dx = \frac{M}{L}\left(\frac{L^{3}}{3}\right) =$ **$\frac{1}{3}ML^{2}$**
+
+> [!question] Example 3
+> The same rod around its *center*. Only the limits change.
+
+> [!answer]- Check
+> $\int_{-L/2}^{L/2} x^{2}\left(\frac{M}{L}\right)\,dx =$ **$\frac{1}{12}ML^{2}$**. Smaller, because the mass is closer.
+
+> [!question] Example 4
+> A solid disk $(M,\, R)$, as thin rings of radius $r$. A ring's area is $2\pi r\,dr$.
+
+> [!answer]- Check
+> $dm = \left(\frac{M}{\pi R^{2}}\right)(2\pi r\,dr) = \left(\frac{2M}{R^{2}}\right)r\,dr$
+> $I = \int_{0}^{R} r^{2}\left(\frac{2M}{R^{2}}\right)r\,dr = \left(\frac{2M}{R^{2}}\right)\left(\frac{R^{4}}{4}\right) =$ **$\frac{1}{2}MR^{2}$**
+
+> [!key] Parallel axis theorem
+> **$I = I_{\text{cm}} + Md^{2}$**, where $d$ is the distance between the axes
+
+> [!question] Example 5
+> Use it to get the rod's end from its center.
+
+> [!answer]- Check
+> $\frac{1}{12}ML^{2} + M\left(\frac{L}{2}\right)^{2} = \left(\frac{1}{12} + \frac{3}{12}\right)ML^{2} =$ **$\frac{1}{3}ML^{2}$** ✓
+
+| Shape | I |
+|---|---|
+| Hoop | $MR^{2}$ |
+| Solid disk | $\frac{1}{2}MR^{2}$ |
+| Solid ball | $\frac{2}{5}MR^{2}$ |
+| Rod, center | $\frac{1}{12}ML^{2}$ |
+| Rod, end | $\frac{1}{3}ML^{2}$ |
+=== Unit 5 Torque/Notes 2, Torque and Newton's Second Law
+> [!question] Warm up
+> Why is a door's handle far from the hinge?
+
+> [!answer]- Check
+> The same push gives more turning effect when it's farther from the axis.
+
+![[torque.svg|Only the part of the force at a right angle to the arm turns it]]
+
+> [!question] Fill in the gaps
+> $\tau=$ ______ . Balanced: $\sum\tau=$ ______ *and* $\sum F =$ ______ . Unbalanced: $\sum\tau=$ ______ .
+
+> [!answer]- Check
+> **$rF \sin\theta$** · **$0$** · **$0$** · **$I\alpha$**
+
+**Example 1 (worked).** A 4.0 m, 100 N plank rests on supports at each end. A 600 N person stands 1.0 m from the left end. Find each support's force.
+
+- Torques around the *left* end: $4F_{\text{R}} = 100(2) + 600(1) = 800 \to F_{\text{R}} =$ **200 N**
+- Up $=$ down: $F_{\text{L}} = 700 - 200 =$ **500 N**
+
+*Put the axis where an unknown force acts. Then it drops out.*
+
+> [!question] Example 2
+> A uniform ladder ($mg$, length $L$) leans at $\theta$ on a smooth wall. How big is the wall's push?
+
+> [!answer]- Check
+> Around the foot: $F_{\text{w}} \cdot L \sin\theta= mg\left(\frac{L}{2}\right)\cos\theta\to$ **$F_{\text{w}} = \frac{mg}{2 \tan\theta}$**
+
+## Real pulleys
+
+**Example 3 (worked).** A mass m hangs from a string around a solid disk $(M,\, R)$. Find a.
+
+1. The mass: $mg - T = ma$
+2. The disk: $TR = I\alpha= \frac{1}{2}MR^{2}\left(\frac{a}{R}\right)$, so $T = \frac{1}{2}Ma$
+3. Add: $mg = \left(m + \frac{1}{2}M\right)a \to$ **$a = \frac{mg}{m + \dfrac{1}{2}M}$**
+
+> [!mistake] Why isn't $T = mg$?
+
+> [!answer]- Check
+> If it were, the mass wouldn't speed up. And if the pulley has mass, the tension is **different on each side** of it.
+
+> [!question] Example 4
+> A rod $(M,\, L)$ is pivoted at one end and let go from horizontal. Find $\alpha$, and the acceleration of its free end.
+
+> [!answer]- Check
+> $Mg\left(\frac{L}{2}\right) = \frac{1}{3}ML^{2}\alpha\to$ **$\alpha= \frac{3g}{2L}$**. The end: $a = L\alpha=$ **$\frac{3}{2}g$**, more than free fall!
+
+> [!question] Example 5
+> A flywheel ($I = 2.0$ kg·m²) at 30 rad/s feels a friction torque $\tau= -0.40\omega$. Find ω(t).
+
+> [!answer]- Check
+> $2\left(\frac{d\omega}{dt}\right) = -0.4\omega\to$ **$\omega= 30e^{-0.2t}$**
+=== Unit 5 Torque/Practice
+> [!question] 1.
+> A wheel speeds up from rest at 3.0 rad/s² for 4.0 s. How many turns does it make?
+
+> [!answer]- Check
+> $\theta= \frac{1}{2}(3)(16) = 24$ rad $\to\frac{24}{2\pi} =$ **3.8 turns**
+
+> [!question] 2.
+> A 30 kg child sits 2.0 m from the middle of a seesaw. Where must a 40 kg child sit?
+
+> [!answer]- Check
+> $30(2.0) = 40d \to$ **1.5 m** on the other side
+
+> [!question] 3.
+> Find I for a rod whose density is $\lambda= cx$, around the light end $(x = 0)$.
+
+> [!answer]- Check
+> $\int_{0}^{L} x^{2} \cdot cx\,dx = \frac{cL^{4}}{4}$. With $M = \frac{1}{2}cL^{2}$, that's **$\frac{1}{2}ML^{2}$**
+
+> [!question] 4.
+> A hoop and a solid disk have the same $M$ and $R$. The same torque acts on each. Which turns faster after 1 s?
+
+> [!answer]- Check
+> **The disk.** Its I is half as big, so its $\alpha$ is twice as big.
+
+> [!question] 5.
+> A solid disk $(M,\, R)$ swings around a point on its rim. Find I.
+
+> [!answer]- Check
+> $\frac{1}{2}MR^{2} + MR^{2} =$ **$\frac{3}{2}MR^{2}$**
+
+> [!question] 6.
+> Masses of 3.0 kg and 1.0 kg hang on either side of a disk pulley with $M = 4.0$ kg. Find a.
+
+> [!answer]- Check
+> $a = \frac{(3 - 1)(10)}{3 + 1 + 2} =$ **3.3 m/s²**
+
+> [!question] 7. Explain
+> A heavy box is about to tip over. Where does the normal force act?
+
+> [!answer]- Check
+> **At the edge** it's about to tip around. Past that, nothing can balance the torque of its weight.
+=== Unit 5 Torque/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (4 points)
+> Use integration to find I for a uniform rod $(M,\, L)$ around a point $\frac{L}{4}$ from one end.
+
+> [!answer]- Solutions
+> 1 point: $dm = \frac{M}{L}\,dx$. 1 point: limits $-\frac{L}{4}$ to $\frac{3L}{4}$. 1 point: $\frac{M}{3L}\left(\frac{27L^{3}}{64} + \frac{L^{3}}{64}\right)$. 1 point: **$\frac{7}{48}ML^{2}$**
+> *Check: $\frac{1}{12}ML^{2} + M\left(\frac{L}{4}\right)^{2} = \left(\frac{4}{48} + \frac{3}{48}\right)ML^{2}$ ✓*
+
+> [!question] 2. (5 points)
+> A block $m_{1}$ on a smooth table is tied over a disk pulley $(M,\, R)$ to a hanging $m_{2}$.
+> (a) Write an equation for each object. (b) Find a.
+
+> [!answer]- Solutions
+> (a) 1 point: $T_{1} = m_{1}a$. 1 point: $m_{2}g - T_{2} = m_{2}a$. 1 point: $(T_{2} - T_{1})R = \frac{1}{2}MR^{2}\left(\frac{a}{R}\right)$
+> (b) 1 point: adding them. 1 point: **$a = \frac{m_{2}g}{m_{1} + m_{2} + \dfrac{1}{2}M}$**
+
+> [!question] 3. (3 points)
+> A 200 N sign hangs from the end of a light 2.0 m beam. A cable at the end goes back to the wall, $30^{\circ}$ above the beam. Find its tension.
+
+> [!answer]- Solutions
+> 1 point: torques around the wall. 1 point: $T(2) \sin30^{\circ} = 200(2)$. 1 point: **400 N**
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** do the integrals for the rod and the disk until you can write them from memory.
+=== Unit 6 Rotating Energy and Momentum/Notes 1, Rolling
+> [!question] Warm up
+> A ball rolls without slipping. How fast is the point touching the ground moving?
+
+> [!answer]- Check
+> **Not at all**, for that instant. That's why friction there does no work.
+
+> [!key] Rolling without slipping
+> **$v = R\omega$** and **$a = R\alpha$**
+> $K = \frac{1}{2}Mv^{2} + \frac{1}{2}I\omega^{2}$: moving along *plus* spinning
+
+![[rolling.svg|Same height, same mass: the shape decides who wins]]
+
+**Example 1 (worked).** An object with $I = cMR^{2}$ rolls from rest down a height $h$. How fast is it at the bottom?
+
+- $Mgh = \frac{1}{2}Mv^{2} + \frac{1}{2}(cMR^{2})\left(\frac{v}{R}\right)^{2} = \frac{1}{2}Mv^{2}(1 + c)$
+- **$v = \sqrt{\frac{2gh}{1 + c}}$**
+
+> [!question] Fill in the gap
+> The mass and radius cancel. Only the ______ matters. So which wins: a hoop $(c = 1)$, a disk $\left(c = \frac{1}{2}\right)$ or a ball $\left(c = \frac{2}{5}\right)$?
+
+> [!answer]- Check
+> **shape** (c). **The ball**: the smallest share goes into spinning.
+
+> [!question] Example 2
+> Find the acceleration of a solid ball rolling down a ramp at angle $\theta$, using forces and torques.
+
+> [!hint]- Friction is unknown
+> $Mg \sin\theta- f = Ma$, and fR $= I\alpha$.
+
+> [!answer]- Check
+> $f = \frac{2}{5}Ma$, so $Mg \sin\theta= \frac{7}{5}Ma \to$ **$a = \frac{5}{7}g \sin\theta$**
+
+> [!question] Example 3
+> How big must $\mu_{s}$ be for that ball to roll without slipping?
+
+> [!answer]- Check
+> $f = \frac{2}{7}Mg \sin\theta\le\mu_{s}Mg \cos\theta\to$ **$\mu_{s} \ge\frac{2}{7}\tan\theta$**
+
+## Work and power
+
+> [!key] The twins again
+> $W = \int\tau\,d\theta$
+> $P = \tau\omega$
+> $K = \frac{1}{2}I\omega^{2}$
+
+> [!question] Example 4
+> A rod $(M,\, L)$ pivoted at one end falls from horizontal. How fast is it turning when it's vertical?
+
+> [!hint]- Which height?
+> Its center of mass drops $\frac{L}{2}$.
+
+> [!answer]- Check
+> $Mg\left(\frac{L}{2}\right) = \frac{1}{2}\left(\frac{1}{3}\right)ML^{2}\omega^{2} \to$ **$\omega= \sqrt{\frac{3g}{L}}$**
+
+> [!question] Example 5
+> A bowling ball is thrown sliding, without spin, at $v_{0}$. How fast is it going once it rolls smoothly?
+
+> [!hint]- Friction does two things
+> It slows the ball: $v = v_{0} - \mu gt$. And it spins it up: $\omega= \frac{5}{2}\left(\frac{\mu g}{R}\right)t$. Find when $v = R\omega$.
+
+> [!answer]- Check
+> $v_{0} - \mu gt = \frac{5}{2}\mu gt \to\mu gt = \frac{2}{7}v_{0} \to$ **$v = \frac{5}{7}v_{0}$**, whatever $\mu$ is
+=== Unit 6 Rotating Energy and Momentum/Notes 2, Angular Momentum
+> [!question] Warm up
+> A spinning skater pulls their arms in. What happens, and why?
+
+> [!answer]- Check
+> They spin faster. I gets smaller, and **$I\omega$ stays the same**.
+
+![[skater.jpg|Arms in: smaller I, bigger ω]]
+
+> [!question] Fill in the gaps
+> A spinning object: $L =$ ______ . A moving particle: $L =$ ______ . It changes only if there's an outside ______ : $\tau=$ ______ .
+
+> [!answer]- Check
+> **$I\omega$** · **$mvr \sin\theta$** (or $mv$ times the closest distance) · **torque** · **$\frac{dL}{dt}$**
+
+**Example 1 (worked).** A 100 kg disk ($R = 2.0$ m) turns at 3.0 rad/s. A 50 kg child drops straight onto the rim. Find the new $\omega$.
+
+- Before: $I = \frac{1}{2}(100)(4) = 200$, so $L = 600$
+- After: $I = 200 + 50(4) = 400$
+- $\omega= \frac{600}{400} =$ **1.5 rad/s**
+
+> [!question] Example 2
+> How much kinetic energy was lost there? Where did it go?
+
+> [!answer]- Check
+> Before $\frac{1}{2}(200)(9) = 900$ J, after $\frac{1}{2}(400)(2.25) = 450$ J: **450 J**, to friction as the child's feet got up to speed. It's an inelastic collision, with rotation.
+
+> [!question] Example 3
+> A ball of clay $(m,\, v)$ hits the free end of a rod $(M,\, L)$ at rest, at a right angle, and sticks. The rod is pivoted at its other end. Find $\omega$.
+
+> [!answer]- Check
+> $mvL = \left[\frac{1}{3}ML^{2} + mL^{2}\right]\omega\to$ **$\omega= \frac{mv}{\left(\dfrac{M}{3} + m\right)L}$**
+
+> [!mistake] What's wrong?
+> In Example 3: "Momentum is conserved, so $mv = (m + M)V$."
+
+> [!answer]- Check
+> The pivot pushes on the rod, and that's an outside force. But it has no *torque* around itself, so **angular** momentum around the pivot is kept.
+
+## Orbits
+
+> [!question] Example 4
+> A comet is $r_{1}$ from the Sun at its closest, moving at $v_{1}$. How fast is it at its farthest point $r_{2}$?
+
+> [!answer]- Check
+> Gravity points at the Sun, so it has no torque: $mv_{1}r_{1} = mv_{2}r_{2} \to$ **$v_{2} = \frac{v_{1}r_{1}}{r_{2}}$**
+
+**Two things are kept in any orbit:** angular momentum, and energy $\frac{1}{2}mv^{2} - \frac{GMm}{r}$. Two equations, so you can find two unknowns.
+=== Unit 6 Rotating Energy and Momentum/Practice
+> [!question] 1.
+> A solid disk rolls at 4.0 m/s, then up a hill. How high does it get?
+
+> [!answer]- Check
+> $\frac{1}{2}Mv^{2}\left(1 + \frac{1}{2}\right) = Mgh \to h = \frac{0.75(16)}{10} =$ **1.2 m**
+
+> [!question] 2.
+> For a rolling hoop, what fraction of $K$ is in the spinning?
+
+> [!answer]- Check
+> **Half**: $\frac{1}{2}Mv^{2}$ and $\frac{1}{2}MR^{2}\omega^{2}$ are equal.
+
+> [!question] 3.
+> A star of radius $R$ shrinks to $\frac{R}{10}$ without losing mass. What happens to its spin rate? Its kinetic energy?
+
+> [!answer]- Check
+> I is 100 times smaller, so $\omega$ is **100 times bigger**. $K = \frac{1}{2}L\omega$ is **100 times bigger** too, paid for by gravity.
+
+> [!question] 4.
+> $\tau(t) = 6t$ (in $N \cdot m$) acts on a wheel at rest, $I = 3.0$ kg·m². Find $\omega$ at 2.0 s.
+
+> [!answer]- Check
+> $\Delta L = \int_{0}^{2} 6t\,dt = 12 \to$ **4.0 rad/s**
+
+> [!question] 5.
+> A block slides and a hoop rolls down the same frictionless-looking ramp (the hoop has just enough friction to roll). Which wins?
+
+> [!answer]- Check
+> **The block.** All its energy goes into moving along.
+
+> [!question] 6.
+> A particle $(m,\, v)$ moves in a straight line, passing a point $P$ at a closest distance $b$. What's its angular momentum around $P$?
+
+> [!answer]- Check
+> **mvb**, and it stays the same the whole way.
+
+> [!question] 7. Explain
+> A yo-yo falls slower than a dropped stone. Use energy.
+
+> [!answer]- Check
+> The same mgh is shared between moving and **spinning**, so less goes into the falling speed.
+=== Unit 6 Rotating Energy and Momentum/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> A solid cylinder $(M,\, R)$ rolls from rest down a ramp of length $d$ at angle $\theta$.
+> (a) Find its speed at the bottom. (b) How does it compare with a block sliding without friction? Explain without equations.
+
+> [!answer]- Solutions
+> (a) 1 point: $Mgd \sin\theta$. 1 point: $\frac{1}{2}Mv^{2} + \frac{1}{2}\left(\frac{1}{2}MR^{2}\right)\left(\frac{v}{R}\right)^{2}$. 1 point: **$v = \sqrt{\frac{4}{3}gd \sin\theta}$**
+> (b) 1 point: **slower**. 1 point: **both lose the same potential energy, but part of the cylinder's goes into spinning**
+
+> [!question] 2. (4 points)
+> A bullet $(m,\, v_{0})$ hits the rim of a disk $(M,\, R)$ at rest, along the edge, and sticks. The disk can turn about its center. Find $\omega$.
+
+> [!answer]- Solutions
+> 1 point: angular momentum is kept. 1 point: $mv_{0}R$. 1 point: $\left(\frac{1}{2}MR^{2} + mR^{2}\right)\omega$. 1 point: **$\omega= \frac{mv_{0}}{\left(\dfrac{1}{2}M + m\right)R}$**
+
+> [!question] 3. (3 points)
+> A planet is twice as far from its star at its farthest point as at its closest. Compare its speeds and kinetic energies there.
+
+> [!answer]- Solutions
+> 1 point: mvr is the same. 1 point: **twice as fast** at the closest. 1 point: **4 times** the kinetic energy
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** go through Notes 2 again, and for each crash ask which *kind* of momentum is kept, and why.
+=== Unit 7 Oscillations/Notes 1, Simple Harmonic Motion
+> [!question] Warm up
+> Which function is, up to a minus sign, its own second derivative?
+
+> [!answer]- Check
+> **Sine or cosine.** The second derivative of $\cos t$ is $-\cos t$.
+
+## One equation behind all of it
+
+A mass on a spring: $F = -kx$, so $m\left(\frac{d^{2}x}{dt^{2}}\right) = -kx$.
+
+> [!key] The equation of simple harmonic motion
+> **$\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$**
+> Its solution: **$x = A \cos(\omega t + \varphi)$**, with $T = \frac{2\pi}{\omega}$
+> If you can get *any* problem into this shape, you've found $\omega$. Then you're done.
+
+> [!question] Fill in the gaps
+> For a spring, $\omega^{2} =$ ______ , so $T =$ ______ . The amplitude makes ______ difference to $T$.
+
+> [!answer]- Check
+> **$\frac{k}{m}$** · **$2\pi\sqrt{\frac{m}{k}}$** · **no**
+
+![[shm.svg|Where it's fast, and where it's pushed hardest]]
+
+> [!question] Example 1
+> $x = A \cos(\omega t)$. Find $v$ and a. How big are the greatest speed and acceleration, and where?
+
+> [!answer]- Check
+> $v = -A\omega\sin(\omega t)$: greatest **$A\omega$**, in the **middle**
+> $a = -A\omega^{2} \cos(\omega t)$: greatest **$A\omega^{2}$**, at the **ends**
+
+**Example 2 (worked).** A 0.50 kg mass on a spring ($k = 200$ N/m) is pulled 0.10 m and let go.
+
+- $\omega= \sqrt{\frac{200}{0.5}} = 20$ rad/s, so $T = \frac{2\pi}{20} =$ **0.31 s**
+- $v_{\text{max}} = A\omega= 0.10(20) =$ **2.0 m/s**
+- $x = 0.10 \cos(20t)$, since it starts at the end
+
+## Energy
+
+> [!key] Total energy
+> $E = \frac{1}{2}kA^{2} = \frac{1}{2}mv^{2} + \frac{1}{2}kx^{2}$
+
+> [!question] Example 3
+> Where is the kinetic energy equal to the potential energy?
+
+> [!answer]- Check
+> $\frac{1}{2}kx^{2} = \frac{1}{2}\left(\frac{1}{2}kA^{2}\right) \to$ **$x = \frac{A}{\sqrt{2}}$**, about 0.71A. *Not* halfway.
+
+> [!question] Example 4
+> The mass hangs from the spring instead. Does that change the period?
+
+> [!answer]- Check
+> **No.** Gravity only moves the middle point down by $\frac{mg}{k}$. Measured from there, the equation is the same.
+
+> [!question] Example 5
+> Two springs $k_{1}$ and $k_{2}$ hold a mass, one on each side. Find $\omega$.
+
+> [!answer]- Check
+> Move it by $x$, and both push back: $F = -(k_{1} + k_{2})x$. **$\omega= \sqrt{\frac{k_{1} + k_{2}}{m}}$**
+=== Unit 7 Oscillations/Notes 2, Pendulums
+> [!question] Warm up
+> You lengthen a pendulum. Does it swing faster or slower?
+
+> [!answer]- Check
+> **Slower.** A longer pendulum has a longer period.
+
+> [!key] The method
+> 1. Pull it a small angle $\theta$ from rest
+> 2. Write $\sum\tau= I\left(\frac{d^{2}θ}{dt^{2}}\right)$. The torque pulls back, so it's *negative*.
+> 3. Small angles: **$\sin\theta\approx\theta$**
+> 4. Match it to $\frac{d^{2}θ}{dt^{2}} = -\omega^{2}\theta$ and read off $\omega$
+
+**Example 1 (worked).** A simple pendulum: a mass m on a string $L$
+
+- $-mgL \sin\theta= mL^{2}\left(\frac{d^{2}θ}{dt^{2}}\right)$
+- $\frac{d^{2}θ}{dt^{2}} \approx-\frac{g}{L}\theta$
+- $\omega^{2} = \frac{g}{L}$, so **$T = 2\pi\sqrt{\frac{L}{g}}$**
+
+> [!question] Example 2
+> Any solid object swinging around a pivot, a distance $d$ from its center of mass. (A *physical* pendulum.)
+
+> [!answer]- Check
+> $-Mgd \sin\theta= I\left(\frac{d^{2}θ}{dt^{2}}\right) \to\omega^{2} = \frac{Mgd}{I} \to$ **$T = 2\pi\sqrt{\frac{I}{Mgd}}$**
+
+> [!question] Example 3
+> A uniform rod of length $L$ swings around one end. Find $T$.
+
+> [!answer]- Check
+> $I = \frac{1}{3}ML^{2}$ and $d = \frac{L}{2}$: **$T = 2\pi\sqrt{\frac{2L}{3g}}$**
+
+> [!question] Example 4
+> A disk hangs from a wire that twists back with $\tau= -\kappa\theta$. Find $T$.
+
+> [!answer]- Check
+> $I\left(\frac{d^{2}θ}{dt^{2}}\right) = -\kappa\theta\to$ **$T = 2\pi\sqrt{\frac{I}{\kappa}}$**. A torsion pendulum needs no small-angle rule.
+
+> [!question] Example 5. A strange one
+> A tunnel runs straight through a uniform planet. A stone dropped in feels $F = -\left(\frac{GMm}{R^{3}}\right)r$. Show that it's simple harmonic, and find $T$.
+
+> [!answer]- Check
+> $\frac{d^{2}r}{dt^{2}} = -\left(\frac{GM}{R^{3}}\right)r$, so $\omega^{2} = \frac{GM}{R^{3}}$ and **$T = 2\pi\sqrt{\frac{R^{3}}{GM}}$**: the same as an orbit skimming the surface.
+
+> [!mistake] What's wrong?
+> "A heavier pendulum bob swings slower."
+
+> [!answer]- Check
+> For a simple pendulum, m cancels. Gravity pulls harder, but there's more to move. (For a *spring*, more mass does mean slower.)
+=== Unit 7 Oscillations/Practice
+> [!question] 1.
+> $x = 0.20 \cos(5t)$ (in m). Find the amplitude, period and greatest speed.
+
+> [!answer]- Check
+> **0.20 m** $\cdot\frac{2\pi}{5} =$ **1.3 s** $\cdot0.20(5) =$ **1.0 m/s**
+
+> [!question] 2.
+> A spring's mass is made 4 times bigger. What happens to $T$? To the greatest speed, with the same A?
+
+> [!answer]- Check
+> $T$ **doubles**. $v_{\text{max}} = A\omega$ **halves**.
+
+> [!question] 3.
+> A 2.0 kg mass has $a = -9x$ (in $\frac{m}{s^{2}}$). Find $\omega$ and $k$.
+
+> [!answer]- Check
+> $\omega=$ **3 rad/s**, and $k = m\omega^{2} =$ **18 N/m**
+
+> [!question] 4.
+> A clock's pendulum is taken to the Moon, where $g$ is $\frac{1}{6}$ as big. What happens to its period?
+
+> [!answer]- Check
+> **$\sqrt{6} \approx2.4$ times longer.** The clock runs slow.
+
+> [!question] 5.
+> A hoop $(M,\, R)$ hangs on a nail. Find its period.
+
+> [!answer]- Check
+> $I = MR^{2} + MR^{2} = 2MR^{2}$, $d = R$: **$T = 2\pi\sqrt{\frac{2R}{g}}$**
+
+> [!question] 6.
+> At $x = \frac{A}{2}$, what fraction of the energy is kinetic?
+
+> [!answer]- Check
+> $U$ is $\left(\frac{1}{2}\right)^{2} = \frac{1}{4}$, so $K$ is **¾**
+
+> [!question] 7.
+> A block of mass $M$ on a spring moves through the middle at $v$. A lump m drops straight onto it there and sticks. What happens to A?
+
+> [!answer]- Check
+> Sideways momentum: $V = \frac{Mv}{M + m}$. Energy: $\frac{1}{2}(M + m)V^{2} = \frac{1}{2}kA'^{2} \to$ **$A' = A\sqrt{\frac{M}{M + m}}$**, smaller
+=== Unit 7 Oscillations/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (6 points)
+> A uniform disk $(M,\, R)$ is pivoted at a point on its rim, and swings through small angles.
+> (a) Find I. (b) Write the differential equation. (c) Find $T$.
+
+> [!answer]- Solutions
+> (a) 1 point: parallel axis. 1 point: **$\frac{3}{2}MR^{2}$**
+> (b) 1 point: $-MgR \sin\theta= I\left(\frac{d^{2}θ}{dt^{2}}\right)$. 1 point: $\sin\theta\approx\theta$, giving **$\frac{d^{2}θ}{dt^{2}} = -\frac{2g}{3R}\theta$**
+> (c) 1 point: $\omega^{2} = \frac{2g}{3R}$. 1 point: **$T = 2\pi\sqrt{\frac{3R}{2g}}$**
+
+> [!question] 2. (6 points)
+> A 1.0 kg block on a spring ($k = 100$ N/m) moves with amplitude 0.20 m.
+> (a) Find the total energy. (b) Its speed at $x = 0.12$ m? (c) Write $x(t)$ if it starts at $x = 0$, moving in the + direction.
+
+> [!answer]- Solutions
+> (a) 1 point: $\frac{1}{2}kA^{2}$. 1 point: **2.0 J**
+> (b) 1 point: $K = 2.0 - 0.72 = 1.28$. 1 point: **1.6 m/s**
+> (c) 1 point: $\omega= 10$ rad/s. 1 point: **$x = 0.20 \sin(10t)$**
+
+**11 or 12:** you've finished the course. Go to the exam review. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice getting to "$\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$". Everything else follows from that line.
+=== Unit Review The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Monday, May 3). The times and the number of questions are new this year, so older books are out of date.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 42 | **85 min** | 50% |
+| Free response | 4 | **95 min** | 50% |
+
+A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response.
+
+## How much each unit counts
+
+| Unit | Share of the multiple choice |
+|---|---|
+| 1 Kinematics | 10 to 15% |
+| 2 Forces | 20 to 25% |
+| 3 Energy | 15 to 25% |
+| 4 Momentum | 10 to 20% |
+| 5 Torque, 6 Rotating, 7 Oscillations | 10 to 15% each |
+
+## The four free-response questions
+
+| Type | What you do |
+|---|---|
+| **Mathematical routines** | Derive with symbols and calculus, then calculate |
+| **Translation between representations** | Draw a diagram, derive, sketch a graph, and check that they agree |
+| **Experimental design** | Plan an experiment, then graph data and use the line |
+| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
+
+## Five habits that earn points
+
+1. **Start each derivation with a law**: $\sum F = ma$, or $K_{1} + U_{1} = K_{2} + U_{2}$. It often earns a point by itself.
+2. Write the **differential equation** even if you can't solve it
+3. Show the **limits** on your integrals
+4. Finish using **only the letters you were given**
+5. Check the extremes: what if the angle is 0? What if one mass is huge?
+=== Unit Review The Exam/The Lab Question
+You'll plan an experiment and work with data. The trick is nearly always the same: **get a straight line**.
+
+> [!key] Make it straight
+> 1. Write the law
+> 2. Rearrange it to look like $y =$ (slope)$x + b$
+> 3. Say what you plot on each axis
+> 4. Say what the *slope* means
+
+**Example 1 (worked).** Find $g$ from a pendulum. You measure $T$ for several $L$.
+
+$T = 2\pi\sqrt{\frac{L}{g}}$, so $T^{2} = \left(\frac{4\pi^{2}}{g}\right)L$. Plot **$T^{2}$ against $L$**. The slope is $\frac{4\pi^{2}}{g}$, so **$g = 4\pi^{2}$/slope**.
+
+> [!question] Example 2
+> A block slides from rest down a ramp of length $d$, taking time $t$. What do you plot to get a?
+
+> [!answer]- Check
+> $d = \frac{1}{2}at^{2}$: plot **$d$ against $t^{2}$**, slope $\frac{1}{2}a$.
+
+> [!question] Example 3
+> A falling coffee filter reaches terminal speed $v$ for different masses. How could you tell $F = bv$ from $F = cv^{2}$?
+
+> [!answer]- Check
+> At terminal speed, $mg$ equals the drag. Plot **m against $v$** and **m against $v^{2}$**. Whichever is straight is right.
+
+> [!question] Example 4
+> How would you measure a wheel's rotational inertia with a string and a hanging mass?
+
+> [!answer]- Check
+> Let the mass m fall a height $h$ from rest and time it: $a = \frac{2h}{t^{2}}$. Then $T = m(g - a)$, and $TR = I\left(\frac{a}{R}\right)$, so **$I = \frac{m(g - a)R^{2}}{a}$**. Repeat with other masses.
+
+## Plan it so a stranger could do it
+
+- What you measure, **with which tool**
+- What you change, and what you keep the same
+- **Several values, and several tries of each**
+- One way to make the error smaller, and *why* it helps
+
+## Drawing the line
+
+A best-fit line goes *through the middle* of the points, not from the first to the last. For the slope, use two spots **on the line**, far apart, and not data points. Give units.
+=== Unit Review The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Acceleration, three ways:** $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}} = v\left(\frac{dv}{dx}\right)$
+- **Work by a changing force:** $W = \int F\,dx$
+- **Force from potential energy:** $F = -\frac{dU}{dx}$
+- **Impulse:** $J = \int F\,dt = \Delta p$
+- **Center of mass of a solid:** $x_{\text{cm}} = \frac{1}{M}\int x\,dm$
+- **Rotational inertia of a solid:** $I = \int r^{2}\,dm$
+- **Parallel axis theorem:** $I = I_{\text{cm}} + Md^{2}$
+- **Newton's second law for turning:** $\sum\tau= I\alpha$
+- **Angular momentum of a particle:** $L = mvr \sin\theta$
+- **Torque and angular momentum:** $\tau= \frac{dL}{dt}$
+- **Rolling without slipping:** $v = R\omega$
+- **Simple harmonic motion:** $\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$
+- **Period of a spring:** $T = 2\pi\sqrt{\frac{m}{k}}$
+- **Period of a simple pendulum:** $T = 2\pi\sqrt{\frac{L}{g}}$
+- **Period of a physical pendulum:** $T = 2\pi\sqrt{\frac{I}{Mgd}}$
+- **Terminal speed when drag is $bv$:** $v_{\text{T}} = \frac{mg}{b}$
+- **Speed in a circular orbit:** $v = \sqrt{\frac{GM}{r}}$
+- **Escape speed:** $v = \sqrt{\frac{2GM}{R}}$
+- **Energy in a circular orbit:** $E = -\frac{GMm}{2r}$
+- **Stable equilibrium:** $\frac{dU}{dx} = 0$ and $\frac{d^{2}U}{dx^{2}} > 0$
+
+## Watch
+
+| Channel | Good for |
+|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Mechanics) | Short, clear, made for this exam |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of worked problems |
+| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Real university lectures, with demonstrations |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Review by AP teachers |
+
+Pause before they solve it, and try first.
+=== Unit Review The Exam/Mixed Practice Test
+Ten questions, 20 minutes. Do each on paper, then open it.
+
+> [!question] 1.
+> $v(t) = 3t^{2} - 12$. When is the object's speed smallest, for $t \ge0$?
+
+> [!answer]- Check
+> When $v = 0$: **$t = 2$ s**. (Unit 1)
+
+> [!question] 2.
+> A 2 kg block on a smooth floor feels $F = 8 - 2x$ (in $N$), starting from rest at $x = 0$. Where does it stop again?
+
+> [!answer]- Check
+> The work must add to 0: $8x - x^{2} = 0 \to$ **$x = 8$ m**. (Unit 3)
+
+> [!question] 3.
+> A ball falls with drag $bv$. What's its acceleration when it's at half its terminal speed?
+
+> [!answer]- Check
+> $ma = mg - b\left(\frac{mg}{2b}\right) \to$ **$\frac{g}{2}$**. (Unit 2)
+
+> [!question] 4.
+> A 1 kg cart at 4 m/s hits a 3 kg cart at rest, elastically. Find both velocities.
+
+> [!answer]- Check
+> $4 = v_{1} + 3v_{2}$ and $v_{2} - v_{1} = 4 \to$ **$-2$ m/s and $+2$ m/s**. (Unit 4)
+
+> [!question] 5.
+> Where should you hit a rod (pivoted at one end) to give it the greatest $\alpha$?
+
+> [!answer]- Check
+> **At the free end, at a right angle**: the longest arm. (Unit 5)
+
+> [!question] 6.
+> A disk and a hoop roll up the same hill, starting at the same speed. Which goes higher?
+
+> [!answer]- Check
+> **The hoop.** At the same $v$, it has more kinetic energy per kilogram. (Unit 6)
+
+> [!question] 7.
+> A planet's orbit takes it from $r$ to $3r$ from its star. By what factor does its kinetic energy change?
+
+> [!answer]- Check
+> $v$ is 3 times smaller, so $K$ is **9 times smaller**. (Unit 6)
+
+> [!question] 8.
+> $U(x) = \frac{1}{2}kx^{2}$ + mgx. Where is the equilibrium?
+
+> [!answer]- Check
+> $kx + mg = 0 \to$ **$x = -\frac{mg}{k}$**. (Units 3 and 7)
+
+> [!question] 9.
+> A spring is cut in half. What happens to $k$, and to the period with the same mass?
+
+> [!answer]- Check
+> $k$ **doubles**, since each half stretches half as much. $T$ is **$\sqrt{2}$ times shorter**. (Unit 7)
+
+> [!question] 10.
+> A rocket has thrust $F$ and mass $m(t) = m_{0}$ − ct, far from any planet. Find $v(t)$, starting from rest.
+
+> [!answer]- Check
+> $dv = F\,dt$/($m_{0}$ − ct) $\to$ **$v = \frac{F}{c} \ln$[$m_{0}$/($m_{0}$ − ct)]**. (Units 1 and 2)
+
+**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
+=== Unit Review The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

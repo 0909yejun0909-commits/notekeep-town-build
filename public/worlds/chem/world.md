@@ -299,7 +299,7 @@ Water's **oxygen** (slightly negative) points at **cations**. Its **hydrogens** 
 
 ## Chromatography
 
-Like travels with like. In polar solvent, polar dyes go farther. **Rf $=$ distance of spot ÷ distance of solvent.** *Distillation* separates by boiling point.
+Like travels with like. In polar solvent, polar dyes go farther. **Rf $=$ distance of spot $\div$ distance of solvent.** *Distillation* separates by boiling point.
 
 ## Beer's law: $A =$ εbc
 
@@ -924,75 +924,75 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
 
 1. Which has the smallest radius?
    a) $\mathrm{Mg^{2+}}$
-   $b$) $\mathrm{F^{-}}$
-   $c$) $\mathrm{Na^{+}}$
-   $d$) $\mathrm{O^{2-}}$
+   b) $\mathrm{F^{-}}$
+   c) $\mathrm{Na^{+}}$
+   d) $\mathrm{O^{2-}}$
 
 2. The first four ionization energies of an element are 738, 1451, 7733 and 10,540 kJ/mol. It's in group
    a) 13
-   $b$) 14
-   $c$) 2
-   $d$) 1
+   b) 14
+   c) 2
+   d) 1
 
 3. The bond angle in $\mathrm{NF_{3}}$ is closest to
    a) 102°
-   $b$) 90°
-   $c$) 180°
-   $d$) 120°
+   b) 90°
+   c) 180°
+   d) 120°
 
 4. Which has the highest boiling point?
    a) $\mathrm{CH_{4}}$
-   $b$) $\mathrm{CH_{3}OH}$
-   $c$) $\mathrm{CH_{3}F}$
-   $d$) $\mathrm{CH_{3}CH_{3}}$
+   b) $\mathrm{CH_{3}OH}$
+   c) $\mathrm{CH_{3}F}$
+   d) $\mathrm{CH_{3}CH_{3}}$
 
 5. A rigid flask of gas is heated from 27°C to 327°C. The pressure
    a) goes up 12 times
-   $b$) stays the same
-   $c$) goes up by 300 atm
-   $d$) doubles
+   b) stays the same
+   c) goes up by 300 atm
+   d) doubles
 
 6. The net ionic equation for HF(aq) with NaOH(aq) is
    a) $\mathrm{HF + NaOH \to NaF + H_{2}O}$
-   $b$) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$
-   $c$) $\mathrm{Na^{+} + F^{-} \to NaF}$
-   $d$) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
+   b) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$
+   c) $\mathrm{Na^{+} + F^{-} \to NaF}$
+   d) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
 
 7. For $\mathrm{A \to}$ products, a plot of $\ln[A]$ against time is a straight line. After three half-lives, the fraction left is
    a) $\frac{1}{8}$
-   $b$) 0
-   $c$) $\frac{1}{3}$
-   $d$) $\frac{1}{6}$
+   b) 0
+   c) $\frac{1}{3}$
+   d) $\frac{1}{6}$
 
 8. $\mathrm{N_{2}O_{4}\,(g)}$ ⇄ $\mathrm{2NO_{2}\,(g)}$ is endothermic. Which change increases K?
    a) a catalyst
-   $b$) a bigger container
-   $c$) raising the temperature
-   $d$) adding $\mathrm{N_{2}O_{4}}$
+   b) a bigger container
+   c) raising the temperature
+   d) adding $\mathrm{N_{2}O_{4}}$
 
 9. A buffer contains equal moles of HA and $\mathrm{A^{-}}$, pKa 4.2. After a little strong acid is added, the pH is
    a) slightly above 4.2
-   $b$) slightly below 4.2
-   $c$) 7.0
-   $d$) exactly 4.2
+   b) slightly below 4.2
+   c) 7.0
+   d) exactly 4.2
 
 10. Which salt makes a basic solution?
     a) $\mathrm{KNO_{3}}$
-    $b$) $\mathrm{NH_{4}Cl}$
-    $c$) $\mathrm{NaCH_{3}COO}$
-    $d$) NaCl
+    b) $\mathrm{NH_{4}Cl}$
+    c) $\mathrm{NaCH_{3}COO}$
+    d) NaCl
 
 11. A reaction has $\Delta H > 0$ and $\Delta S > 0$. It's thermodynamically favorable
     a) always
-    $b$) never
-    $c$) only at low temperature
-    $d$) only at high temperature
+    b) never
+    c) only at low temperature
+    d) only at high temperature
 
 12. In a cell, $\mathrm{Ag^{+}}$/Ag ($+0.80$ V) and $\mathrm{Fe^{2+}}$/Fe ($-0.44$ V). While it runs
     a) the Ag electrode loses mass
-    $b$) $\mathrm{Fe^{2+}}$ is reduced
-    $c$) electrons flow from Ag to Fe
-    $d$) the voltage starts at 1.24 V under standard conditions
+    b) $\mathrm{Fe^{2+}}$ is reduced
+    c) electrons flow from Ag to Fe
+    d) the voltage starts at 1.24 V under standard conditions
 
 ## Answers
 
