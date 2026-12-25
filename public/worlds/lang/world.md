@@ -71,6 +71,14 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Reading Like a Writer/The Rhetorical Situation
+**How to use these notes.** Read the explanation, then answer each question on paper *before* you open the line under it. In this course your own sentence is always worth more than ours.
+
+> [!question] Warm up
+> You broke a neighbor's window. Say it to your best friend. Now to the neighbor. Now to your mother. What changed?
+
+> [!answer]- Check
+> Not the facts. **What you put first, what you left out, and how you sounded.** You did it without thinking, because you knew each listener. That's rhetoric, and you've been doing it since you could talk.
+
 Every piece of writing is someone trying to do something to someone. Before anything else, find these:
 
 ![[situation.svg|Fill this in before you write a word about any passage]]
@@ -84,6 +92,9 @@ Every piece of writing is someone trying to do something to someone. Before anyt
 | **Context** | The third flood in ten years |
 | **Message** | "We've rebuilt before; this time we'll build it better" |
 
+> [!why] Why bother with all six before reading closely?
+> Because a choice only makes sense *for someone*. "He uses short sentences" means nothing. "He uses short sentences *to people running out of a burning building*" means everything. If you don't know who's listening, you can only list what's there. You can't say why it works.
+
 ## Purpose needs a strong verb
 
 Not "to inform". Try: *to shame, reassure, warn, honor, unite, provoke, excuse, redefine, urge*.
@@ -91,6 +102,9 @@ Not "to inform". Try: *to shame, reassure, warn, honor, unite, provoke, excuse, 
 > **Weak:** "His purpose is to talk about the flood."
 >
 > **Strong:** "She wants to turn residents' **anger** at the city into **support** for the wall."
+
+> [!why] Why is "to inform" such a weak purpose?
+> Nobody stands up only to hand over facts. They want the facts to *do* something: make you vote, forgive, worry, buy. Ask: **what should the listener do or feel tomorrow that they didn't yesterday?** That's the purpose.
 
 ## Audience is the key to everything
 
@@ -102,11 +116,34 @@ Writers choose words for *particular people*. So for every choice, ask: **why wo
 
 ## Practice
 
-Name all five for each: *(a) an apology from an airline, (b) a graduation speech, (c) a letter to the editor against a new parking lot.*
+> [!question] 1.
+> An airline apologizes for canceled flights. Name the speaker, audience, exigence and purpose. Then explain the phrase "we regret the inconvenience".
 
-> **(a)** Speaker: the airline. Audience: angry customers *and* future ones. Exigence: thousands of canceled flights. Purpose: to win back trust without admitting legal blame. That last part explains a phrase like "we regret the inconvenience".
+> [!answer]- Check
+> Speaker: the airline. Audience: angry customers *and* future ones. Exigence: thousands of canceled flights. Purpose: to win back trust **without admitting legal blame**. That's why it's "regret", not "we were wrong", and "inconvenience", not "you missed your sister's wedding".
+
+> [!question] 2.
+> A letter to the editor argues against a new parking lot. The writer begins: "I've parked in this town for forty years." Why begin like that?
+
+> [!answer]- Check
+> The readers might think "she hates cars". She shows that she's **one of them**, a driver, *so* her objection can't be waved away.
+
+> [!question] 3.
+> A graduation speaker, once a dropout, tells the class about the job he lost at 19. What does the audience expect, and what does he gain by not giving it?
+
+> [!answer]- Check
+> They expect "follow your dreams". By starting with a **failure**, he earns the right to give advice, and tells nervous graduates that one bad year isn't the end.
 === Unit 1 Reading Like a Writer/Choices, Not Devices
 Graders don't want a list of devices. They want: **what did the writer do, and what does it do to the audience?**
+
+> [!question] Warm up
+> A chef gives you soup. You say: "It contains salt, onions and heat." Is that a review?
+
+> [!answer]- Check
+> **No.** It's a list of ingredients. A review says what they *do*: "the burnt onion makes it taste like winter". Naming devices is listing ingredients.
+
+> [!why] Why don't graders care about the names of devices?
+> Because naming one proves only that you remember a word. It doesn't show that you understand *this* passage. "Uses repetition" is true of every speech ever given. What repetition does **here**, to **these people**, is something that you can only say if you've read it well.
 
 ## Name it with a verb
 
@@ -167,7 +204,43 @@ These also work as flashcards.
 - **Synthesis:** combining sources to support your own argument
 
 > Knowing "anaphora" earns **nothing** by itself. Saying "repeats 'we shall fight' until surrender sounds impossible" earns points even without the term.
+=== Unit 1 Reading Like a Writer/Practice
+> [!question] 1. Same fact, two writers
+> (a) "The factory released waste into the river." (b) "The factory poisoned the river where our children swim." What does (b) do that (a) doesn't, and for whom would it *not* work?
+
+> [!answer]- Check
+> "**Poisoned**" makes it a crime with a guilty party, and "**our children**" makes the reader part of it. It wouldn't work on a judge or a scientist, who'd hear a writer trying too hard.
+
+> [!question] 2. Find the turn
+> "My father was a careful man. He checked the locks twice, the stove three times, the tires before every trip. He never checked his heart." What does the last sentence do?
+
+> [!answer]- Check
+> The list makes his care almost funny. Then the same verb, **checked**, turns it into grief. The reader sees that he looked after everything **except himself**.
+
+> [!question] 3. Name it with a verb
+> Rewrite: "The author uses statistics and an anecdote."
+
+> [!answer]- Check
+> For example: "She **counts** the 300 closed clinics, then **walks us into** one, so the number gets a face."
+
+> [!question] 4. The why test
+> "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard." (Kennedy, 1962, to a stadium in Texas.) Finish: *He could have said..., but he said..., because this audience...*
+
+> [!answer]- Check
+> For example: "He could have said that the plan was **possible**, but he said that it was **hard**, because taxpayers worried about the cost might be ashamed to give up on a test of courage. He turns the best argument *against* it into the reason *for* it."
+
+> [!question] 5.
+> A speech to striking workers says "they" for the owners and "we" for everyone else. In the last paragraph the owners become "our neighbors". What might the speaker be doing?
+
+> [!answer]- Check
+> First **uniting** the workers against a common opponent. Then opening a door: neighbors can make a **deal**. He may want them ready to settle.
 === Unit 2 Arguments/Thesis and Line of Reasoning
+> [!question] Warm up
+> "Homework has advantages and disadvantages." Who would disagree with that?
+
+> [!answer]- Check
+> **Nobody.** So there's nothing to argue, and no reason to read on.
+
 ## A thesis takes a side
 
 It must be something a sensible person could **disagree** with.
@@ -180,6 +253,9 @@ It must be something a sensible person could **disagree** with.
 
 **Formula when you're stuck:** "**Although** [the other side has a point], [my position] **because** [reason]."
 
+> [!why] Why does "although... because..." work so well?
+> **Although** shows that you've listened to the other side. **Because** forces you to give a reason, and that reason is what your paragraphs will prove. So the sentence isn't only a thesis. It's the plan for the whole essay.
+
 ## Line of reasoning: each paragraph pushes the next
 
 > **A list:** Phones are distracting. Phones cause bullying. Phones are expensive.
@@ -187,6 +263,9 @@ It must be something a sensible person could **disagree** with.
 > **A line:** Phones compete for attention. → *So* students stop practicing being bored. → *And* boredom is where patience and new ideas come from. → *So* a ban isn't about rules, but about what we're training minds to do.
 
 **Test:** can you swap your body paragraphs around without changing anything? Then it's a list. Put "therefore" or "but" between them, not "also".
+
+> [!why] Why is a line stronger than a list?
+> In a list, each point stands alone. Knock out one, and nothing else falls, but nothing is *built* either. In a line, each step rests on the one before. A reader who agrees with step one is led to step two, and by the end has walked somewhere they didn't expect to go.
 
 ## Kinds of claim
 
@@ -214,6 +293,9 @@ For the argument essay there are no sources. Your evidence comes from what you k
 
 Personal stories count, if they're detailed and *explained*. "My grandfather" can be as strong as Lincoln.
 
+> [!why] Why do small details persuade more than big claims?
+> Anyone can say "many people suffered". It costs nothing, so nobody has to believe it. "Fifteen years old, nine months before Rosa Parks" shows that you *know* something. A reader who trusts you on the small things will follow you on the big one.
+
 ## Build a bank
 
 Prepare **ten** examples you know really well, each useful for many topics. One page each: who, what, three details, and what it shows about *power, truth, change, failure, community*.
@@ -233,6 +315,12 @@ Prepare **ten** examples you know really well, each useful for many topics. One 
 
 Use this list on your *own* draft first.
 === Unit 2 Arguments/The Other Side
+> [!question] Warm up
+> You ask to stay out late. Which works better: "Because I want to", or "I know you're worried about the last bus, so Sam's mother will drive us"?
+
+> [!answer]- Check
+> The second. You **answered their worry before they said it**. Now they have to find a new reason.
+
 Arguing *with* someone makes you stronger. Three moves:
 
 1. **Concede:** "It's true that phones help in an emergency."
@@ -258,6 +346,36 @@ It uses the *other side's own reason*.
 ## Careful words
 
 *Most, often, tends to, in many cases, unless.* These aren't weak. "Always" gives your reader an easy way to win.
+=== Unit 2 Arguments/Practice
+> [!question] 1. Thesis or not?
+> (a) "Social media has changed how we communicate." (b) "Social media has made us worse at being bored, and that's a bigger loss than it sounds."
+
+> [!answer]- Check
+> **Only (b).** Nobody disagrees with (a). (b) takes a side, and "bigger than it sounds" promises an explanation.
+
+> [!question] 2. Find the hidden assumption
+> "Students should wear uniforms, because then they'd concentrate on learning."
+
+> [!answer]- Check
+> It assumes that **clothes are what distracts them**. If it's really phones or hunger, the argument falls.
+
+> [!question] 3. Name the fault
+> (a) "You're against the new road? So you want our town to die." (b) "I had a good time there, so it's a safe city." (c) "Crime fell after the mayor was elected, so she did it."
+
+> [!answer]- Check
+> (a) **false dilemma** (and a straw man) (b) **hasty generalization** (c) **post hoc**
+
+> [!question] 4. Turn the list into a line
+> Reading fiction is relaxing. It improves vocabulary. It teaches empathy.
+
+> [!answer]- Check
+> For example: "Fiction puts you inside someone else's head. → *So* you practice seeing reasons you don't share. → *And* that's what we need when we argue with real people. → *So* cutting novels to make room for 'useful' texts would cost us something useful."
+
+> [!question] 5. Give them their best version
+> You think that school should start at 9:30. State the *strongest* case against you in two sentences, then answer it.
+
+> [!answer]- Check
+> For example: "Parents who start work at eight aren't being selfish. A later bell means that a seven-year-old waits alone. **But** the same parents pay for tired teenagers at the wheel. A short, supervised morning program would solve the first problem without keeping the second."
 === Unit 3 Rhetorical Analysis/How to Write It
 You get a nonfiction passage and 40 minutes. **How does the writer's language work on the audience to achieve a purpose?**
 
@@ -278,13 +396,21 @@ You get a nonfiction passage and 40 minutes. **How does the writer's language wo
 
 **Doesn't earn it:** repeating the box. In 2025 a common one was "Treuer uses research and personal experiences to explore the history of reservations". That's a summary of the prompt.
 
+> [!why] Why organize by the passage's order?
+> A writer puts things in an order *for a reason*: first win their trust, then frighten them, then show the way out. If you sort by device, you take the machine apart and lay the screws in one pile and the wheels in another. You can't see any more how it runs. Follow the order, and you explain the machine **while it's moving**.
+
 ## Organize by the passage, not by device
 
 "First he..., then he turns to..., finally he..." follows the writer's own strategy, so your line of reasoning is almost automatic. "Paragraph one: diction. Paragraph two: syntax" leads to lists.
 
 ![[paragraph.svg|Green should be the biggest part]]
+
+> [!why] Why should commentary be the longest part?
+> The quote is something that the grader can read for themselves. What they can't see is *your thinking*. Four of the six points are for evidence **with** commentary, so three quarters of your work should go where the points are.
 === Unit 3 Rhetorical Analysis/Worked Example, Gettysburg
 ![[lincoln-gettysburg.jpg|The dedication at Gettysburg, November 19, 1863. Lincoln is in the crowd, without a hat.]]
+
+Read it once aloud. It takes two minutes. The main speaker that day had talked for *two hours*. As you read, mark the place where it turns.
 
 > Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.
 >
@@ -329,7 +455,8 @@ You get a nonfiction passage and 40 minutes. **How does the writer's language wo
 1. "The author uses imagery to paint a picture in the reader's mind."
 2. "This makes the reader want to keep reading."
 
-**Try:** 1. "By describing the river as 'the color of old coins', she makes readers picture what the mine left behind before she's named the mine." 2. Say *what* the reader now expects or fears, and why that helps the argument.
+> [!answer]- Try first, then compare
+> 1. "By describing the river as 'the color of old coins', she makes readers picture what the mine left behind before she's named the mine." 2. Say *what* the reader now expects or fears, and why that helps the argument.
 === Unit 3 Rhetorical Analysis/Practice Passage, Douglass
 On July 5, 1852, **Frederick Douglass**, who had escaped slavery, was invited by an antislavery society in Rochester, New York, to speak in honor of Independence Day.
 
@@ -345,16 +472,65 @@ On July 5, 1852, **Frederick Douglass**, who had escaped slavery, was invited by
 - [ ] Mark four choices and write *why* beside each
 - [ ] Write a thesis
 
-## Things you might have noticed
-
-- He opens with "**Fellow**-citizens", then shows he isn't treated as one
-- **Pronouns:** *your* independence, *your* fathers, *yours*, *mine*. Each "your" moves the audience further away.
-- The audience are **abolitionists who like him**. He won't let them feel comfortable just for that. *Why is that brave, and why is it useful?*
-- **Sunlight:** the same sun heals one and scars the other
-- He asks questions for a paragraph, then "**I answer**". The politeness is over.
-
+> [!answer]- Things you might have noticed
+> - He opens with "**Fellow**-citizens", then shows he isn't treated as one
+> - **Pronouns:** *your* independence, *your* fathers, *yours*, *mine*. Each "your" moves the audience further away.
+> - The audience are **abolitionists who like him**. He won't let them feel comfortable just for that. *Why is that brave, and why is it useful?*
+> - **Sunlight:** the same sun heals one and scars the other
+> - He asks questions for a paragraph, then "**I answer**". The politeness is over.
+>
 > **One possible thesis:** "Invited to celebrate, Douglass uses the audience's own holiday against them, moving from courteous questions to open accusation so that friendly listeners see their celebration itself as part of the injustice."
+=== Unit 3 Rhetorical Analysis/Practice Passage, Anthony
+In November 1872, **Susan B. Anthony** voted in Rochester, New York. Women weren't allowed to, and she was arrested. Before her trial she gave this speech in town after town, in the very county from which her jury would be chosen.
+
+> Friends and fellow citizens: I stand before you tonight under indictment for the alleged crime of having voted at the last presidential election, without having a lawful right to vote. It shall be my work this evening to prove to you that in thus voting, I not only committed no crime, but, instead, simply exercised my citizen's rights, guaranteed to me and all United States citizens by the National Constitution, beyond the power of any state to deny.
+>
+> The preamble of the Federal Constitution says: "We, the people of the United States, in order to form a more perfect union..."
+>
+> It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union. And we formed it, not to give the blessings of liberty, but to secure them; not to the half of ourselves and the half of our posterity, but to the whole people, women as well as men. And it is a downright mockery to talk to women of their enjoyment of the blessings of liberty while they are denied the use of the only means of securing them provided by this democratic-republican government: the ballot.
+
+> [!question] 1.
+> Fill in the situation: speaker, audience, exigence, purpose. What's unusual about the audience?
+
+> [!answer]- Check
+> Speaker: a woman awaiting trial. Audience: ordinary people, mostly voting men, **some of whom might sit on her jury**. Exigence: her arrest. Purpose: to make "criminal" sound absurd, for her case and for every woman's.
+
+> [!question] 2.
+> Why does she say "alleged crime" and "it shall be my work this evening to **prove**"?
+
+> [!answer]- Check
+> She sounds like a **lawyer**, calm and exact. An audience expecting an angry woman meets a careful one, *so* the insult falls on those who arrested her.
+
+> [!question] 3.
+> Look at "not we, the white male citizens; nor yet we, the male citizens; but we, the whole people". What does the order do?
+
+> [!answer]- Check
+> She takes three words that everyone knows by heart and tries on the **narrow** meanings, one by one. Each sounds silly beside the original. She doesn't say that the Constitution must change. She says that they've been *reading it wrong*, which is much easier to accept.
+
+> [!question] 4.
+> "Not to **give** the blessings of liberty, but to **secure** them." Why does that one word matter so much?
+
+> [!answer]- Check
+> What's *given* can be refused. What's *secured* was already yours. So she isn't asking for a favor. **The vote is a lock on something that women already own.**
+
+> [!question] 5. Write a thesis
+> Use two strong verbs, and name what she wants from this audience.
+
+> [!answer]- Check
+> For example: "Facing neighbors who might soon judge her, Anthony **speaks as her own lawyer** and **hands them back their own founding words**, so that convicting her would mean convicting the Constitution they're proud of."
+
+> [!question] 6. One body paragraph
+> Write six sentences on the turn from "prove" to "downright mockery". Then check yourself with the list.
+
+> [!answer]- Check yourself
+> Is the first sentence about her **strategy**? Are the quotes under ten words? Is there more commentary than quotation? Did you say what *these listeners* would feel? Could any of your sentences be about a different speech? If so, cut it.
 === Unit 4 The Argument Essay/How to Write It
+> [!question] Warm up
+> "Money can't buy happiness." Do you agree? Now ask: *how much* money? And what does *happiness* mean?
+
+> [!answer]- Check
+> For someone who can't pay the rent, money buys a lot of it. For a millionaire, more buys very little. So the honest answer is "**it depends on...**", and saying *what* it depends on is the start of a real essay.
+
 A short quotation or idea, and you say how far you agree. 40 minutes, no sources.
 
 ## Plan for eight minutes
@@ -364,6 +540,9 @@ A short quotation or idea, and you say how far you agree. 40 minutes, no sources
 3. List examples for *and* against
 4. Take a position with a **"when" or "unless"**
 5. Choose two or three examples that show **different things**
+
+> [!why] Why add a "when" or an "unless"?
+> "Always" can be beaten with one counterexample. "When the risk is your own, and not someone else's" can't. A limit doesn't make your claim weaker. It makes it **true**, and it gives you something interesting to explain: *why just there?*
 
 ## Thesis
 
@@ -414,6 +593,12 @@ Take ten minutes on each: thesis plus two examples.
 - [ ] Are there at least three details nobody else would have written?
 - [ ] Is there a "but" or a "unless"?
 === Unit 5 Synthesis/How to Write It
+> [!question] Warm up
+> Six people argue at dinner. Afterward a friend asks: "So what do *you* think?" You answer by repeating what each of them said. Is your friend satisfied?
+
+> [!answer]- Check
+> **No.** They asked for *your* view. The six only help you to explain it. That's synthesis.
+
 Six sources (one's a chart or picture), one question, 15 minutes to read and 40 to write. Use **at least three**.
 
 ![[synthesis.svg|You're the one talking. Sources are your witnesses.]]
@@ -427,6 +612,9 @@ Six sources (one's a chart or picture), one question, 15 minutes to read and 40 
 
 > If the question says "**factors to consider**", choose the two or three that matter **most**, and say why *more than others*.
 
+> [!why] Why write down your opinion before reading the sources?
+> Because the first good source will pull you in, and then you're only repeating it. If you already have a view, the sources have to *talk to you*: this one supports me, that one makes me think again. If you change your mind, even better, but now it's you who changed it.
+
 ## In the essay
 
 - Your **claim** starts every paragraph. Never "Source A says..."
@@ -434,6 +622,9 @@ Six sources (one's a chart or picture), one question, 15 minutes to read and 40 
 - Quote **a few words**. Explain for two sentences.
 - **Join sources:** "While Lane fears the cost (Source C), the city's own chart shows it falling after year three (Source E)"
 - **Read the chart critically.** What's missing? Who made it?
+
+> [!why] Why ask what the writer gains?
+> A company that sells printers says that libraries need printers. It may even be right! But it would say so either way, so its word weighs less. When someone speaks *against* their own interest, it weighs more.
 
 ## The two common failures
 
@@ -478,11 +669,20 @@ A small one, 25 minutes. *(These sources were written for practice, and the peop
 
 Finish it.
 === Unit 6 Style/Sentences That Work
+> [!question] Warm up
+> Read this aloud: "The rain fell all night on the roofs and the gardens and the empty street, filling the gutters and drumming on the cars. Then it stopped." What did the second sentence do?
+
+> [!answer]- Check
+> **It stopped.** The sentence did what it said. The long one lets you hear the rain go on.
+
 ## Vary length on purpose
 
 > Long sentences can carry a reader through several linked ideas, gathering detail and speed as they go. Short ones stop them.
 
 Read your paragraph aloud. If every sentence takes the same breath, change one.
+
+> [!why] Why does a short sentence after long ones hit so hard?
+> Your ear gets used to a rhythm and expects more. When the sentence ends early, there's a silence, and whatever stood just before it keeps ringing. So put your **most important** idea there, and not just any idea.
 
 ## Cut
 
@@ -519,6 +719,9 @@ Circle every *is, are, was, has*. Change half.
 === Unit 6 Style/The Sophistication Point
 One point of six, and many strong essays don't get it. **Don't chase it with big words.** It comes from thinking, carried through the *whole* essay.
 
+> [!why] What is that point really for?
+> For seeing that things aren't simple. Most essays say *what* a writer does. A few see what it **costs**, whom it leaves out, or why it works only on this audience. You can't add that in the last line. It has to grow out of the whole essay.
+
 ## Ways to earn it
 
 1. **Tension:** explore a real contradiction and don't pretend to solve it. "He asks for humility in a speech designed to be remembered."
@@ -545,8 +748,41 @@ One point of six, and many strong essays don't get it. **Don't chase it with big
 ## Priorities
 
 Get the **thesis** and strong **commentary** first. They're five of the six points. If you have three minutes left, use them to make one explanation deeper, not to add a paragraph.
+=== Unit 6 Style/Practice
+> [!question] 1. Cut it in half
+> "Due to the fact that there is a very large number of students who are of the opinion that lunch is too short, it is important that the school should consider making a change."
+
+> [!answer]- Check
+> "Many students think lunch is too short, **so the school should lengthen it**." From 34 words to 13, and now it says something.
+
+> [!question] 2. Find the verb
+> "There is a sense of loneliness in the description of the house."
+
+> [!answer]- Check
+> For example: "Loneliness **sits** in every room of the house" or "She **furnishes** the house with loneliness".
+
+> [!question] 3. Join the quote
+> Douglass says, "This Fourth of July is yours, not mine." This shows that he's angry.
+
+> [!answer]- Check
+> For example: "By handing the holiday back, '**yours, not mine**', Douglass makes his hosts feel what it is to be left out of their own party."
+
+> [!question] 4. Go deeper
+> Add a sentence that starts "The same choice that..." to this: "Anthony uses the Constitution's own words to defend herself."
+
+> [!answer]- Check
+> For example: "The same choice that makes her sound loyal also **limits** her: if the old words already include women, she has to explain why nobody noticed for 85 years."
+
+> [!question] 5. Put the short one where it counts
+> Rewrite, so that the last sentence is under five words: "He had practiced the speech for weeks, and when he finally stood up in front of everyone, he found that he had completely forgotten every word of it."
+
+> [!answer]- Check
+> For example: "He'd practiced for weeks, in the shower, on the bus, under his breath in class. He stood up, looked at the faces and opened his mouth. **Nothing came.**"
 === Unit 7 Multiple Choice/Reading and Writing Questions
 **45 questions, 60 minutes, five sets.** About half ask you to *read*, and half ask you to *improve a student's draft*.
+
+> [!why] Why predict the answer before you look?
+> The wrong answers are written by professionals to *sound* right. If you go in with no idea, all four look possible. If you've already said it in your own words, you're not choosing the nicest one. You're **looking for yours**.
 
 ## Reading questions (23 to 25)
 
@@ -610,9 +846,8 @@ About 80 seconds a question. Never leave a blank, since there's no penalty. Do t
    c) The council meets on Tuesdays
    d) Oaks can live for 500 years
 
-## Answers
-
-1. **a.** "I don't doubt the limb" accepts the fact. "I doubt the luck" questions the story told about it. (b) is too strong.
-2. **b.** Once, on the *last* of forty pages.
-3. **b.** Short, controlled, ironic. (a) is too strong, and (c) misses the edge.
-4. **b.** The only one supporting *hazard*. (d) helps the writer.
+> [!answer]- Answers
+> 1. **a.** "I don't doubt the limb" accepts the fact. "I doubt the luck" questions the story told about it. (b) is too strong.
+> 2. **b.** Once, on the *last* of forty pages.
+> 3. **b.** Short, controlled, ironic. (a) is too strong, and (c) misses the edge.
+> 4. **b.** The only one supporting *hazard*. (d) helps the writer.
