@@ -24,20 +24,13 @@ export function fitPage(root: HTMLElement) {
     }
     if (table.offsetWidth > room + 1) table.classList.add('note-tight');
   }
-  // Chrome leaves room beside a square root for the tallest one there is; inner ones first.
-  for (const root2 of Array.from(root.querySelectorAll<MathMLElement>('.note-math msqrt')).reverse()) {
-    root2.style.marginRight = '';
-    const inside = root2.lastElementChild?.getBoundingClientRect();
-    const gap = inside?.width ? root2.getBoundingClientRect().right - inside.right : 0;
-    if (gap > 0.5) root2.style.marginRight = `${-gap / parseFloat(getComputedStyle(root2).fontSize)}em`;
-  }
   for (const span of root.querySelectorAll<HTMLElement>('.note-math')) {
     span.style.fontSize = '';
     const box = span.parentElement?.closest<HTMLElement>('p, li, td, th, h1, h2, h3, h4, summary, .rn-t, .callout');
     // A table cell grows to hold its formula, and the table has been fitted already.
     if (!box || box.matches('td, th')) continue;
     const room = roomIn(box);
-    const widest = Math.max(...Array.from(span.querySelectorAll('math'), (m) => m.getBoundingClientRect().width));
+    const widest = Math.max(...Array.from(span.querySelectorAll('.katex-base'), (m) => m.getBoundingClientRect().width));
     if (room > 0 && widest > room) span.style.fontSize = `${Math.max(0.6, (room / widest) * 0.99)}em`;
   }
 }

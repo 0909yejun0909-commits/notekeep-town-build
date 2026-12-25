@@ -1,5 +1,4 @@
-import type { ElementContent } from 'hast';
-import { isBlockMath, mathHast } from '@/lib/noteMath';
+import { isBlockMath, mathHtml } from '@/lib/noteMath';
 import { isAtom, normalize, parseInline, serializeInline, type AtomKind, type Marks, type Run } from '@/lib/richNote/inline';
 import { makeTitleEditable } from './titleEdit';
 import { newId, parseNote, serializeNote, type Block, type Note } from '@/lib/richNote/blocks';
@@ -83,14 +82,7 @@ function wrapRun(text: string, m: Marks): Node {
 function mathNode(src: string): HTMLElement {
   const span = el('span', `note-math${isBlockMath(src) ? ' note-math-block' : ''}`);
   span.title = src;
-  const build = (n: ElementContent): Node => {
-    if (n.type !== 'element') return document.createTextNode(n.type === 'text' ? n.value : '');
-    const node = document.createElementNS('http://www.w3.org/1998/Math/MathML', n.tagName);
-    for (const [k, v] of Object.entries(n.properties)) node.setAttribute(k === 'className' ? 'class' : k, String(v));
-    node.append(...n.children.map(build));
-    return node;
-  };
-  span.append(...mathHast(src).map(build));
+  span.innerHTML = mathHtml(src);
   return span;
 }
 

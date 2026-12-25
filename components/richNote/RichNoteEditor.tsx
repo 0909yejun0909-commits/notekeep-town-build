@@ -6,6 +6,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { remarkCallouts } from '@/lib/noteCallouts';
 import { remarkMath } from '@/lib/noteMath';
+import '@/lib/katex/katex.css';
 import { fitPage } from '@/lib/fitPage';
 import { remarkMarks } from '@/lib/noteMarks';
 import { safeUrl } from '@/lib/safeUrl';

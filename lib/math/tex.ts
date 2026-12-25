@@ -1,7 +1,7 @@
-// The part of LaTeX that notes use, read into MathML, which browsers draw themselves.
-// Obsidian writes math the same way ($x^2$), so a note's math works in both.
+// A formula's LaTeX as plain words and symbols, for places that show text only: search, previews,
+// typed quiz answers, screen readers. (Notes draw it with KaTeX: lib/noteMath.ts.)
 
-export type MathNode = { tag: string; attrs?: Record<string, string>; kids: MathNode[] } | { tag: string; attrs?: Record<string, string>; text: string };
+type MathNode = { tag: string; attrs?: Record<string, string>; kids: MathNode[] } | { tag: string; attrs?: Record<string, string>; text: string };
 
 const el = (tag: string, kids: MathNode[], attrs?: Record<string, string>): MathNode => ({ tag, kids, attrs });
 const leaf = (tag: string, text: string, attrs?: Record<string, string>): MathNode => ({ tag, text, attrs });
@@ -53,7 +53,6 @@ function tokens(src: string): Token[] {
 }
 
 const relation = (v: string) => leaf('mo', v, { form: 'infix', lspace: '0.28em', rspace: '0.28em' });
-const isRelation = (n: MathNode) => n.tag === 'mo' && n.attrs?.lspace === '0.28em';
 
 class Reader {
   private i = 0;
@@ -237,44 +236,6 @@ class Reader {
     return el('mrow', [...(open ? [leaf('mo', open, { stretchy: 'true', form: 'prefix' })] : []), body, ...(close ? [leaf('mo', close, { stretchy: 'true', form: 'postfix' })] : [])]);
   }
 }
-
-// How wide it is, very roughly, in characters.
-function width(n: MathNode): number {
-  if ('text' in n) return n.text.length;
-  if (n.tag === 'mfrac' || n.tag === 'munderover' || n.tag === 'munder') return Math.max(1, ...n.kids.map(width));
-  return n.kids.reduce((s, k) => s + width(k), 0);
-}
-
-// The formula as pieces a line may break between: before each =, < or →, and in a long piece
-// before its + and − too. Browsers never break a line inside a formula by themselves.
-export function texPieces(src: string): MathNode[][] {
-  const nodes = new Reader(tokens(src)).list(() => false);
-  const cut = (list: MathNode[], at: (n: MathNode, i: number) => boolean) => {
-    const out: MathNode[][] = [[]];
-    list.forEach((n, i) => {
-      if (at(n, i) && out[out.length - 1].length) out.push([]);
-      out[out.length - 1].push(n);
-    });
-    return out;
-  };
-  // Never inside brackets: they'd be left open at the end of a line.
-  let depth = 0;
-  const top = new Map<MathNode, boolean>();
-  for (const n of nodes) {
-    if ('text' in n && n.tag === 'mo' && '([⟨'.includes(n.text)) depth++;
-    top.set(n, depth === 0);
-    if ('text' in n && n.tag === 'mo' && ')]⟩'.includes(n.text)) depth--;
-  }
-  return cut(nodes, (n) => top.get(n)! && isRelation(n)).flatMap((piece) =>
-    piece.reduce((s, n) => s + width(n), 0) < 18
-      ? [piece]
-      : cut(piece, (n, i) => i > 1 && top.get(n)! && 'text' in n && n.tag === 'mo' && (n.text === '+' || n.text === '−') && !isRelation(piece[i - 1])).map((p, i) =>
-          i && 'text' in p[0] ? [{ ...p[0], attrs: { ...p[0].attrs, form: 'infix' } }, ...p.slice(1)] : p,
-        ),
-  );
-}
-
-// ---- As plain text, for places that show words only (search, flashcards' matching games) ----
 
 const SUP: Record<string, string> = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', n: 'ⁿ', x: 'ˣ', '−': '⁻', '+': '⁺' };
 const simple = (s: string) => /^[^\s+−=/]+$/.test(s);

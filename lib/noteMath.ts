@@ -1,6 +1,7 @@
 import type { ElementContent } from 'hast';
-import type { Nodes, Parent } from 'mdast';
-import { texPieces, texToPlain, type MathNode } from './math/tex';
+import type { Nodes } from 'mdast';
+import katex from './katex/katex.mjs';
+import { texToPlain } from './math/tex';
 
 // Math in a note, written as Obsidian writes it: $x^2$ in a line, $$x^2$$ on a line of its own.
 // Money isn't math: a $ only opens with something right after it, and only closes with something
@@ -97,41 +98,103 @@ const fromMarkdown = {
 export const isBlockMath = (src: string) => src.startsWith('$$');
 export const texOf = (src: string) => (isBlockMath(src) ? src.slice(2, -2) : src.slice(1, -1)).trim();
 
-const hast = (n: MathNode): ElementContent => ({
-  type: 'element',
-  tagName: n.tag,
-  properties: { ...n.attrs },
-  children: 'text' in n ? [{ type: 'text', value: n.text }] : n.kids.map(hast),
-});
+const UNESCAPED: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#x27': "'", nbsp: '\u00a0' };
+const unescape = (s: string) => s.replace(/&(#?\w+);/g, (m, name: string) => UNESCAPED[name] ?? m);
 
-// Fractions, sums and the like stand taller than a line, and need room above and below.
-const tall = (n: MathNode): boolean => /^(mfrac|munder|munderover|mtable)$/.test(n.tag) || (n.tag === 'mo' && n.attrs?.largeop === 'true') || ('kids' in n && n.kids.some(tall));
-
-export function mathHast(src: string): ElementContent[] {
-  const pieces = texPieces(texOf(src));
-  return [
-    ...pieces.map((kids): ElementContent => ({ type: 'element', tagName: 'math', properties: { displaystyle: 'true', ...(kids.some(tall) ? { className: ['tall'] } : {}) }, children: kids.map(hast) })),
-    // Holds a comma or full stop that follows to the end of the formula.
-    { type: 'text', value: '\u2060' },
-  ];
+// KaTeX's HTML as a tree, so React and the page editor can each build it their own way.
+function treeOf(html: string): ElementContent[] {
+  const top: ElementContent[] = [];
+  const open: ElementContent[][] = [top];
+  for (const [, close, tag, attrs, self, text] of html.matchAll(/<(\/)?(\w+)((?:\s+[\w:-]+="[^"]*")*)\s*(\/)?>|([^<]+)/g)) {
+    const here = open[open.length - 1];
+    if (text !== undefined) here.push({ type: 'text', value: unescape(text) });
+    else if (close) open.pop();
+    else {
+      const properties: Record<string, string | string[]> = {};
+      for (const [, k, v] of attrs.matchAll(/([\w:-]+)="([^"]*)"/g)) {
+        if (k === 'class') properties.className = v.split(' ').filter(Boolean);
+        else properties[k === 'aria-hidden' ? 'ariaHidden' : k] = unescape(v);
+      }
+      const children: ElementContent[] = [];
+      here.push({ type: 'element', tagName: tag, properties, children });
+      if (!self) open.push(children);
+    }
+  }
+  return top;
 }
 
-function walk(node: Nodes) {
-  if ((node.type as string) === 'noteMath') {
-    const value = (node as unknown as { value: string }).value;
+// A formula as KaTeX sets it, in full size wherever it stands (LaTeX squeezes fractions and
+// limits in running text, which is hard to read at a note's size).
+export function mathHtml(src: string): string {
+  const tex = texOf(src);
+  return katex.renderToString(isBlockMath(src) ? tex : `\\displaystyle ${tex}`, { output: 'html', throwOnError: false, strict: false, displayMode: isBlockMath(src) });
+}
+
+const drawn = new Map<string, ElementContent[]>();
+export function mathHast(src: string): ElementContent[] {
+  let tree = drawn.get(src);
+  if (!tree) {
+    tree = treeOf(mathHtml(src));
+    if (drawn.size > 2000) drawn.clear();
+    drawn.set(src, tree);
+  }
+  return tree;
+}
+
+type Piece = { type: string; value?: string; children?: Piece[]; position?: { start: { offset?: number }; end: { offset?: number } }; data?: object };
+const CLOSERS = /^[.,;:!?)\]”’"']+/;
+const OPENERS = /[([“‘"']+$/;
+
+// A comma after a short formula, or a bracket before it, is kept on the formula's line: browsers
+// will otherwise break the line between them. The text is cut in two with its places in the note right.
+function glue(parent: Piece) {
+  const kids = parent.children!;
+  for (let i = 0; i < kids.length; i++) {
+    const math = kids[i];
+    if (math.type !== 'noteMath' || isBlockMath(math.value!) || texToPlain(texOf(math.value!)).length > 24) continue;
+    const straight = (n?: Piece) => n?.type === 'text' && n.position?.start.offset !== undefined && n.position.end.offset! - n.position.start.offset === n.value!.length;
+    const cut = (n: Piece, from: number, to: number): Piece => ({
+      ...n,
+      value: n.value!.slice(from, to),
+      position: { start: { ...n.position!.start, offset: n.position!.start.offset! + from }, end: { ...n.position!.end, offset: n.position!.start.offset! + to } },
+    });
+    const [before, after] = [kids[i - 1], kids[i + 1]];
+    const open = straight(before) ? OPENERS.exec(before.value!)?.[0].length ?? 0 : 0;
+    const close = straight(after) ? CLOSERS.exec(after.value!)?.[0].length ?? 0 : 0;
+    if (!open && !close) continue;
+    const held: Piece = { type: 'noteMathLine', data: { hName: 'span', hProperties: { className: ['note-math-line'] } }, children: [math] };
+    if (open) held.children!.unshift(cut(before, before.value!.length - open, before.value!.length));
+    if (close) held.children!.push(cut(after, 0, close));
+    kids.splice(i, close ? 2 : 1, held, ...(close && close < after.value!.length ? [cut(after, close, after.value!.length)] : []));
+    if (open) {
+      if (open < before.value!.length) kids[i - 1] = cut(before, 0, before.value!.length - open);
+      else {
+        kids.splice(i - 1, 1);
+        i--;
+      }
+    }
+  }
+}
+
+function walk(node: Piece) {
+  if (node.type === 'noteMath') {
+    const value = node.value!;
     node.data = {
       hName: 'span',
-      hProperties: { className: ['note-math', ...(isBlockMath(value) ? ['note-math-block'] : [])] },
-      hChildren: mathHast(value),
-    } as Nodes['data'];
-  } else if ('children' in node) for (const child of (node as Parent).children) walk(child as Nodes);
+      hProperties: { className: ['note-math', ...(isBlockMath(value) ? ['note-math-block'] : [])], role: 'img', ariaLabel: texToPlain(texOf(value)) },
+      hChildren: structuredClone(mathHast(value)),
+    };
+  } else if (node.children) {
+    if (node.type !== 'noteMathLine') glue(node);
+    node.children.forEach(walk);
+  }
 }
 
 export function remarkMath(this: unknown) {
   const data = (this as { data(): Record<string, unknown[]> }).data();
   (data.micromarkExtensions ??= []).push(syntax);
   (data.fromMarkdownExtensions ??= []).push(fromMarkdown);
-  return (tree: Nodes) => walk(tree);
+  return (tree: Nodes) => walk(tree as Piece);
 }
 
 // Text with its math in it, in order: for places that show a line of a note without Markdown.

@@ -5,6 +5,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { remarkCallouts } from '@/lib/noteCallouts';
 import { remarkMath } from '@/lib/noteMath';
+import '@/lib/katex/katex.css';
 import type { Element, ElementContent } from 'hast';
 import { safeUrl } from '@/lib/safeUrl';
 import type { NoteRef, VaultHandle } from '@/lib/types';
@@ -245,7 +246,7 @@ const READER_CSS = `
     height: 100%; overflow: visible;
   }
   .note-frame { overflow: clip; }
-  .note-prose { font-family: ${BODY_FONT}; font-size: var(--note-size, 15px); line-height: 1.5; color: ${INK}; word-wrap: break-word; }
+  .note-prose { font-family: ${BODY_FONT}; font-size: var(--note-size, 15px); line-height: 1.5; color: ${INK}; word-wrap: break-word; font-variant-numeric: lining-nums; }
   :root[data-font='pixel'] .note-prose { font-size: 16px; }
   .note-prose > :first-child { margin-top: 0; }
   /* A line break in the text is a line break on the page, as in Obsidian. */
@@ -262,7 +263,7 @@ const READER_CSS = `
   .note-prose ul { list-style: disc; }
   .note-prose ol { list-style: decimal; }
   .note-prose li { margin: 2px 0; break-inside: avoid; }
-  .note-prose li::marker { color: ${INK_SOFT}; }
+  .note-prose li::marker { color: ${INK_SOFT}; font-variant-numeric: lining-nums tabular-nums; }
   .note-prose ul.contains-task-list { list-style: none; padding-left: 2px; }
   .note-prose li.task-list-item { display: flex; align-items: baseline; gap: 8px; }
   .note-prose li.task-list-item input[type=checkbox] {

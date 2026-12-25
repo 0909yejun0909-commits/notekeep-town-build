@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
-import { plainMath, remarkMath } from './noteMath.ts';
-import { texPieces } from './math/tex.ts';
+import { mathHast, mathHtml, plainMath, remarkMath } from './noteMath.ts';
+import { readFileSync, readdirSync } from 'node:fs';
+import katex from './katex/katex.mjs';
 import { parseInline, serializeInline } from './richNote/inline.ts';
 
 const math = (md: string) => {
@@ -32,9 +33,32 @@ test('formulas read back as words', () => {
   assert.equal(plainMath('It costs $5 and $10.'), 'It costs $5 and $10.');
 });
 
-test('a line can break before =, but never inside brackets', () => {
-  assert.equal(texPieces('f(x = 2) = 3 = 4').length, 3);
-  assert.equal(texPieces('x').length, 1);
+test('a formula drawn as a tree has everything KaTeX drew', () => {
+  const html = (nodes: any[]): string => nodes.map((n) => (n.type === 'text' ? n.value : `<${n.tagName}>${html(n.children)}</${n.tagName}>`)).join('');
+  for (const src of ['$\\frac{\\sqrt{x}}{2} < 3$', '$\\int_0^1 x\\,dx$', '$$\\left[\\frac{a}{b}\\right]$$']) {
+    const bare = mathHtml(src).replace(/<(\w+)[^>]*?\/>/g, '<$1></$1>').replace(/<(\w+)[^>]*>/g, '<$1>').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+    assert.equal(html(mathHast(src)), bare);
+  }
+});
+
+test('a comma stays on the line of its formula, and every letter keeps its place in the note', () => {
+  const md = 'So ($x^2$), then "$y$" and $z$.';
+  const tree: any = unified().use(remarkParse).use(remarkGfm).use(remarkMath).runSync(unified().use(remarkParse).use(remarkGfm).use(remarkMath).parse(md));
+  const seen: string[] = [];
+  const walk = (n: any) => {
+    if (n.type === 'text') assert.equal(md.slice(n.position.start.offset, n.position.end.offset), n.value);
+    if (n.type === 'noteMathLine') seen.push(n.children.map((c: any) => c.value).join(''));
+    n.children?.forEach(walk);
+  };
+  walk(tree);
+  assert.deepEqual(seen, ['($x^2$),', '"$y$"', '$z$.']);
+});
+
+test('every formula in the ready-made worlds is good LaTeX', () => {
+  const root = new URL('../public/worlds/', import.meta.url);
+  for (const id of readdirSync(root)) {
+    for (const src of math(readFileSync(new URL(`${id}/world.md`, root), 'utf8'))) assert.doesNotThrow(() => katex.renderToString(src.replace(/^\$+|\$+$/g, ''), { strict: false }), `${id}: ${src}`);
+  }
 });
 
 test('the page editor keeps math exactly as written', () => {
