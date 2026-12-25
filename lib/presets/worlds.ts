@@ -68,8 +68,8 @@ export const PRESETS: Preset[] = [
     rooms: ['lounge', 'clubroom', 'library', 'study', 'cafe', 'bank', 'lounge'],
   },
   {
-    id: 'calc', code: 'AP-CALC', name: 'AP Calculus AB', group: 'course', biome: 'desert', style: 'campus',
-    blurb: 'Limits, derivatives, integrals and everything they do, unit by unit.',
+    id: 'calc', code: 'AP-CALC', name: 'AP Calculus', group: 'course', biome: 'desert', style: 'campus',
+    blurb: 'Limits, derivatives, integrals and series, for AB and BC, with practice and a quiz for every unit.',
     rooms: ['mathroom', 'study', 'mathroom', 'observatory', 'mathroom', 'library', 'greenhouse', 'bank', 'study'],
   },
   {
@@ -131,7 +131,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten, so a player with an older copy is told there's a
 // newer one (they choose whether to start over for it).
-export const WORLDS_VERSION = 5;
+export const WORLDS_VERSION = 6;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

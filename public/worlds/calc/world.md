@@ -1,199 +1,487 @@
-=== Unit 1 Limits/What a Limit Is
-A limit asks: **what y-value is the graph heading toward** as x gets close to a number? It doesn't care what happens *at* the number.
+=== Unit 1 Limits and Continuity/Notes 1, Rates of Change and Limits
+**How to use these notes.** Where there's a gap, fill it in on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours.
+
+## Average rate of change
+
+> [!question] Fill in the gaps
+> The average rate of change of $f$ from a to $b$ is ______ . On a graph, it's the ______ of the line through two points.
+
+> [!answer]- Check
+> **$\frac{f(b) - f(a)}{b - a}$** · **slope** (that line is called a *secant*)
+
+**Example 1 (worked).** $f(x) = x^{2} + 2x$. Average rate of change from 1 to 4:
+
+$f(4) = 24$ and $f(1) = 3$, so $\frac{24 - 3}{4 - 1} =$ **$7$**
+
+## What a limit is
 
 ![[limit.svg|The dot at 4.4 changes nothing about the limit]]
 
-## Reading limits from a graph
+> [!key] Limit
+> $\lim_{x\to a} f(x) = L$ means $f(x)$ gets as close as you like to $L$ when $x$ is close enough to a.
+> It says **nothing** about $f(a)$ itself.
 
-Put a finger on each side and slide toward x = a.
+> [!question] Fill in the gaps
+> The limit exists only if the limit from the ______ and the limit from the ______ are ______ .
+> In the picture, the limit at 2 is ______ , but $f(2)$ is ______ .
 
-- **From the left:** lim x→a⁻
-- **From the right:** lim x→a⁺
-- If both fingers reach the same height, that's the limit. If not, the limit **does not exist** (DNE).
+> [!answer]- Check
+> **left**, **right**, **equal** · **$3$** · **$4.4$**
 
-## Finding limits with algebra
+**Example 2.** Use this table to estimate $\lim_{x\to2} g(x)$.
 
-Always **plug in first**.
+| $x$ | 1.9 | 1.99 | 2 | 2.01 | 2.1 |
+|---|---|---|---|---|---|
+| $g(x)$ | 6.71 | 6.97 | 1 | 7.03 | 7.31 |
 
-1. You get a number: done
-2. You get 0/0: there's more work. Factor, multiply by the conjugate, or use L'Hospital's Rule (Unit 4).
-3. You get (not zero)/0: it runs off to ∞ or −∞, so check each side
+> [!question] Your turn
+> What's the limit? What's $g(2)$?
 
-> **Factor.** lim x→3 of (x² − 9)/(x − 3)
-> = lim (x − 3)(x + 3)/(x − 3) = lim (x + 3) = **6**
+> [!answer]- Check
+> Both sides head for **$7$**. $g(2)$ is **$1$**, and that doesn't matter to the limit.
 
-> **Conjugate.** lim x→0 of (√(x + 4) − 2)/x
-> Multiply top and bottom by (√(x + 4) + 2): the top becomes x + 4 − 4 = x.
-> = lim 1/(√(x + 4) + 2) = **1/4**
+> [!question] Example 3
+> $f(x) = x + 4$ for $x < 1$, and $x^{2} + 1$ for $x \ge1$. Find the limit from the left at 1, from the right, and the two-sided limit.
 
-## Two to memorize
+> [!answer]- Check
+> Left: **$5$**. Right: **$2$**. They're different, so the two-sided limit **does not exist** (DNE).
 
-- lim x→0 of (sin x)/x = **1**
-- lim x→0 of (1 − cos x)/x = **0**
+## Three ways a limit fails
 
-> lim x→0 of sin(5x)/x = 5 · sin(5x)/(5x) = **5**
+> [!question] Fill in the gaps
+> 1. The two sides go to ______ numbers.
+> 2. The function grows without ______ .
+> 3. The function keeps ______ , like $\sin\left(\frac{1}{x}\right)$ near 0.
+
+> [!answer]- Check
+> **different** · **bound** (it runs off to $\infty$ or $-\infty$) · **jumping up and down** (oscillating)
+
+> [!mistake] What's wrong?
+> "$f(3)$ isn't defined, so $\lim_{x\to3} f(x)$ doesn't exist."
+
+> [!answer]- Check
+> The limit doesn't look *at* 3, only *near* it. There can be a hole at 3 and still be a perfectly good limit.
+=== Unit 1 Limits and Continuity/Notes 2, Limits by Algebra
+> [!question] Warm up
+> When does $\lim_{x\to a} f(x)$ exist?
+
+> [!answer]- Check
+> When the left and right limits are the same finite number.
+
+## Always plug in first
+
+> [!question] Fill in the gaps
+> You get a number: ______ .
+> You get $\tfrac{0}{0}$: there's ______ .
+> You get (not zero)/0: check each side, because it goes to ______ .
+
+> [!answer]- Check
+> **that's the answer** · **more work to do** · **$\infty$ or $-\infty$**
+
+If it's $\tfrac{0}{0}$, you have four tools:
+
+> [!key] When you get $\tfrac{0}{0}$
+> 1. **Factor** and cancel
+> 2. **Conjugate**, when there's a square root
+> 3. **Common denominator**, when there are fractions inside a fraction
+> 4. **Trig limits**, when there's a sine
+
+**Example 1 (worked, factor).** $\lim_{x\to5} \frac{x^{2} - 25}{x - 5}$
+
+$= \lim\frac{(x - 5)(x + 5)}{x - 5} = \lim(x + 5) =$ **$10$**
+
+**Example 2 (worked, conjugate).** $\lim_{x\to0} \frac{\sqrt{x + 16} - 4}{x}$
+
+- Multiply top and bottom by $\sqrt{x + 16} + 4$
+- The top becomes $(x + 16) - 16 = x$, which cancels
+- $\lim\frac{1}{\sqrt{x + 16} + 4} =$ **$\tfrac{1}{8}$**
+
+> [!question] Example 3
+> (a) $\lim_{x\to2} \frac{x^{2} + x - 6}{x - 2}$
+> (b) $\lim_{x\to-1} \frac{x^{3} + 1}{x + 1}$
+> (c) $\lim_{x\to7} \frac{\sqrt{x + 2} - 3}{x - 7}$
+> (d) $\lim_{x\to3} \frac{\frac{1}{x} - \tfrac{1}{3}}{x - 3}$
+
+> [!hint]- For (b) and (d)
+> (b) $x^{3} + 1 = (x + 1)(x^{2} - x + 1)$.
+> (d) $\frac{1}{x} - \tfrac{1}{3} = \frac{3 - x}{3x}$.
+
+> [!answer]- Check
+> (a) $\frac{(x + 3)(x - 2)}{x - 2} \to$ **$5$**
+> (b) $x^{2} - x + 1 \to$ **$3$**
+> (c) $\frac{x - 7}{(x - 7)\left(\sqrt{x + 2} + 3\right)} \to$ **$\tfrac{1}{6}$**
+> (d) $\frac{3 - x}{3x(x - 3)} = -\frac{1}{3x} \to$ **$-\tfrac{1}{9}$**. Watch the minus: $3 - x$ is $-(x - 3)$.
+
+## Trig limits
+
+> [!key] Learn these two
+> $\lim_{x\to0} \frac{\sin x}{x} =$ **$1$**
+> $\lim_{x\to0} \frac{1 - \cos x}{x} =$ **$0$**
+
+The angle and the bottom have to **match**. Make them match, then fix what you changed.
+
+**Example 4 (worked).** $\lim_{x\to0} \frac{\sin(7x)}{x} = \lim7 \cdot\left[\frac{\sin(7x)}{7x}\right] =$ **$7$**
+
+> [!question] Example 5
+> (a) $\lim_{x\to0} \frac{\sin(2x)}{5x}$
+> (b) $\lim_{x\to0} \frac{\tan x}{x}$
+> (c) $\lim_{x\to0} \frac{\sin(4x)}{\sin(6x)}$
+
+> [!answer]- Check
+> (a) **$\tfrac{2}{5}$**
+> (b) $\left[\frac{\sin x}{x}\right] \cdot\left[\frac{1}{\cos x}\right] \to$ **$1$**
+> (c) $\left[\frac{\sin4x}{4x}\right] \cdot\left[\frac{6x}{\sin6x}\right] \cdot\tfrac{4}{6} \to$ **$\tfrac{2}{3}$**
 
 ## Squeeze Theorem
 
-If g(x) ≤ f(x) ≤ h(x) near a, and g and h both go to L, then f does too. Classic: x²·sin(1/x) is trapped between −x² and x², so its limit at 0 is **0**.
-=== Unit 1 Limits/Continuity and the IVT
-## Continuous at x = a means three things
+> [!question] Fill in the gaps
+> If $g(x) \le f(x) \le h(x)$ near a, and $g$ and $h$ have the ______ limit $L$, then the limit of $f$ is ______ .
 
-1. f(a) exists
-2. lim x→a f(x) exists (left = right)
-3. They're **equal**
+> [!answer]- Check
+> **same** · **$L$**
 
-On a free-response question, write all three with the actual numbers.
+> [!question] Example 6
+> Find $\lim_{x\to0} x^{2} \cdot\cos\left(\frac{1}{x}\right)$. Show the squeeze.
+
+> [!answer]- Check
+> Cosine is always between $-1$ and 1, so $-x^{2} \le x^{2}\cos\left(\frac{1}{x}\right) \le x^{2}$. Both ends go to 0, so the limit is **$0$**.
+=== Unit 1 Limits and Continuity/Notes 3, Continuity and the IVT
+> [!question] Warm up
+> $\lim_{x\to4} \frac{x^{2} - 16}{x - 4}$
+
+> [!answer]- Check
+> $x + 4 \to$ **$8$**
+
+## Continuous at a point
+
+> [!question] Fill in the gaps
+> $f$ is continuous at a when: (1) ______ exists, (2) ______ exists, and (3) they're ______ .
+
+> [!answer]- Check
+> **$f(a)$** · **$\lim_{x\to a} f(x)$** · **equal**
 
 ![[discontinuities.svg|Know these three by sight]]
 
-## Making a piecewise function continuous
+> [!question] Fill in the gaps
+> A hole is called ______ , because you can fix it with one point. A jump and an asymptote can't be fixed.
 
-> f(x) = x² + k for x < 2, and 3x + 1 for x ≥ 2. Find k.
-> Left: 4 + k. Right: 7. Set them equal: **k = 3**.
+> [!answer]- Check
+> **removable**
 
-## Limits at infinity (horizontal asymptotes)
+**Example 1 (worked).** $f(x) = x^{2} + k$ for $x < 2$, and $3x + 1$ for $x \ge2$. Find $k$ so $f$ is continuous.
 
-Compare the *fastest-growing* terms:
+- From the left: $4 + k$. From the right, and $f(2)$ itself: 7.
+- $4 + k = 7$, so **$k = 3$**
 
-| Top vs. bottom | Limit as x→∞ |
-|---|---|
-| Bottom grows faster | 0 |
-| Same power | Ratio of the leading coefficients |
-| Top grows faster | ∞ or −∞ |
+> [!question] Example 2
+> $f(x) = \frac{x^{2} - 9}{x - 3}$ for $x \ne3$, and $f(3) = c$. Which $c$ makes $f$ continuous?
 
-Growth, slow to fast: **ln x, then powers of x, then eˣ**.
+> [!answer]- Check
+> The limit is $3 + 3 = 6$, so **$c = 6$**
 
-> **Trap:** (3x)/√(x² + 1). As x→∞ it's 3. As x→**−∞** it's **−3**, because √(x²) = |x|. A function can have two horizontal asymptotes.
+> [!question] Example 3
+> $f(x) = \frac{x - 2}{x^{2} - 4}$. Find and name each discontinuity.
 
-## Intermediate Value Theorem (IVT)
+> [!answer]- Check
+> The bottom is $(x - 2)(x + 2)$. At **$x = 2$**, it cancels: a **removable** hole, at height $\tfrac{1}{4}$. At **$x = -2$**, nothing cancels: a **vertical asymptote**.
 
-If f is **continuous** on [a, b] and N is between f(a) and f(b), then f(c) = N for some c in between.
+## Intermediate Value Theorem
 
-> *Reading speed R is differentiable, R(8) = 150 and R(10) = 162. Must R(c) = 155 for some c?*
->
-> **Full-credit answer:** "R is differentiable, so R is **continuous** on [8, 10]. R(8) = 150 < **155** < 162 = R(10). By the **IVT**, there's a c in (8, 10) with R(c) = 155."
+> [!key] IVT
+> If $f$ is **continuous on [a, b]** and $N$ is **between $f(a)$ and $f(b)$**, then $f(c) = N$ for some $c$ in $(a,\, b)$.
 
-Graders say the usual reason for losing this point is not *saying* that it's continuous, or not showing that 155 is **between** the two values.
-=== Unit 1 Limits/Practice and Answers
-Cover the answers. Do them with a pencil.
+**Example 4 (worked).** Show that $x^{3} + x = 5$ has a solution between 1 and 2.
 
-1. lim x→2 of (x² + x − 6)/(x − 2)
-2. lim x→0 of sin(3x)/(4x)
-3. lim x→∞ of (5x² − 1)/(2x² + 7x)
-4. lim x→−∞ of (2x)/√(9x² + 4)
-5. lim x→1⁻ of 1/(x − 1)
-6. For which k is f(x) = kx + 2 (x ≤ 1), x² + 4 (x > 1) continuous?
-7. f is continuous, f(0) = −3, f(4) = 5. What must be true?
-8. lim x→4 of (x − 4)/(√x − 2)
+1. Let $f(x) = x^{3} + x$. It's a polynomial, so it's **continuous** on [1, 2].
+2. $f(1) = 2$ and $f(2) = 10$.
+3. **$2 < 5 < 10$**, so by the **IVT** there's a $c$ in $(1,\, 2)$ with $f(c) = 5$.
 
-## Answers
+Each of those three lines earns something. The word *continuous* is the one people forget.
 
-1. (x + 3)(x − 2)/(x − 2) → **5**
-2. (3/4)·[sin(3x)/(3x)] → **3/4**
-3. Same power: **5/2**
-4. √(9x²) = 3|x| = −3x when x is negative: 2x/(−3x) = **−2/3**
-5. The bottom is a tiny negative number: **−∞**
-6. k + 2 = 5, so **k = 3**
-7. By the IVT, f(c) = 0 (or any value from −3 to 5) somewhere in (0, 4)
-8. Factor the top: (√x − 2)(√x + 2). → **4**
+> [!question] Example 5
+> The temperature $T$ in an oven is a differentiable function of time, with $T(0) = 25$ and $T(6) = 180$. Must $T$ equal 100 at some time? Give a reason.
 
-## Common mistakes
+> [!answer]- Check
+> **Yes.** $T$ is differentiable, so it's continuous on [0, 6]. $T(0) = 25 < 100 < 180 = T(6)$. By the IVT, $T(c) = 100$ for some $c$ in $(0,\, 6)$.
 
-- Stopping at 0/0 and writing "DNE". It means *do more work*.
-- Dropping "lim" too soon. Keep writing lim x→a until you've plugged in.
-- Writing "= ∞/∞". Never put that in an answer; graders take it as wrong notation.
-- Confusing f(2) with the limit at 2
+> [!mistake] What's wrong?
+> "$f(1) = -2$ and $f(4) = 3$, so $f(c) = 0$ for some $c$."
+
+> [!answer]- Check
+> It never says $f$ is **continuous**. With a jump, $f$ could skip right over 0.
+=== Unit 1 Limits and Continuity/Notes 4, Limits and Infinity
+> [!question] Warm up
+> Is $f(x) = \frac{|x|}{x}$ continuous at 0?
+
+> [!answer]- Check
+> No. The left limit is $-1$, the right limit is 1, and $f(0)$ doesn't exist.
+
+## Vertical asymptotes
+
+> [!question] Fill in the gaps
+> There's a vertical asymptote where the bottom is ______ and the top is ______ after you've cancelled.
+
+> [!answer]- Check
+> **zero** · **not zero**
+
+**Example 1 (worked).** $\lim_{x\to3^{-}} \frac{x}{x - 3}$
+
+Try 2.99: the top is about 3, and the bottom is a tiny *negative* number. So it's **$-\infty$**.
+
+> [!question] Example 2
+> (a) $\lim_{x\to3^{+}} \frac{x}{x - 3}$
+> (b) $\lim_{x\to1} \frac{1}{(x - 1)^{2}}$
+> (c) $\lim_{x\to0^{+}} \ln x$
+
+> [!answer]- Check
+> (a) **$\infty$**
+> (b) **$\infty$**, since the square makes both sides positive
+> (c) **$-\infty$**
+
+## Limits at infinity
+
+These are the **horizontal asymptotes**. Only the fastest-growing term on the top and bottom matters.
+
+> [!question] Fill in the gaps
+> Bottom grows faster: the limit is ______ .
+> Same power: the limit is the ______ .
+> Top grows faster: it goes to ______ .
+
+> [!answer]- Check
+> **$0$** · **ratio of the leading coefficients** · **$\infty$ or $-\infty$**
+
+> [!key] Who wins, slowest to fastest
+> $\ln x$ · powers of $x$ · exponentials like $e^{x}$
+
+> [!question] Example 3
+> As $x \to\infty$: (a) $\frac{4x^{2} - x}{3x^{2} + 5}$ (b) $\frac{7x + 1}{x^{2} - 2}$ (c) $\frac{x^{5}}{e^{x}}$ (d) $\frac{2 + 3e^{x}}{5 - e^{x}}$
+
+> [!hint]- For (d)
+> Divide the top and bottom by $e^{x}$.
+
+> [!answer]- Check
+> (a) **$\tfrac{4}{3}$**
+> (b) **$0$**
+> (c) **$0$**
+> (d) **$-3$**
+
+## The trap at $-\infty$
+
+**Example 4 (worked).** $f(x) = \frac{3x}{\sqrt{x^{2} + 1}}$
+
+- As $x \to\infty$, $\sqrt{x^{2}}$ is $x$, so the limit is **$3$**
+- As $x \to-\infty$, $\sqrt{x^{2}}$ is $|x| =$ **$-x$**, so the limit is **$-3$**
+
+One function, two horizontal asymptotes.
+
+> [!question] Example 5
+> (a) $\lim_{x\to-\infty} \frac{\sqrt{4x^{2} + 9}}{x - 1}$
+> (b) $\lim_{x\to-\infty} \frac{2 + 3e^{x}}{5 - e^{x}}$
+
+> [!answer]- Check
+> (a) The top is about $2|x| = -2x$, so **$-2$**.
+> (b) $e^{x} \to0$ on this side, so **$\tfrac{2}{5}$**. Compare it with Example 3(d): the same function, a different end.
+=== Unit 1 Limits and Continuity/Practice
+**No calculator.** Pencil first, then check.
+
+> [!question] 1.
+> $\lim_{x\to-3} \frac{x^{2} + 5x + 6}{x + 3}$
+
+> [!answer]- Check
+> $\frac{(x + 2)(x + 3)}{x + 3} \to$ **$-1$**
+
+> [!question] 2.
+> $\lim_{x\to9} \frac{x - 9}{\sqrt{x} - 3}$
+
+> [!answer]- Check
+> $x - 9 = \left(\sqrt{x} - 3\right)\left(\sqrt{x} + 3\right) \to$ **$6$**
+
+> [!question] 3.
+> $\lim_{x\to0} \frac{\sin(3x)}{4x}$
+
+> [!answer]- Check
+> **$\tfrac{3}{4}$**
+
+> [!question] 4.
+> $\lim_{x\to0} \frac{1 - \cos^{2} x}{x^{2}}$
+
+> [!answer]- Check
+> The top is $\sin^{2} x$, so $\left(\frac{\sin x}{x}\right)^{2} \to$ **$1$**
+
+> [!question] 5.
+> $\lim_{x\to\infty} \frac{6x^{3} - x}{2x^{3} + 9x^{2}}$
+
+> [!answer]- Check
+> **$3$**
+
+> [!question] 6.
+> $\lim_{x\to-\infty} \frac{2x}{\sqrt{9x^{2} + 4}}$
+
+> [!answer]- Check
+> $\frac{2x}{-3x} \to$ **$-\tfrac{2}{3}$**
+
+> [!question] 7.
+> $\lim_{x\to2^{-}} \frac{x + 1}{x - 2}$
+
+> [!answer]- Check
+> 3 over a tiny negative: **$-\infty$**
+
+> [!question] 8.
+> $\lim_{h\to0} \frac{(5 + h)^{2} - 25}{h}$
+
+> [!answer]- Check
+> $10 + h \to$ **$10$**. It's the derivative of $x^{2}$ at 5, which is Unit 2.
+
+> [!question] 9. Two unknowns
+> $f(x) = ax + 1$ for $x < 1$, equals 4 at $x = 1$, and $x^{2} + b$ for $x > 1$. Find a and $b$ so $f$ is continuous.
+
+> [!answer]- Check
+> a $+1 = 4$, so **$a = 3$**. $1 + b = 4$, so **$b = 3$**.
+
+> [!question] 10. True or false? Explain.
+> If $f(2) = 6$, then $\lim_{x\to2} f(x) = 6$.
+
+> [!answer]- Check
+> **False.** The graph could be heading somewhere else, with a single dot at $(2,\, 6)$. It's only true if $f$ is continuous at 2.
+
+> [!question] 11. True or false? Explain.
+> A function can cross its horizontal asymptote.
+
+> [!answer]- Check
+> **True.** It only says what happens far out. $\frac{\sin x}{x}$ crosses $y = 0$ again and again.
+
+> [!question] 12. From a table
+> $f$ is continuous, with $f(0) = 4$, $f(2) = -1$, $f(5) = -3$ and $f(7) = 6$. What's the *smallest* number of zeros $f$ can have on [0, 7]?
+
+> [!answer]- Check
+> **2.** There's one between 0 and 2 and one between 5 and 7, by the IVT. Between 2 and 5 it might never reach 0.
+=== Unit 1 Limits and Continuity/Quiz, 15 Points
+**20 minutes. No calculator. Notes closed.** The solutions show where each point comes from. Only count what's on your paper.
+
+> [!question] 1. (2 points each)
+> (a) $\lim_{x\to4} \frac{x^{2} - 3x - 4}{x - 4}$
+> (b) $\lim_{x\to0} \frac{\sqrt{x + 25} - 5}{x}$
+> (c) $\lim_{x\to\infty} \frac{5 - 2x^{2}}{3x^{2} + x}$
+
+> [!answer]- Solutions
+> (a) 1 point for $(x - 4)(x + 1)$, 1 point for **$5$**
+> (b) 1 point for the conjugate, 1 point for **$\tfrac{1}{10}$**
+> (c) 1 point for comparing the $x^{2}$ terms, 1 point for **$-\tfrac{2}{3}$**
+
+> [!question] 2. (4 points)
+> $f(x) = \frac{x^{2} - 1}{x - 1}$ for $x \ne1$, and $f(1) = 5$.
+> (a) Find $\lim_{x\to1} f(x)$. (b) Is $f$ continuous at 1? Use the definition. (c) What kind of discontinuity is it?
+
+> [!answer]- Solutions
+> (a) 1 point: **$2$**
+> (b) 1 point for "no", 1 point for the reason: **the limit is 2, but $f(1) = 5$, and they aren't equal**
+> (c) 1 point: **removable**
+
+> [!question] 3. (3 points)
+> $W$ is a continuous function with $W(1) = 12$ and $W(8) = 3$. Must there be a time $c$ in $(1,\, 8)$ with $W(c) = 7$? Give a reason.
+
+> [!answer]- Solutions
+> 1 point for saying $W$ is **continuous on [1, 8]**
+> 1 point for **$3 < 7 < 12$**
+> 1 point for **yes, by the IVT**
+
+> [!question] 4. (2 points)
+> Find every horizontal asymptote of $y = \frac{4x + 1}{\sqrt{x^{2} + 3}}$.
+
+> [!answer]- Solutions
+> 1 point for **$y = 4$**, 1 point for **$y = -4$**
+
+**13 to 15:** on to Unit 2. **10 to 12:** redo what you missed tomorrow. **Under 10:** go back to the Examples and cover the answers.
 === Unit 2 Derivatives/Notes 1, Derivatives and Differentiability
 **How to use these notes.** Where there's a gap, fill it in on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours.
 
 ## Average rate, then instant rate
 
-A ball has rolled **t²** meters after t seconds. Its *average* speed from t = 3 to a bit later:
+A ball has rolled **$t^{2}$** meters after $t$ seconds. Its *average* speed from $t = 3$ to a bit later:
 
 | From 3 to | Work | Average speed |
 |---|---|---|
-| 4 | (16 − 9)/1 | 7 |
-| 3.5 | (12.25 − 9)/0.5 | 6.5 |
-| 3.1 | (9.61 − 9)/0.1 | 6.1 |
-| 3.01 | (9.0601 − 9)/0.01 | 6.01 |
+| 4 | $\frac{16 - 9}{1}$ | 7 |
+| 3.5 | $\frac{12.25 - 9}{0.5}$ | 6.5 |
+| 3.1 | $\frac{9.61 - 9}{0.1}$ | 6.1 |
+| 3.01 | $\frac{9.0601 - 9}{0.01}$ | 6.01 |
 
 > [!question] Fill in the gaps
 > The speeds are heading for ______ . Each one is 6 plus the ______ .
 
 > [!answer]- Check
-> **6**, and the **gap**. With a gap of h: [(3 + h)² − 9]/h = (6h + h²)/h = 6 + h. As h shrinks to 0, that leaves 6.
+> **$6$**, and the **gap**. With a gap of $h$: $\frac{(3 + h)^{2} - 9}{h} = \frac{6h + h^{2}}{h} = 6 + h$. As $h$ shrinks to 0, that leaves 6.
 
 ![[tangent.svg|The red line through two points swings toward the green line, which touches at one]]
 
 > [!key] Definition of the derivative
-> f ′(x) = lim h→0 of **[f(x + h) − f(x)] / h**
+> $f'(x) = \lim_{h\to0}$ of **$\frac{f(x + h) - f(x)}{h}$**
 > It's the slope of the tangent line, and the instant rate of change. Learn this one by heart.
 
 > [!question] Fill in the gaps
 > The fraction is the slope of the ______ line. After the limit, it's the slope of the ______ line.
-> Putting h = 0 straight in always gives ______ , so you must ______ first.
+> Putting $h = 0$ straight in always gives ______ , so you must ______ first.
 
 > [!answer]- Check
-> **secant**, **tangent**, **0/0**, **simplify**.
+> **secant**, **tangent**, **$\tfrac{0}{0}$**, **simplify**.
 
 ## Using the definition
 
-**Example 1 (worked).** f(x) = x² − 4x. Find f ′(x) from the definition.
+**Example 1 (worked).** $f(x) = x^{2} - 4x$. Find $f'(x)$ from the definition.
 
-1. Write it: [(x + h)² − 4(x + h) − (x² − 4x)] / h
-2. Multiply out: [x² + 2xh + h² − 4x − 4h − x² + 4x] / h
-3. Everything without an h cancels: [2xh + h² − 4h] / h
-4. Divide by h: 2x + h − 4
-5. Let h → 0: **f ′(x) = 2x − 4**
+1. Write it: $\frac{(x + h)^{2} - 4(x + h) - (x^{2} - 4x)}{h}$
+2. Multiply out: $\frac{x^{2} + 2xh + h^{2} - 4x - 4h - x^{2} + 4x}{h}$
+3. Everything without an $h$ cancels: $\frac{2xh + h^{2} - 4h}{h}$
+4. Divide by $h$: $2x + h - 4$
+5. Let $h \to0$: **$f'(x) = 2x - 4$**
 
-*Step 3 is your check. If a term with no h is left over, there's a sign mistake in step 2.*
+*Step 3 is your check. If a term with no $h$ is left over, there's a sign mistake in step 2.*
 
 > [!question] Example 2
-> f(x) = 3x² + x. Use the definition.
+> $f(x) = 3x^{2} + x$. Use the definition.
 
 > [!answer]- Check
-> [3(x + h)² + (x + h) − 3x² − x]/h = [6xh + 3h² + h]/h = 6x + 3h + 1 → **6x + 1**
+> $\frac{3(x + h)^{2} + (x + h) - 3x^{2} - x}{h} = \frac{6xh + 3h^{2} + h}{h} = 6x + 3h + 1 \to$ **$6x + 1$**
 
 > [!question] Example 3
-> f(x) = 1/x. Use the definition.
+> $f(x) = \frac{1}{x}$. Use the definition.
 
 > [!hint]- Fractions inside a fraction
-> Put 1/(x + h) − 1/x over the common denominator x(x + h) first.
+> Put $\frac{1}{x + h} - \frac{1}{x}$ over the common denominator $x(x + h)$ first.
 
 > [!answer]- Check
-> 1/(x + h) − 1/x = [x − (x + h)] / [x(x + h)] = −h / [x(x + h)]
-> Divide by h: −1/[x(x + h)] → **−1/x²**
+> $\frac{1}{x + h} - \frac{1}{x} = \frac{x - (x + h)}{x(x + h)} = -\frac{h}{x(x + h)}$
+> Divide by $h$: $-\frac{1}{x(x + h)} \to$ **$-\frac{1}{x^{2}}$**
 
 > [!question] Example 4. Read the limit backwards
-> lim h→0 of [√(9 + h) − 3] / h is some f ′(a). What are f and a? Then find it.
+> $\lim_{h\to0} \frac{\sqrt{9 + h} - 3}{h}$ is some $f'(a)$. What are $f$ and a? Then find it.
 
 > [!hint]- To find it
-> Multiply top and bottom by √(9 + h) + 3.
+> Multiply top and bottom by $\sqrt{9 + h} + 3$.
 
 > [!answer]- Check
-> **f(x) = √x and a = 9**, since √9 = 3.
-> [(9 + h) − 9] / [h(√(9 + h) + 3)] = 1/(√(9 + h) + 3) → **1/6**
+> **$f(x) = \sqrt{x}$ and $a = 9$**, since $\sqrt{9} = 3$.
+> $\frac{(9 + h) - 9}{h\left(\sqrt{9 + h} + 3\right)} = \frac{1}{\sqrt{9 + h} + 3} \to$ **$\tfrac{1}{6}$**
 
 ## Tangent lines
 
 > [!question] Fill in the gaps
-> A line needs a ______ and a ______ . For the tangent at x = a, those are ______ and ______ .
+> A line needs a ______ and a ______ . For the tangent at $x = a$, those are ______ and ______ .
 
 > [!answer]- Check
-> **point**, **slope**, **(a, f(a))**, **f ′(a)**. So: y − f(a) = f ′(a)(x − a)
+> **point**, **slope**, **$(a,\, f(a))$**, **$f'(a)$**. So: $y - f(a) = f'(a)(x - a)$
 
-**Example 5 (worked).** Tangent to f(x) = x² − 4x at x = 3.
+**Example 5 (worked).** Tangent to $f(x) = x^{2} - 4x$ at $x = 3$.
 
-- Point: f(3) = 9 − 12 = −3
-- Slope: f ′(3) = 2(3) − 4 = 2
-- Line: **y + 3 = 2(x − 3)**. *Stop there. On the exam you don't need to rearrange it.*
+- Point: $f(3) = 9 - 12 = -3$
+- Slope: $f'(3) = 2(3) - 4 = 2$
+- Line: **$y + 3 = 2(x - 3)$**. *Stop there. On the exam you don't need to rearrange it.*
 
 > [!question] Example 6
-> Where on f(x) = x² − 4x is the tangent parallel to y = 6x + 1? Write that tangent line.
+> Where on $f(x) = x^{2} - 4x$ is the tangent parallel to $y = 6x + 1$? Write that tangent line.
 
 > [!answer]- Check
-> Parallel means equal slopes: 2x − 4 = 6, so x = 5. Point (5, 5). Line: **y − 5 = 6(x − 5)**
+> Parallel means equal slopes: $2x - 4 = 6$, so $x = 5$. Point $(5,\, 5)$. Line: **$y - 5 = 6(x - 5)$**
 
 ## When there's no derivative
 
@@ -206,113 +494,120 @@ A ball has rolled **t²** meters after t seconds. Its *average* speed from t = 3
 > **Break:** the function isn't ______ there.
 
 > [!answer]- Check
-> **different numbers** · **+∞** and **−∞** · **the same infinity** · **continuous**
+> **different numbers** · **$+\infty$** and **$-\infty$** · **the same infinity** · **continuous**
 
 > [!key] Differentiable means continuous
-> If f ′(a) exists, then f is continuous at a.
+> If $f'(a)$ exists, then $f$ is continuous at a.
 > The other way round is **not** always true: a corner is continuous, with no derivative.
 
 > [!question] Example 7
-> What happens at x = 0? (a) y = |x|  (b) y = x^(2/3)  (c) y = x^(1/3)  (d) y = 1/x
+> What happens at $x = 0$? (a) $y = |x|$
+> (b) $y = x^{2/3}$
+> (c) $y = x^{1/3}$
+> (d) $y = \frac{1}{x}$
 
 > [!hint]- For (b) and (c)
-> The slopes are 2/(3·x^(1/3)) and 1/(3·x^(2/3)). What *sign* is each, just left of 0?
+> The slopes are $\frac{2}{3 \cdot x^{1/3}}$ and $\frac{1}{3 \cdot x^{2/3}}$. What *sign* is each, just left of 0?
 
 > [!answer]- Check
-> (a) **corner**, slopes −1 and 1. (b) **cusp**, −∞ on the left and +∞ on the right. (c) **vertical tangent**, +∞ on both sides. (d) **break**.
+> (a) **corner**, slopes $-1$ and 1. (b) **cusp**, $-\infty$ on the left and $+\infty$ on the right. (c) **vertical tangent**, $+\infty$ on both sides. (d) **break**.
 
-**Example 8.** f(x) = x² + x for x ≤ 1, and ax + b for x > 1. Find a and b so f is differentiable at 1.
+**Example 8.** $f(x) = x^{2} + x$ for $x \le1$, and $ax + b$ for $x > 1$. Find a and $b$ so $f$ is differentiable at 1.
 
 > [!question] Fill in the gaps, then solve
-> Two things must match at x = 1: the ______ and the ______ .
+> Two things must match at $x = 1$: the ______ and the ______ .
 
 > [!answer]- Check
 > **Heights** and **slopes**.
-> Slopes: 2(1) + 1 = 3, so **a = 3**. Heights: 2 = 3 + b, so **b = −1**.
+> Slopes: $2(1) + 1 = 3$, so **$a = 3$**. Heights: $2 = 3 + b$, so **$b = -1$**.
 
 > [!mistake] What's missing?
-> "The slopes match at x = 1, so f is differentiable at x = 1."
+> "The slopes match at $x = 1$, so $f$ is differentiable at $x = 1$."
 
 > [!answer]- Check
 > **Continuity.** Two pieces can be equally steep and still not meet. Check the heights first, and say so in your answer.
 === Unit 2 Derivatives/Notes 2, Derivative Rules
 > [!question] Warm up
-> Write the definition of f ′(x) without looking.
+> Write the definition of $f'(x)$ without looking.
 
 > [!answer]- Check
-> lim h→0 of [f(x + h) − f(x)] / h
+> $\lim_{h\to0} \frac{f(x + h) - f(x)}{h}$
 
 ## The rules
 
-From the definition, x² gives 2x and x³ gives 3x². The same steps work for any power.
+From the definition, $x^{2}$ gives $2x$ and $x^{3}$ gives $3x^{2}$. The same steps work for any power.
 
 > [!question] Fill in the gaps
-> **Constant:** (c)′ = ______
-> **Power:** (xⁿ)′ = ______
-> **Constant multiple:** (c·f)′ = ______
-> **Sum:** (f + g)′ = ______
+> **Constant:** $(c)' =$ ______
+> **Power:** $(x^{n})' =$ ______
+> **Constant multiple:** $(c \cdot f)' =$ ______
+> **Sum:** $(f + g)' =$ ______
 
 > [!answer]- Check
-> **0** · **n·xⁿ⁻¹** · **c·f ′** · **f ′ + g′**
+> **$0$** · **$n \cdot x^{n-1}$** · **$c \cdot f'$** · **$f' + g'$**
 
-**Why does the power come down?** (x + h)⁴ is four brackets multiplied. To get exactly one h, take it from one of the **4** brackets and take x from the other **3**. That gives 4x³h. Terms with more h's still have an h after dividing, so they vanish.
+**Why does the power come down?** $(x + h)^{4}$ is four brackets multiplied. To get exactly one $h$, take it from one of the **$4$** brackets and take $x$ from the other **$3$**. That gives $4x^{3}h$. Terms with more h's still have an $h$ after dividing, so they vanish.
 
 > [!key] Rewrite first
 > The power rule only works on powers. Before anything else:
-> √x = x^(1/2)  ·  ∛x = x^(1/3)  ·  5/x³ = 5x⁻³  ·  split up (a + b)/x
+> $\sqrt{x} = x^{1/2}$
+> ∛$x = x^{1/3}$
+> $\frac{5}{x^{3}} = 5x^{-3}$
+> split up $\frac{a + b}{x}$
 
 ## Finding derivatives
 
 **Example 1 (worked).**
 
-(a) y = 5x⁴ − 3x² + 8
-y′ = **20x³ − 6x**
+(a) $y = 5x^{4} - 3x^{2} + 8$
+$y' =$ **$20x^{3} - 6x$**
 
-(b) y = 2/x³ = 2x⁻³
-y′ = −6x⁻⁴ = **−6/x⁴**. *One less than −3 is −4.*
+(b) $y = \frac{2}{x^{3}} = 2x^{-3}$
+$y' = -6x^{-4} =$ **$-\frac{6}{x^{4}}$**. *One less than $-3$ is $-4$.*
 
-(c) y = 6∛x = 6x^(1/3)
-y′ = 2x^(−2/3) = **2 / x^(2/3)**
+(c) $y = 6$∛$x = 6x^{1/3}$
+$y' = 2x^{-2/3} =$ **$\frac{2}{x^{2/3}}$**
 
-(d) y = (x³ − 4x)/x² = x − 4x⁻¹
-y′ = 1 + 4x⁻² = **1 + 4/x²**
+(d) $y = \frac{x^{3} - 4x}{x^{2}} = x - 4x^{-1}$
+$y' = 1 + 4x^{-2} =$ **$1 + \frac{4}{x^{2}}$**
 
 > [!question] Example 2
-> (a) y = x⁵/5 − 2x + π²
-> (b) y = 4√x − 1/(2x)
-> (c) y = (2x − 3)²
-> (d) y = x²·√x
+> (a) $y = \frac{x^{5}}{5} - 2x + \pi^{2}$
+> (b) $y = 4\sqrt{x} - \frac{1}{2x}$
+> (c) $y = (2x - 3)^{2}$
+> (d) $y = x^{2} \cdot\sqrt{x}$
 
 > [!hint]- Rewrite each one
-> (a) π² is just a number. (b) 1/(2x) is ½·x⁻¹. (c) Multiply it out. (d) Add the powers.
+> (a) $\pi^{2}$ is just a number.
+> (b) $\frac{1}{2x}$ is $\tfrac{1}{2} \cdot x^{-1}$. (c) Multiply it out. (d) Add the powers.
 
 > [!answer]- Check
-> (a) **x⁴ − 2**
-> (b) **2/√x + 1/(2x²)**
-> (c) 4x² − 12x + 9 → **8x − 12**
-> (d) x^(5/2) → **(5/2)·x^(3/2)**
+> (a) **$x^{4} - 2$**
+> (b) **$\frac{2}{\sqrt{x}} + \frac{1}{2x^{2}}$**
+> (c) $4x^{2} - 12x + 9 \to$ **$8x - 12$**
+> (d) $x^{5/2} \to$ **$\tfrac{5}{2} \cdot x^{3/2}$**
 
 ## Horizontal tangents
 
 > [!question] Example 3
-> Find the *points* where y = 2x³ − 3x² − 12x + 5 has a horizontal tangent.
+> Find the *points* where $y = 2x^{3} - 3x^{2} - 12x + 5$ has a horizontal tangent.
 
 > [!hint]- Horizontal means...
-> slope 0. Solve y′ = 0, then find each y from the *original* equation.
+> slope 0. Solve $y' = 0$, then find each $y$ from the *original* equation.
 
 > [!answer]- Check
-> y′ = 6x² − 6x − 12 = 6(x − 2)(x + 1) = 0, so x = 2 and x = −1.
-> Points: **(2, −15) and (−1, 12)**
+> $y' = 6x^{2} - 6x - 12 = 6(x - 2)(x + 1) = 0$, so $x = 2$ and $x = -1$.
+> Points: **$(2,\, -15)$ and $(-1,\, 12)$**
 
 ## Higher derivatives
 
-The derivative of f ′ is the **second derivative**, f ″ or d²y/dx².
+The derivative of $f'$ is the **second derivative**, $f''$ or $\frac{d^{2}y}{dx^{2}}$.
 
 > [!question] Example 4
-> y = x⁴ − 2x³ + 5x. Find y′, y″ and y‴.
+> $y = x^{4} - 2x^{3} + 5x$. Find $y'$, $y''$ and y‴.
 
 > [!answer]- Check
-> y′ = 4x³ − 6x² + 5 · y″ = 12x² − 12x · y‴ = 24x − 12
+> $y' = 4x^{3} - 6x^{2} + 5 \cdot y'' = 12x^{2} - 12x \cdot y''' = 24x - 12$
 
 ## Motion on a line
 
@@ -324,323 +619,335 @@ The derivative of f ′ is the **second derivative**, f ″ or d²y/dx².
 > [!answer]- Check
 > **position** · **velocity** · **absolute value** · **the same**
 
-**Example 5.** s(t) = t³ − 6t² + 9t, in meters, for t ≥ 0 seconds.
+**Example 5.** $s(t) = t^{3} - 6t^{2} + 9t$, in meters, for $t \ge0$ seconds.
 
 > [!question] Do each part
-> (a) Find v(t) and a(t).
+> (a) Find $v(t)$ and $a(t)$.
 > (b) When is the object at rest?
-> (c) Which way is it moving at t = 2? Give a reason.
-> (d) At t = 2.5, is it speeding up or slowing down? Give a reason.
+> (c) Which way is it moving at $t = 2$? Give a reason.
+> (d) At $t = 2.5$, is it speeding up or slowing down? Give a reason.
 
 > [!answer]- Check
-> (a) **v = 3t² − 12t + 9** and **a = 6t − 12**
-> (b) 3(t − 1)(t − 3) = 0 → **t = 1 and t = 3 seconds**
-> (c) **Left**, because v(2) = −3 is negative.
-> (d) **Slowing down**, because v(2.5) = −2.25 and a(2.5) = 3 have *opposite signs*.
+> (a) **$v = 3t^{2} - 12t + 9$** and **$a = 6t - 12$**
+> (b) $3(t - 1)(t - 3) = 0 \to$ **$t = 1$ and $t = 3$ seconds**
+> (c) **Left**, because $v(2) = -3$ is negative.
+> (d) **Slowing down**, because $v(2.5) = -2.25$ and $a(2.5) = 3$ have *opposite signs*.
 
 The reason is worth points of its own. "Slowing down" with no reason gets no credit.
 
 ## A table instead of a formula
 
-W(t) is the water in a leaking tank, in liters, after t minutes.
+$W(t)$ is the water in a leaking tank, in liters, after $t$ minutes.
 
-| t | 0 | 4 | 10 | 12 |
+| $t$ | 0 | 4 | 10 | 12 |
 |---|---|---|---|---|
-| W | 80 | 68 | 41 | 35 |
+| $W$ | 80 | 68 | 41 | 35 |
 
 > [!question] Example 6
-> (a) Estimate W ′(7). Show the work, with units.
+> (a) Estimate $W'(7)$. Show the work, with units.
 > (b) Say what it means in one sentence.
 
 > [!answer]- Check
-> (a) (41 − 68)/(10 − 4) = **−4.5 liters per minute**
-> (b) "**At t = 7 minutes**, the **amount of water** is **decreasing** at about **4.5 liters per minute**." Say when, what, which way, and how fast.
+> (a) $\frac{41 - 68}{10 - 4} =$ **$-4.5$ liters per minute**
+> (b) "**At $t = 7$ minutes**, the **amount of water** is **decreasing** at about **4.5 liters per minute**." Say when, what, which way, and how fast.
 
 > [!mistake] What went wrong?
-> "The derivative of 3ˣ is x·3ˣ⁻¹."
+> "The derivative of $3^{x}$ is $x \cdot3^{x-1}$."
 
 > [!answer]- Check
-> The power rule needs the variable in the **base**, like x³. Here it's in the **exponent**. That's a different rule, in Notes 4.
+> The power rule needs the variable in the **base**, like $x^{3}$. Here it's in the **exponent**. That's a different rule, in Notes 4.
 === Unit 2 Derivatives/Notes 3, Product and Quotient Rules
 > [!question] Warm up
-> Differentiate 7x⁴ − 3/x.
+> Differentiate $7x^{4} - \frac{3}{x}$.
 
 > [!answer]- Check
-> 28x³ + 3/x²
+> $28x^{3} + \frac{3}{x^{2}}$
 
 ## The product rule
 
-Can you just multiply the two derivatives? **Test it** on x · x², which is x³.
+Can you just multiply the two derivatives? **Test it** on $x \cdot x^{2}$, which is $x^{3}$.
 
 > [!question] Fill in the gaps
-> The true derivative of x³ is ______ . Multiplying the derivatives gives 1 · 2x = ______ . So the idea is ______ .
+> The true derivative of $x^{3}$ is ______ . Multiplying the derivatives gives $1 \cdot2x =$ ______ . So the idea is ______ .
 
 > [!answer]- Check
-> **3x²**, **2x**, **wrong**.
+> **$3x^{2}$**, **$2x$**, **wrong**.
 
-Here's what really happens. A rectangle has sides f and g, and both grow a little:
+Here's what really happens. A rectangle has sides $f$ and $g$, and both grow a little:
 
 ![[product-strips.svg|Two strips of new area, and a corner too small to matter]]
 
 > [!key] Product rule
-> (f·g)′ = **f ′·g + f·g′**
+> $(f \cdot g)' =$ **$f' \cdot g + f \cdot g'$**
 > One strip for each side that grows.
 
-**Example 1 (worked).** y = (2x³ − 1)(x² + 4)
+**Example 1 (worked).** $y = (2x^{3} - 1)(x^{2} + 4)$
 
-- f = 2x³ − 1 and f ′ = 6x²
-- g = x² + 4 and g′ = 2x
-- y′ = **6x²(x² + 4) + (2x³ − 1)(2x)**
+- $f = 2x^{3} - 1$ and $f' = 6x^{2}$
+- $g = x^{2} + 4$ and $g' = 2x$
+- $y' =$ **$6x^{2}(x^{2} + 4) + (2x^{3} - 1)(2x)$**
 
 > [!question] Example 2
-> y = √x·(x² − 6)
+> $y = \sqrt{x} \cdot(x^{2} - 6)$
 
 > [!answer]- Check
-> **(x² − 6)/(2√x) + √x·(2x)**. You can leave it like that.
+> **$\frac{x^{2} - 6}{2\sqrt{x}} + \sqrt{x} \cdot(2x)$**. You can leave it like that.
 
 ## The quotient rule
 
-If q = f/g, then q·g = f. Use the product rule on that and solve for q′:
+If $q = \frac{f}{g}$, then $q \cdot g = f$. Use the product rule on that and solve for $q'$:
 
 > [!key] Quotient rule
-> (f/g)′ = **(f ′·g − f·g′) / g²**
+> $\frac{f}{g}$′ $=$ **$\frac{f' \cdot g - f \cdot g'}{g^{2}}$**
 > The order matters, because of the minus.
 
-**Example 3 (worked).** y = (3x − 1)/(x² + 2)
+**Example 3 (worked).** $y = \frac{3x - 1}{x^{2} + 2}$
 
-- f = 3x − 1 and f ′ = 3
-- g = x² + 2 and g′ = 2x
-- y′ = [3**(**x² + 2**)** − **(**3x − 1**)**(2x)] / (x² + 2)²
-- Top: 3x² + 6 − 6x² + 2x, so y′ = **(−3x² + 2x + 6)/(x² + 2)²**
+- $f = 3x - 1$ and $f' = 3$
+- $g = x^{2} + 2$ and $g' = 2x$
+- $y' =$ [3**(**$x^{2} + 2$**)** − **(**$3x - 1$**)**$(2x)$] / $(x^{2} + 2)^{2}$
+- Top: $3x^{2} + 6 - 6x^{2} + 2x$, so $y' =$ **$\frac{-3x^{2} + 2x + 6}{(x^{2} + 2)^{2}}$**
 
 *Those brackets are where most points are lost. The minus has to reach both terms.*
 
 > [!question] Example 4
-> (a) y = x/(x + 1)  (b) y = x²/(2x − 5)
+> (a) $y = \frac{x}{x + 1}$
+> (b) $y = \frac{x^{2}}{2x - 5}$
 
 > [!answer]- Check
-> (a) [(x + 1) − x]/(x + 1)² = **1/(x + 1)²**
-> (b) [2x(2x − 5) − x²·2]/(2x − 5)² = **(2x² − 10x)/(2x − 5)²**
+> (a) $\frac{(x + 1) - x}{(x + 1)^{2}} =$ **$\frac{1}{(x + 1)^{2}}$**
+> (b) $\frac{2x(2x - 5) - x^{2} \cdot2}{(2x - 5)^{2}} =$ **$\frac{2x^{2} - 10x}{(2x - 5)^{2}}$**
 
 > [!question] Example 5
-> Find the tangent line to y = (x² + 2)/(x − 1) at x = 2.
+> Find the tangent line to $y = \frac{x^{2} + 2}{x - 1}$ at $x = 2$.
 
 > [!answer]- Check
-> Point: y = 6/1 = 6.
-> Slope: [2x(x − 1) − (x² + 2)]/(x − 1)² at x = 2 is (4 − 6)/1 = −2.
-> Line: **y − 6 = −2(x − 2)**
+> Point: $y = \tfrac{6}{1} = 6$.
+> Slope: $\frac{2x(x - 1) - (x^{2} + 2)}{(x - 1)^{2}}$ at $x = 2$ is $\frac{4 - 6}{1} = -2$.
+> Line: **$y - 6 = -2(x - 2)$**
 
 ## Do you even need a rule?
 
 > [!question] Sort these: power rule, product rule or quotient rule?
-> (a) 5/x²  (b) (x² + 1)/x  (c) x/(x² + 1)  (d) (x + 2)(x − 2)  (e) x²·eˣ
+> (a) $\frac{5}{x^{2}}$
+> (b) $\frac{x^{2} + 1}{x}$
+> (c) $\frac{x}{x^{2} + 1}$
+> (d) $(x + 2)(x - 2)$
+> (e) $x^{2} \cdot e^{x}$
 
 > [!answer]- Check
-> (a) **Power:** 5x⁻². (b) **Power:** split into x + x⁻¹. (c) **Quotient.** You can't split a sum on the *bottom*. (d) **Power:** it's x² − 4. (e) **Product.**
+> (a) **Power:** $5x^{-2}$. (b) **Power:** split into $x + x^{-1}$. (c) **Quotient.** You can't split a sum on the *bottom*. (d) **Power:** it's $x^{2} - 4$. (e) **Product.**
 
 ## From a table
 
 No formulas this time. It's one of the most common AP questions.
 
-| x | f | f ′ | g | g′ |
+| $x$ | $f$ | $f'$ | $g$ | $g'$ |
 |---|---|---|---|---|
-| 2 | 3 | −2 | 4 | 5 |
+| 2 | 3 | $-2$ | 4 | 5 |
 
-**Example 6, part (a) worked.** h = f·g. Find h′(2).
+**Example 6, part (a) worked.** $h = f \cdot g$. Find $h'(2)$.
 
-- Rule in letters: h′ = f ′g + fg′
-- Then numbers: (−2)(4) + (3)(5) = **7**
+- Rule in letters: $h' = f'g$ + fg′
+- Then numbers: $(-2)(4) + (3)(5) =$ **$7$**
 
 > [!question] Parts (b), (c) and (d)
-> (b) k = f/g. Find k′(2).
-> (c) m = x²·f. Find m′(2).
-> (d) n = f/x. Find n′(2).
+> (b) $k = \frac{f}{g}$. Find $k'(2)$.
+> (c) $m = x^{2} \cdot f$. Find $m'(2)$.
+> (d) $n = \frac{f}{x}$. Find $n'(2)$.
 
 > [!hint]- For (c) and (d)
-> x² and x are functions too. At x = 2, x² is 4 and its derivative 2x is 4.
+> $x^{2}$ and $x$ are functions too. At $x = 2$, $x^{2}$ is 4 and its derivative $2x$ is 4.
 
 > [!answer]- Check
-> (b) [(−2)(4) − (3)(5)]/4² = **−23/16**
-> (c) 2x·f + x²·f ′ = 4(3) + 4(−2) = **4**
-> (d) (f ′·x − f·1)/x² = (−4 − 3)/4 = **−7/4**
+> (b) $\frac{(-2)(4) - (3)(5)}{4^{2}} =$ **$-\tfrac{23}{16}$**
+> (c) $2x \cdot f + x^{2} \cdot f' = 4(3) + 4(-2) =$ **$4$**
+> (d) $\frac{f' \cdot x - f \cdot1}{x^{2}} = \frac{-4 - 3}{4} =$ **$-\tfrac{7}{4}$**
 === Unit 2 Derivatives/Notes 4, Trig, Exponentials and Logs
 > [!question] Warm up
-> If f(1) = 2, f ′(1) = 5, g(1) = 3 and g′(1) = −1, find (f·g)′(1).
+> If $f(1) = 2$, $f'(1) = 5$, $g(1) = 3$ and $g'(1) = -1$, find $(f \cdot g)'(1)$.
 
 > [!answer]- Check
-> 5·3 + 2·(−1) = **13**
+> $5 \cdot3 + 2 \cdot(-1) =$ **$13$**
 
 ## Sine and cosine
 
 ![[sine-slopes.svg|Top: sin x with its slope marked. Bottom: those slopes, plotted.]]
 
 > [!question] Fill in the gaps
-> The slopes of sin x go 1, 0, −1, 0, 1. That's the graph of ______ .
-> Just after x = 0, cos x is going ______ , so its derivative needs a ______ sign.
+> The slopes of $\sin x$ go 1, 0, $-1$, 0, 1. That's the graph of ______ .
+> Just after $x = 0$, $\cos x$ is going ______ , so its derivative needs a ______ sign.
 
 > [!answer]- Check
-> **cos x** · **down** · **minus**
+> **$\cos x$** · **down** · **minus**
 
 > [!key] Learn these six
-> (sin x)′ = cos x  ·  (cos x)′ = −sin x
-> (tan x)′ = sec² x  ·  (cot x)′ = −csc² x
-> (sec x)′ = sec x tan x  ·  (csc x)′ = −csc x cot x
-> The ones that start with **c** have the minus.
+> $(\sin x)' = \cos x$
+> $(\cos x)' = -\sin x$
+> $(\tan x)' = \sec^{2} x$
+> $(\cot x)' = -\csc^{2} x$
+> $(\sec x)' = \sec x \tan x$
+> $(\csc x)' = -\csc x \cot x$
+> The ones that start with **$c$** have the minus.
 
-> [!question] Example 1. Show where tan comes from
-> Use the quotient rule on sin x / cos x.
+> [!question] Example 1. Show where $\tan$ comes from
+> Use the quotient rule on $\frac{\sin x}{\cos x}$.
 
 > [!answer]- Check
-> [cos x·cos x − sin x·(−sin x)]/cos² x = (cos² x + sin² x)/cos² x = 1/cos² x = **sec² x**
+> $\frac{\cos x \cdot\cos x - \sin x \cdot(-\sin x)}{\cos^{2} x} = \frac{\cos^{2} x + \sin^{2} x}{\cos^{2} x} = \frac{1}{\cos^{2} x} =$ **$\sec^{2} x$**
 
 ## Exponentials and logs
 
-The definition on aˣ gives aˣ · (aʰ − 1)/h. The second part has no x, so it's just a number:
+The definition on $a^{x}$ gives $a^{x}$ · $\frac{a^{h} - 1}{h}$. The second part has no $x$, so it's just a number:
 
 | Base | That number |
 |---|---|
 | 2 | 0.693 |
-| **e = 2.718...** | **1** |
+| **$e = 2.718\dots$** | **$1$** |
 | 3 | 1.099 |
 
 > [!question] Fill in the gaps
 > For base e, the slope always equals the ______ . For any other base, multiply by ______ .
 
 > [!answer]- Check
-> **height** · **ln a**. (ln 2 = 0.693 and ln 3 = 1.099.)
+> **height** · **$\ln a$**. ($\ln2 = 0.693$ and $\ln3 = 1.099$.)
 
 > [!key] And these four
-> (eˣ)′ = eˣ  ·  (aˣ)′ = aˣ·ln a  ·  (ln x)′ = 1/x  ·  (log_a x)′ = 1/(x·ln a)
+> $(e^{x})' = e^{x}$
+> $(a^{x})' = a^{x} \cdot\ln a$
+> $(\ln x)' = \frac{1}{x}$
+> (log_a $x$)′ $= \frac{1}{x \cdot\ln a}$
 
 ## Finding derivatives
 
-**Example 2 (worked).** y = 4 cos x − 3eˣ + 2 ln x
+**Example 2 (worked).** $y = 4 \cos x - 3e^{x} + 2 \ln x$
 
-y′ = **−4 sin x − 3eˣ + 2/x**
+$y' =$ **$-4 \sin x - 3e^{x} + \frac{2}{x}$**
 
 > [!question] Example 3
-> (a) y = x²·sin x
-> (b) y = eˣ/x
-> (c) y = x·ln x
-> (d) y = 5ˣ + x⁵
-> (e) y = sec x·tan x
+> (a) $y = x^{2} \cdot\sin x$
+> (b) $y = \frac{e^{x}}{x}$
+> (c) $y = x \cdot\ln x$
+> (d) $y = 5^{x} + x^{5}$
+> (e) $y = \sec x \cdot\tan x$
 
 > [!answer]- Check
-> (a) **2x sin x + x² cos x**
-> (b) (eˣ·x − eˣ)/x² = **eˣ(x − 1)/x²**
-> (c) 1·ln x + x·(1/x) = **ln x + 1**
-> (d) **5ˣ ln 5 + 5x⁴**. Two different rules!
-> (e) **sec x tan² x + sec³ x**
+> (a) **$2x \sin x + x^{2} \cos x$**
+> (b) $\frac{e^{x} \cdot x - e^{x}}{x^{2}} =$ **$\frac{e^{x}(x - 1)}{x^{2}}$**
+> (c) $1 \cdot\ln x + x \cdot\frac{1}{x} =$ **$\ln x + 1$**
+> (d) **$5^{x} \ln5 + 5x^{4}$**. Two different rules!
+> (e) **$\sec x \tan^{2} x + \sec^{3} x$**
 
 > [!question] Example 4
-> Where on [0, 2π] does y = x + 2 cos x have a horizontal tangent?
+> Where on $[0,\, 2\pi]$ does $y = x + 2 \cos x$ have a horizontal tangent?
 
 > [!answer]- Check
-> 1 − 2 sin x = 0 → sin x = 1/2 → **x = π/6 and 5π/6**
+> $1 - 2 \sin x = 0 \to\sin x = \tfrac{1}{2} \to$ **$x = \frac{\pi}{6}$ and $\frac{5\pi}{6}$**
 
 > [!question] Example 5
-> Find the tangent line to y = x·eˣ at x = 1.
+> Find the tangent line to $y = x \cdot e^{x}$ at $x = 1$.
 
 > [!answer]- Check
-> Point (1, e). y′ = eˣ + x·eˣ, so the slope is 2e. Line: **y − e = 2e(x − 1)**
+> Point $(1,\, e)$. $y' = e^{x} + x \cdot e^{x}$, so the slope is $2e$. Line: **$y - e = 2e(x - 1)$**
 
 > [!question] Example 6. Limits in disguise
-> (a) lim h→0 of [e^(2 + h) − e²]/h  (b) lim h→0 of cos(π/2 + h)/h
+> (a) $\lim_{h\to0} \frac{e^{2 + h} - e^{2}}{h}$
+> (b) $\lim_{h\to0} \frac{\cos\left(\frac{\pi}{2} + h\right)}{h}$
 
 > [!hint]- For (b)
-> cos(π/2) = 0, so "− 0" is hiding on the top.
+> $\cos\left(\frac{\pi}{2}\right) = 0$, so "$-0$" is hiding on the top.
 
 > [!answer]- Check
-> (a) f = eˣ at 2: **e²**. (b) f = cos x at π/2: −sin(π/2) = **−1**
+> (a) $f = e^{x}$ at 2: **$e^{2}$**. (b) $f = \cos x$ at $\frac{\pi}{2}$: $-\sin\left(\frac{\pi}{2}\right) =$ **$-1$**
 
 > [!question] Example 7
-> Find the 49th derivative of sin x.
+> Find the 49th derivative of $\sin x$.
 
 > [!hint]- Don't do 49 of them
 > Do five and look for the pattern.
 
 > [!answer]- Check
-> sin → cos → −sin → −cos → sin. It repeats every **4**. 49 = 4·12 + 1, so it's the same as the first: **cos x**
+> $\sin\to\cos\to-\sin\to-\cos\to$ sin. It repeats every **$4$**. $49 = 4 \cdot12 + 1$, so it's the same as the first: **$\cos x$**
 
 > [!warning] Not yet
-> sin(2x), e^(3x) and ln(x²) have something *inside*. These rules alone give the wrong answer. They need the chain rule, in Unit 3.
+> $\sin(2x)$, $e^{3x}$ and $\ln(x^{2})$ have something *inside*. These rules alone give the wrong answer. They need the chain rule, in Unit 3.
 === Unit 2 Derivatives/Practice 1, Finding Derivatives
 **No calculator.** Do all twelve on paper, then check. Aim for under 20 minutes. If you miss one, the answer says where to look.
 
 > [!question] 1.
-> y = 7x³ − x + 4
+> $y = 7x^{3} - x + 4$
 
 > [!answer]- Check
-> **21x² − 1** (Notes 2)
+> **$21x^{2} - 1$** (Notes 2)
 
 > [!question] 2.
-> y = 3/x² + 2√x
+> $y = \frac{3}{x^{2}} + 2\sqrt{x}$
 
 > [!answer]- Check
-> **−6/x³ + 1/√x** (Notes 2, rewrite first)
+> **$-\frac{6}{x^{3}} + \frac{1}{\sqrt{x}}$** (Notes 2, rewrite first)
 
 > [!question] 3.
-> y = (x − 2)(x + 5)
+> $y = (x - 2)(x + 5)$
 
 > [!answer]- Check
-> x² + 3x − 10 → **2x + 3** (Notes 2)
+> $x^{2} + 3x - 10 \to$ **$2x + 3$** (Notes 2)
 
 > [!question] 4.
-> y = (4x³ − x²)/x
+> $y = \frac{4x^{3} - x^{2}}{x}$
 
 > [!answer]- Check
-> 4x² − x → **8x − 1** (Notes 3, do you need a rule?)
+> $4x^{2} - x \to$ **$8x - 1$** (Notes 3, do you need a rule?)
 
 > [!question] 5.
-> y = x³·eˣ
+> $y = x^{3} \cdot e^{x}$
 
 > [!answer]- Check
-> **3x²·eˣ + x³·eˣ** (Notes 3)
+> **$3x^{2} \cdot e^{x} + x^{3} \cdot e^{x}$** (Notes 3)
 
 > [!question] 6.
-> y = (1 − x)/(1 + x)
+> $y = \frac{1 - x}{1 + x}$
 
 > [!answer]- Check
-> [−(1 + x) − (1 − x)]/(1 + x)² = **−2/(1 + x)²**. Got 0 or −2x on top? Look at your brackets.
+> $\frac{-(1 + x) - (1 - x)}{(1 + x)^{2}} =$ **$-\frac{2}{(1 + x)^{2}}$**. Got 0 or $-2x$ on top? Look at your brackets.
 
 > [!question] 7.
-> y = sin x·cos x
+> $y = \sin x \cdot\cos x$
 
 > [!answer]- Check
-> **cos² x − sin² x** (Notes 4)
+> **$\cos^{2} x - \sin^{2} x$** (Notes 4)
 
 > [!question] 8.
-> y = ln x / x²
+> $y = \frac{\ln x}{x^{2}}$
 
 > [!answer]- Check
-> [(1/x)·x² − ln x·2x]/x⁴ = (x − 2x ln x)/x⁴ = **(1 − 2 ln x)/x³**
+> $\frac{\frac{1}{x} \cdot x^{2} - \ln x \cdot2x}{x^{4}} = \frac{x - 2x \ln x}{x^{4}} =$ **$\frac{1 - 2 \ln x}{x^{3}}$**
 
 > [!question] 9.
-> y = tan x / x
+> $y = \frac{\tan x}{x}$
 
 > [!answer]- Check
-> **(x·sec² x − tan x)/x²**
+> **$\frac{x \cdot\sec^{2} x - \tan x}{x^{2}}$**
 
 > [!question] 10.
-> y = x·2ˣ
+> $y = x \cdot2^{x}$
 
 > [!answer]- Check
-> **2ˣ + x·2ˣ·ln 2** (Notes 4)
+> **$2^{x} + x \cdot2^{x} \cdot\ln2$** (Notes 4)
 
 > [!question] 11.
-> Find y″ if y = x·sin x.
+> Find $y''$ if $y = x \cdot\sin x$.
 
 > [!answer]- Check
-> y′ = sin x + x cos x. y″ = cos x + cos x − x sin x = **2 cos x − x sin x**
+> $y' = \sin x + x \cos x$. $y'' = \cos x + \cos x - x \sin x =$ **$2 \cos x - x \sin x$**
 
 > [!question] 12. Three things multiplied
-> y = x²·eˣ·sin x
+> $y = x^{2} \cdot e^{x} \cdot\sin x$
 
 > [!hint]- Think of a box
 > Three sides grow, one at a time.
 
 > [!answer]- Check
-> **2x·eˣ sin x + x²·eˣ sin x + x²·eˣ cos x**
+> **$2x \cdot e^{x} \sin x + x^{2} \cdot e^{x} \sin x + x^{2} \cdot e^{x} \cos x$**
 
 **10 or more right:** go to Practice 2. **Fewer:** do the ones you missed again tomorrow, without looking.
 === Unit 2 Derivatives/Practice 2, Tables, Reasons and Graphs
@@ -648,162 +955,162 @@ The questions here are about *understanding*. Write full reasons, because that's
 
 ## Part A: from a table
 
-| x | f | f ′ | g | g′ |
+| $x$ | $f$ | $f'$ | $g$ | $g'$ |
 |---|---|---|---|---|
-| 1 | 2 | 3 | −1 | 4 |
-| 3 | 5 | −2 | 2 | 1 |
+| 1 | 2 | 3 | $-1$ | 4 |
+| 3 | 5 | $-2$ | 2 | 1 |
 
 > [!question] 1.
-> h = f·g. Find h′(1).
+> $h = f \cdot g$. Find $h'(1)$.
 
 > [!answer]- Check
-> 3(−1) + 2(4) = **5**
+> $3(-1) + 2(4) =$ **$5$**
 
 > [!question] 2.
-> k = g/f. Find k′(3).
+> $k = \frac{g}{f}$. Find $k'(3)$.
 
 > [!answer]- Check
-> (g′f − g·f ′)/f² = [1·5 − 2·(−2)]/25 = **9/25**. Here *g* is on top.
+> $\frac{g'f - g \cdot f'}{f^{2}} = \frac{1 \cdot5 - 2 \cdot(-2)}{25} =$ **$\tfrac{9}{25}$**. Here *$g$* is on top.
 
 > [!question] 3.
-> p = f + x·g. Find p′(3).
+> $p = f + x \cdot g$. Find $p'(3)$.
 
 > [!answer]- Check
-> f ′ + (1·g + x·g′) = −2 + 2 + 3·1 = **3**
+> $f' + (1 \cdot g + x \cdot g') = -2 + 2 + 3 \cdot1 =$ **$3$**
 
 > [!question] 4.
-> Use the tangent line to f at x = 3 to estimate f(3.1).
+> Use the tangent line to $f$ at $x = 3$ to estimate $f(3.1)$.
 
 > [!answer]- Check
-> y = 5 − 2(x − 3), so f(3.1) ≈ 5 − 0.2 = **4.8**
+> $y = 5 - 2(x - 3)$, so $f(3.1) \approx5 - 0.2 =$ **$4.8$**
 
-## Part B: true or false? Explain.
+## Part $B$: true or false? Explain.
 
 > [!question] 5.
-> If f is continuous at 2, then f is differentiable at 2.
+> If $f$ is continuous at 2, then $f$ is differentiable at 2.
 
 > [!answer]- Check
-> **False.** |x − 2| is continuous at 2 but has a corner there.
+> **False.** $|x - 2|$ is continuous at 2 but has a corner there.
 
 > [!question] 6.
-> If f ′(2) exists, then lim x→2 of f(x) = f(2).
+> If $f'(2)$ exists, then $\lim_{x\to2} f(x) = f(2)$.
 
 > [!answer]- Check
 > **True.** Differentiable means continuous, and that limit is what continuous means.
 
 > [!question] 7.
-> If f ′(x) = g′(x) for every x, then f = g.
+> If $f'(x) = g'(x)$ for every $x$, then $f = g$.
 
 > [!answer]- Check
-> **False.** x² and x² + 5 have the same derivative. They can differ by a constant.
+> **False.** $x^{2}$ and $x^{2} + 5$ have the same derivative. They can differ by a constant.
 
 > [!question] 8.
-> If f has a vertical tangent at a, then f isn't continuous at a.
+> If $f$ has a vertical tangent at a, then $f$ isn't continuous at a.
 
 > [!answer]- Check
-> **False.** ∛x has a vertical tangent at 0 and is continuous there.
+> **False.** ∛$x$ has a vertical tangent at 0 and is continuous there.
 
-## Part C: corners and joins
+## Part $C$: corners and joins
 
 > [!question] 9.
-> f(x) = |x − 1| + x². Is it differentiable at x = 1? Give a reason.
+> $f(x) = |x - 1| + x^{2}$. Is it differentiable at $x = 1$? Give a reason.
 
 > [!hint]- Get rid of the bars
-> For x < 1, |x − 1| = 1 − x.
+> For $x < 1$, $|x - 1| = 1 - x$.
 
 > [!answer]- Check
-> **No.** From the left the slope is −1 + 2 = 1. From the right it's 1 + 2 = 3. They're different, so there's a **corner**.
+> **No.** From the left the slope is $-1 + 2 = 1$. From the right it's $1 + 2 = 3$. They're different, so there's a **corner**.
 
 > [!question] 10.
-> f(x) = x³ for x ≤ 2, and kx² + c for x > 2. Find k and c so f is differentiable at 2.
+> $f(x) = x^{3}$ for $x \le2$, and $kx^{2} + c$ for $x > 2$. Find $k$ and $c$ so $f$ is differentiable at 2.
 
 > [!answer]- Check
-> Slopes: 12 = 4k, so **k = 3**. Heights: 8 = 12 + c, so **c = −4**.
+> Slopes: $12 = 4k$, so **$k = 3$**. Heights: $8 = 12 + c$, so **$c = -4$**.
 
-## Part D: in words
+## Part $D$: in words
 
 > [!question] 11.
-> C(x) is the cost, in dollars, of making x kilograms of soap. Explain C′(50) = 4.
+> $C(x)$ is the cost, in dollars, of making $x$ kilograms of soap. Explain $C'(50) = 4$.
 
 > [!answer]- Check
 > "When 50 kg have been made, the cost is **increasing by about 4 dollars per kilogram**." It's *not* the cost of 50 kg, and it's not the average cost.
 
 > [!question] 12.
-> A plant's height H, in cm, on day t:
-> H(0) = 3, H(2) = 7, H(5) = 16, H(9) = 20. Estimate H′(4), with units.
+> A plant's height H, in cm, on day $t$:
+> $H(0) = 3$, $H(2) = 7$, $H(5) = 16$, $H(9) = 20$. Estimate $H'(4)$, with units.
 
 > [!answer]- Check
-> 4 lies between 2 and 5: (16 − 7)/(5 − 2) = **3 cm per day**
+> 4 lies between 2 and 5: $\frac{16 - 7}{5 - 2} =$ **3 cm per day**
 === Unit 2 Derivatives/Quiz, 20 Points
 **25 minutes. No calculator. Close your notes.** Write your work as if someone will mark it. Then mark it yourself with [[Quiz Solutions]], point by point.
 
 **1.** (2 points each) Find the derivative.
 
-(a) y = 6x³ − 2/x
+(a) $y = 6x^{3} - \frac{2}{x}$
 
-(b) y = x⁴·ln x
+(b) $y = x^{4} \cdot\ln x$
 
-(c) y = eˣ/(x + 2)
+(c) $y = \frac{e^{x}}{x + 2}$
 
-(d) y = 3 sec x − π
+(d) $y = 3 \sec x - \pi$
 
-**2.** (3 points) Use the **definition** of the derivative to find f ′(x) for f(x) = 2x² − x.
+**2.** (3 points) Use the **definition** of the derivative to find $f'(x)$ for $f(x) = 2x^{2} - x$.
 
-**3.** (3 points) Find the equation of the tangent line to y = x + sin x at x = π.
+**3.** (3 points) Find the equation of the tangent line to $y = x + \sin x$ at $x = \pi$.
 
-**4.** (3 points) f(x) = ax² + 1 for x ≤ 1, and 4x + b for x > 1. Find a and b so that f is differentiable at x = 1.
+**4.** (3 points) $f(x) = ax^{2} + 1$ for $x \le1$, and $4x + b$ for $x > 1$. Find a and $b$ so that $f$ is differentiable at $x = 1$.
 
-**5.** (3 points) A particle moves on a line with position s(t) = t³ − 9t² + 24t for t ≥ 0.
+**5.** (3 points) A particle moves on a line with position $s(t) = t^{3} - 9t^{2} + 24t$ for $t \ge0$.
 
 (a) When is the particle at rest?
 
-(b) At t = 2.5, is it speeding up or slowing down? Give a reason.
+(b) At $t = 2.5$, is it speeding up or slowing down? Give a reason.
 === Unit 2 Derivatives/Quiz Solutions
 Only give yourself a point if it's *on your paper*. "I knew that" doesn't count on the real exam either.
 
 ## Question 1 (8 points)
 
-(a) **18x² + 2/x²**
+(a) **$18x^{2} + \frac{2}{x^{2}}$**
 - 1 point for each term
 
-(b) **4x³·ln x + x³**
+(b) **$4x^{3} \cdot\ln x + x^{3}$**
 - 1 point for using the product rule
-- 1 point for the answer. x⁴·(1/x) is fine for the second term.
+- 1 point for the answer. $x^{4} \cdot\frac{1}{x}$ is fine for the second term.
 
-(c) [eˣ(x + 2) − eˣ]/(x + 2)² = **eˣ(x + 1)/(x + 2)²**
+(c) $\frac{e^{x}(x + 2) - e^{x}}{(x + 2)^{2}} =$ **$\frac{e^{x}(x + 1)}{(x + 2)^{2}}$**
 - 1 point for using the quotient rule
 - 1 point for the answer. You don't have to simplify.
 
-(d) **3 sec x tan x**
-- 1 point for sec x tan x
-- 1 point for π becoming 0
+(d) **$3 \sec x \tan x$**
+- 1 point for $\sec x \tan x$
+- 1 point for $\pi$ becoming 0
 
 ## Question 2 (3 points)
 
-- 1 point: [2(x + h)² − (x + h) − (2x² − x)]/h
-- 1 point: simplifies to 4x + 2h − 1
-- 1 point: h → 0 gives **4x − 1**
+- 1 point: $\frac{2(x + h)^{2} - (x + h) - (2x^{2} - x)}{h}$
+- 1 point: simplifies to $4x + 2h - 1$
+- 1 point: $h \to0$ gives **$4x - 1$**
 
 *Used the power rule? That's 0 points, even with the right answer. It said "definition".*
 
 ## Question 3 (3 points)
 
-- 1 point: the point is (π, π), since sin π = 0
-- 1 point: y′ = 1 + cos x, which is 1 − 1 = 0 at π
-- 1 point: the line is **y = π**
+- 1 point: the point is $(\pi,\, \pi)$, since $\sin\pi= 0$
+- 1 point: $y' = 1 + \cos x$, which is $1 - 1 = 0$ at $\pi$
+- 1 point: the line is **$y = \pi$**
 
 ## Question 4 (3 points)
 
-- 1 point: slopes match, 2a = 4
-- 1 point: heights match, a + 1 = 4 + b
-- 1 point: **a = 2 and b = −1**
+- 1 point: slopes match, $2a = 4$
+- 1 point: heights match, a $+1 = 4 + b$
+- 1 point: **$a = 2$ and $b = -1$**
 
 ## Question 5 (3 points)
 
-(a) v = 3t² − 18t + 24 = 3(t − 2)(t − 4)
-- 1 point: **t = 2 and t = 4**
+(a) $v = 3t^{2} - 18t + 24 = 3(t - 2)(t - 4)$
+- 1 point: **$t = 2$ and $t = 4$**
 
-(b) v(2.5) = −2.25 and a(2.5) = 6(2.5) − 18 = −3
+(b) $v(2.5) = -2.25$ and $a(2.5) = 6(2.5) - 18 = -3$
 - 1 point: finding both signs
 - 1 point: **speeding up, because velocity and acceleration have the same sign**
 
@@ -819,711 +1126,2980 @@ Only give yourself a point if it's *on your paper*. "I knew that" doesn't count 
 === Unit 2 Derivatives/One-Page Summary
 For looking things up, after the notes.
 
-| f | f ′ |
+| $f$ | $f'$ |
 |---|---|
-| xⁿ | n·xⁿ⁻¹ |
+| $x^{n}$ | $n \cdot x^{n-1}$ |
 | constant | 0 |
-| eˣ | eˣ |
-| aˣ | aˣ · ln a |
-| ln x | 1/x |
-| sin x | cos x |
-| cos x | −sin x |
-| tan x | sec² x |
-| cot x | −csc² x |
-| sec x | sec x tan x |
-| csc x | −csc x cot x |
+| $e^{x}$ | $e^{x}$ |
+| $a^{x}$ | $a^{x} \cdot\ln a$ |
+| $\ln x$ | $\frac{1}{x}$ |
+| $\sin x$ | $\cos x$ |
+| $\cos x$ | $-\sin x$ |
+| $\tan x$ | $\sec^{2} x$ |
+| $\cot x$ | $-\csc^{2} x$ |
+| $\sec x$ | $\sec x \tan x$ |
+| $\csc x$ | $-\csc x \cot x$ |
 
-**Pattern:** the ones that start with "c" have a minus sign.
+**Pattern:** the ones that start with "$c$" have a minus sign.
 
 ## Product rule
 
-(f·g)′ = **f ′·g + f·g′**
+$(f \cdot g)' =$ **$f' \cdot g + f \cdot g'$**
 
-> (x²·sin x)′ = 2x·sin x + x²·cos x
+> $(x^{2} \cdot\sin x)' = 2x \cdot\sin x + x^{2} \cdot\cos x$
 
 ## Quotient rule
 
-(f/g)′ = **(f ′·g − f·g′) / g²** ("low d-high minus high d-low, over low squared")
+$\frac{f}{g}$′ $=$ **$\frac{f' \cdot g - f \cdot g'}{g^{2}}$** ("low $d$-high minus high $d$-low, over low squared")
 
-> (x/(x + 1))′ = (1·(x + 1) − x·1)/(x + 1)² = **1/(x + 1)²**
+> $\frac{x}{x + 1}$′ $= \frac{1 \cdot(x + 1) - x \cdot1}{(x + 1)^{2}} =$ **$\frac{1}{(x + 1)^{2}}$**
 
 ## Rewrite before you differentiate
 
-- √x = x^(1/2), so the derivative is 1/(2√x)
-- 5/x³ = 5x⁻³, so the derivative is −15x⁻⁴
-- (x² + 1)/x = x + x⁻¹. No quotient rule needed!
+- $\sqrt{x} = x^{1/2}$, so the derivative is $\frac{1}{2\sqrt{x}}$
+- $\frac{5}{x^{3}} = 5x^{-3}$, so the derivative is $-15x^{-4}$
+- $\frac{x^{2} + 1}{x} = x + x^{-1}$. No quotient rule needed!
 
 ## With a table instead of a formula
 
-> f(3) = 2, f ′(3) = 5, g(3) = −1, g′(3) = 4. Find (fg)′(3).
-> f ′g + fg′ = 5(−1) + 2(4) = **3**
+> $f(3) = 2$, $f'(3) = 5$, $g(3) = -1$, $g'(3) = 4$. Find (fg)′(3).
+> $f'g$ + fg′ $= 5(-1) + 2(4) =$ **$3$**
 
 These come up every year. Write the rule first, then the numbers.
-=== Unit 3 Chain Rule and Friends/The Chain Rule
-For a function inside a function: **derivative of the outside (leave the inside alone), times derivative of the inside.**
+=== Unit 3 Chain, Inverse and Implicit/Notes 1, The Chain Rule
+> [!question] Warm up
+> Multiply out $(3x + 1)^{2}$ and differentiate it.
 
-[f(g(x))]′ = **f ′(g(x)) · g′(x)**
+> [!answer]- Check
+> $9x^{2} + 6x + 1 \to$ **$18x + 6$**. Keep that answer. You'll need it in a moment.
 
-> y = (x² + 1)⁵. Outside: ( )⁵. Inside: x² + 1.
-> y′ = 5(x² + 1)⁴ · 2x = **10x(x² + 1)⁴**
+## Why there's an extra piece
 
-> y = sin(3x²) → cos(3x²)·6x
->
-> y = e^(x² − 4x) → e^(x² − 4x) · **(2x − 4)**. Keep the parentheses!
->
-> y = ln(5x + 2) → 5/(5x + 2)
->
-> y = sin²x = (sin x)² → 2 sin x cos x
+The power rule alone would give $2(3x + 1) = 6x + 2$. The truth is $18x + 6$, which is **3 times** as much.
 
-## Chains inside chains
+> [!question] Think
+> Where does the 3 come from?
 
-> y = cos³(2x) = [cos(2x)]³
-> y′ = 3[cos(2x)]² · (−sin(2x)) · 2 = **−6 cos²(2x) sin(2x)**
+> [!answer]- Check
+> From the inside. When $x$ grows by a little, $3x + 1$ grows **three times** as much, so everything after it changes three times as fast.
 
-Work from the outside in, one layer at a time.
+Think of gears. If gear A turns gear B 3 times as fast, and $B$ turns C 2 times as fast, then A turns C 6 times as fast. **Rates multiply.**
+
+> [!key] Chain rule
+> $[f(g(x))]' =$ **$f'(g(x)) \cdot g'(x)$**
+> Derivative of the outside with the inside *left alone*, times the derivative of the inside.
+> Or: $\frac{dy}{dx} = \frac{dy}{du} \cdot\frac{du}{dx}$
+
+**Example 1 (worked).** $y = (x^{2} - 5)^{4}$
+
+- Outside: $()^{4}$. Inside: $x^{2} - 5$.
+- $y' = 4(x^{2} - 5)^{3} \cdot2x =$ **$8x(x^{2} - 5)^{3}$**
+
+> [!question] Example 2. Name the outside and the inside first
+> (a) $y = \sin(4x)$
+> (b) $y = e^{x^{2} + 3x}$
+> (c) $y = \ln(7x - 2)$
+> (d) $y = \sqrt{1 + x^{3}}$
+> (e) $y = \tan^{2} x$
+
+> [!hint]- For (e)
+> $\tan^{2} x$ means $(\tan x)^{2}$. So what's the outside?
+
+> [!answer]- Check
+> (a) **$4 \cos(4x)$**
+> (b) **$(2x + 3) \cdot e^{x^{2} + 3x}$**
+> (c) **$\frac{7}{7x - 2}$**
+> (d) **$\frac{3x^{2}}{2\sqrt{1 + x^{3}}}$**
+> (e) **$2 \tan x \cdot\sec^{2} x$**
+
+> [!key] Shortcuts worth knowing
+> $(e^{u})' = e^{u} \cdot u'$
+> $(\ln u)' = \frac{u'}{u}$
+> $(\sin u)' = \cos u \cdot u'$
+
+## Three layers
+
+**Example 3 (worked).** $y = \cos^{3}(2x)$, which is $[\cos(2x)]^{3}$
+
+1. Outside, the cube: $3[\cos(2x)]^{2}$
+2. Middle, the cosine: $-\sin(2x)$
+3. Inside: 2
+4. Multiply: **$-6 \cos^{2}(2x) \sin(2x)$**
+
+> [!question] Example 4
+> (a) $y = e^{\sin5x}$
+> (b) $y = \ln(\cos(x^{2}))$
+
+> [!answer]- Check
+> (a) **$5 \cos(5x) \cdot e^{\sin5x}$**
+> (b) $\frac{-\sin(x^{2}) \cdot2x}{\cos(x^{2})} =$ **$-2x \tan(x^{2})$**
+
+## Mixed with other rules
+
+> [!question] Fill in the gap
+> To choose, ask: "if I were working this out with numbers, what would I do ______ ?" That's the first rule to use.
+
+> [!answer]- Check
+> **last**
+
+> [!question] Example 5
+> (a) $y = x^{2} \cdot e^{-3x}$
+> (b) $y = \left[\frac{x}{x + 1}\right]^{5}$
+
+> [!answer]- Check
+> (a) Last step is multiplying, so product first: **$2x \cdot e^{-3x} - 3x^{2} \cdot e^{-3x}$**
+> (b) Last step is the power, so chain first: $5\left[\frac{x}{x + 1}\right]^{4} \cdot\frac{1}{(x + 1)^{2}} =$ **$\frac{5x^{4}}{(x + 1)^{6}}$**
 
 ## From a table
 
-> g(2) = 5, g′(2) = 3, f ′(5) = 4, f ′(2) = 9. Find the derivative of f(g(x)) at 2.
-> f ′(g(2))·g′(2) = f ′(**5**)·3 = 4·3 = **12**
+| $x$ | $f$ | $f'$ | $g$ | $g'$ |
+|---|---|---|---|---|
+| 1 | 6 | 8 | 3 | $-2$ |
+| 3 | 2 | 5 | 1 | 4 |
 
-The trap answer uses f ′(2) = 9. Go *through* g first.
+**Example 6 (worked).** $h(x) = f(g(x))$. Find $h'(1)$.
 
-## Common mistakes
+$h'(1) = f'(g(1)) \cdot g'(1) = f'$(**$3$**)$\cdot(-2) = 5(-2) =$ **$-10$**
 
-- Forgetting the inside derivative: (sin 3x)′ is **3 cos 3x**
-- Changing the inside: (ln(x²))′ isn't 1/(2x)
-- Writing the derivative of eᵘ as u·eᵘ. It's eᵘ · u′. The graders single this one out.
-=== Unit 3 Chain Rule and Friends/Implicit and Inverse
-## Implicit differentiation
+*The trap is $f'(1) = 8$. Go through $g$ first.*
 
-When y is tangled up with x. Take d/dx of everything, and **every time you differentiate a y, multiply by dy/dx**.
+> [!question] Example 7
+> (a) $k(x) = g(f(x))$. Can you find $k'(3)$ from this table?
+> (b) $m(x) = [g(x)]^{3}$. Find $m'(3)$.
+> (c) $n(x) = f(x^{2})$. Find $n'(1)$.
 
-> x² + y² = 25
-> 2x + 2y·(dy/dx) = 0
-> dy/dx = **−x/y**
+> [!answer]- Check
+> (a) **No.** It needs $g'(f(3)) = g'(2)$, and 2 isn't in the table.
+> (b) $3[g(3)]^{2} \cdot g'(3) = 3(1)(4) =$ **$12$**
+> (c) $f'(1) \cdot2(1) =$ **$16$**
 
-> x² + xy + y³ = 7
-> 2x + [y + x(dy/dx)] + 3y²(dy/dx) = 0 *(product rule on xy!)*
-> (x + 3y²)(dy/dx) = −2x − y
-> dy/dx = **(−2x − y)/(x + 3y²)**
+> [!mistake] Two popular errors
+> (1) $(\sin3x)' = \cos3x$
+> (2) $(e^{5x})' = 5x \cdot e^{5x - 1}$
 
-**Horizontal tangent:** top = 0. **Vertical tangent:** bottom = 0 (and top isn't). In 2025 many students set the *top* to zero for a vertical tangent.
+> [!answer]- Check
+> (1) The inside derivative is missing: **$3 \cos3x$**. (2) That's the power rule on an exponential: it should be **$5e^{5x}$**.
+=== Unit 3 Chain, Inverse and Implicit/Notes 2, Inverse Functions
+> [!question] Warm up
+> Derivative of $\ln(x^{2} + 1)$?
 
-## Second derivatives
+> [!answer]- Check
+> **$\frac{2x}{x^{2} + 1}$**
 
-> dy/dx = −x/y. Then d²y/dx² = [−1·y − (−x)(dy/dx)]/y² = (−y + x·(−x/y))/y²
-> = −(y² + x²)/y³ = **−25/y³** *(because x² + y² = 25)*
+## Swap the point, flip the slope
 
-## Derivative of an inverse
+If $f$ goes through $(2,\, 7)$, its inverse goes through $(7,\, 2)$. Up and across trade places, so the slope m becomes $\frac{1}{m}$.
 
-If g is the inverse of f: **g′(b) = 1 / f ′(g(b))**. In words: swap the point, flip the slope.
+> [!key] Derivative of an inverse
+> If $g = f^{-1}$, then **$g'(b) = \frac{1}{f'}(g(b))$**
 
-> f(2) = 7 and f ′(2) = 3. If g = f⁻¹, then g(7) = 2 and g′(7) = **1/3**.
+> [!question] Fill in the gaps
+> To find $g'(b)$: first find a with $f(a) =$ ______ . Then $g'(b) = 1$/ ______ .
+
+> [!answer]- Check
+> **$b$** · **$f'(a)$**
+
+**Example 1 (worked).** $f(x) = x^{3} + 2x - 1$, and $g = f^{-1}$. Find $g'(2)$.
+
+1. Which $x$ gives $f(x) = 2$? Try small numbers: $f(1) = 1 + 2 - 1 = 2$. So $a =$ **$1$**.
+2. $f'(x) = 3x^{2} + 2$, so $f'(1) = 5$
+3. $g'(2) =$ **$\tfrac{1}{5}$**
+
+> [!question] Example 2
+> $f(x) = x^{5} + x + 4$, and $g = f^{-1}$. Find $g'(4)$.
+
+> [!answer]- Check
+> $f(0) = 4$, so $a = 0$. $f'(0) = 1$. $g'(4) =$ **$1$**
+
+> [!question] Example 3. From a table
+> $f(3) = 5$, $f'(3) = 4$, $f(5) = 9$, $f'(5) = 2$, and $g = f^{-1}$. Find $g'(5)$, then write the tangent line to $g$ at $x = 5$.
+
+> [!hint]- Which row?
+> You need the row where the *output* of $f$ is 5.
+
+> [!answer]- Check
+> $f(3) = 5$, so $g(5) = 3$ and $g'(5) = \frac{1}{f'}(3) =$ **$\tfrac{1}{4}$**. Line: **$y - 3 = \tfrac{1}{4}(x - 5)$**
 
 ## Inverse trig
 
-| f | f ′ |
-|---|---|
-| arcsin x | 1/√(1 − x²) |
-| arctan x | 1/(1 + x²) |
-| arccos x | −1/√(1 − x²) |
+> [!key] Learn these three
+> $(\arcsin x)' = \frac{1}{\sqrt{1 - x^{2}}}$
+> $(\arccos x)' = -\frac{1}{\sqrt{1 - x^{2}}}$
+> $(\arctan x)' = \frac{1}{1 + x^{2}}$
 
-> (arctan 4x)′ = 4/(1 + 16x²)
+**Where arctan's comes from:** $y = \arctan x$ means $\tan y = x$. The slope of $\tan$ at $y$ is $\sec^{2} y$, so the flipped slope is $\frac{1}{\sec^{2} y} = \frac{1}{1 + \tan^{2} y} = \frac{1}{1 + x^{2}}$.
 
-## Notation costs points
+> [!question] Example 4
+> (a) $y = \arctan(4x)$
+> (b) $y = \arcsin(x^{2})$
+> (c) $y = x \cdot\arctan x$
 
-Write dy/dx, not "dy". Keep the "**= 0**" on the right side after differentiating. Use parentheses around everything multiplied by dy/dx.
-=== Unit 3 Chain Rule and Friends/Practice and Answers
-1. y = (3x − 2)⁴
-2. y = e^(sin x)
-3. y = x·ln(x²)
-4. y = tan(√x)
-5. x³ + y³ = 9. Find dy/dx at (1, 2).
-6. sin y = x. Find dy/dx.
-7. f(3) = −1, f ′(3) = 4, g = f⁻¹. Find g′(−1).
-8. y = arcsin(2x)
-9. h(x) = f(x³), f ′(8) = 5. Find h′(2).
+> [!answer]- Check
+> (a) **$\frac{4}{1 + 16x^{2}}$**. Square the *whole* $4x$.
+> (b) **$\frac{2x}{\sqrt{1 - x^{4}}}$**
+> (c) **$\arctan x + \frac{x}{1 + x^{2}}$**
 
-## Answers
+> [!mistake] What's wrong?
+> "$f^{-1}(x)$ is the same as $\frac{1}{f}(x)$."
 
-1. 12(3x − 2)³
-2. cos x · e^(sin x)
-3. ln(x²) + x·(2x/x²) = ln(x²) + 2
-4. sec²(√x) / (2√x)
-5. dy/dx = −x²/y² = **−1/4**
-6. cos y (dy/dx) = 1, so **1/cos y**
-7. g(−1) = 3, so 1/f ′(3) = **1/4**
-8. 2/√(1 − 4x²)
-9. f ′(x³)·3x² at 2 = f ′(8)·12 = **60**
+> [!answer]- Check
+> The $-1$ here means *undo*, not *one over*. $f^{-1}(5)$ asks: which $x$ gives 5?
+=== Unit 3 Chain, Inverse and Implicit/Notes 3, Implicit Differentiation
+> [!question] Warm up
+> Derivative of $[f(x)]^{3}$?
 
-## Which rule? A quick guide
+> [!answer]- Check
+> **$3[f(x)]^{2} \cdot f'(x)$**. Now call $f(x)$ by the name $y$: the derivative of $y^{3}$ is $3y^{2} \cdot\frac{dy}{dx}$. That's the whole lesson.
 
-| You see | Use |
-|---|---|
-| Two x-things multiplied | Product |
-| A fraction you can't simplify | Quotient |
-| Parentheses with something other than x inside | Chain |
-| y's mixed with x's | Implicit |
-| "g is the inverse of f" | Swap and flip |
+## The idea
 
-Many problems need two. Decide the *outermost* step first: what would you do **last** if you were calculating it with numbers?
-=== Unit 4 Using Derivatives/Motion and Units
-| | Symbol | Is the derivative of |
-|---|---|---|
-| Position | s(t) or x(t) | |
-| Velocity | v(t) | position |
-| Acceleration | a(t) | velocity |
+In $x^{2} + y^{2} = 25$, $y$ depends on $x$ even though nobody solved for it. So every $y$ is an *inside function*.
 
-- **At rest:** v = 0
-- **Moving right/up:** v > 0. **Left/down:** v < 0.
-- **Changes direction:** v changes *sign* (v = 0 isn't enough)
-- **Speed** is |v|
+> [!question] Fill in the gaps
+> $\frac{d}{dx}$ of $x^{3}$ is ______ . $\frac{d}{dx}$ of $y^{3}$ is ______ . $\frac{d}{dx}$ of $xy$ is ______ .
 
-## Speeding up or slowing down?
+> [!answer]- Check
+> **$3x^{2}$** · **$3y^{2}\left(\frac{dy}{dx}\right)$** · **$y + x\left(\frac{dy}{dx}\right)$**, by the product rule
 
-**Same signs of v and a: speeding up. Different signs: slowing down.**
+> [!key] Steps
+> 1. $\frac{d}{dx}$ of **both sides**
+> 2. Every time you differentiate a $y$, multiply by $\frac{dy}{dx}$
+> 3. Move the $\frac{dy}{dx}$ terms to one side
+> 4. Factor out $\frac{dy}{dx}$ and divide
 
-> v(2) = −3 and a(2) = −1. Speeding up, because v and a are **both negative**.
+**Example 1 (worked).** $x^{2} + xy + y^{3} = 7$
 
-You must mention *both* signs. Only talking about acceleration is one of the most common lost points.
+1. $2x + \left[y + x\left(\frac{dy}{dx}\right)\right] + 3y^{2}\left(\frac{dy}{dx}\right) = 0$
+2. $(x + 3y^{2})\left(\frac{dy}{dx}\right) = -2x - y$
+3. $\frac{dy}{dx} =$ **$\frac{-2x - y}{x + 3y^{2}}$**
 
-## Example
+> [!question] Example 2
+> (a) $x^{2} + 4y^{2} = 20$
+> (b) $\sin y = x + y$
+> (c) $x^{2}y = 6 + y^{2}$
 
-> x(t) = t³ − 6t² + 9t, for t ≥ 0
-> v = 3t² − 12t + 9 = 3(t − 1)(t − 3). At rest at t = 1 and 3.
-> v > 0 on (0, 1), v < 0 on (1, 3), v > 0 after 3. **Changes direction at both.**
-> a = 6t − 12. At t = 2.5: v < 0 and a > 0, so it's **slowing down**.
+> [!answer]- Check
+> (a) $2x + 8y\left(\frac{dy}{dx}\right) = 0 \to$ **$-\frac{x}{4y}$**
+> (b) $\cos y\left(\frac{dy}{dx}\right) = 1 + \frac{dy}{dx} \to$ **$\frac{1}{\cos y - 1}$**
+> (c) $2xy + x^{2}\left(\frac{dy}{dx}\right) = 2y\left(\frac{dy}{dx}\right) \to$ **$-\frac{2xy}{x^{2} - 2y}$**
 
-## Explaining a derivative in words
+## Tangent lines on curves
 
-Use this sentence: **"At** *time*, the *thing* **is** *increasing/decreasing* **at a rate of** *number and units*."
+> [!question] Example 3
+> Find the tangent line to $x^{2} + 4y^{2} = 20$ at $(2,\, 2)$.
 
-> C′(4) = −2.1, C in mg, t in hours: "At t = 4 hours, the amount of medicine in the blood is decreasing at a rate of 2.1 mg per hour."
+> [!answer]- Check
+> Slope $-\frac{2}{4 \cdot2} = -\tfrac{1}{4}$. Line: **$y - 2 = -\tfrac{1}{4}(x - 2)$**
 
-Time, thing, direction, units. Don't write "decreasing at −2.1".
-=== Unit 4 Using Derivatives/Related Rates
-Several things change at once, tied by an equation. You know one rate, and want another.
+> [!question] Fill in the gaps
+> The tangent is horizontal where the ______ of $\frac{dy}{dx}$ is 0. It's vertical where the ______ is 0. In both cases the point must also be ______ .
 
-## Steps
+> [!answer]- Check
+> **top** (and the bottom isn't) · **bottom** (and the top isn't) · **on the curve**
 
-1. **Draw** it. Label what changes with letters.
-2. Write what you **know** and **want** as derivatives: dr/dt = 3, find dA/dt
-3. Write one **equation** linking the letters
-4. **Differentiate with respect to t.** Every letter gets a d/dt.
-5. **Now** plug in numbers. Not before.
-6. Units, and say increasing or decreasing
+> [!question] Example 4
+> For $x^{2} + 4y^{2} = 20$, find the points with a horizontal tangent and the points with a vertical tangent.
 
-## Balloon
+> [!answer]- Check
+> Horizontal: $x = 0$, so $4y^{2} = 20$: **$\left(0,\, \sqrt{5}\right)$ and $\left(0,\, -\sqrt{5}\right)$**
+> Vertical: $y = 0$, so $x^{2} = 20$: **$\left(2\sqrt{5},\, 0\right)$ and $\left(-2\sqrt{5},\, 0\right)$**
 
-> A sphere's volume grows at 100 cm³/s. How fast is the radius growing when r = 5?
-> V = (4/3)πr³ → dV/dt = 4πr²·(dr/dt)
-> 100 = 4π(25)·dr/dt → dr/dt = **1/π ≈ 0.318 cm/s**
+## Second derivatives
 
-## Ladder
+**Example 5 (worked).** $x^{2} + y^{2} = 25$. Find $\frac{d^{2}y}{dx^{2}}$.
 
-> A 10 m ladder's foot slides away at 2 m/s. How fast is the top falling when the foot is 6 m out?
-> x² + y² = 100 → 2x(dx/dt) + 2y(dy/dt) = 0
-> When x = 6, y = 8. 2(6)(2) + 2(8)(dy/dt) = 0 → dy/dt = **−1.5 m/s**
-> The top is falling at 1.5 m/s.
+1. $\frac{dy}{dx} = -\frac{x}{y}$
+2. Quotient rule: $\frac{d^{2}y}{dx^{2}} = -\frac{1 \cdot y - x \cdot\frac{dy}{dx}}{y^{2}}$
+3. **Put $-\frac{x}{y}$ in for $\frac{dy}{dx}$:** $-\frac{y + \frac{x^{2}}{y}}{y^{2}} = -\frac{y^{2} + x^{2}}{y^{3}}$
+4. The original says $x^{2} + y^{2} = 25$, so it's **$-\frac{25}{y^{3}}$**
 
-## Cone (the classic trap)
+> [!question] Example 6
+> $\frac{dy}{dx} = 2x - y$. Find $\frac{d^{2}y}{dx^{2}}$ in terms of $x$ and $y$.
 
-> Water in a cone whose radius is always half its height. V = (1/3)πr²h has *two* changing letters. Use r = h/2 first:
-> V = (1/3)π(h/2)²h = (π/12)h³ → dV/dt = (π/4)h²(dh/dt)
+> [!answer]- Check
+> $2 - \frac{dy}{dx} = 2 - (2x - y) =$ **$2 - 2x + y$**
 
-## Common mistakes
+> [!mistake] What's missing?
+> "$x^{2} + y^{2} = 25$, so $2x + 2y\left(\frac{dy}{dx}\right) = 25$."
 
-- Plugging in r = 5 before differentiating. Then r is a constant and its rate is 0.
-- Forgetting the product rule when two letters multiply
-- Missing a minus sign on something getting smaller
-=== Unit 4 Using Derivatives/Linearization and L'Hospital
-## Linear approximation
+> [!answer]- Check
+> The derivative of the *right* side. 25 is a constant, so it becomes **$0$**.
+=== Unit 3 Chain, Inverse and Implicit/Practice
+**No calculator.** Decide which rule comes first *before* you write.
 
-Near a, the curve is almost its tangent line: **f(x) ≈ f(a) + f ′(a)(x − a)**
+> [!question] 1.
+> $y = (4 - 3x)^{5}$
 
-> √9.2: f = √x, a = 9. f ′(9) = 1/6.
-> ≈ 3 + (1/6)(0.2) = **3.033**. (Real answer: 3.0332.)
+> [!answer]- Check
+> **$-15(4 - 3x)^{4}$**
 
-**Too big or too small?** Look at concavity.
+> [!question] 2.
+> $y = \frac{1}{(x^{2} + 1)^{3}}$
 
-- Concave **up** (f ″ > 0): the tangent's below, so it's an **underestimate**
-- Concave **down** (f ″ < 0): an **overestimate**
+> [!answer]- Check
+> $(x^{2} + 1)^{-3} \to$ **$-\frac{6x}{(x^{2} + 1)^{4}}$**
 
-√x is concave down, so 3.0333 is slightly too big.
+> [!question] 3.
+> $y = e^{2x} \cdot\cos(3x)$
 
-## L'Hospital's Rule
+> [!answer]- Check
+> **$2e^{2x} \cos(3x) - 3e^{2x} \sin(3x)$**
 
-If plugging in gives **0/0 or ∞/∞**, take the derivative of the top and of the bottom **separately**, then try again.
+> [!question] 4.
+> $y = \ln\left(x^{3} \cdot\sqrt{x + 1}\right)$
 
-> lim x→0 of (e²ˣ − 1)/x = lim 2e²ˣ/1 = **2**
+> [!hint]- Logs first
+> Split it with log rules before you differentiate.
 
-> lim x→∞ of ln x/x = lim (1/x)/1 = **0**
+> [!answer]- Check
+> $3 \ln x + \tfrac{1}{2} \ln(x + 1) \to$ **$\frac{3}{x} + \frac{1}{2(x + 1)}$**
 
-## Writing it for full credit
+> [!question] 5.
+> $y = \arctan(e^{x})$
 
-Show the two limits by themselves:
+> [!answer]- Check
+> **$\frac{e^{x}}{1 + e^{2x}}$**
 
-> lim x→0 (e²ˣ − 1) = 0 and lim x→0 x = 0, so by L'Hospital's Rule...
+> [!question] 6.
+> $y^{3} + xy = 10$. Find $\frac{dy}{dx}$ at $(1,\, 2)$.
 
-Don't write "= 0/0". And **don't use the quotient rule**. It's top′ over bottom′.
+> [!answer]- Check
+> $3y^{2}y' + y + xy' = 0 \to y' = -\frac{y}{3y^{2} + x} =$ **$-\tfrac{2}{13}$**
 
-## Check before you use it
+> [!question] 7.
+> $f(x) = 2x + \cos x$ and $g = f^{-1}$. Find $g'(1)$.
 
-> lim x→0 of cos x/x. Plug in: 1/0. **Not** 0/0, so L'Hospital's doesn't apply. The limit doesn't exist.
+> [!answer]- Check
+> $f(0) = 1$. $f'(x) = 2 - \sin x$, so $f'(0) = 2$. $g'(1) =$ **$\tfrac{1}{2}$**
 
-## Practice
+> [!question] 8.
+> $h(x) = f(x^{3})$, with $f'(8) = 5$ and $f'(2) = 7$. Find $h'(2)$.
 
-1. Estimate ln(1.1) using a = 1
-2. lim x→0 of (1 − cos x)/x²
-3. A circle's radius grows at 2 cm/s. How fast is the area growing when r = 10?
-4. v(t) = t² − 5t + 4. When is the particle moving left?
+> [!answer]- Check
+> $f'(8) \cdot3(2)^{2} = 5 \cdot12 =$ **$60$**. The 7 is a trap.
 
-**Answers:** 1. 0 + 1(0.1) = **0.1**, an overestimate. 2. sin x/(2x) → **1/2**. 3. 2π(10)(2) = **40π cm²/s**. 4. (t − 1)(t − 4) < 0: **1 < t < 4**.
-=== Unit 5 Analyzing Functions/Extremes and the MVT
+> [!question] 9.
+> $y = x^{x}$ for $x > 0$
+
+> [!hint]- Neither rule fits
+> The base *and* the power change. Take $\ln$ of both sides: $\ln y = x \cdot\ln x$. Then differentiate implicitly.
+
+> [!answer]- Check
+> $\frac{y'}{y} = \ln x + 1 \to$ **$y' = x^{x}(\ln x + 1)$**
+
+> [!question] 10. True or false? Explain.
+> If $y = f(2x)$, then $y'' = 2 \cdot f''(2x)$.
+
+> [!answer]- Check
+> **False.** The 2 comes out each time: $y' = 2f'(2x)$ and $y'' =$ **$4f''(2x)$**.
+=== Unit 3 Chain, Inverse and Implicit/Quiz, 16 Points
+**20 minutes. No calculator. Notes closed.**
+
+> [!question] 1. (2 points each)
+> (a) $y = \sqrt{3x^{2} + 1}$
+> (b) $y = \sin^{2}(5x)$
+> (c) $y = x \cdot e^{-x^{2}}$
+
+> [!answer]- Solutions
+> One point for a correct chain rule, one for the answer.
+> (a) **$\frac{3x}{\sqrt{3x^{2} + 1}}$**
+> (b) $2 \sin(5x) \cdot\cos(5x) \cdot5 =$ **$10 \sin(5x) \cos(5x)$**
+> (c) **$e^{-x^{2}} - 2x^{2} \cdot e^{-x^{2}}$**
+
+> [!question] 2. (5 points) The curve $x^{2} - xy + y^{2} = 7$
+> (a) Show that $\frac{dy}{dx} = \frac{y - 2x}{2y - x}$.
+> (b) Write the tangent line at $(3,\, 1)$.
+> (c) Is there a horizontal tangent at $(1,\, 2)$? Why or why not?
+
+> [!answer]- Solutions
+> (a) 1 point: $2x - \left[y + x\left(\frac{dy}{dx}\right)\right] + 2y\left(\frac{dy}{dx}\right) = 0$. 1 point: solving for $\frac{dy}{dx}$.
+> (b) 1 point: slope $\frac{1 - 6}{2 - 3} = 5$. 1 point: **$y - 1 = 5(x - 3)$**.
+> (c) 1 point: **No. The top is 0 there, but $1 - 2 + 4 = 3$, not 7, so $(1,\, 2)$ isn't on the curve.**
+
+> [!question] 3. (3 points)
+> $f(x) = x^{3} + 3x + 2$ and $g = f^{-1}$. Find $g'(6)$.
+
+> [!answer]- Solutions
+> 1 point: $f(1) = 6$. 1 point: $f'(1) = 6$. 1 point: **$\tfrac{1}{6}$**.
+
+> [!question] 4. (2 points)
+> $f(4) = 9$, $f'(4) = 12$. Find the derivative of $\sqrt{f(x)}$ at $x = 4$.
+
+> [!answer]- Solutions
+> 1 point: $\frac{f'(x)}{2\sqrt{f(x)}}$. 1 point: $\frac{12}{2 \cdot3} =$ **$2$**.
+
+**14 to 16:** on to Unit 4. **10 to 13:** redo what you missed tomorrow. **Under 10:** Notes 1 again, with the answers covered.
+=== Unit 4 Using Derivatives/Notes 1, Related Rates
+> [!question] Warm up
+> $x$ and $y$ both depend on $t$. Differentiate $x^{2} + y^{2} = 100$ with respect to $t$.
+
+> [!answer]- Check
+> $2x\left(\frac{dx}{dt}\right) + 2y\left(\frac{dy}{dt}\right) = 0$. Every letter gets its own rate.
+
+## The idea
+
+Two things change together because an equation ties them. If you know how fast one changes, you can find the other.
+
+> [!key] Steps
+> 1. **Draw** it. Letters for what changes, numbers for what never changes.
+> 2. Write what you **know** and **want**, as rates
+> 3. One **equation** linking the letters
+> 4. **$\frac{d}{dt}$** of both sides
+> 5. *Now* put in the numbers for that moment
+> 6. Answer with units and a direction
+
+> [!question] Fill in the gap
+> Numbers for "that moment" go in ______ you differentiate. If you do it sooner, a changing quantity turns into a ______ , and its rate becomes 0.
+
+> [!answer]- Check
+> **after** · **constant**
+
+**Example 1 (worked).** A 13 m ladder leans on a wall. Its foot slides out at 2 m/s. How fast is the top falling when the foot is 5 m out?
+
+1. $x =$ foot, $y =$ top. 13 never changes.
+2. Know $\frac{dx}{dt} = 2$. Want $\frac{dy}{dt}$ when $x = 5$.
+3. $x^{2} + y^{2} = 169$
+4. $2x\left(\frac{dx}{dt}\right) + 2y\left(\frac{dy}{dt}\right) = 0$
+5. When $x = 5$, $y = 12$: $2(5)(2) + 2(12)\left(\frac{dy}{dt}\right) = 0$, so $\frac{dy}{dt} = -\tfrac{5}{6}$
+6. **The top is falling at $\tfrac{5}{6}$ m/s.**
+
+> [!question] Example 2
+> A round oil spill's radius grows at 3 m/min. How fast is the area growing when the radius is 20 m?
+
+> [!answer]- Check
+> $A = \pi r^{2} \to\frac{dA}{dt} = 2\pi r\left(\frac{dr}{dt}\right) = 2\pi(20)(3) =$ **$120\pi$ m² per minute**
+
+> [!question] Example 3
+> A cube of ice melts so that its volume shrinks at 6 cm³ per minute. How fast is each side shrinking when the side is 2 cm?
+
+> [!answer]- Check
+> $V = s^{3} \to\frac{dV}{dt} = 3s^{2}\left(\frac{ds}{dt}\right)$. $-6 = 3(4)\left(\frac{ds}{dt}\right)$, so $\frac{ds}{dt} = -\tfrac{1}{2}$: **shrinking at 0.5 cm per minute**. The $-6$ is there because the volume is *going down*.
+
+## Similar triangles: too many letters
+
+**Example 4 (worked).** A paper cone is 12 cm tall with a top radius of 4 cm. Water runs in at 5 cm³/s. How fast is the water rising when it's 6 cm deep?
+
+- $V = \tfrac{1}{3}\pi r^{2}h$ has two changing letters. The water is always the same shape as the cone: $\frac{r}{h} = \tfrac{4}{12}$, so **$r = \frac{h}{3}$**.
+- $V = \tfrac{1}{3}\pi\left(\frac{h}{3}\right)^{2}h = \frac{\pi}{27}h^{3}$
+- $\frac{dV}{dt} = \frac{\pi}{9}h^{2}\left(\frac{dh}{dt}\right)$
+- $5 = \frac{\pi}{9}(36)\left(\frac{dh}{dt}\right) \to\frac{dh}{dt} =$ **$\frac{5}{4\pi}$ cm/s**
+
+> [!question] Example 5
+> A 1.8 m tall runner moves away from a 5.4 m lamp post at 4 m/s. How fast is the shadow getting longer?
+
+> [!hint]- Set it up
+> $x =$ distance from the post, $s =$ shadow length. Big triangle over small triangle: $\frac{5.4}{x + s} = \frac{1.8}{s}$.
+
+> [!answer]- Check
+> $5.4s = 1.8x + 1.8s \to s = \frac{x}{2}$. So $\frac{ds}{dt} = \tfrac{1}{2}(4) =$ **2 m/s**. The *tip* of the shadow moves at $4 + 2 = 6$ m/s.
+
+> [!question] Example 6. With an angle
+> A camera on the ground is 100 m from a rocket's launch pad. When the camera's angle is $\frac{\pi}{4}$, the rocket is rising at 40 m/s. How fast is the angle changing?
+
+> [!answer]- Check
+> $\tan\theta= \frac{y}{100} \to\sec^{2} \theta\left(\frac{d\theta}{dt}\right) = \tfrac{1}{100}\left(\frac{dy}{dt}\right)$
+> $\sec^{2}\left(\frac{\pi}{4}\right) = 2$, so $\frac{d\theta}{dt} = \frac{0.4}{2} =$ **0.2 radians per second**
+=== Unit 4 Using Derivatives/Notes 2, Mean and Extreme Values
+> [!question] Warm up
+> State the IVT.
+
+> [!answer]- Check
+> If $f$ is continuous on [a, b] and $N$ is between $f(a)$ and $f(b)$, then $f(c) = N$ for some $c$ in $(a,\, b)$.
+
 ## Mean Value Theorem
-
-If f is **continuous on [a, b]** and **differentiable on (a, b)**, then somewhere inside, f ′(c) = [f(b) − f(a)]/(b − a).
 
 ![[mvt.svg|Somewhere, the instant rate equals the average rate]]
 
-Drove 120 miles in 2 hours? At some moment you were doing *exactly* 60. Always state both conditions before using it.
+> [!question] Fill in the gaps
+> If $f$ is ______ on [a, b] and ______ on $(a,\, b)$, then for some $c$ inside, $f'(c) =$ ______ .
 
-**IVT or MVT?** IVT is about a **value of f**. MVT is about a **value of f ′**.
+> [!answer]- Check
+> **continuous** · **differentiable** · **$\frac{f(b) - f(a)}{b - a}$**
 
-## Critical points
+**Example 1 (worked).** $f(x) = x^{3} - x$ on [0, 2]. Find the $c$ from the MVT.
 
-Where f ′ = 0 **or f ′ doesn't exist** (and f does).
+- It's a polynomial, so both conditions hold
+- Average: $\frac{6 - 0}{2} = 3$
+- $3c^{2} - 1 = 3 \to c^{2} = \tfrac{4}{3} \to$ **$c = \frac{2}{\sqrt{3}}$**. The negative one isn't in $(0,\, 2)$.
 
-## First derivative test
+> [!question] Example 2
+> $f(x) = \sqrt{x}$ on [1, 9]. Find $c$.
 
-- f ′ goes + to −: **relative max**
-- f ′ goes − to +: **relative min**
-- no sign change: neither
+> [!answer]- Check
+> $\frac{3 - 1}{8} = \tfrac{1}{4}$. $\frac{1}{2\sqrt{c}} = \tfrac{1}{4} \to\sqrt{c} = 2 \to$ **$c = 4$**
 
-## Second derivative test
+> [!question] Example 3
+> $f(x) = |x|$ on $[-1,\, 1]$. The average rate is 0, but $f'$ is never 0. Why doesn't that break the theorem?
 
-f ′(c) = 0 and f ″(c) > 0: min (a smile). f ″(c) < 0: max (a frown). f ″(c) = 0: no information.
+> [!answer]- Check
+> $f$ isn't **differentiable** at 0, so the MVT makes no promise here.
 
-## Absolute max and min: the candidates test
+> [!question] Example 4. IVT or MVT?
+> A drone's height H is differentiable, with $H(0) = 10$ and $H(5) = 40$.
+> (a) Was it ever at exactly 25 m? (b) Was it ever rising at exactly 6 m/s?
 
-On a closed interval, check **every critical point and both ends**.
+> [!answer]- Check
+> (a) About a **value of H**: IVT. H is continuous and $10 < 25 < 40$, so **yes**.
+> (b) About a **rate**: MVT. H is differentiable, so it's continuous too, and $\frac{40 - 10}{5} = 6$. **Yes.**
 
-> f(x) = x³ − 3x on [0, 3]. f ′ = 3x² − 3 = 0 at x = 1 (−1 is outside).
->
-> | x | f(x) |
-> |---|---|
-> | 0 | 0 |
-> | 1 | −2 |
-> | 3 | 18 |
->
-> Absolute min **−2 at x = 1**, absolute max **18 at x = 3**.
+## Extreme Value Theorem
 
-**Big warning from the graders:** "because f ′ changes from + to −" only proves a *relative* max. For an **absolute** max, show the table, or say that f ′ > 0 for *all* x before and f ′ < 0 for *all* x after.
-=== Unit 5 Analyzing Functions/Concavity and the Three Graphs
+> [!key] EVT
+> If $f$ is **continuous** on a **closed** interval [a, b], then $f$ has an absolute max *and* an absolute min there.
+
+> [!question] Fill in the gaps
+> A critical point is where $f'$ is ______ or ______ (and $f$ exists).
+> An absolute max or min can only be at a ______ or an ______ .
+
+> [!answer]- Check
+> **$0$** · **undefined** · **critical point** · **endpoint**
+
+**Example 5 (worked).** Absolute extremes of $f(x) = x^{3} - 6x^{2} + 5$ on $[-1,\, 5]$.
+
+$f' = 3x^{2} - 12x = 3x(x - 4) = 0$ at $x = 0$ and $x = 4$. Check those and both ends:
+
+| $x$ | $-1$ | 0 | 4 | 5 |
+|---|---|---|---|---|
+| $f(x)$ | $-2$ | 5 | $-27$ | $-20$ |
+
+Absolute max **5 at $x = 0$**. Absolute min **$-27$ at $x = 4$**. *The table is your reason.*
+
+> [!question] Example 6
+> $f(x) = 3x^{2/3} - 2x$ on $[-1,\, 8]$. Find the absolute extremes.
+
+> [!hint]- There are two critical points
+> $f' = \frac{2}{x^{1/3}} - 2$. Where is it 0? Where is it undefined?
+
+> [!answer]- Check
+> $f' = 0$ at $x = 1$, and undefined at $x = 0$.
+> $f(-1) = 5$, $f(0) = 0$, $f(1) = 1$, $f(8) = 12 - 16 = -4$
+> Absolute max **5 at $x = -1$**, absolute min **$-4$ at $x = 8$**
+=== Unit 4 Using Derivatives/Notes 3, Curve Sketching
+> [!question] Warm up
+> Find the critical points of $f(x) = x^{4} - 8x^{2}$.
+
+> [!answer]- Check
+> $4x^{3} - 16x = 4x(x - 2)(x + 2) = 0 \to$ **$x = 0$, 2, $-2$**
+
+## What $f'$ tells you
+
+> [!question] Fill in the gaps
+> $f' > 0$: $f$ is ______ . $f' < 0$: $f$ is ______ .
+> $f'$ changes + to −: relative ______ . $f'$ changes − to +: relative ______ . No change: ______ .
+
+> [!answer]- Check
+> **increasing** · **decreasing** · **max** · **min** · **neither**
+
+**Example 1 (worked).** $f(x) = x^{4} - 8x^{2}$. Test one number between each pair of critical points.
+
+| | $x < -2$ | $(-2,\, 0)$ | $(0,\, 2)$ | $x > 2$ |
+|---|---|---|---|---|
+| $f'$ | − | + | − | + |
+
+Relative min at **$x = -2$** and **$x = 2$**, where $f'$ changes from − to +. Relative max at **$x = 0$**, where $f'$ changes from + to −.
+
+> [!warning] A sign chart isn't a reason
+> It's fine for *you*. For points, say it in words: "$f$ has a relative min at $x = 2$ because **$f'$ changes from negative to positive** there."
+
+## What $f''$ tells you
+
+> [!question] Fill in the gaps
+> $f'' > 0$: concave ______ , and $f'$ is ______ . $f'' < 0$: concave ______ , and $f'$ is ______ .
+> An inflection point is where concavity ______ .
+
+> [!answer]- Check
+> **up** · **increasing** · **down** · **decreasing** · **changes**
+
+> [!question] Example 2
+> For $f(x) = x^{4} - 8x^{2}$, where is $f$ concave down? Find the inflection points' $x$-values.
+
+> [!answer]- Check
+> $f'' = 12x^{2} - 16 = 0$ at $x = \pm\frac{2}{\sqrt{3}}$. It's negative between them: concave down on **$\left(-\frac{2}{\sqrt{3}},\, \frac{2}{\sqrt{3}}\right)$**. The sign changes at both, so both are inflection points.
+
+> [!question] Example 3
+> $f''(0) = 0$ for both $x^{3}$ and $x^{4}$. Which has an inflection point at 0?
+
+> [!answer]- Check
+> **$x^{3}$.** Its $f'' = 6x$ changes sign. For $x^{4}$, $f'' = 12x^{2}$ is positive on both sides.
+
+> [!key] Second derivative test
+> $f'(c) = 0$ and $f''(c) > 0$: relative **min**. $f'(c) = 0$ and $f''(c) < 0$: relative **max**.
+> $f''(c) = 0$: it tells you nothing. Go back to $f'$.
+
+> [!question] Example 4
+> $f'(3) = 0$ and $f''(3) = -2$. What happens at $x = 3$?
+
+> [!answer]- Check
+> A **relative max**, because $f'(3) = 0$ and $f''(3) < 0$.
+
+## Reading the graph of $f'$
+
 ![[three-graphs.svg|Follow the dotted lines down: a max of f is a zero of f ′]]
 
-| f is... | f ′ is... | f ″ is... |
-|---|---|---|
-| increasing | positive | |
-| decreasing | negative | |
-| concave up | increasing | positive |
-| concave down | decreasing | negative |
-| at an inflection point | at a max or min | changing sign |
+You'll be shown the graph of **$f'$** and asked about **$f$**. Write "THIS IS $f'$" on it first.
 
-## Inflection points
+> [!question] Fill in the gaps
+> $f$ increases where the graph of $f'$ is ______ .
+> $f$ has a relative max where the graph ______ .
+> $f$ is concave up where the graph is ______ .
+> $f$ has an inflection point where the graph ______ .
 
-Where concavity **changes**. f ″ = 0 isn't enough: x⁴ has f ″(0) = 0, and no inflection there.
+> [!answer]- Check
+> **above the $x$-axis** · **crosses from above to below** · **going up** · **turns** (its own max or min)
 
-## Given the graph of f ′ (every single year)
+> [!question] Example 5
+> The graph of $f'$ is a straight line from $(0,\, 4)$ to $(6,\, -2)$.
+> (a) Where does $f$ have a relative max? (b) Is $f$ concave up or down? (c) Which is bigger, $f(0)$ or $f(4)$?
 
-You're shown f ′ and asked about f. **Write "f ′" on the graph in big letters.**
+> [!answer]- Check
+> The slope is $-1$, so $f' = 4 - x$.
+> (a) **$x = 4$**, where $f'$ changes from + to −.
+> (b) **Concave down**, because $f'$ is decreasing.
+> (c) **$f(4)$**, because $f' > 0$ on $(0,\, 4)$, so $f$ climbs the whole way.
 
-- f increasing? Where the graph is **above** the axis
-- f has a max? Where it **crosses** from above to below
-- f concave up? Where the graph is **going up**
-- Inflection point? Where the graph **turns** (its own max or min)
+> [!mistake] Why does this earn nothing?
+> "It has a max at 4 because it changes from positive to negative."
 
-> **Reason that earns the point:** "f has an inflection point at x = 3 because f ′ changes from increasing to decreasing there."
+> [!answer]- Check
+> *What* changes? Name the function: "**$f'$** changes from positive to negative at $x = 4$." Never write "it" or "the graph".
+=== Unit 4 Using Derivatives/Notes 4, Motion on a Line
+> [!question] Warm up
+> $s(t) = t^{3} - 3t^{2}$. Find $v(1)$ and $a(1)$.
+
+> [!answer]- Check
+> $v = 3t^{2} - 6t \to$ **$-3$**. $a = 6t - 6 \to$ **$0$**
+
+> [!question] Fill in the gaps
+> At rest: ______ . Moving right: ______ . Changes direction: $v$ ______ .
+> Speeding up: $v$ and a have ______ . Slowing down: ______ .
+
+> [!answer]- Check
+> **$v = 0$** · **$v > 0$** · **changes sign** · **the same sign** · **opposite signs**
+
+**Example 1 (worked).** $x(t) = t^{3} - 9t^{2} + 15t + 2$ for $0 \le t \le6$.
+
+(a) When does the particle change direction?
+$v = 3t^{2} - 18t + 15 = 3(t - 1)(t - 5)$. $v$ goes +, −, +, so it changes at **$t = 1$ and $t = 5$**.
+
+(b) How far does it travel from $t = 0$ to $t = 6$?
+Break it up where it turns: $x(0) = 2$, $x(1) = 9$, $x(5) = -23$, $x(6) = -16$.
+$|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
+
+(c) Its displacement? $x(6) - x(0) =$ **$-18$**
+
+> [!question] Example 2, the same particle
+> (a) When is it moving left? (b) At $t = 2$, is it speeding up or slowing down? Give a reason. (c) What's its greatest *speed* on [0, 6]?
+
+> [!hint]- For (c)
+> Speed is $|v|$. Check $v$ at both ends and wherever $a = 0$.
+
+> [!answer]- Check
+> (a) **$1 < t < 5$**, where $v < 0$
+> (b) $v(2) = -9$ and $a(2) = 6(2) - 18 = -6$. **Speeding up, because $v(2)$ and $a(2)$ are both negative.**
+> (c) $v(0) = 15$, $v(3) = -12$, $v(6) = 15$. Greatest speed: **$15$**
+
+> [!question] Example 3. From a table
 >
-> **Reason that doesn't:** "because it changes there". *What* changes? Name the function every time. Never write "it" or "the graph".
+> | t (s) | 0 | 2 | 5 | 9 |
+> |---|---|---|---|---|
+> | $v \frac{m}{s}$ | 4 | $-1$ | $-7$ | 3 |
+>
+> $v$ is differentiable. (a) Estimate $a(3)$ with units. (b) What's the fewest times the particle must be at rest? (c) Must $a(t) = 0$ at some time?
 
-## Sketching
+> [!answer]- Check
+> (a) $\frac{-7 + 1}{5 - 2} =$ **$-2$ m/s²**
+> (b) $v$ changes sign on $(0,\, 2)$ and on $(5,\, 9)$, and it's continuous, so by the IVT at least **2 times**.
+> (c) **Yes.** $v$ is continuous, so it has a minimum on [2, 9]. That minimum isn't at an end, because $v(5) = -7$ is lower than $v(2)$ and $v(9)$. So it's inside, where $a = 0$.
+=== Unit 4 Using Derivatives/Notes 5, Optimization
+> [!question] Warm up
+> Find the absolute max of $f(x) = 6x - x^{2}$ on [0, 5].
 
-1. Zeros and undefined points of f ′ and f ″
-2. Sign charts for both
-3. Put together: up or down, smile or frown
-4. Sign charts are for *you*. They don't count as a reason until you say what they mean in words.
-=== Unit 5 Analyzing Functions/Optimization
-Find the biggest or smallest of something in a real situation.
+> [!answer]- Check
+> $f' = 6 - 2x = 0$ at 3. $f(0) = 0$, $f(3) = 9$, $f(5) = 5$. **9 at $x = 3$**
 
-## Steps
+> [!key] Steps
+> 1. Draw and label
+> 2. Write the thing you want biggest or smallest
+> 3. Use the other fact to get it down to **one variable**
+> 4. Which values make sense?
+> 5. Derivative $= 0$
+> 6. **Prove** it's the max or min
+> 7. Answer the question that was asked
 
-1. Draw and label
-2. Write what you want to maximize (A, V, cost)
-3. Use the other fact to get it down to **one variable**
-4. Say which values make sense (a length can't be negative)
-5. Derivative = 0
-6. **Prove** it's the max or min
-7. Answer the actual question, with units
+**Example 1 (worked).** You have 60 m of fence for a rectangular pen against a long barn wall, so it needs only three sides. What's the biggest area?
 
-## Example 1: a fence by a river
+- $A = xy$ and $2x + y = 60$, so $A = x(60 - 2x) = 60x - 2x^{2}$, with $0 \le x \le30$
+- $A' = 60 - 4x = 0 \to x = 15$
+- $A(0) = 0$, $A(15) = 450$, $A(30) = 0$
+- **450 m²**, with sides of 15 m and 30 m
 
-> 200 m of fence, three sides (the river's the fourth). Biggest area?
-> 2x + y = 200, so y = 200 − 2x, with 0 ≤ x ≤ 100
-> A = x(200 − 2x) = 200x − 2x²
-> A′ = 200 − 4x = 0 → x = 50, y = 100
-> A(0) = 0, A(50) = 5000, A(100) = 0. Largest: **5000 m²**, 50 m by 100 m
+> [!question] Example 2
+> An open box has a square base and holds 32 cm³. What size uses the least cardboard?
 
-## Example 2: a box
+> [!hint]- Two equations
+> Base $x$ by $x$, height $h$. Volume $x^{2}h = 32$. Cardboard $S = x^{2} + 4xh$.
 
-> Cut squares of side x from the corners of a 12 by 12 sheet and fold it up.
-> V = x(12 − 2x)², 0 < x < 6
-> V′ = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x) = 0 → x = 2 (6 gives no box)
-> V′ > 0 before 2 and V′ < 0 after, on the whole interval, so **x = 2**, V = **128**
+> [!answer]- Check
+> $h = \frac{32}{x^{2}}$, so $S = x^{2} + \frac{128}{x}$. $S' = 2x - \frac{128}{x^{2}} = 0 \to x^{3} = 64 \to x = 4$, $h = 2$.
+> $S'' = 2 + \frac{256}{x^{3}} > 0$ for *every* $x > 0$, so it's the absolute min. **4 by 4 by 2 cm**
 
-## Practice
+> [!question] Example 3
+> Which point on $y = \sqrt{x}$ is closest to $(4,\, 0)$?
 
-1. Two positive numbers add to 20. What's their largest product?
-2. f ′(x) = (x − 1)²(x − 4). Where does f have a relative extreme?
-3. f(x) = x³ − 6x² + 5. Find the inflection point.
-4. On which intervals is f(x) = x·eˣ increasing?
-5. f(1) = 3, f(5) = 11, f differentiable. What does the MVT promise?
+> [!hint]- Make it easier
+> A distance is smallest when its *square* is smallest, so you can drop the root.
 
-**Answers:** 1. 10 and 10: **100**. 2. Only **x = 4** (min). At 1 there's no sign change. 3. f ″ = 6x − 12: **(2, −11)**. 4. eˣ(1 + x) > 0: **x > −1**. 5. Some c in (1, 5) with **f ′(c) = 2**.
-=== Unit 6 Integrals/Area and Riemann Sums
-The integral **adds up** a rate to give a total. On a graph, it's the area between the curve and the x-axis. Below the axis counts as negative.
+> [!answer]- Check
+> $D^{2} = (x - 4)^{2} + x = x^{2} - 7x + 16$. Derivative $2x - 7 = 0 \to x = 3.5$. It changes from − to + there and nowhere else. **$\left(3.5,\, \sqrt{3.5}\right)$**
+
+> [!question] Example 4
+> A rectangle sits on the $x$-axis with its top corners on $y = 12 - x^{2}$. What's its largest area?
+
+> [!answer]- Check
+> Width $2x$, height $12 - x^{2}$: $A = 24x - 2x^{3}$ for $0 \le x \le\sqrt{12}$. $A' = 24 - 6x^{2} = 0 \to x = 2$. $A(2) = 48 - 16 = 32$, and both ends give 0. **$32$**
+
+> [!question] Fill in the gap
+> "$A'$ changes from + to − at $x = 2$" only proves a ______ max. For an *absolute* max, compare the ______ , or say $A' > 0$ for **all** $x$ before and $A' < 0$ for **all** $x$ after.
+
+> [!answer]- Check
+> **relative** · **endpoints**
+=== Unit 4 Using Derivatives/Notes 6, Linearization and L'Hospital
+> [!question] Warm up
+> Tangent line to $y = \sqrt{x}$ at $x = 16$?
+
+> [!answer]- Check
+> $y - 4 = \tfrac{1}{8}(x - 16)$
+
+## Linear approximation
+
+> [!key] Near a, the curve is almost its tangent line
+> $f(x) \approx$ **$f(a) + f'(a)(x - a)$**
+
+**Example 1 (worked).** Estimate $\sqrt{16.4}$: $4 + \tfrac{1}{8}(0.4) =$ **$4.05$**. (Really 4.0497.)
+
+> [!question] Fill in the gaps
+> If $f$ is concave ______ , the tangent line is above the curve, and the estimate is too ______ .
+> If $f$ is concave ______ , it's below, and the estimate is too ______ .
+
+> [!answer]- Check
+> **down**, **big** · **up**, **small**
+
+> [!question] Example 2
+> $f(2) = 5$, $f'(2) = -3$ and $f''(x) > 0$ for all $x$. Estimate $f(2.1)$. Too big or too small? Why?
+
+> [!answer]- Check
+> $5 - 3(0.1) =$ **$4.7$**. **Too small**, because $f'' > 0$ means $f$ is concave up, so the tangent line lies below the graph.
+
+## L'Hospital's Rule
+
+> [!key] Only for $\tfrac{0}{0}$ or $\frac{\infty}{\infty}$
+> $\lim\frac{f}{g} = \lim$ **$\frac{f'}{g'}$**. Top and bottom *separately*. It isn't the quotient rule.
+
+**Example 3 (worked).** $\lim_{x\to0} \frac{e^{3x} - 1}{\sin x}$
+
+- $\lim(e^{3x} - 1) = 0$ and $\lim\sin x = 0$. *Write these two separately. Don't write "$\tfrac{0}{0}$" in your answer.*
+- By L'Hospital's Rule: $\lim\frac{3e^{3x}}{\cos x} =$ **$3$**
+
+> [!question] Example 4
+> (a) $\lim_{x\to1} \frac{\ln x}{x^{2} - 1}$
+> (b) $\lim_{x\to\infty} \frac{x^{2}}{e^{x}}$
+> (c) $\lim_{x\to0} \frac{x - \sin x}{x^{3}}$
+> (d) $\lim_{x\to0} \frac{\cos x}{x + 1}$
+
+> [!answer]- Check
+> (a) $\frac{\frac{1}{x}}{2x} \to$ **$\tfrac{1}{2}$**
+> (b) $\frac{2x}{e^{x}}$, then $\frac{2}{e^{x}} \to$ **$0$**. You can use it twice.
+> (c) $\frac{1 - \cos x}{3x^{2}}$, then $\frac{\sin x}{6x} \to$ **$\tfrac{1}{6}$**
+> (d) Just plug in: **$1$**. It isn't $\tfrac{0}{0}$, so the rule doesn't apply.
+
+## Other shapes (BC)
+
+> [!question] Fill in the gaps
+> $0 \cdot\infty$: rewrite it as a ______ . $1^{\infty}$, $0^{0}$ or $\infty^{0}$: take the ______ first.
+
+> [!answer]- Check
+> **fraction** · **natural log**
+
+> [!question] Example 5
+> (a) $\lim_{x\to0^{+}} x \cdot\ln x$
+> (b) $\lim_{x\to\infty} \left(1 + \frac{2}{x}\right)^{x}$
+
+> [!answer]- Check
+> (a) $\frac{\ln x}{\frac{1}{x}} \to\frac{\frac{1}{x}}{-\frac{1}{x^{2}}} = -x \to$ **$0$**
+> (b) $\ln y = x \cdot\ln\left(1 + \frac{2}{x}\right) = \frac{\ln\left(1 + \frac{2}{x}\right)}{\frac{1}{x}} \to\frac{2}{1 + \frac{2}{x}} \to2$. So $\ln y \to2$, and $y \to$ **$e^{2}$**. Don't forget to undo the ln.
+=== Unit 4 Using Derivatives/Practice
+Write a full reason wherever it says "why".
+
+> [!question] 1.
+> Air goes into a round balloon at $36\pi$ cm³/s. How fast is the radius growing when $r = 3$?
+
+> [!answer]- Check
+> $\frac{dV}{dt} = 4\pi r^{2}\left(\frac{dr}{dt}\right) \to36\pi= 36\pi\left(\frac{dr}{dt}\right) \to$ **1 cm/s**
+
+> [!question] 2.
+> Two cars leave a crossing, one north at 60 km/h, one east at 80 km/h. How fast is the distance between them growing after half an hour?
+
+> [!answer]- Check
+> $y = 30$, $x = 40$, $z = 50$. $z\left(\frac{dz}{dt}\right) = x\left(\frac{dx}{dt}\right) + y\left(\frac{dy}{dt}\right) \to50\left(\frac{dz}{dt}\right) = 3200 + 1800 \to$ **100 km/h**
+
+> [!question] 3.
+> $f'(x) = (x - 1)^{2}(x - 4)$. Where does $f$ have relative extremes, and why?
+
+> [!answer]- Check
+> Only a relative **min at $x = 4$**, because $f'$ changes from − to +. At $x = 1$ the square keeps $f'$ negative on both sides, so there's nothing.
+
+> [!question] 4.
+> Find the inflection point of $f(x) = x^{3} - 6x^{2} + 5$.
+
+> [!answer]- Check
+> $f'' = 6x - 12$ changes sign at 2. **$(2,\, -11)$**
+
+> [!question] 5.
+> Where is $f(x) = x \cdot e^{x}$ increasing? Concave up?
+
+> [!answer]- Check
+> $f' = e^{x}(1 + x)$: increasing for **$x > -1$**. $f'' = e^{x}(2 + x)$: concave up for **$x > -2$**.
+
+> [!question] 6.
+> $f$ is differentiable, $f(1) = 3$, and $f'(x) \le4$ for all $x$. What's the biggest $f(6)$ can be?
+
+> [!answer]- Check
+> By the MVT, $\frac{f(6) - 3}{5} = f'(c) \le4$, so $f(6) \le$ **$23$**.
+
+> [!question] 7.
+> Two positive numbers multiply to 36. What's the smallest their sum can be?
+
+> [!answer]- Check
+> $S = x + \frac{36}{x}$, $S' = 1 - \frac{36}{x^{2}} = 0 \to x = 6$. **$12$**
+
+> [!question] 8.
+> $\lim_{x\to0} \frac{e^{2x} - 1 - 2x}{x^{2}}$
+
+> [!answer]- Check
+> $\frac{2e^{2x} - 2}{2x}$, then $\frac{4e^{2x}}{2} \to$ **$2$**
+
+> [!question] 9.
+> $v(t) = t^{2} - 5t + 4$. When is the particle slowing down, for $t \ge0$?
+
+> [!answer]- Check
+> $v > 0$ on [0, 1), $v < 0$ on $(1,\, 4)$, $v > 0$ after. $a = 2t - 5$ is negative before 2.5, positive after. Opposite signs on **$(0,\, 1)$ and $(2.5,\, 4)$**.
+
+> [!question] 10. True or false? Why?
+> If $f'(c) = 0$, then $f$ has a relative max or min at $c$.
+
+> [!answer]- Check
+> **False.** $f(x) = x^{3}$ at 0: $f'(0) = 0$, but $f'$ is positive on both sides.
+=== Unit 4 Using Derivatives/Quiz, 18 Points
+**30 minutes. No calculator. Notes closed.**
+
+> [!question] 1. (4 points)
+> Sand falls into a pile shaped like a cone whose height always equals its radius. It falls at $12\pi$ m³ per hour. How fast is the height growing when the pile is 2 m high?
+
+> [!answer]- Solutions
+> 1 point: $V = \tfrac{1}{3}\pi h^{3}$ (one variable)
+> 1 point: $\frac{dV}{dt} = \pi h^{2}\left(\frac{dh}{dt}\right)$
+> 1 point: $12\pi= 4\pi\left(\frac{dh}{dt}\right)$
+> 1 point: **3 meters per hour**, with units
+
+> [!question] 2. (6 points) $f(x) = x^{3} - 3x^{2} - 9x + 4$
+> (a) Find the relative extremes. Justify.
+> (b) Find the absolute max on $[-2,\, 6]$. Justify.
+> (c) Where is $f$ both decreasing and concave up?
+
+> [!answer]- Solutions
+> $f' = 3(x - 3)(x + 1)$. 1 point for $f' = 0$ at 3 and $-1$.
+> (a) 1 point: **max at $x = -1$**, $f'$ changes + to −. 1 point: **min at $x = 3$**, $f'$ changes − to +.
+> (b) 1 point: the table $f(-2) = 2$, $f(-1) = 9$, $f(3) = -23$, $f(6) = 58$. 1 point: **58, at $x = 6$**. The biggest one is at an *end*.
+> (c) $f'' = 6x - 6$. 1 point: **$(1,\, 3)$**
+
+> [!question] 3. (4 points)
+> A farmer fences a rectangle of 150 m². Three sides cost 2 dollars a meter, and the fourth costs 4 dollars a meter. What size is cheapest?
+
+> [!answer]- Solutions
+> Let $x$ be the length of the dear side, and $y$ the other. 1 point: $C = 4x + 2x + 4y = 6x + 4y$, with $xy = 150$.
+> 1 point: $C = 6x + \frac{600}{x}$
+> 1 point: $C' = 6 - \frac{600}{x^{2}} = 0 \to x = 10$
+> 1 point: $C'' > 0$ for all $x > 0$, so it's the min: **10 m by 15 m**
+
+> [!question] 4. (4 points)
+> $f(3) = 7$, $f'(3) = 2$, $f''(x) < 0$ for all $x$.
+> (a) Estimate $f(3.2)$. (b) Too big or too small? Why?
+> (c) $\lim_{x\to3} \frac{f(x) - 7}{x^{2} - 9}$
+
+> [!answer]- Solutions
+> (a) 1 point: **$7.4$**
+> (b) 1 point: **too big, because $f'' < 0$, so $f$ is concave down and lies below its tangent line**
+> (c) 1 point: top and bottom both go to 0, so L'Hospital's applies. 1 point: $\frac{f'(3)}{2 \cdot3} =$ **$\tfrac{1}{3}$**
+
+**16 to 18:** on to Unit 5. **12 to 15:** redo what you missed tomorrow. **Under 12:** find which Notes page each miss came from, and start there.
+=== Unit 5 Integration/Notes 1, Riemann Sums
+> [!question] Warm up
+> You drive at 60 km/h for 2 hours, then at 80 km/h for half an hour. How far did you go?
+
+> [!answer]- Check
+> $60 \cdot2 + 80 \cdot\tfrac{1}{2} =$ **160 km**. Rate times time, added up. That's all an integral is.
+
+## Area as adding up
+
+If the rate keeps changing, cut the time into short pieces, pretend it's steady on each piece, and add. On a graph, each piece is a rectangle.
 
 ![[riemann.svg|Which is too big or small depends on whether f goes up or down]]
 
-## From a table (nearly always on the exam)
+> [!question] Fill in the gaps
+> Each piece adds ______ times ______ . As the pieces get thinner, the sum becomes the ______ .
 
-> | t (min) | 0 | 2 | 8 | 10 |
-> |---|---|---|---|---|
-> | R(t) | 90 | 100 | 150 | 162 |
+> [!answer]- Check
+> **height** · **width** · **integral**
 
-The widths are **2, 6, 2**. They're usually *not equal*.
+**Example 1 (worked).** $R(t)$ is how fast a printer prints, in pages per minute.
 
-> **Left:** 2(90) + 6(100) + 2(150) = **1080**
+| $t$ (min) | 0 | 2 | 8 | 10 |
+|---|---|---|---|---|
+| $R(t)$ | 30 | 34 | 50 | 54 |
+
+The widths are **2, 6 and 2**. They're not equal, so check every time.
+
+- **Left:** $2(30) + 6(34) + 2(50) =$ **$364$**
+- **Right:** $2(34) + 6(50) + 2(54) =$ **$476$**
+- **Trapezoid:** $2 \cdot\frac{30 + 34}{2} + 6 \cdot\frac{34 + 50}{2} + 2 \cdot\frac{50 + 54}{2} = 64 + 252 + 104 =$ **$420$**
+
+*Write out the products. The number alone earns nothing.*
+
+> [!question] Example 2
+> Same table. What does $\int_{0}^{10} R(t)\,dt$ mean, with units?
+
+> [!answer]- Check
+> The total number of **pages printed from $t = 0$ to $t = 10$ minutes**. (Pages per minute) × (minutes) $=$ pages.
+
+> [!question] Example 3. A midpoint sum
 >
-> **Right:** 2(100) + 6(150) + 2(162) = **1424**
+> | $x$ | 0 | 1 | 2 | 3 | 4 |
+> |---|---|---|---|---|---|
+> | $f(x)$ | 5 | 8 | 6 | 3 | 1 |
 >
-> **Trapezoid:** 2·(90 + 100)/2 + 6·(100 + 150)/2 + 2·(150 + 162)/2 = 190 + 750 + 312 = **1252**
+> Use a midpoint sum with **two** equal pieces for $\int_{0}^{4} f$.
 
-**Show the products and sums.** An answer alone earns nothing here.
+> [!answer]- Check
+> Pieces [0, 2] and [2, 4], midpoints 1 and 3: $2(8) + 2(3) =$ **$22$**
 
 ## Too big or too small?
 
-| | f increasing | f decreasing |
-|---|---|---|
-| Left sum | under | over |
-| Right sum | over | under |
+> [!question] Fill in the gaps
+> $f$ increasing: left sums are too ______ , right sums too ______ .
+> $f$ concave up: trapezoids are too ______ .
 
-| | concave up | concave down |
-|---|---|---|
-| Trapezoid | over | under |
-| Midpoint | under | over |
+> [!answer]- Check
+> **small** · **big** · **big**. (Decreasing or concave down: the other way round.)
 
-## What it means
+## From a sum to an integral
 
-> ∫ from 0 to 10 of R(t) dt ≈ 1252, where R is in words per minute: "the total number of **words read** from t = 0 to t = 10 minutes." Units: (words/min)·min = **words**.
+> [!key] Definition of the definite integral
+> $\int_{a}^{b} f(x)\,dx = \lim_{n\to\infty}$ of **$\sum f(a + k\Delta x) \cdot\Delta x$**, with $\Delta x = \frac{b - a}{n}$
 
-## Limit of a sum
+**Example 4 (worked).** $\lim_{n\to\infty} \sum\left(2 + \frac{3k}{n}\right)^{2} \cdot\frac{3}{n}$
 
-lim n→∞ of Σ f(a + kΔx)·Δx, with Δx = (b − a)/n, **is** ∫ from a to b of f(x) dx.
+- $\Delta x = \frac{3}{n}$, so the interval is 3 long
+- $2 + \frac{3k}{n}$ starts at 2, so it ends at 5
+- $f$ is squaring: **$\int_{2}^{5} x^{2}\,dx$**
 
-> lim Σ (2 + 3k/n)²·(3/n): Δx = 3/n, starts at 2, ends at 5: **∫ from 2 to 5 of x² dx = 39**
-=== Unit 6 Integrals/The Fundamental Theorem
-The most important idea in the course: **derivatives and integrals undo each other.**
+> [!question] Example 5
+> Write $\lim_{n\to\infty} \sum\sqrt{1 + \frac{4k}{n}} \cdot\frac{4}{n}$ as an integral.
 
-## Part 1: differentiating an integral
+> [!answer]- Check
+> **$\int_{1}^{5} \sqrt{x}\,dx$**. ($\int_{0}^{4} \sqrt{1 + x}\,dx$ is also right.)
 
-If g(x) = ∫ from a to **x** of f(t) dt, then **g′(x) = f(x)**.
+## Using shapes and rules
 
-> g(x) = ∫ from 3 to x of √(t² + 1) dt → g′(x) = √(x² + 1)
+> [!question] Example 6
+> (a) $\int_{-3}^{3} \sqrt{9 - x^{2}}\,dx$
+> (b) $\int_{0}^{5} (x - 2)\,dx$, with triangles
 
-With something else on top, use the chain rule:
+> [!answer]- Check
+> (a) Half a circle of radius 3: **$\frac{9\pi}{2}$**
+> (b) A triangle below the axis, $-\tfrac{1}{2}(2)(2) = -2$, and one above, $\tfrac{1}{2}(3)(3) = 4.5$: **$2.5$**. Area below the axis counts as *negative*.
 
-> h(x) = ∫ from 1 to x³ of cos t dt → h′(x) = cos(x³)·**3x²**
+> [!question] Example 7
+> $\int_{1}^{4} f = 6$ and $\int_{1}^{9} f = 2$. Find (a) $\int_{4}^{9} f$ (b) $\int_{9}^{4} f$ (c) $\int_{1}^{4} [2f(x) + 3]\,dx$
 
-## Part 2: evaluating
+> [!answer]- Check
+> (a) $2 - 6 =$ **$-4$**
+> (b) **$4$**
+> (c) $2(6) + 3(3) =$ **$21$**
+=== Unit 5 Integration/Notes 2, The Fundamental Theorem
+> [!question] Warm up
+> Find a function whose derivative is $6x^{2}$.
 
-∫ from a to b of f(x) dx = **F(b) − F(a)**, where F ′ = f
+> [!answer]- Check
+> **$2x^{3}$**, or $2x^{3} + 5$, or $2x^{3}$ + any constant. That's why there's a "$+C$".
 
-> ∫ from 1 to 4 of (2x + 1) dx = [x² + x] from 1 to 4 = 20 − 2 = **18**
+## Antiderivatives
+
+> [!question] Fill in the gaps
+> $\int x^{n}\,dx =$ ______ $(n \ne-1)$
+> $\int\frac{1}{x}\,dx =$ ______
+> $\int e^{x}\,dx =$ ______
+> $\int\cos x\,dx =$ ______
+> $\int\sin x\,dx =$ ______
+> $\int\sec^{2} x\,dx =$ ______
+> $\int\frac{1}{1 + x^{2}}\,dx =$ ______
+
+> [!answer]- Check
+> **$\frac{x^{n+1}}{n + 1} + C$** · **$\ln|x| + C$**
+> **$e^{x} + C$** · **$\sin x + C$** · **$-\cos x + C$**
+> **$\tan x + C$** · **$\arctan x + C$**
+
+*Always check by differentiating. It takes five seconds.*
+
+> [!question] Example 1
+> (a) $\int\left(6x^{2} - \frac{4}{x}\right)\,dx$
+> (b) $\int\frac{x^{2} + 1}{\sqrt{x}}\,dx$
+> (c) $\int(2 \sin x - 3e^{x})\,dx$
+
+> [!answer]- Check
+> (a) **$2x^{3} - 4 \ln|x| + C$**
+> (b) Split: $x^{3/2} + x^{-1/2} \to$ **$\tfrac{2}{5}x^{5/2} + 2\sqrt{x} + C$**
+> (c) **$-2 \cos x - 3e^{x} + C$**
+
+> [!question] Example 2. With a starting value
+> $f'(x) = 3x^{2} - 2$ and $f(1) = 4$. Find $f(x)$.
+
+> [!answer]- Check
+> $f = x^{3} - 2x + C$. $4 = 1 - 2 + C$, so $C = 5$. **$x^{3} - 2x + 5$**
+
+## The Fundamental Theorem
+
+> [!key] FTC
+> $\int_{a}^{b} f(x)\,dx =$ **$F(b) - F(a)$**, where $F' = f$
+
+Why? F is the total so far, and $f$ is its rate. Add up all the little changes and you get the *whole* change.
+
+**Example 3 (worked).** $\int_{1}^{4} (2x + 1)\,dx = [x^{2} + x]_{1}^{4} = 20 - 2 =$ **$18$**
+
+> [!question] Example 4
+> (a) $\int_{0}^{\pi} \sin x\,dx$
+> (b) $\int_{1}^{e^{2}} \frac{3}{x}\,dx$
+> (c) $\int_{0}^{1} \frac{4}{1 + x^{2}}\,dx$
+
+> [!answer]- Check
+> (a) $-\cos\pi+ \cos0 =$ **$2$**
+> (b) $3 \ln(e^{2}) - 0 =$ **$6$**
+> (c) $4 \arctan1 =$ **$\pi$**
 
 ## The version you'll use most
 
-**Final amount = starting amount + total change**
+> [!question] Fill in the gap
+> $f(b) =$ ______ $+\int_{a}^{b} f'(x)\,dx$
 
-f(b) = f(a) + ∫ from a to b of f ′(x) dx
+> [!answer]- Check
+> **$f(a)$**. End $=$ start + change.
 
-> A tank holds 50 L at t = 0 and fills at r(t) L/min. At t = 6: **50 + ∫ from 0 to 6 of r(t) dt**
+> [!question] Example 5
+> A tank holds 50 L at $t = 0$ and fills at $r(t) = 6 + 2t$ liters per minute. How much is in it at $t = 5$?
 
-Forgetting the 50 is the classic error.
+> [!answer]- Check
+> $50 + [6t + t^{2}]_{0}^{5} = 50 + 55 =$ **105 L**. Forgetting the 50 is the classic mistake.
 
-## The graph question: g(x) = ∫ from 0 to x of f(t) dt, with f drawn
+> [!mistake] What's wrong?
+> $\int_{-1}^{1} \left(\frac{1}{x^{2}}\right)\,dx = \left[-\frac{1}{x}\right]_{-1}^{1} = -2$
 
-| Asked for | Look at |
-|---|---|
-| g(4) | **Area** under f from 0 to 4 |
-| g′(4) | **Height** of f at 4 |
-| g″(4) | **Slope** of f at 4 |
-| g has a max | f crosses from + to − |
-| g has an inflection point | f changes from increasing to decreasing, or the other way |
+> [!answer]- Check
+> $\frac{1}{x^{2}}$ is always positive, so the answer can't be negative. It has a **vertical asymptote at 0**, inside the interval, so the theorem doesn't apply. (BC: this is an *improper* integral, in Notes 7.)
+=== Unit 5 Integration/Notes 3, Functions Made of Integrals
+> [!question] Warm up
+> $\int_{2}^{x} 3t^{2}\,dt =$ ? Now differentiate your answer.
 
-Before anything, write **"g′ = f"** on your paper. Showing that connection earns a point by itself.
+> [!answer]- Check
+> $x^{3} - 8$, and its derivative is **$3x^{2}$**. You're back where you started.
 
-## Properties
+## Differentiating an integral
 
-- ∫ from a to a = 0
-- Swap the ends: change the sign
-- ∫ from a to b + ∫ from b to c = ∫ from a to c
-=== Unit 6 Integrals/Antiderivatives and u-Substitution
-| f | ∫ f dx |
-|---|---|
-| xⁿ (n ≠ −1) | xⁿ⁺¹/(n + 1) + C |
-| 1/x | **ln∣x∣** + C |
-| eˣ | eˣ + C |
-| cos x | sin x + C |
-| sin x | **−cos x** + C |
-| sec² x | tan x + C |
-| 1/(1 + x²) | arctan x + C |
-| 1/√(1 − x²) | arcsin x + C |
+> [!key] The other half of the theorem
+> $\frac{d}{dx}$ of ∫ from a to **$x$** of $f(t)\,dt =$ **$f(x)$**
 
-## u-substitution: the chain rule backwards
+With something else on top, use the chain rule: $\frac{d}{dx}$ of $\int_{a}^{g(x)} f(t)\,dt =$ **$f(g(x)) \cdot g'(x)$**
 
-1. Let u = the inside
-2. Find du
-3. Swap **everything**, including dx (and the limits)
-4. Integrate, then put x back if there were no limits
+**Example 1 (worked).** $h(x) = \int_{1}^{x^{3}} \cos(t^{2})\,dt \to h'(x) = \cos(x^{6})$·**$3x^{2}$**
 
-> ∫ 2x(x² + 3)⁴ dx. u = x² + 3, du = 2x dx.
-> = ∫ u⁴ du = u⁵/5 + C = **(x² + 3)⁵/5 + C**
+> [!question] Example 2
+> Find the derivative. (a) $\int_{5}^{x} \sqrt{t^{3} + 1}\,dt$ (b) $\int_{x}^{4} e^{t^{2}}\,dt$ (c) $\int_{0}^{\sin x} \frac{1}{1 + t^{4}}\,dt$ (d) $\int_{x}^{x^{2}} \ln t\,dt$
 
-> ∫ x·e^(x²) dx. u = x², du = 2x dx, so x dx = ½ du.
-> = ½ ∫ eᵘ du = **½ e^(x²) + C**
+> [!hint]- For (b) and (d)
+> (b) Swap the ends and change the sign. (d) Top part minus bottom part.
 
-## With limits: change them
+> [!answer]- Check
+> (a) **$\sqrt{x^{3} + 1}$**. The 5 doesn't matter.
+> (b) **$-e^{x^{2}}$**
+> (c) **$\frac{\cos x}{1 + \sin^{4} x}$**
+> (d) $\ln(x^{2}) \cdot2x - \ln x =$ **$4x \ln x - \ln x$**
 
-> ∫ from 0 to 2 of x/(x² + 1) dx. u = x² + 1: x = 0 gives **1**, x = 2 gives **5**.
-> = ½ ∫ from 1 to 5 of (1/u) du = **½ ln 5**
+## The graph question
 
-Leaving 0 and 2 on a u-integral is wrong even if the final answer is right.
+It's on nearly every exam: *$g(x) = \int_{0}^{x} f(t)\,dt$*, and you're given the graph of **$f$**.
+
+> [!question] Fill in the gaps
+> $g(4)$ is the ______ under $f$ from 0 to 4. $g'(4)$ is the ______ of $f$ at 4. $g''(4)$ is the ______ of $f$ at 4.
+
+> [!answer]- Check
+> **area** · **height** · **slope**. First, write **$g' = f$** on your paper. That alone can earn a point.
+
+**Example 3.** The graph of $f$ is made of straight lines through $(0,\, 2)$, $(2,\, 2)$, $(4,\, -2)$ and $(6,\, 0)$. $g(x) = \int_{0}^{x} f(t)\,dt$.
+
+> [!question] Draw it, then answer
+> (a) Find $g(2)$, $g(4)$ and $g(6)$.
+> (b) Find $g'(3)$ and $g''(3)$.
+> (c) Where on $(0,\, 6)$ does $g$ have a relative max? Why?
+> (d) What's the absolute min of $g$ on [0, 6]?
+> (e) Where does $g$ have an inflection point? Why?
+
+> [!hint]- For the areas
+> From 2 to 4 the line crosses zero at $x = 3$: a triangle of $+1$, then one of $-1$.
+
+> [!answer]- Check
+> (a) $g(2) =$ **$4$**. $g(4) = 4 + 1 - 1 =$ **$4$**. $g(6) = 4 - \tfrac{1}{2}(2)(2) =$ **$2$**.
+> (b) $g'(3) = f(3) =$ **$0$**. $g''(3) =$ slope $=$ **$-2$**.
+> (c) **$x = 3$**, because $g' = f$ changes from positive to negative there.
+> (d) Check the ends and $x = 3$: $g(0) = 0$, $g(3) = 5$, $g(6) = 2$. Min: **0, at $x = 0$**.
+> (e) **$x = 4$**, because $g' = f$ changes from decreasing to increasing there.
+
+> [!question] Example 4
+> With the same $g$, let $h(x) = x^{2} \cdot g(x)$. Find $h'(4)$.
+
+> [!answer]- Check
+> $2x \cdot g(x) + x^{2} \cdot g'(x) = 8(4) + 16(-2) =$ **$0$**
+=== Unit 5 Integration/Notes 4, u-Substitution
+> [!question] Warm up
+> Differentiate $(x^{2} + 3)^{5}$.
+
+> [!answer]- Check
+> **$5(x^{2} + 3)^{4} \cdot2x$**. So $\int5(x^{2} + 3)^{4} \cdot2x\,dx$ must be $(x^{2} + 3)^{5} + C$. You just ran the chain rule backwards.
+
+> [!key] Steps
+> 1. $u =$ the *inside*
+> 2. $du =$ its derivative times $dx$
+> 3. Swap **everything**. No $x$ may be left.
+> 4. Integrate
+> 5. Put $x$ back
+
+**Example 1 (worked).** $\int x \cdot e^{x^{2}}\,dx$
+
+- $u = x^{2}$, so $du = 2x\,dx$, so $x\,dx = \tfrac{1}{2}\,du$
+- $\tfrac{1}{2} \int e^{u}\,du = \tfrac{1}{2}e^{u} + C =$ **$\tfrac{1}{2}e^{x^{2}} + C$**
+
+> [!question] Example 2
+> (a) $\int x^{2}(x^{3} - 1)^{4}\,dx$
+> (b) $\int\cos(5x)\,dx$
+> (c) $\int\frac{\ln x}{x}\,dx$
+> (d) $\int\sin^{3} x \cos x\,dx$
+> (e) $\int\tan x\,dx$
+
+> [!hint]- For (e)
+> $\tan x = \frac{\sin x}{\cos x}$. Let $u = \cos x$.
+
+> [!answer]- Check
+> (a) **$\frac{(x^{3} - 1)^{5}}{15} + C$**
+> (b) **$\tfrac{1}{5}\sin(5x) + C$**
+> (c) $u = \ln x$: **$\frac{(\ln x)^{2}}{2} + C$**
+> (d) $u = \sin x$: **$\frac{\sin^{4} x}{4} + C$**
+> (e) **$-\ln|\cos x| + C$**
+
+## With limits, change the limits
+
+**Example 3 (worked).** $\int_{0}^{2} \frac{x}{x^{2} + 1}\,dx$
+
+- $u = x^{2} + 1$. When $x = 0$, $u =$ **$1$**. When $x = 2$, $u =$ **$5$**.
+- $\tfrac{1}{2} \int_{1}^{5} \frac{1}{u}\,du =$ **$\tfrac{1}{2} \ln5$**
+
+No need to go back to $x$. *Leaving 0 and 2 on a $u$-integral loses a point.*
+
+> [!question] Example 4
+> (a) $\int_{0}^{1} x\sqrt{1 - x^{2}}\,dx$
+> (b) $\int_{1}^{e} \frac{(\ln x)^{2}}{x}\,dx$
+
+> [!answer]- Check
+> (a) $u = 1 - x^{2}$, from 1 to 0: $-\tfrac{1}{2}\int_{1}^{0} \sqrt{u}\,du =$ **$\tfrac{1}{3}$**
+> (b) $u$ from 0 to 1: **$\tfrac{1}{3}$**
+
+## When there's an $x$ left over
+
+> [!question] Example 5
+> $\int x\sqrt{x + 1}\,dx$
+
+> [!hint]- Solve for $x$
+> $u = x + 1$, so $x = u - 1$.
+
+> [!answer]- Check
+> $\int(u - 1)\sqrt{u}\,du =$ **$\tfrac{2}{5}(x + 1)^{5/2} - \tfrac{2}{3}(x + 1)^{3/2} + C$**
 
 ## Rearranging first
 
-- **Long division** when the top's power is equal or higher: x²/(x + 1) = x − 1 + 1/(x + 1)
-- **Complete the square** for arctan: 1/(x² + 4x + 5) = 1/((x + 2)² + 1) → arctan(x + 2) + C
+> [!question] Example 6
+> (a) $\int\frac{1}{x^{2} + 4x + 5}\,dx$
+> (b) $\int\frac{x^{2}}{x + 1}\,dx$
 
-## Practice
+> [!hint]- One idea each
+> (a) Complete the square: $(x + 2)^{2} + 1$. (b) Long division: $x - 1 + \frac{1}{x + 1}$.
 
-1. ∫ (3x² − 4/x) dx
-2. ∫ cos(5x) dx
-3. ∫ sin³x cos x dx
-4. ∫ from 0 to 1 of e³ˣ dx
-5. d/dx of ∫ from x to 2 of √t dt
-6. f(1) = 4, ∫ from 1 to 6 of f ′(x) dx = −3. Find f(6).
+> [!answer]- Check
+> (a) **$\arctan(x + 2) + C$**
+> (b) **$\frac{x^{2}}{2} - x + \ln|x + 1| + C$**
 
-**Answers:** 1. x³ − 4 ln|x| + C. 2. (1/5)sin(5x) + C. 3. sin⁴x/4 + C. 4. (e³ − 1)/3. 5. Swap the ends: **−√x**. 6. **1**.
-=== Unit 7 Differential Equations/Slope Fields
-A differential equation tells you the **slope** at every point: dy/dx = something. A slope field draws those slopes as little lines.
+> [!mistake] What's wrong?
+> $\int e^{x^{2}}\,dx$: "$u = x^{2}$, so it's $\frac{e^{x^{2}}}{2x} + C$."
 
-![[slope-field.svg|Drop a leaf at the starting point and let it follow the lines]]
+> [!answer]- Check
+> You can't divide by $2x$ as if it were a number. Without an $x$ beside the $dx$, this doesn't work. In fact, no ordinary formula exists for this one.
+=== Unit 5 Integration/Notes 5, Average Value and Motion
+> [!question] Warm up
+> $\int_{0}^{3} x^{2}\,dx$
 
-## Drawing one
+> [!answer]- Check
+> **$9$**
 
-Plug each point into dy/dx and draw a short line with that slope. Slope 0 is flat, 1 is 45°, bigger is steeper.
-
-## Matching a field to an equation
-
-- Same slope all the way **across** a row: depends only on **y**
-- Same slope **up and down** a column: depends only on **x**
-- Where's it flat? Set dy/dx = 0.
-- Check one corner point's sign
-
-## Sketching a solution
-
-- Start **exactly at** the given point
-- Follow the lines both ways, all the way to the edges
-- Don't cross a flat line where the solution should level off
-
-## Checking a solution
-
-Substitute it in.
-
-> Is y = 3e²ˣ a solution of dy/dx = 2y? dy/dx = 6e²ˣ = 2(3e²ˣ) = 2y. **Yes.**
-
-## Writing an equation from words
-
-> "The rate of change of the temperature is proportional to the difference between it and the room's 20°."
-> dT/dt = **k(T − 20)**
-
-"Proportional to" means "= k times".
-=== Unit 7 Differential Equations/Separating Variables
-Worth about 5 points when it's on the free response. Do the steps in the same order each time.
-
-## Steps
-
-1. **Separate:** all y's with dy, all x's with dx
-2. **Integrate** both sides
-3. **+ C** right away, on the x side
-4. **Use the starting point** to find C
-5. **Solve for y**
-
-> dy/dx = xy, y(0) = 3
->
-> (1/y) dy = x dx
-> ln|y| = x²/2 + C
-> x = 0, y = 3: C = ln 3
-> |y| = e^(x²/2 + ln 3) = 3e^(x²/2)
-> y is positive at the start, so **y = 3e^(x²/2)**
-
-> dy/dx = (3 − x)y², y(1) = −1
->
-> y⁻² dy = (3 − x) dx
-> −1/y = 3x − x²/2 + C
-> 1 = 3 − ½ + C → C = −3/2
-> **y = −1/(3x − x²/2 − 3/2)**
-
-**No separation, no points at all.** If you can't finish, at least separate and integrate. And without + C you can earn at most the first couple of points.
-
-## Exponential growth and decay
-
-**dy/dt = ky gives y = y₀·eᵏᵗ.** You can use this directly.
-
-> A culture doubles in 3 hours. 2 = e³ᵏ → k = (ln 2)/3. After 10 hours: y₀·e^(10 ln 2/3) ≈ **10.08 y₀**
-
-## Newton's cooling, worked
-
-> dT/dt = −0.1(T − 20), T(0) = 90
-> 1/(T − 20) dT = −0.1 dt → ln|T − 20| = −0.1t + C, C = ln 70
-> **T = 20 + 70e^(−0.1t)**. As t→∞, T→20. Makes sense: room temperature.
-
-## Practice
-
-1. dy/dx = 2x/y, y(0) = 4
-2. dy/dx = y cos x, y(0) = 5
-3. dy/dt = −0.03y, y(0) = 200. When is y = 100?
-4. For dy/dx = x − y, what's the slope at (2, 5)?
-
-**Answers:** 1. y²/2 = x² + 8 → **y = √(2x² + 16)**. 2. **y = 5e^(sin x)**. 3. ln 2/0.03 ≈ **23.1**. 4. **−3**.
-=== Unit 8 Using Integrals/Average Value and Motion
 ## Average value
 
-**(1/(b − a)) · ∫ from a to b of f(x) dx**
+To average a list, you add it up and divide by how many there are. For a function, the integral does the adding, and you divide by the *length*.
 
-> Average of x² on [0, 3]: (1/3)·9 = **3**
+> [!key] Average value of $f$ on [a, b]
+> **$\frac{1}{b - a} \cdot\int_{a}^{b} f(x)\,dx$**
 
-**Don't confuse three things:**
+**Example 1 (worked).** Average value of $x^{2}$ on [0, 3]: $\tfrac{1}{3}(9) =$ **$3$**. A rectangle of height 3 has the same area as the curve.
 
-| Asked for | Formula |
-|---|---|
-| Average **value** of f | (1/(b − a)) ∫ f dx |
-| Average **rate of change** of f | (f(b) − f(a))/(b − a) |
-| Average **velocity**, given v | (1/(b − a)) ∫ v dt |
+> [!question] Example 2
+> $f(x) = x^{2}$ on [0, 3] again. Where does $f$ *equal* its average value?
 
-In 2025, lots of students averaged the *derivative* when they were asked for the average of the function itself.
+> [!answer]- Check
+> $c^{2} = 3 \to$ **$c = \sqrt{3}$**. If $f$ is continuous, there's always such a $c$. That's the MVT for integrals.
 
-## Motion with integrals
+> [!question] Example 3. Don't mix these up
+> $v(t) = 3t^{2}$ is a velocity on [0, 2]. Find (a) the average velocity (b) the average acceleration.
+
+> [!answer]- Check
+> (a) Average *value* of $v$: $\tfrac{1}{2}\int_{0}^{2} 3t^{2}\,dt =$ **$4$**
+> (b) Average *rate of change* of $v$: $\frac{12 - 0}{2} =$ **$6$**
+
+## Motion, now with integrals
 
 ![[velocity.svg|Going back counts against displacement, but not against distance]]
 
-- **Displacement** = ∫ v(t) dt
-- **Total distance** = ∫ **|v(t)|** dt
-- **Position** at b = s(a) + ∫ from a to b of v(t) dt
+> [!question] Fill in the gaps
+> Displacement $= \int$ ______ $dt$. Total distance $= \int$ ______ $dt$.
+> Position at $b =$ ______ $+\int_{a}^{b} v(t)\,dt$.
 
-> v(t) = 3t² − 12t + 9, s(0) = 2, for 0 ≤ t ≤ 3
-> s(3) = 2 + [t³ − 6t² + 9t] from 0 to 3 = 2 + 0 = **2**. Displacement is 0.
-> Distance: it turns at t = 1. |4 − 0| + |0 − 4| = **8**.
+> [!answer]- Check
+> **$v(t)$** · **$|v(t)|$** · **position at a**
 
-## In and out
+**Example 4.** $v(t) = 3t^{2} - 12t + 9$ for $0 \le t \le4$, and $x(0) = 2$.
 
-> Water enters at E(t) and leaves at L(t). Amount = start + ∫(E − L) dt. It's increasing when **E > L**, and has a max or min where E = L (then use the candidates test).
+> [!question] Do each part
+> (a) Find $x(4)$. (b) Find the total distance travelled. (c) When is the particle farthest left?
 
-## On the calculator part
+> [!hint]- For (b)
+> $v = 3(t - 1)(t - 3)$. Split it at 1 and 3. An antiderivative is $t^{3} - 6t^{2} + 9t$.
 
-Store functions, use the built-in integral, and give **three decimals**. Write the setup first: "∫ from 0 to 4 of |v(t)| dt = 13.482". Don't round early, and don't write 5.1 for 5.137.
-=== Unit 8 Using Integrals/Area and Volume
-## Area between curves
+> [!answer]- Check
+> (a) $2 + [t^{3} - 6t^{2} + 9t]_{0}^{4} = 2 + 4 =$ **$6$**
+> (b) The antiderivative at 0, 1, 3, 4 is 0, 4, 0, 4. So $|4| + |-4| + |4| =$ **$12$**
+> (c) Positions: $x(0) = 2$, $x(1) = 6$, $x(3) = 2$, $x(4) = 6$. Farthest left is 2, at **$t = 0$ and $t = 3$**.
+
+> [!question] Example 5
+> $a(t) = 6t - 4$, $v(0) = 1$ and $x(0) = 5$. Find $x(t)$.
+
+> [!answer]- Check
+> $v = 3t^{2} - 4t + 1$, so **$x = t^{3} - 2t^{2} + t + 5$**. Each time you integrate, use a starting value to find $C$.
+=== Unit 5 Integration/Notes 6, Integration by Parts (BC)
+> [!question] Warm up
+> Differentiate $x \cdot e^{x}$.
+
+> [!answer]- Check
+> $e^{x} + x \cdot e^{x}$. So $\int(e^{x} + x \cdot e^{x})\,dx = x \cdot e^{x}$, which means $\int x \cdot e^{x}\,dx =$ **$x \cdot e^{x} - e^{x} + C$**. That's integration by parts.
+
+$u$-substitution undoes the *chain* rule. This undoes the *product* rule.
+
+> [!key] By parts
+> **$\int u\,dv = uv - \int v\,du$**
+> Choose $u$ as whichever comes first: **L**ogs, **I**nverse trig, **A**lgebra $(x,\, x^{2})$, **T**rig, **E**xponentials.
+
+> [!question] Fill in the gap
+> You want $u$ to get ______ when you differentiate it.
+
+> [!answer]- Check
+> **simpler**
+
+**Example 1 (worked).** $\int x \cdot\cos x\,dx$
+
+- $u = x$, $du = dx$  ·  $dv = \cos x\,dx$, $v = \sin x$
+- $x \sin x - \int\sin x\,dx =$ **$x \sin x + \cos x + C$**
+
+> [!question] Example 2
+> (a) $\int x \cdot e^{2x}\,dx$
+> (b) $\int x^{2} \cdot\ln x\,dx$
+> (c) $\int\ln x\,dx$
+
+> [!hint]- For (c)
+> $u = \ln x$, and $dv$ is just $dx$.
+
+> [!answer]- Check
+> (a) **$\tfrac{1}{2}x \cdot e^{2x} - \tfrac{1}{4}e^{2x} + C$**
+> (b) $u = \ln x$: $\left(\frac{x^{3}}{3}\right)\ln x - \int\frac{x^{2}}{3}\,dx =$ **$\left(\frac{x^{3}}{3}\right)\ln x - \frac{x^{3}}{9} + C$**
+> (c) **$x \ln x - x + C$**
+
+## Twice, or the table way
+
+**Example 3 (worked).** $\int x^{2} \cdot e^{x}\,dx$. When $u$ is a power, use a table: differentiate down one side, integrate down the other.
+
+| Sign | $u$ | $dv$ |
+|---|---|---|
+| + | $x^{2}$ | $e^{x}$ |
+| − | $2x$ | $e^{x}$ |
+| + | 2 | $e^{x}$ |
+| | 0 | $e^{x}$ |
+
+Multiply each $u$ by the $dv$ *one row down*, with its sign: **$x^{2}e^{x} - 2x \cdot e^{x} + 2e^{x} + C$**
+
+> [!question] Example 4
+> $\int x^{2} \cdot\sin x\,dx$
+
+> [!answer]- Check
+> **$-x^{2} \cos x + 2x \sin x + 2 \cos x + C$**
+
+> [!question] Example 5. Going in circles
+> $\int e^{x} \cdot\cos x\,dx$
+
+> [!hint]- Do it twice
+> After two rounds, the integral you started with comes back. Call it I, and solve for I.
+
+> [!answer]- Check
+> $I = e^{x} \cos x + \int e^{x} \sin x\,dx = e^{x} \cos x + e^{x} \sin x - I$
+> $2I = e^{x}(\cos x + \sin x) \to$ **$\tfrac{1}{2}e^{x}(\sin x + \cos x) + C$**
+
+> [!question] Example 6. From a table of values
+> $f(0) = 2$, $f(3) = 5$, and $\int_{0}^{3} f(x)\,dx = 8$. Find $\int_{0}^{3} x \cdot f'(x)\,dx$.
+
+> [!answer]- Check
+> $u = x$, $dv = f'(x)\,dx$: $[x \cdot f(x)]_{0}^{3} - \int f\,dx = 15 - 8 =$ **$7$**. The $f(0)$ wasn't needed.
+=== Unit 5 Integration/Notes 7, Partial Fractions and Improper Integrals (BC)
+> [!question] Warm up
+> Add $\frac{1}{x - 2}$ and $\frac{3}{x + 1}$.
+
+> [!answer]- Check
+> $\frac{4x - 5}{(x - 2)(x + 1)}$. Partial fractions run this *backwards*, because the two small fractions are easy to integrate.
+
+## Partial fractions
+
+**Example 1 (worked).** $\int\frac{4x - 5}{(x - 2)(x + 1)}\,dx$
+
+1. Write it as $\frac{A}{x - 2} + \frac{B}{x + 1}$
+2. Multiply through: $4x - 5 = A(x + 1) + B(x - 2)$
+3. Put in $x = 2$: $3 = 3A$, so $A =$ **$1$**. Put in $x = -1$: $-9 = -3B$, so $B =$ **$3$**.
+4. **$\ln|x - 2| + 3 \ln|x + 1| + C$**
+
+> [!question] Example 2
+> (a) $\int\frac{1}{x^{2} - 1}\,dx$
+> (b) $\int\frac{x + 7}{x^{2} + x - 6}\,dx$
+
+> [!answer]- Check
+> (a) **$\tfrac{1}{2} \ln|x - 1| - \tfrac{1}{2} \ln|x + 1| + C$**
+> (b) $(x - 2)(x + 3)$: $A = \tfrac{9}{5}$, $B = -\tfrac{4}{5}$. **$\tfrac{9}{5}\ln|x - 2| - \tfrac{4}{5}\ln|x + 3| + C$**
+
+> [!question] Fill in the gap
+> If the top's power is as big as the bottom's, or bigger, do ______ first.
+
+> [!answer]- Check
+> **long division**
+
+> [!question] Example 3
+> $\int\frac{x^{2}}{x^{2} - 4}\,dx$
+
+> [!answer]- Check
+> $1 + \frac{4}{x^{2} - 4} = 1 + \frac{1}{x - 2} - \frac{1}{x + 2} \to$ **$x + \ln|x - 2| - \ln|x + 2| + C$**
+
+On the AP exam, the factors on the bottom are always different and to the first power. Your class may go further, with repeated factors.
+
+## Improper integrals
+
+An infinite shape can have a finite area. Never plug in $\infty$. Use a limit.
+
+**Example 4 (worked).** $\int_{1}^{\infty} \frac{1}{x^{2}}\,dx$
+
+$= \lim_{b\to\infty} \left[-\frac{1}{x}\right]_{1}^{b} = \lim\left(-\frac{1}{b} + 1\right) =$ **$1$**. It *converges*.
+
+> [!question] Example 5
+> (a) $\int_{1}^{\infty} \frac{1}{x}\,dx$
+> (b) $\int_{0}^{\infty} e^{-2x}\,dx$
+> (c) $\int_{0}^{\infty} x \cdot e^{-x}\,dx$
+
+> [!answer]- Check
+> (a) $\lim\ln b = \infty$: **diverges**
+> (b) $\lim[-\tfrac{1}{2}e^{-2b} + \tfrac{1}{2}] =$ **$\tfrac{1}{2}$**
+> (c) By parts: $\lim[-x \cdot e^{-x} - e^{-x}]_{0}^{b} =$ **$1$**. ($\frac{b}{e^{b}} \to0$, by L'Hospital's.)
+
+> [!key] Remember this one
+> $\int_{1}^{\infty} \frac{1}{x^{p}}\,dx$ converges if **$p > 1$**, and diverges if **$p \le1$**. You'll need it for series.
+
+**An asymptote inside counts too.** Split there, and use a one-sided limit.
+
+> [!question] Example 6
+> (a) $\int_{0}^{4} \frac{1}{\sqrt{x}}\,dx$
+> (b) $\int_{-1}^{1} \frac{1}{x^{2}}\,dx$
+
+> [!answer]- Check
+> (a) $\lim_{a\to0^{+}} \left[2\sqrt{x}\right]_{a}^{4} =$ **$4$**
+> (b) Split at 0. $\int_{0}^{1}$ is $\lim\left(-1 + \frac{1}{a}\right) = \infty$, so it **diverges**.
+=== Unit 5 Integration/Practice
+Name the method *before* you start: power rule, $u$-sub, parts or partial fractions.
+
+> [!question] 1.
+> $\int\left(3\sqrt{x} - \frac{2}{x^{3}}\right)\,dx$
+
+> [!answer]- Check
+> **$2x^{3/2} + \frac{1}{x^{2}} + C$**
+
+> [!question] 2.
+> $\int_{0}^{1} e^{3x}\,dx$
+
+> [!answer]- Check
+> **$\frac{e^{3} - 1}{3}$**
+
+> [!question] 3.
+> $\int\frac{x}{x^{2} + 9}\,dx$ and $\int\frac{1}{x^{2} + 9}\,dx$
+
+> [!answer]- Check
+> **$\tfrac{1}{2} \ln(x^{2} + 9) + C$** and **$\tfrac{1}{3}\arctan\left(\frac{x}{3}\right) + C$**. They look alike, but they aren't.
+
+> [!question] 4.
+> $\int\sec^{2}(3x)\,dx$
+
+> [!answer]- Check
+> **$\tfrac{1}{3}\tan(3x) + C$**
+
+> [!question] 5.
+> $f(1) = 4$ and $\int_{1}^{6} f'(x)\,dx = -3$. Find $f(6)$.
+
+> [!answer]- Check
+> **$1$**
+
+> [!question] 6.
+> $G(x) = \int_{2}^{x^{2}} \sqrt{1 + t^{3}}\,dt$. Find $G'(1)$.
+
+> [!answer]- Check
+> $\sqrt{1 + 1} \cdot2 =$ **$2\sqrt{2}$**
+
+> [!question] 7.
+> $f$ is increasing and concave down. Put these in order for $\int f$: left sum, right sum, trapezoid sum, the true value.
+
+> [!answer]- Check
+> **Left $<$ trapezoid $<$ true $<$ right**
+
+> [!question] 8.
+> Average value of $\cos x$ on $\left[0,\, \frac{\pi}{2}\right]$
+
+> [!answer]- Check
+> $\frac{2}{\pi}(1) =$ **$\frac{2}{\pi}$**
+
+> [!question] 9. (BC)
+> $\int x \cdot\sin(2x)\,dx$
+
+> [!answer]- Check
+> **$-\tfrac{1}{2}x \cos(2x) + \tfrac{1}{4} \sin(2x) + C$**
+
+> [!question] 10. (BC)
+> $\int_{3}^{\infty} \frac{2}{x^{2} - 1}\,dx$
+
+> [!answer]- Check
+> $\frac{1}{x - 1} - \frac{1}{x + 1}$, so $\lim$ ln$\left[\frac{b - 1}{b + 1}\right] - \ln(\tfrac{2}{4}) = 0 + \ln2 =$ **$\ln2$**
+
+> [!question] 11. (BC)
+> $\int\arctan x\,dx$
+
+> [!answer]- Check
+> Parts, with $u = \arctan x$: **$x \arctan x - \tfrac{1}{2} \ln(1 + x^{2}) + C$**
+=== Unit 5 Integration/Quiz, 20 Points
+**30 minutes. No calculator. Notes closed.** Question 4 is BC only. Without it, it's out of 14.
+
+> [!question] 1. (2 points each)
+> (a) $\int\frac{x^{3}}{x^{4} + 2}\,dx$
+> (b) $\int_{0}^{\pi/6} \cos(3x)\,dx$
+> (c) $\frac{d}{dx}$ of $\int_{0}^{x^{2}} \sin(t^{2})\,dt$
+
+> [!answer]- Solutions
+> (a) 1 point for $u = x^{4} + 2$, 1 point for **$\tfrac{1}{4} \ln(x^{4} + 2) + C$**. No "$+C$", no second point.
+> (b) 1 point for $\tfrac{1}{3}\sin(3x)$, 1 point for **$\tfrac{1}{3}$**
+> (c) 1 point for $\sin(x^{4})$, 1 point for the **$\cdot2x$**
+
+> [!question] 2. (4 points)
+>
+> | $t$ (hours) | 0 | 3 | 4 | 8 |
+> |---|---|---|---|---|
+> | $S(t)$ (cm per hour) | 2 | 5 | 6 | 3 |
+>
+> Snow falls at the rate $S(t)$. There were 10 cm on the ground at $t = 0$.
+> (a) Estimate $\int_{0}^{8} S(t)\,dt$ with a trapezoidal sum. (b) What does that integral mean? (c) About how deep is the snow at $t = 8$?
+
+> [!answer]- Solutions
+> (a) 1 point: $\frac{3(2 + 5)}{2} + \frac{1(5 + 6)}{2} + \frac{4(6 + 3)}{2}$. 1 point: $10.5 + 5.5 + 18 =$ **$34$**
+> (b) 1 point: **the total snowfall, in cm, from $t = 0$ to $t = 8$ hours**
+> (c) 1 point: **44 cm**
+
+> [!question] 3. (4 points)
+> $v(t) = 4 - 2t$ for $0 \le t \le5$, and $x(0) = 1$. Find (a) $x(5)$ (b) the total distance.
+
+> [!answer]- Solutions
+> (a) 1 point: $1 + \int_{0}^{5} v\,dt$. 1 point: $1 + (20 - 25) =$ **$-4$**
+> (b) 1 point: splitting at $t = 2$. 1 point: $4 + 9 =$ **$13$**
+
+> [!question] 4. (2 points each, BC)
+> (a) $\int x \cdot e^{-x}\,dx$
+> (b) $\int\frac{6}{x^{2} + 2x - 8}\,dx$
+> (c) $\int_{1}^{\infty} \frac{3}{x^{4}}\,dx$
+
+> [!answer]- Solutions
+> (a) 1 point for the parts setup, 1 point for **$-x \cdot e^{-x} - e^{-x} + C$**
+> (b) 1 point for $\frac{1}{x - 2} - \frac{1}{x + 4}$, 1 point for **$\ln|x - 2| - \ln|x + 4| + C$**
+> (c) 1 point for writing it as a **limit**, 1 point for **$1$**
+
+**18 to 20:** on to Unit 6. **14 to 17:** redo what you missed tomorrow. **Under 14:** do ten integrals a day this week. This is the unit where practice pays off most.
+=== Unit 6 Using Integrals/Notes 1, Area and Arc Length
+> [!question] Warm up
+> Where do $y = x^{2}$ and $y = x + 6$ cross?
+
+> [!answer]- Check
+> $x^{2} - x - 6 = (x - 3)(x + 2) = 0 \to$ **$x = -2$ and $x = 3$**
 
 ![[area.svg|Add up thin strips, each as tall as the gap]]
 
-**∫ (top − bottom) dx**
+> [!question] Fill in the gaps
+> Each strip's height is ______ minus ______ , and its width is ______ .
 
-1. Find where they cross: set them equal
-2. Decide which is on top (test a point)
-3. If they swap, split the integral
+> [!answer]- Check
+> **top** · **bottom** · **$dx$**
 
-> y = x + 2 and y = x². Cross at x = −1 and 2.
-> ∫ from −1 to 2 of (x + 2 − x²) dx = **9/2**
+> [!key] Area between curves
+> **$\int$ (top − bottom) $dx$**, or sideways: **$\int$ (right − left) $dy$**
 
-Sideways curves: ∫ (right − left) dy.
+**Example 1 (worked).** Between $y = x + 6$ and $y = x^{2}$
 
-**Parentheses!** (x + 2) − (x² − 2x) isn't x + 2 − x² − 2x. The graders noted this in 2025.
+- They cross at $-2$ and 3. Test $x = 0$: $6 > 0$, so the line is on top.
+- $\int_{-2}^{3} [(x + 6) - x^{2}]\,dx = \left[\frac{x^{2}}{2} + 6x - \frac{x^{3}}{3}\right] = \tfrac{27}{2} - (-\tfrac{22}{3}) =$ **$\tfrac{125}{6}$**
 
-## Volume
+> [!question] Example 2
+> (a) Between $y = 4x - x^{2}$ and $y = x$
+> (b) Between $y = x^{3}$ and $y = x$ (the whole area)
+
+> [!hint]- For (b)
+> They cross at $-1$, 0 and 1, and they swap places at 0. Use symmetry.
+
+> [!answer]- Check
+> (a) From 0 to 3: $\int(3x - x^{2})\,dx = \tfrac{27}{2} - 9 =$ **$\tfrac{9}{2}$**
+> (b) $2\int_{0}^{1} (x - x^{3})\,dx = 2(\tfrac{1}{2} - \tfrac{1}{4}) =$ **$\tfrac{1}{2}$**. One integral from $-1$ to 1 gives 0, which can't be an area.
+
+> [!question] Example 3. Sideways
+> Between $x = y^{2}$ and $x = y + 2$
+
+> [!answer]- Check
+> They cross at $y = -1$ and $y = 2$, and the line is on the *right*. $\int_{-1}^{2} [(y + 2) - y^{2}]\,dy =$ **$\tfrac{9}{2}$**. With $dx$ you'd need two integrals.
+
+> [!mistake] What's wrong?
+> "$(x + 2) - (x^{2} - 2x) = x + 2 - x^{2} - 2x$"
+
+> [!answer]- Check
+> The minus has to reach *both* terms: **$x + 2 - x^{2} + 2x$**. Graders see this all the time.
+
+## Arc length (BC)
+
+A tiny piece of curve is the long side of a right triangle with sides $dx$ and $dy$.
+
+> [!key] Arc length
+> **$L = \int_{a}^{b} \sqrt{1 + [f'(x)]^{2}}\,dx$**
+
+**Example 4 (worked).** $y = \tfrac{2}{3}x^{3/2}$ from 0 to 3
+
+- $y' = \sqrt{x}$, so $1 + (y')^{2} = 1 + x$
+- $\int_{0}^{3} \sqrt{1 + x}\,dx = [\tfrac{2}{3}(1 + x)^{3/2}] = \tfrac{2}{3}(8 - 1) =$ **$\tfrac{14}{3}$**
+
+> [!question] Example 5
+> Set up the length of $y = \sin x$ from 0 to $\pi$. Don't work it out.
+
+> [!answer]- Check
+> **$\int_{0}^{\pi} \sqrt{1 + \cos^{2} x}\,dx$**. Most arc lengths can't be done by hand, so the question is often "set up", or allows a calculator.
+
+> [!question] Example 6
+> $L = \int_{1}^{4} \sqrt{1 + 9x^{4}}\,dx$ is the length of a curve through $(1,\, 5)$. Find one possible curve.
+
+> [!answer]- Check
+> $(f')^{2} = 9x^{4}$, so $f' = 3x^{2}$ works. $f = x^{3} + C$, and $5 = 1 + C$: **$y = x^{3} + 4$**
+=== Unit 6 Using Integrals/Notes 2, Volume by Slices
+> [!question] Warm up
+> A loaf of bread is cut into slices. How could you find its volume from the slices?
+
+> [!answer]- Check
+> Add up (area of each slice) × (thickness). So **$V = \int A(x)\,dx$**. Every formula on this page is that one idea.
 
 ![[volumes.svg|Three shapes, three setups]]
 
-| Shape | Setup |
-|---|---|
-| **Cross-sections** (solid sits on the region) | ∫ A(x) dx |
-| **Disk** (region touches the axis) | π ∫ R² dx |
-| **Washer** (there's a gap) | π ∫ (R² − r²) dx |
+## Known cross-sections
 
-**Cross-section areas**, where s = top − bottom:
+The region is the *floor*. The slices stand up on it.
 
-- Square: s²
-- Semicircle: (π/8)s²
-- Equilateral triangle: (√3/4)s²
-- Rectangle with height given: s · height
+> [!question] Fill in the gaps, where $s =$ top − bottom
+> Square: $A =$ ______ . Semicircle with diameter $s$: $A =$ ______ .
+> Equilateral triangle: $A =$ ______ . Isosceles right triangle with a leg $s$: $A =$ ______ .
 
-## Spinning around another line
+> [!answer]- Check
+> **$s^{2}$** · **$\frac{\pi}{8}s^{2}$** · **$\left(\frac{\sqrt{3}}{4}\right)s^{2}$** · **$\tfrac{1}{2}s^{2}$**
 
-R = distance from the axis to the **far** curve. r = distance to the **near** one.
+**Example 1 (worked).** The floor is the region between $y = \sqrt{x}$ and the $x$-axis, from 0 to 4. Slices perpendicular to the $x$-axis are squares.
 
-> Around **y = −2**: R = top − (−2) = **top + 2**, r = **bottom + 2**
->
-> Around **y = 5** (above): R = 5 − bottom, r = 5 − top
+$s = \sqrt{x}$, so $V = \int_{0}^{4} \left(\sqrt{x}\right)^{2}\,dx = \int x\,dx =$ **$8$**
 
-> Region between y = √x and y = x/2 (0 to 4), around y = −1:
-> V = π ∫ from 0 to 4 of [(√x + 1)² − (x/2 + 1)²] dx
+> [!question] Example 2
+> Same floor. Find $V$ if the slices are (a) semicircles (b) rectangles 3 times as tall as they are wide.
 
-## Common mistakes
+> [!answer]- Check
+> (a) $\frac{\pi}{8}(8) =$ **$\pi$**
+> (b) $A = s \cdot3s = 3s^{2}$, so **$24$**
 
-- π(R − r)² instead of π(R² − r²)
-- π with cross-sections. Nothing's spinning, so there's no circle.
-- Forgetting the shift when the axis isn't y = 0
-=== Unit 8 Using Integrals/Practice and Answers
-1. Average value of f(x) = 6x² on [1, 3]
-2. Area between y = 4 − x² and y = 0
-3. Region under y = √x, from 0 to 4, around the x-axis
-4. Same region, square cross-sections perpendicular to the x-axis
-5. Region between y = x and y = x², around the x-axis
-6. Same region as 5, around y = 2. Set up only.
-7. v(t) = 2t − 4 on [0, 5]. Displacement and distance?
-8. Oil leaks at r(t) = 10e^(−0.2t) L/h. How much leaks in the first 5 hours?
+> [!question] Example 3
+> The floor is between $y = x^{2}$ and $y = 4$. Slices perpendicular to the **$y$-axis** are squares.
 
-## Answers
+> [!hint]- Which way does $s$ go?
+> At height $y$, the floor runs from $x = -\sqrt{y}$ to $x = \sqrt{y}$.
 
-1. (1/2)·[2x³] from 1 to 3 = (1/2)(54 − 2) = **26**
-2. ∫ from −2 to 2 = **32/3**
-3. π∫ x dx = **8π**
-4. ∫ (√x)² dx = **8**
-5. π∫ from 0 to 1 of (x² − x⁴) dx = π(1/3 − 1/5) = **2π/15**
-6. The axis is above: R = 2 − x², r = 2 − x. **π∫ from 0 to 1 of [(2 − x²)² − (2 − x)²] dx**
-7. [t² − 4t] = **5**. It turns at t = 2: |−4| + |5 + 4| = 4 + 9 = **13**
-8. [−50e^(−0.2t)] from 0 to 5 = 50(1 − e⁻¹) ≈ **31.606 L**
-=== Unit 9 The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Monday, May 10). The numbers changed this year, so older books are out of date.
+> [!answer]- Check
+> $s = 2\sqrt{y}$, so $A = 4y$. $V = \int_{0}^{4} 4y\,dy =$ **$32$**
+
+## Disks and washers
+
+Spin the region around a line. Now each slice is a circle, or a circle with a hole.
+
+> [!key] Disk and washer
+> **$V = \pi\int R^{2}\,dx$** when the region touches the axis.
+> **$V = \pi\int(R^{2} - r^{2})\,dx$** when there's a gap.
+> $R =$ axis to the *far* curve. $r =$ axis to the *near* curve.
+
+**Example 4 (worked).** The region between $y = x$ and $y = x^{2}$, around the $x$-axis
+
+- They cross at 0 and 1. Far: $R = x$. Near: $r = x^{2}$.
+- $\pi\int_{0}^{1} (x^{2} - x^{4})\,dx = \pi(\tfrac{1}{3} - \tfrac{1}{5}) =$ **$\frac{2\pi}{15}$**
+
+> [!question] Example 5. Other axes. Set up only.
+> The same region, around (a) $y = -1$ (b) $y = 2$ (c) the $y$-axis
+
+> [!hint]- For (b)
+> The axis is *above*, so the lower curve is now the far one.
+
+> [!answer]- Check
+> (a) $R = x + 1$, $r = x^{2} + 1$: **$\pi\int_{0}^{1} [(x + 1)^{2} - (x^{2} + 1)^{2}]\,dx$**
+> (b) $R = 2 - x^{2}$, $r = 2 - x$: **$\pi\int_{0}^{1} [(2 - x^{2})^{2} - (2 - x)^{2}]\,dx$**
+> (c) Slices go sideways, so use $y$. $R = \sqrt{y}$, $r = y$: **$\pi\int_{0}^{1} (y - y^{2})\,dy$**
+
+> [!mistake] Two popular errors
+> (1) $\pi\int(R - r)^{2}\,dx$
+> (2) $\pi$ in front of square cross-sections
+
+> [!answer]- Check
+> (1) It's **$R^{2} - r^{2}$**. Subtract *areas*, not radii. (2) Nothing's spinning, so there's no circle and no $\pi$.
+=== Unit 6 Using Integrals/Notes 3, Shells
+The AP exam never *requires* shells. But your class may, and they turn some awful problems into easy ones.
+
+> [!question] Warm up
+> Unroll the label from a soup can. What shape is it, and what's its area?
+
+> [!answer]- Check
+> A rectangle: **$2\pi r$ wide and $h$ tall**, so $2\pi$rh.
+
+![[shells.svg|A thin strip, spun around the axis, makes a can with no ends]]
+
+> [!key] Shell method
+> **$V = 2\pi\int$ (radius)(height) $dx$**
+> The strip runs *parallel* to the axis.
+
+> [!question] Fill in the gaps
+> Disks and washers use strips ______ to the axis. Shells use strips ______ to it.
+
+> [!answer]- Check
+> **perpendicular** · **parallel**
+
+**Example 1 (worked).** The region under $y = 3x - x^{2}$, around the **$y$-axis**
+
+- Strips go up and down, parallel to the $y$-axis. Radius $x$, height $3x - x^{2}$.
+- $2\pi\int_{0}^{3} x(3x - x^{2})\,dx = 2\pi\left[x^{3} - \frac{x^{4}}{4}\right]_{0}^{3} = 2\pi(27 - \tfrac{81}{4}) =$ **$\frac{27\pi}{2}$**
+
+*With washers you'd have to solve $y = 3x - x^{2}$ for $x$. Shells skip that.*
+
+> [!question] Example 2
+> The region between $y = x$ and $y = x^{2}$, around the $y$-axis. Check it against the washer setup from Notes 2.
+
+> [!answer]- Check
+> Shells: $2\pi\int_{0}^{1} x(x - x^{2})\,dx = 2\pi(\tfrac{1}{3} - \tfrac{1}{4}) =$ **$\frac{\pi}{6}$**
+> Washers: $\pi\int_{0}^{1} (y - y^{2})\,dy = \pi(\tfrac{1}{2} - \tfrac{1}{3}) =$ **$\frac{\pi}{6}$** ✓
+
+> [!question] Example 3. Set up only
+> The region under $y = \sqrt{x}$ from 0 to 4, around (a) $x = 4$ (b) $x = -1$
+
+> [!answer]- Check
+> The radius is the distance to the axis.
+> (a) **$2\pi\int_{0}^{4} (4 - x)\sqrt{x}\,dx$**
+> (b) **$2\pi\int_{0}^{4} (x + 1)\sqrt{x}\,dx$**
+=== Unit 6 Using Integrals/Notes 4, Rates In and Out
+> [!question] Warm up
+> A bucket has 5 L. Water pours in at 3 L/min and leaks out at 1 L/min. How much is there after 4 minutes?
+
+> [!answer]- Check
+> $5 + (3 - 1)(4) =$ **13 L**
+
+Now let both rates change with time. The idea doesn't change.
+
+> [!key] Amount
+> $A(t) =$ **start** $+\int_{0}^{t}$ of [**in(x) − out(x)**] $dx$, so $A'(t) =$ in(t) − out(t)
+
+> [!question] Fill in the gaps
+> The amount is increasing when ______ . It can have a max or min when ______ , or at an ______ .
+
+> [!answer]- Check
+> **in $>$ out** · **in $=$ out** · **endpoint**
+
+**Example 1.** People enter a museum at $E(t) = 120 - 10t$ people per hour and leave at $L(t) = 40 + 6t$, for $0 \le t \le8$. At $t = 0$ there are 30 people inside.
+
+> [!question] Do each part
+> (a) How many people enter from $t = 0$ to $t = 8$?
+> (b) Is the number inside increasing or decreasing at $t = 6$? Why?
+> (c) When is the museum fullest, and how many people is that?
+
+> [!hint]- For (c)
+> Candidates: $t = 0$, $t = 8$, and where $E = L$.
+
+> [!answer]- Check
+> (a) $\int_{0}^{8} (120 - 10t)\,dt = 960 - 320 =$ **640 people**
+> (b) $E(6) = 60$ and $L(6) = 76$. **Decreasing, because $E(6) < L(6)$.**
+> (c) $E = L$ when $80 = 16t$, so $t = 5$. $N(t) = 30 + 80t - 8t^{2}$.
+> $N(0) = 30$, $N(5) = 230$, $N(8) = 158$. **Fullest at $t = 5$, with 230 people.**
+
+> [!question] Example 2. In words
+> In Example 1, what do these mean? (a) $E(3) = 90$ (b) $\int_{2}^{5} L(t)\,dt$ (c) $\tfrac{1}{8}\int_{0}^{8} E(t)\,dt$
+
+> [!answer]- Check
+> (a) At $t = 3$ hours, people are entering at **90 people per hour**.
+> (b) The **number of people who leave** from $t = 2$ to $t = 5$ hours.
+> (c) The **average rate** people enter over the 8 hours, in people per hour.
+
+> [!warning] On the calculator questions
+> Write the setup, *then* the number: "$\int_{0}^{8} R(t)\,dt = 76.571$". Three decimals, no rounding along the way, and the calculator in **radians**.
+=== Unit 6 Using Integrals/Practice
+Sketch the region first, every time. A 20-second sketch prevents most mistakes.
+
+> [!question] 1.
+> Area between $y = 4 - x^{2}$ and the $x$-axis
+
+> [!answer]- Check
+> **$\tfrac{32}{3}$**
+
+> [!question] 2.
+> Area between $y = e^{x}$, $y = 1$ and $x = 2$
+
+> [!answer]- Check
+> $\int_{0}^{2} (e^{x} - 1)\,dx =$ **$e^{2} - 3$**
+
+> [!question] 3.
+> The region under $y = \frac{1}{x}$ from 1 to 5, around the $x$-axis
+
+> [!answer]- Check
+> $\pi\left[-\frac{1}{x}\right]_{1}^{5} =$ **$\frac{4\pi}{5}$**
+
+> [!question] 4.
+> The region between $y = 2x$ and $y = x^{2}$, around the $x$-axis
+
+> [!answer]- Check
+> $\pi\int_{0}^{2} (4x^{2} - x^{4})\,dx = \pi(\tfrac{32}{3} - \tfrac{32}{5}) =$ **$\frac{64\pi}{15}$**
+
+> [!question] 5.
+> The floor is a circle $x^{2} + y^{2} = 9$. Slices perpendicular to the $x$-axis are squares.
+
+> [!answer]- Check
+> $s = 2\sqrt{9 - x^{2}}$. $V = \int_{-3}^{3} 4(9 - x^{2})\,dx =$ **$144$**
+
+> [!question] 6. Set up only
+> The region between $y = 4$ and $y = x^{2}$, around $y = 6$
+
+> [!answer]- Check
+> Far: $6 - x^{2}$. Near: 2. **$\pi\int_{-2}^{2} [(6 - x^{2})^{2} - 4]\,dx$**
+
+> [!question] 7. (BC) Set up only
+> The perimeter of the region between $y = x^{2}$ and $y = 2x$
+
+> [!answer]- Check
+> A curve plus a straight line: **$\int_{0}^{2} \sqrt{1 + 4x^{2}}\,dx + 2\sqrt{5}$**
+
+> [!question] 8.
+> Oil leaks at $r(t) = 10e^{-0.2t}$ liters per hour. How much leaks in the first 5 hours?
+
+> [!answer]- Check
+> $50(1 - e^{-1}) \approx$ **31.606 L**
+
+> [!question] 9.
+> A vertical line $x = k$ cuts the region under $y = \sqrt{x}$ from 0 to 4 into two equal areas. Find $k$.
+
+> [!answer]- Check
+> The whole area is $\tfrac{16}{3}$. $\tfrac{2}{3}k^{3/2} = \tfrac{8}{3} \to k^{3/2} = 4 \to$ **$k = 4^{2/3}$** $\approx2.520$
+
+> [!question] 10. With shells
+> The region under $y = e^{-x^{2}}$ from 0 to 1, around the $y$-axis
+
+> [!answer]- Check
+> $2\pi\int_{0}^{1} x \cdot e^{-x^{2}}\,dx =$ **$\pi\left(1 - \frac{1}{e}\right)$**. Washers couldn't do this one nicely.
+=== Unit 6 Using Integrals/Quiz, 16 Points
+**25 minutes. No calculator. Notes closed.**
+
+$R$ is the region between $y = 6x - x^{2}$ and $y = 2x$.
+
+> [!question] 1. (3 points)
+> Find the area of $R$.
+
+> [!answer]- Solutions
+> 1 point: limits 0 and 4. 1 point: $\int(4x - x^{2})\,dx$. 1 point: $32 - \tfrac{64}{3} =$ **$\tfrac{32}{3}$**
+
+> [!question] 2. (3 points) Set up only
+> The volume when $R$ spins around the $x$-axis
+
+> [!answer]- Solutions
+> 1 point: $\pi$ and the limits. 2 points: **$\pi\int_{0}^{4} [(6x - x^{2})^{2} - (2x)^{2}]\,dx$**. Lose both if you wrote $(R - r)^{2}$.
+
+> [!question] 3. (3 points) Set up only
+> The volume when $R$ spins around $y = -3$
+
+> [!answer]- Solutions
+> 1 point: $R = 6x - x^{2} + 3$. 1 point: $r = 2x + 3$. 1 point: **$\pi\int_{0}^{4} [(6x - x^{2} + 3)^{2} - (2x + 3)^{2}]\,dx$**
+
+> [!question] 4. (3 points)
+> $R$ is the floor of a solid. Slices perpendicular to the $x$-axis are rectangles of height $x$. Find the volume.
+
+> [!answer]- Solutions
+> 1 point: $A = x(4x - x^{2})$. 1 point: $\left[\frac{4x^{3}}{3} - \frac{x^{4}}{4}\right]_{0}^{4}$. 1 point: $\tfrac{256}{3} - 64 =$ **$\tfrac{64}{3}$**
+
+> [!question] 5. (4 points)
+> Grain enters a silo at $12 - 2t$ tons per hour and leaves at $t$ tons per hour, for $0 \le t \le6$. It starts with 5 tons. When does it hold the most, and how much? Justify.
+
+> [!answer]- Solutions
+> 1 point: $12 - 2t = t$, so $t = 4$
+> 1 point: $A(t) = 5 + 12t - \tfrac{3}{2}t^{2}$
+> 1 point: comparing $A(0) = 5$, $A(4) = 29$, $A(6) = 23$
+> 1 point: **29 tons at $t = 4$ hours**
+
+**14 to 16:** on to Unit 7. **11 to 13:** redo what you missed tomorrow. **Under 11:** draw ten regions and just *set up* the integrals. The setup is where the points are.
+=== Unit 7 Differential Equations/Notes 1, Slope Fields and Euler's Method
+> [!question] Warm up
+> $\frac{dy}{dx} = x + y$. What's the slope at the point $(1,\, 2)$?
+
+> [!answer]- Check
+> **$3$**. A differential equation is a recipe for the slope at every point.
+
+## Slope fields
+
+![[slope-field.svg|Drop a leaf at the starting point and let it follow the lines]]
+
+> [!question] Fill in the gaps
+> If all the slopes in a *row* match, $\frac{dy}{dx}$ depends only on ______ . If all the slopes in a *column* match, it depends only on ______ .
+> The lines are flat where $\frac{dy}{dx} =$ ______ .
+
+> [!answer]- Check
+> **$y$** · **$x$** · **$0$**
+
+> [!question] Example 1. Which equation?
+> A slope field is flat along the whole line $y = x$, with positive slopes below that line and negative ones above. Is it $\frac{dy}{dx} = x + y$, $x - y$, or $xy$?
+
+> [!answer]- Check
+> **$x - y$.** It's 0 when $y = x$, and positive when $y < x$.
+
+> [!key] Sketching a solution
+> Start **exactly** on the given point. Follow the lines *both* ways, to the edges. Don't cross a flat line that the solution should level off to.
+
+## Checking a solution
+
+> [!question] Example 2
+> Is $y = 3e^{2x} - 1 a$ solution of $\frac{dy}{dx} = 2y + 2$?
+
+> [!answer]- Check
+> Left: $6e^{2x}$. Right: $2(3e^{2x} - 1) + 2 = 6e^{2x}$. **Yes.**
+
+> [!question] Example 3
+> $\frac{dy}{dx} = 2x - y$. Find $\frac{d^{2}y}{dx^{2}}$. Is a solution through $(0,\, 1)$ concave up or down there?
+
+> [!answer]- Check
+> $\frac{d^{2}y}{dx^{2}} = 2 - \frac{dy}{dx} = 2 - 2x + y$. At $(0,\, 1)$ it's $3 > 0$: **concave up**.
+
+## Euler's method (BC)
+
+You know where you are and which way it slopes. Take a small step that way, then look at the slope again.
+
+> [!key] One step
+> new $y =$ old $y$ + **(slope at the old point)$\cdot\Delta x$**
+
+**Example 4 (worked).** $\frac{dy}{dx} = x + y$, $y(0) = 1$. Estimate $y(1)$ with two equal steps.
+
+| $x$ | $y$ | slope $= x + y$ | slope$\cdot0.5$ |
+|---|---|---|---|
+| 0 | 1 | 1 | 0.5 |
+| 0.5 | 1.5 | 2 | 1 |
+| 1 | **$2.5$** | | |
+
+> [!question] Example 5
+> $\frac{dy}{dx} = 2x - y$, $y(1) = 3$. Estimate $y(1.4)$ with two equal steps.
+
+> [!answer]- Check
+> Step 0.2. At $(1,\, 3)$ the slope is $-1$: $y = 3 - 0.2 = 2.8$. At $(1.2,\, 2.8)$ it's $-0.4$: $y = 2.8 - 0.08 =$ **$2.72$**
+
+> [!question] Fill in the gaps
+> If the solution is concave up, every step follows a tangent line that lies ______ the curve, so Euler's estimate is too ______ .
+
+> [!answer]- Check
+> **below** · **small**
+=== Unit 7 Differential Equations/Notes 2, Separating Variables
+> [!question] Warm up
+> Solve $\ln|y| = 2x + C$ for $y$.
+
+> [!answer]- Check
+> $|y| = e^{2x + C} = e^{C} \cdot e^{2x}$, so **$y = Ae^{2x}$**, where A can be any number except 0.
+
+> [!key] Steps, always in this order
+> 1. **Separate:** every $y$ with $dy$, every $x$ with $dx$
+> 2. **Integrate** both sides
+> 3. **$+C$** straight away
+> 4. **Put in the starting point** to find $C$
+> 5. **Solve for $y$**
+
+> [!question] Fill in the gap
+> If you don't separate first, this question is worth ______ points.
+
+> [!answer]- Check
+> **$0$**. Everything else depends on that step.
+
+**Example 1 (worked).** $\frac{dy}{dx} = xy$, $y(0) = 3$
+
+1. $\frac{1}{y}\,dy = x\,dx$
+2. $\ln|y| = \frac{x^{2}}{2} + C$
+3. $\ln3 = 0 + C$
+4. $|y| = e^{x^{2}/2 + \ln3} = 3e^{x^{2}/2}$
+5. $y$ starts out positive, so **$y = 3e^{x^{2}/2}$**
+
+> [!question] Example 2
+> $\frac{dy}{dx} = \frac{2x + 1}{y}$, $y(0) = -4$
+
+> [!hint]- Which root?
+> You'll get $y^{2} =$ something. Look at the starting point to pick + or −.
+
+> [!answer]- Check
+> $y\,dy = (2x + 1)\,dx \to\frac{y^{2}}{2} = x^{2} + x + C$, with $C = 8$.
+> $y =$ **$-\sqrt{2x^{2} + 2x + 16}$**. Negative, because $y(0) = -4$.
+
+> [!question] Example 3
+> $\frac{dy}{dx} = y^{2} \cdot\cos x$, $y(0) = \tfrac{1}{2}$
+
+> [!answer]- Check
+> $-\frac{1}{y} = \sin x + C \to C = -2$. **$y = \frac{1}{2 - \sin x}$**
+
+> [!question] Example 4
+> $\frac{dy}{dx} = e^{x - y}$, $y(0) = 0$
+
+> [!answer]- Check
+> $e^{x - y} = \frac{e^{x}}{e^{y}}$, so $e^{y}\,dy = e^{x}\,dx \to e^{y} = e^{x} + C$, $C = 0$. **$y = x$**
+
+> [!question] Example 5. Can it be separated?
+> (a) $\frac{dy}{dx} = x + y$
+> (b) $\frac{dy}{dx} = x + xy$
+> (c) $\frac{dy}{dx} = \frac{x + 1}{y - 2}$
+
+> [!answer]- Check
+> (a) **No.** (b) **Yes:** $x(1 + y)$. (c) **Yes.** You need a *product* or quotient of an $x$-part and a $y$-part.
+
+> [!mistake] What went wrong?
+> $\ln|y| = x^{2} + C$, so $y = e^{x^{2}} + C$
+
+> [!answer]- Check
+> The $C$ has to go up into the exponent *with* $x^{2}$: $e^{x^{2} + C} = A \cdot e^{x^{2}}$. It turns into a **multiplier**, not something added at the end.
+=== Unit 7 Differential Equations/Notes 3, Growth, Decay and Logistic
+> [!question] Warm up
+> Write as an equation: "The population grows at a rate proportional to its size."
+
+> [!answer]- Check
+> **$\frac{dP}{dt} = kP$**. "Proportional to" means "$= k$ times".
+
+## Exponential
+
+> [!key] Use this straight away
+> $\frac{dy}{dt} =$ ky means **$y = y_{0} \cdot e^{kt}$**
+
+**Example 1 (worked).** Bacteria double every 3 hours. When are there 10 times as many?
+
+- $2 = e^{3k}$, so $k = \frac{\ln2}{3}$
+- $10 = e^{kt}$, so $t = \frac{\ln10}{k} =$ **$3 \frac{\ln10}{\ln2} \approx9.966$ hours**
+
+> [!question] Example 2
+> A medicine decays so that 80% is left after 2 hours. What's its half-life?
+
+> [!answer]- Check
+> $0.8 = e^{2k}$, so $k = \frac{\ln0.8}{2} \approx-0.1116$. $t = \frac{\ln(0.5)}{k} \approx$ **6.213 hours**
+
+> [!question] Example 3. Cooling
+> Tea at 90° sits in a 20° room: $\frac{dT}{dt} = -0.1(T - 20)$. Find $T(t)$.
+
+> [!answer]- Check
+> $\frac{1}{T - 20} dT = -0.1\,dt \to\ln|T - 20| = -0.1t + \ln70$
+> **$T = 20 + 70e^{-0.1t}$**. As $t \to\infty$, $T \to20$. That makes sense.
+
+## Logistic (BC)
+
+Nothing grows forever. Food and space run out, and growth slows near a limit $L$, the *carrying capacity*.
+
+![[logistic.svg|Fastest growth is halfway up]]
+
+> [!key] Logistic
+> $\frac{dP}{dt} = kP\left(1 - \frac{P}{L}\right)$, or the same thing written $\frac{dP}{dt} = \frac{k}{L} \cdot P(L - P)$
+
+> [!question] Fill in the gaps
+> As $t \to\infty$, $P \to$ ______ (if $P$ starts above 0).
+> $P$ grows fastest when $P =$ ______ . That's also where the graph has an ______ .
+
+> [!answer]- Check
+> **$L$** · **$\frac{L}{2}$** · **inflection point**
+
+**Example 4 (worked).** $\frac{dP}{dt} = 0.3P\left(1 - \frac{P}{600}\right)$, $P(0) = 50$
+
+- Carrying capacity: 600, so $\lim P =$ **$600$**
+- Fastest growth at $P =$ **$300$**
+- That fastest rate: $0.3(300)(1 - \tfrac{1}{2}) =$ **45 per unit of time**
+
+*You almost never have to solve it. Read the answers off the equation.*
+
+> [!question] Example 5. In disguise
+> $\frac{dP}{dt} = 0.02P(500 - P)$. Find the carrying capacity and the greatest growth rate.
+
+> [!answer]- Check
+> $\frac{dP}{dt} = 0$ at $P = 500$, so **$L = 500$**. Fastest at 250: $0.02(250)(250) =$ **$1250$**
+
+> [!question] Example 6
+> $\frac{dP}{dt} = 6P - 0.03P^{2}$. (a) $\lim_{t\to\infty} P(t)$ if $P(0) = 10$? (b) And if $P(0) = 300$?
+
+> [!answer]- Check
+> $6P\left(1 - \frac{P}{200}\right)$, so $L = 200$. (a) **$200$**. (b) **$200$** too, but falling toward it from above.
+=== Unit 7 Differential Equations/Practice
+> [!question] 1.
+> $\frac{dy}{dx} = \frac{2x}{y}$, $y(0) = 4$
+
+> [!answer]- Check
+> $y^{2} = 2x^{2} + 16 \to$ **$y = \sqrt{2x^{2} + 16}$**
+
+> [!question] 2.
+> $\frac{dy}{dx} = y \cos x$, $y(0) = 5$
+
+> [!answer]- Check
+> **$y = 5e^{\sin x}$**
+
+> [!question] 3.
+> $\frac{dy}{dx} = (y - 1)^{2}$, $y(0) = 0$
+
+> [!answer]- Check
+> $-\frac{1}{y - 1} = x + 1 \to$ **$y = 1 - \frac{1}{x + 1}$**
+
+> [!question] 4.
+> $\frac{dy}{dx} = x\sqrt{y}$, $y(0) = 9 (y > 0)$
+
+> [!answer]- Check
+> $2\sqrt{y} = \frac{x^{2}}{2} + 6 \to$ **$y = \left(\frac{x^{2}}{4} + 3\right)^{2}$**
+
+> [!question] 5.
+> $\frac{dy}{dt} = -0.03y$, $y(0) = 200$. When is $y = 100$?
+
+> [!answer]- Check
+> $\frac{\ln2}{0.03} \approx$ **$23.105$**
+
+> [!question] 6.
+> For $\frac{dy}{dx} = y - 2x$, where are the slopes 0? Where are solutions concave up?
+
+> [!answer]- Check
+> Slopes are 0 on **$y = 2x$**. $\frac{d^{2}y}{dx^{2}} = \frac{dy}{dx} - 2 = y - 2x - 2$, so concave up where **$y > 2x + 2$**.
+
+> [!question] 7. (BC)
+> $\frac{dy}{dx} = xy$, $y(1) = 2$. Estimate $y(1.2)$ with two equal steps.
+
+> [!answer]- Check
+> $(1,\, 2)$: slope 2, $y = 2.2$. $(1.1,\, 2.2)$: slope 2.42, $y =$ **$2.442$**
+
+> [!question] 8. (BC)
+> $\frac{dP}{dt} = 0.5P\left(1 - \frac{P}{80}\right)$, $P(0) = 20$. Find $\lim P$, and $P$ when it's growing fastest.
+
+> [!answer]- Check
+> **$80$** and **$40$**
+
+> [!question] 9. True or false? Why? (BC)
+> For the logistic in question 8, the graph of $P$ has an inflection point even if $P(0) = 60$.
+
+> [!answer]- Check
+> **False.** Starting at 60 and rising to 80, $P$ never passes 40, so it's concave down the whole time.
+=== Unit 7 Differential Equations/Quiz, 15 Points
+**25 minutes. No calculator. Notes closed.** Question 3 is BC only. Without it, it's out of 10.
+
+> [!question] 1. (6 points)
+> $\frac{dy}{dx} = (3x^{2} + 1) \cdot y$, with $y(0) = 2$. Solve for $y$.
+
+> [!answer]- Solutions
+> 1 point: $\frac{1}{y}\,dy = (3x^{2} + 1)\,dx$
+> 1 point: $\ln|y|$. 1 point: $x^{3} + x$
+> 1 point: $+C$. 1 point: $C = \ln2$
+> 1 point: **$y = 2e^{x^{3} + x}$**
+> *No separation: 0 out of 6. No $+C$: 3 at the most.*
+
+> [!question] 2. (4 points) $\frac{dy}{dx} = 4 - 2y$
+> (a) At which $y$-value is every slope 0? (b) Find $\frac{d^{2}y}{dx^{2}}$ in terms of $y$. (c) A solution starts at $(0,\, 1)$. Is it concave up or down there? Why?
+
+> [!answer]- Solutions
+> (a) 1 point: **$y = 2$**
+> (b) 1 point: $-2\left(\frac{dy}{dx}\right) =$ **$-8 + 4y$**
+> (c) 1 point: $\frac{d^{2}y}{dx^{2}} = -4$ at $y = 1$. 1 point: **concave down, because $\frac{d^{2}y}{dx^{2}} < 0$**
+
+> [!question] 3. (5 points, BC)
+> $\frac{dP}{dt} = \tfrac{1}{5}P\left(1 - \frac{P}{40}\right)$, with $P(0) = 10$
+> (a) Find $\lim_{t\to\infty} P(t)$. (b) What is $P$ when it's growing fastest? (c) Estimate $P(2)$ with one Euler step. (d) Is that too big or too small? Why?
+
+> [!answer]- Solutions
+> (a) 1 point: **$40$**. (b) 1 point: **$20$**.
+> (c) 1 point: slope $\tfrac{1}{5}(10)(\tfrac{3}{4}) = 1.5$. 1 point: $10 + 1.5(2) =$ **$13$**.
+> (d) 1 point: **too small, because $P$ is below 20, so it's concave up and the tangent line lies below it**
+
+**13 to 15:** on to Unit 8. **9 to 12:** redo what you missed tomorrow. **Under 9:** do five separable equations in a row, writing all five steps every time.
+=== Unit 8 Infinite Series (BC)/Notes 1, Sequences and Geometric Series
+Can you add up infinitely many numbers and get a normal answer? Walk halfway to a wall, then half of what's left, then half again...
+
+$\tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8} + \tfrac{1}{16} + \dots$
+
+> [!question] Think first
+> After 1 step you've gone $\tfrac{1}{2}$. After 2 steps, $\tfrac{3}{4}$. After 3, $\tfrac{7}{8}$. Where is it heading?
+
+> [!answer]- Check
+> **$1$**, the wall. The total never passes 1, and gets as close as you like. So the infinite sum *is* 1.
+
+## Two words people mix up
+
+> [!question] Fill in the gaps
+> A ______ is a list: $\tfrac{1}{2}$, $\tfrac{1}{4}$, $\tfrac{1}{8}$, ... A ______ is a sum: $\tfrac{1}{2} + \tfrac{1}{4} + \tfrac{1}{8} + \dots$
+> A series converges if its ______ sums head for a finite number.
+
+> [!answer]- Check
+> **sequence** · **series** · **partial** (the running totals)
+
+> [!question] Example 1. Sequences: just take a limit
+> (a) $a_{n} = \frac{3n + 1}{2n - 5}$
+> (b) $a_{n} = (-1)^{n}$
+> (c) $a_{n} = \frac{n}{e^{n}}$
+
+> [!answer]- Check
+> (a) **$\tfrac{3}{2}$**
+> (b) **Diverges**, it keeps jumping
+> (c) **$0$**
+
+## The first test, always
+
+> [!key] nth-term test
+> If the terms *don't* go to 0, the series **diverges**.
+> If they *do* go to 0, you know **nothing** yet.
+
+> [!question] Example 2. What does the nth-term test say?
+> (a) $\sum\frac{n}{n + 1}$
+> (b) $\sum\frac{1}{n}$
+> (c) $\sum\cos\left(\frac{1}{n}\right)$
+
+> [!answer]- Check
+> (a) Terms $\to1$: **diverges**. (b) Terms $\to0$: **no conclusion**. (c) Terms $\to1$: **diverges**.
+
+## Geometric series
+
+Each term is the one before, times $r$.
+
+> [!key] Geometric
+> a $+ar + ar^{2} + \dots$ converges when **$|r| < 1$**, and the sum is **$\frac{a}{1 - r}$**, where a is the *first term*.
+
+Why? Call the sum $S$. Then rS is the same list without its first term, so $S$ − rS $= a$.
+
+**Example 3 (worked).** $\sum_{n=0}^{\infty} 5(\tfrac{2}{3})^{n}$: $a = 5$, $r = \tfrac{2}{3}$, so $\frac{5}{\tfrac{1}{3}} =$ **$15$**
+
+> [!question] Example 4
+> (a) $\sum_{n=1}^{\infty} \frac{4}{3^{n}}$
+> (b) $\sum_{n=0}^{\infty} (-\tfrac{1}{2})^{n}$
+> (c) $\sum_{n=0}^{\infty} (\tfrac{5}{4})^{n}$
+
+> [!hint]- For (a)
+> It starts at $n = 1$, so the first term isn't 4.
+
+> [!answer]- Check
+> (a) $a = \tfrac{4}{3}$, $r = \tfrac{1}{3}$: **$2$**
+> (b) $\frac{1}{\tfrac{3}{2}} =$ **$\tfrac{2}{3}$**
+> (c) $r > 1$: **diverges**
+
+> [!question] Example 5
+> Write 0.272727... as a fraction.
+
+> [!answer]- Check
+> $\tfrac{27}{100} + \tfrac{27}{10000} + \dots$: $a = 0.27$, $r = 0.01$. $\frac{0.27}{0.99} =$ **$\tfrac{3}{11}$**
+
+## Telescoping
+
+> [!question] Example 6
+> $\sum_{n=1}^{\infty} \left[\frac{1}{n} - \frac{1}{n + 1}\right]$
+
+> [!hint]- Write out four terms
+> What cancels?
+
+> [!answer]- Check
+> $(1 - \tfrac{1}{2}) + (\tfrac{1}{2} - \tfrac{1}{3}) + (\tfrac{1}{3} - \tfrac{1}{4}) + \dots$ Everything cancels except $1 - \frac{1}{n + 1}$, which $\to$ **$1$**
+=== Unit 8 Infinite Series (BC)/Notes 2, Integral and Comparison Tests
+> [!question] Warm up
+> Does $\int_{1}^{\infty} \frac{1}{x}\,dx$ converge?
+
+> [!answer]- Check
+> **No**, $\ln b \to\infty$.
+
+## The harmonic series
+
+$1 + \tfrac{1}{2} + \tfrac{1}{3} + \tfrac{1}{4} + \dots$ The terms go to 0. Surely it converges?
+
+> [!question] Look at these groups
+> $\tfrac{1}{3} + \tfrac{1}{4}$ is more than $\tfrac{1}{2}$. So is $\tfrac{1}{5} + \tfrac{1}{6} + \tfrac{1}{7} + \tfrac{1}{8}$. What does that tell you?
+
+> [!answer]- Check
+> You can keep making groups worth more than $\tfrac{1}{2}$, forever. So the sum passes every number: it **diverges**. Terms going to 0 isn't enough. They have to go to 0 *fast*.
+
+## Integral test and $p$-series
+
+> [!key] Integral test
+> If $f$ is **positive, continuous and decreasing**, then $\sum f(n)$ and $\int_{1}^{\infty} f(x)\,dx$ do the *same* thing.
+
+> [!key] $p$-series
+> $\sum\frac{1}{n^{p}}$ converges if **$p > 1$** and diverges if **$p \le1$**.
+
+> [!question] Example 1
+> (a) $\sum\frac{1}{n^{3}}$
+> (b) $\sum\frac{1}{\sqrt{n}}$
+> (c) $\sum n^{-1.01}$
+> (d) $\sum\frac{5}{n}$
+
+> [!answer]- Check
+> (a) **Converges**, $p = 3$
+> (b) **Diverges**, $p = \tfrac{1}{2}$
+> (c) **Converges**, barely
+> (d) **Diverges**, 5 times the harmonic
+
+> [!question] Example 2
+> Use the integral test on $\sum_{n=2}^{\infty} \frac{1}{n \ln n}$.
+
+> [!answer]- Check
+> $\frac{1}{x \ln x}$ is positive, continuous and decreasing for $x \ge2$. With $u = \ln x$, the integral is $\lim\ln(\ln b) - \ln(\ln2) = \infty$. **Diverges.**
+
+## Comparison
+
+> [!question] Fill in the gaps
+> Smaller than a ______ series: converges. Bigger than a ______ series: diverges. The other two cases tell you ______ .
+
+> [!answer]- Check
+> **convergent** · **divergent** · **nothing**
+
+**Example 3 (worked).** $\sum\frac{1}{n^{2} + 5}$
+
+$0 < \frac{1}{n^{2} + 5} < \frac{1}{n^{2}}$, and $\sum\frac{1}{n^{2}}$ converges $(p = 2)$. So by the comparison test it **converges**.
+
+> [!question] Example 4
+> $\sum\frac{1}{\sqrt{n} - 0.5}$
+
+> [!answer]- Check
+> $\frac{1}{\sqrt{n} - 0.5} > \frac{1}{\sqrt{n}} > 0$, and $\sum\frac{1}{\sqrt{n}}$ diverges $(p = \tfrac{1}{2})$. **Diverges.**
+
+## Limit comparison
+
+When the inequality points the wrong way, compare *sizes in the long run* instead.
+
+> [!key] Limit comparison
+> If $a_{n}$, $b_{n} > 0$ and $\lim\frac{a_{n}}{b_{n}}$ is a **finite number bigger than 0**, both series do the same thing.
+> Pick $b_{n}$ by keeping only the biggest power on the top and bottom.
+
+**Example 5 (worked).** $\sum\frac{2n + 1}{n^{3} - n + 4}$
+
+- Biggest powers: $\frac{n}{n^{3}} = \frac{1}{n^{2}}$. Let $b_{n} = \frac{1}{n^{2}}$.
+- $\lim\left[\frac{2n + 1}{n^{3} - n + 4}\right] \cdot n^{2} =$ **$2$**
+- Finite and positive, and $\sum\frac{1}{n^{2}}$ converges, so it **converges**
+
+> [!question] Example 6
+> (a) $\sum\frac{n}{n^{2} + 1}$
+> (b) $\sum\frac{\sqrt{n}}{n^{2} + 3}$
+
+> [!answer]- Check
+> (a) Compare with $\frac{1}{n}$: limit 1. **Diverges.** (b) Compare with $\frac{1}{n^{3/2}}$: limit 1. **Converges.**
+
+> [!mistake] Why does this earn nothing?
+> "$\frac{1}{n^{2} + 5}$ converges because it's like $\frac{1}{n^{2}}$."
+
+> [!answer]- Check
+> Name the test, show the inequality (or the limit), and say why the *known* series converges.
+=== Unit 8 Infinite Series (BC)/Notes 3, Alternating Series
+> [!question] Warm up
+> Does $1 + \tfrac{1}{2} + \tfrac{1}{3} + \tfrac{1}{4} + \dots$ converge?
+
+> [!answer]- Check
+> No. It's the harmonic series.
+
+Now flip every other sign: $1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \dots$
+
+> [!question] Do four steps
+> Work out the running totals: 1, then $1 - \tfrac{1}{2}$, and so on. What do they do?
+
+> [!answer]- Check
+> 1, 0.5, 0.833, 0.583, ... They swing back and forth, with **smaller and smaller swings**. They close in on one number (it's $\ln2 \approx0.693$).
+
+> [!key] Alternating series test
+> $\sum(-1)^{n}b_{n}$ with $b_{n} > 0$ converges if (1) $b_{n}$ is **decreasing** and (2) **$\lim b_{n} = 0$**.
+
+> [!question] Example 1
+> (a) $\sum\frac{(-1)^{n}}{\sqrt{n}}$
+> (b) $\sum(-1)^{n} \cdot\frac{n}{2n + 1}$
+
+> [!answer]- Check
+> (a) $\frac{1}{\sqrt{n}}$ decreases to 0: **converges**.
+> (b) $\frac{n}{2n + 1} \to\tfrac{1}{2}$, not 0: **diverges**, by the nth-term test.
+
+## Absolute or conditional?
+
+Take away the minus signs and ask again.
+
+> [!question] Fill in the gaps
+> $\sum|a_{n}|$ converges: the series converges ______ .
+> $\sum|a_{n}|$ diverges, but $\sum a_{n}$ converges: it converges ______ .
+
+> [!answer]- Check
+> **absolutely** · **conditionally** (it *needs* the minus signs)
+
+> [!question] Example 2. Absolute, conditional or divergent?
+> (a) $\sum\frac{(-1)^{n}}{n}$
+> (b) $\sum\frac{(-1)^{n}}{n^{2}}$
+> (c) $\sum(-1)^{n} \cdot\frac{2^{n}}{n}$
+
+> [!answer]- Check
+> (a) **Conditional.** Without the signs it's harmonic. (b) **Absolute**, $p = 2$. (c) **Diverges**: $\frac{2^{n}}{n}$ doesn't go to 0.
+
+## How far off are you?
+
+The swings get smaller, so the true sum is always *between* two totals in a row.
+
+> [!key] Alternating series error
+> If you stop early, |error| $\le$ **the first term you left out**.
+
+**Example 3 (worked).** Estimate $\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^{3}}$ with 3 terms.
+
+$1 - \tfrac{1}{8} + \tfrac{1}{27} \approx0.912$. The next term is $\tfrac{1}{64}$, so the error is **at most $\tfrac{1}{64}$**.
+
+> [!question] Example 4
+> How many terms of $\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^{2}}$ guarantee an error of at most 0.01?
+
+> [!answer]- Check
+> The first one left out must be $\le\tfrac{1}{100}$: $(N + 1)^{2} \ge100$, so $N =$ **9 terms**
+
+> [!question] Example 5
+> In Example 3, is 0.912 too big or too small?
+
+> [!answer]- Check
+> **Too big.** The next term is $-\tfrac{1}{64}$, so the total swings down from here.
+=== Unit 8 Infinite Series (BC)/Notes 4, Ratio Test and Power Series
+> [!question] Warm up
+> Simplify $\frac{(n + 1)!}{n!}$ and $\frac{3^{n+1}}{3^{n}}$.
+
+> [!answer]- Check
+> **$n + 1$** and **$3$**
+
+## Ratio test
+
+In a geometric series each term is $r$ times the last. The ratio test asks: *in the long run, is this one like a geometric series?*
+
+> [!key] Ratio test
+> $L = \lim\left|\frac{a_{n+1}}{a_{n}}\right|$. **$L < 1$**: converges absolutely. **$L > 1$**: diverges. **$L = 1$**: no conclusion.
+> Use it for factorials and nth powers. For plain powers of $n$ it always gives 1, so don't bother.
+
+**Example 1 (worked).** $\sum\frac{n^{2}}{3^{n}}$
+
+$\left|\frac{a_{n+1}}{a_{n}}\right| = \left[\frac{(n + 1)^{2}}{3^{n+1}}\right] \cdot\left[\frac{3^{n}}{n^{2}}\right] = \tfrac{1}{3} \cdot\left[\frac{n + 1}{n}\right]^{2} \to$ **$\tfrac{1}{3} < 1$**. Converges.
+
+> [!question] Example 2
+> (a) $\sum\frac{5^{n}}{n!}$
+> (b) $\sum\frac{n!}{100^{n}}$
+> (c) $\sum\frac{1}{n^{4}}$
+
+> [!answer]- Check
+> (a) $\frac{5}{n + 1} \to0$: **converges**
+> (b) $\frac{n + 1}{100} \to\infty$: **diverges**
+> (c) The ratio gives 1, no help. It's a $p$-series: **converges**.
+
+![[series-tests.svg|Go down the list and stop at the first yes]]
+
+## Power series
+
+Now put an $x$ in it: $\sum c_{n}(x - a)^{n}$. For some $x$ it converges, for others it doesn't. *Which* $x$?
+
+> [!key] Finding the interval of convergence
+> 1. Ratio test, keeping $|x - a|$
+> 2. Set the limit **$< 1$** and solve. That gives the *radius* $R$.
+> 3. **Test both endpoints by hand.** The ratio test says nothing there.
+
+**Example 3 (worked).** $\sum_{n=1}^{\infty} \frac{(x - 2)^{n}}{n \cdot3^{n}}$
+
+1. Ratio: $|x - 2| \cdot\frac{n}{3(n + 1)} \to\frac{|x - 2|}{3}$
+2. $|x - 2| < 3$, so $R = 3$, and $-1 < x < 5$
+3. $x = 5$: $\sum\frac{1}{n}$, harmonic, **diverges**. $x = -1$: $\sum\frac{(-1)^{n}}{n}$, **converges** (alternating).
+4. Interval: **$-1 \le x < 5$**
+
+> [!question] Example 4
+> (a) $\sum\frac{x^{n}}{n^{2}}$
+> (b) $\sum\frac{x^{n}}{n!}$
+> (c) $\sum n! \cdot x^{n}$
+
+> [!answer]- Check
+> (a) $|x| < 1$, and both ends give a convergent $p = 2$ series: **$[-1,\, 1]$**
+> (b) $\frac{|x|}{n + 1} \to0$ for every $x$: **all real numbers**, $R = \infty$
+> (c) Goes to $\infty$ unless $x = 0$: **only $x = 0$**, $R = 0$
+
+> [!question] Example 5
+> A power series centered at 4 converges at $x = 1$. What do you know at $x = 6$? At $x = 8$?
+
+> [!answer]- Check
+> $x = 1$ is 3 away, so $R \ge3$. $x = 6$ is only 2 away: **converges**. $x = 8$ is 4 away: **can't tell**.
+=== Unit 8 Infinite Series (BC)/Notes 5, Taylor Polynomials
+> [!question] Warm up
+> What's the tangent line to $f(x) = e^{x}$ at $x = 0$?
+
+> [!answer]- Check
+> **$y = 1 + x$**. It has the same height and slope as $e^{x}$ at 0.
+
+## Better than a tangent line
+
+A line can match the height and the slope. A parabola can match the *bend* too. A cubic matches one thing more...
+
+![[taylor.svg|Each new term hugs the curve a little longer]]
+
+> [!question] Work it out
+> $P(x) = a + bx + cx^{2}$. Find a, $b$ and $c$ so that $P$, $P'$ and $P''$ match $f$ at $x = 0$.
+
+> [!answer]- Check
+> $P(0) = a$, $P'(0) = b$, $P''(0) = 2c$. So **$a = f(0)$, $b = f'(0)$, $c = \frac{f''(0)}{2}$**. A cubic term would need $\frac{f'''(0)}{6}$. That's where the **factorials** come from.
+
+> [!key] Taylor polynomial centered at a
+> $P(x) = f(a) + f'(a)(x - a) + \left[\frac{f''(a)}{2!}\right](x - a)^{2} + \left[\frac{f'''(a)}{3!}\right](x - a)^{3} + \dots$
+> When $a = 0$ it's called a **Maclaurin** polynomial.
+
+**Example 1 (worked).** Degree 3 for $f(x) = \ln x$, centered at 1
+
+| | at $x = 1$ | ÷ $n!$ |
+|---|---|---|
+| $f = \ln x$ | 0 | 0 |
+| $f' = \frac{1}{x}$ | 1 | 1 |
+| $f'' = -\frac{1}{x^{2}}$ | $-1$ | $-\tfrac{1}{2}$ |
+| $f''' = \frac{2}{x^{3}}$ | 2 | $\tfrac{1}{3}$ |
+
+$P_{3} =$ **$(x - 1) - \frac{(x - 1)^{2}}{2} + \frac{(x - 1)^{3}}{3}$**
+
+> [!question] Example 2
+> Find the degree 2 Taylor polynomial for $\sqrt{x}$ centered at 4, and use it to estimate $\sqrt{4.2}$.
+
+> [!answer]- Check
+> $f = 2$, $f' = \tfrac{1}{4}$, $f'' = -\tfrac{1}{4} \cdot4^{-3/2} = -\tfrac{1}{32}$.
+> $P_{2} =$ **$2 + \tfrac{1}{4}(x - 4) - \tfrac{1}{64}(x - 4)^{2}$**. At 4.2: $2 + 0.05 - 0.000625 =$ **$2.049375$** (really 2.049390).
+
+> [!question] Example 3. Backwards
+> $P(x) = 5 - 2(x - 3) + 4(x - 3)^{2}$ is the degree 2 Taylor polynomial of $f$ at 3. Find $f(3)$, $f'(3)$ and $f''(3)$. Is there a relative max or min at 3?
+
+> [!answer]- Check
+> **$5$**, **$-2$**, and $4 = \frac{f''}{2!}$, so **$8$**. Neither: $f'(3)$ isn't 0.
+
+> [!mistake] The most common error
+> "The coefficient of $(x - 3)^{2}$ is 4, so $f''(3) = 4$."
+
+> [!answer]- Check
+> The coefficient is $f''(3)$**/$2!$**. Multiply back by the factorial.
+
+## Lagrange error bound
+
+> [!key] How far off can $P$ be?
+> $|f(x) - P_{n}(x)| \le$ **$M \cdot\frac{|x - a|^{n+1}}{(n + 1)!}$**
+> $M$ is at least as big as $|f^{(n+1)}|$ anywhere between a and $x$. It looks just like the *next term*.
+
+**Example 4 (worked).** Estimate $e^{0.1}$ with degree 2 at 0, and bound the error.
+
+- $P_{2}(0.1) = 1 + 0.1 + 0.005 = 1.105$
+- The third derivative is $e^{x}$. On [0, 0.1] it's less than 2, so $M = 2$ is safe.
+- Error $\le\frac{2(0.1)^{3}}{3!} \approx$ **$0.000333$**
+
+> [!question] Example 5
+> $|f^{(4)}(x)| \le6$ for all $x$. How far off can the degree 3 polynomial at 1 be when $x = 1.5$?
+
+> [!answer]- Check
+> $\frac{6(0.5)^{4}}{4!} = \frac{6}{16 \cdot24} =$ **$\tfrac{1}{64}$**
+=== Unit 8 Infinite Series (BC)/Notes 6, Building Series
+> [!question] Warm up
+> $\sum_{n=0}^{\infty} x^{n} =$ ? For which $x$?
+
+> [!answer]- Check
+> **$\frac{1}{1 - x}$**, for $|x| < 1$. It's geometric.
+
+## Four to know by heart
+
+> [!key] Maclaurin series
+> $e^{x} = 1 + x + \frac{x^{2}}{2!} + \frac{x^{3}}{3!} + \dots= \sum$ **$\frac{x^{n}}{n!}$** (all $x$)
+> $\sin x = x - \frac{x^{3}}{3!} + \frac{x^{5}}{5!} - \dots= \sum$ **$\frac{(-1)^{n}x^{2n+1}}{(2n + 1)!}$** (all $x$)
+> $\cos x = 1 - \frac{x^{2}}{2!} + \frac{x^{4}}{4!} - \dots= \sum$ **$\frac{(-1)^{n}x^{2n}}{(2n)!}$** (all $x$)
+> $\frac{1}{1 - x} = 1 + x + x^{2} + \dots= \sum$ **$x^{n}$** $(|x| < 1)$
+
+*Remember: sine is odd, so odd powers. Cosine is even, so even powers.*
+
+## Make new ones from old ones
+
+Don't start from derivatives. **Substitute, multiply, differentiate or integrate** a series you know.
+
+**Example 1 (worked).** $e^{-x^{2}}$: put $-x^{2}$ in place of $x$: **$1 - x^{2} + \frac{x^{4}}{2!} - \frac{x^{6}}{3!} + \dots$**
+
+> [!question] Example 2
+> Find the first three nonzero terms. (a) $x \cdot\cos(2x)$
+> (b) $\frac{1}{1 + x^{2}}$
+> (c) $\sin(x^{2})$
+
+> [!answer]- Check
+> (a) $x\left[1 - \frac{(2x)^{2}}{2!} + \frac{(2x)^{4}}{4!}\right] =$ **$x - 2x^{3} + \tfrac{2}{3}x^{5}$**
+> (b) Put in $-x^{2}$: **$1 - x^{2} + x^{4}$**
+> (c) **$x^{2} - \frac{x^{6}}{3!} + \frac{x^{10}}{5!}$**
+
+> [!question] Example 3
+> Use 2(b) to find a series for $\arctan x$.
+
+> [!hint]- What's the connection?
+> $\arctan x = \int_{0}^{x} \frac{1}{1 + t^{2}}\,dt$. Integrate term by term.
+
+> [!answer]- Check
+> **$x - \frac{x^{3}}{3} + \frac{x^{5}}{5} - \frac{x^{7}}{7} + \dots$** The radius stays the same, $R = 1$. (The endpoints can change.)
+
+> [!question] Example 4
+> Differentiate the series for $\frac{1}{1 - x}$. Which function do you get?
+
+> [!answer]- Check
+> **$\frac{1}{(1 - x)^{2}} = 1 + 2x + 3x^{2} + 4x^{3} + \dots$** $= \sum_{n=1}^{\infty} n \cdot x^{n-1}$
+
+## What they're good for
+
+> [!question] Example 5. An impossible integral
+> Estimate $\int_{0}^{1} e^{-x^{2}}\,dx$ with the first three terms. How far off can it be?
+
+> [!answer]- Check
+> $\left[x - \frac{x^{3}}{3} + \frac{x^{5}}{10}\right]_{0}^{1} = 1 - \tfrac{1}{3} + \tfrac{1}{10} =$ **$\tfrac{23}{30} \approx0.767$**. It alternates, so the error is at most the next term, $\frac{\tfrac{1}{7}}{3!} =$ **$\tfrac{1}{42}$**.
+
+> [!question] Example 6. A limit without L'Hospital
+> $\lim_{x\to0} \frac{1 - \cos x}{x^{2}}$
+
+> [!answer]- Check
+> $\frac{\frac{x^{2}}{2} - \frac{x^{4}}{24} + \dots}{x^{2}} = \tfrac{1}{2} - \frac{x^{2}}{24} + \dots\to$ **$\tfrac{1}{2}$**
+
+> [!question] Example 7. Recognize it
+> (a) $1 + 3 + \frac{9}{2!} + \frac{27}{3!} + \dots$
+> (b) $\pi- \frac{\pi^{3}}{3!} + \frac{\pi^{5}}{5!} - \dots$
+> (c) $\sum_{n=0}^{\infty} \frac{(-1)^{n}}{4^{n}}$
+
+> [!answer]- Check
+> (a) **$e^{3}$**
+> (b) $\sin\pi=$ **$0$**
+> (c) geometric, $r = -\tfrac{1}{4}$: **$\tfrac{4}{5}$**
+=== Unit 8 Infinite Series (BC)/Practice
+For 1 to 8, decide whether it converges, and **name the test**.
+
+> [!question] 1.
+> $\sum\frac{3n^{2} + 1}{5n^{2} - 2}$
+
+> [!answer]- Check
+> Terms $\to\tfrac{3}{5}$. **Diverges**, nth-term test.
+
+> [!question] 2.
+> $\sum7 \cdot(-\tfrac{3}{5})^{n}$
+
+> [!answer]- Check
+> **Converges**, geometric with $|r| = \tfrac{3}{5}$
+
+> [!question] 3.
+> $\sum\frac{n + 4}{n^{3} + 2n}$
+
+> [!answer]- Check
+> **Converges**, limit comparison with $\frac{1}{n^{2}}$ (limit 1)
+
+> [!question] 4.
+> $\sum n \cdot e^{-n^{2}}$
+
+> [!answer]- Check
+> **Converges**, by the integral test $(u = x^{2})$ or the ratio test
+
+> [!question] 5.
+> $\sum\frac{(2n)!}{(n!)^{2}}$
+
+> [!answer]- Check
+> Ratio: $\frac{(2n + 2)(2n + 1)}{(n + 1)^{2}} \to4$. **Diverges**, ratio test.
+
+> [!question] 6.
+> $\sum_{n=2}^{\infty} \frac{(-1)^{n}}{\ln n}$
+
+> [!answer]- Check
+> **Converges** by the alternating series test. It's *conditional*, since $\frac{1}{\ln n} > \frac{1}{n}$.
+
+> [!question] 7.
+> $\sum\frac{\sin n}{n^{2}}$
+
+> [!answer]- Check
+> $\frac{|\sin n|}{n^{2}} \le\frac{1}{n^{2}}$. **Converges absolutely**, comparison test.
+
+> [!question] 8.
+> $\sum\frac{2^{n}}{3^{n} + 1}$
+
+> [!answer]- Check
+> $\frac{2^{n}}{3^{n} + 1} < (\tfrac{2}{3})^{n}$. **Converges**, comparison with a geometric series.
+
+> [!question] 9.
+> Interval of convergence of $\sum_{n=1}^{\infty} \frac{(x + 1)^{n}}{\sqrt{n} \cdot2^{n}}$
+
+> [!answer]- Check
+> $|x + 1| < 2$. At $x = 1$: $\sum\frac{1}{\sqrt{n}}$ diverges. At $x = -3$: alternating, converges. **[$-3$, 1)**
+
+> [!question] 10.
+> First four nonzero terms of the Maclaurin series for $x^{2} \cdot e^{x}$
+
+> [!answer]- Check
+> **$x^{2} + x^{3} + \frac{x^{4}}{2} + \frac{x^{5}}{6}$**
+
+> [!question] 11.
+> $f(0) = 2$, $f'(0) = 0$, $f''(0) = -6$, $f'''(0) = 12$. Write the degree 3 Maclaurin polynomial. Does $f$ have a relative max or min at 0?
+
+> [!answer]- Check
+> **$2 - 3x^{2} + 2x^{3}$**. A **relative max**, because $f'(0) = 0$ and $f''(0) < 0$.
+
+> [!question] 12.
+> The Maclaurin series of $f$ is $\sum\frac{x^{n}}{n + 1}$. Find $f$ ⁽⁵⁾(0).
+
+> [!answer]- Check
+> The coefficient of $x^{5}$ is $\tfrac{1}{6} = \frac{f^{(5)}(0)}{5!}$, so $\tfrac{120}{6} =$ **$20$**
+
+> [!question] 13.
+> Use the first two nonzero terms of $\sin x$ to estimate $\sin(0.3)$, and bound the error.
+
+> [!answer]- Check
+> $0.3 - \frac{0.027}{6} =$ **$0.2955$**. Error at most $\frac{0.3^{5}}{120} \approx$ **$0.00002$**
+=== Unit 8 Infinite Series (BC)/Quiz, 18 Points
+**30 minutes. No calculator. Notes closed.**
+
+> [!question] 1. (2 points each) Converge or diverge? Justify.
+> (a) $\sum\frac{n}{3n + 2}$
+> (b) $\sum\frac{n^{3}}{2^{n}}$
+> (c) $\sum\frac{1}{n^{2} + n}$
+
+> [!answer]- Solutions
+> One point for the answer, one for a *named* test with its work.
+> (a) **Diverges**: terms $\to\tfrac{1}{3}$, not 0 (nth-term test)
+> (b) **Converges**: the ratio $\to\tfrac{1}{2} < 1$ (ratio test)
+> (c) **Converges**: $\frac{1}{n^{2} + n} < \frac{1}{n^{2}}$, and $\sum\frac{1}{n^{2}}$ converges, $p = 2$ (comparison). It also telescopes.
+
+> [!question] 2. (5 points)
+> Find the interval of convergence of $\sum_{n=1}^{\infty} \frac{(x - 3)^{n}}{n \cdot4^{n}}$.
+
+> [!answer]- Solutions
+> 1 point: setting up the ratio. 1 point: limit $\frac{|x - 3|}{4}$.
+> 1 point: $-1 < x < 7$
+> 1 point: testing $x = 7$ (harmonic, diverges) and $x = -1$ (alternating, converges)
+> 1 point: **$-1 \le x < 7$**
+
+> [!question] 3. (7 points)
+> $f(x) = \cos(2x)$.
+> (a) Write the first three nonzero terms and the general term of its Maclaurin series.
+> (b) Use the first two nonzero terms to estimate $f(0.1)$.
+> (c) Show that your estimate is within 0.0001 of the true value.
+> (d) Write the first three nonzero terms of a series for $\int_{0}^{x} \cos(2t)\,dt$.
+
+> [!answer]- Solutions
+> (a) 1 point: **$1 - 2x^{2} + \tfrac{2}{3}x^{4}$**. 1 point: **$\frac{(-1)^{n}(2x)^{2n}}{(2n)!}$**
+> (b) 1 point: $1 - 2(0.01) =$ **$0.98$**
+> (c) 1 point: the series alternates with terms decreasing to 0, so the error is at most the first term left out. 1 point: $\tfrac{2}{3}(0.0001) \approx0.000067$ **$< 0.0001$**
+> (d) 1 point for integrating term by term. 1 point: **$x - \tfrac{2}{3}x^{3} + \tfrac{2}{15}x^{5}$**
+
+**16 to 18:** on to Unit 9. **12 to 15:** redo what you missed tomorrow. **Under 12:** make a card for each test: what it needs, and what it tells you. This unit is mostly about *choosing*.
+=== Unit 9 Parametric, Polar, Vectors (BC)/Notes 1, Parametric Curves
+> [!question] Warm up
+> An ant is at $x = t^{2}$ and $y = 2t$ after $t$ seconds. Where is it at $t = 0$, 1, 2 and 3?
+
+> [!answer]- Check
+> $(0,\, 0)$, $(1,\, 2)$, $(4,\, 4)$, $(9,\, 6)$. You're not told $y$ in terms of $x$. You're told *where it is, and when*.
+
+![[path.svg|Each value of t is one point on the path]]
+
+## Slope
+
+Up and across both depend on $t$, so divide their rates.
+
+> [!key] First derivative
+> $\frac{dy}{dx} =$ **$\frac{\frac{dy}{dt}}{\frac{dx}{dt}}$**
+
+> [!question] Fill in the gaps
+> The tangent is horizontal where ______ $= 0$, and vertical where ______ $= 0$ (if the other one isn't 0 too).
+
+> [!answer]- Check
+> **$\frac{dy}{dt}$** · **$\frac{dx}{dt}$**
+
+**Example 1 (worked).** $x = t^{2} + 1$, $y = t^{3} - 3t$. Tangent line at $t = 2$:
+
+- Point: $(5,\, 2)$
+- $\frac{dy}{dx} = \frac{3t^{2} - 3}{2t} = \tfrac{9}{4}$
+- **$y - 2 = \tfrac{9}{4}(x - 5)$**
+
+> [!question] Example 2
+> Same curve. Find the points with a horizontal tangent, and with a vertical tangent.
+
+> [!answer]- Check
+> Horizontal: $3t^{2} - 3 = 0$, so $t = \pm1$: **$(2,\, -2)$ and $(2,\, 2)$**. Vertical: $2t = 0$, so $t = 0$: **$(1,\, 0)$**
+
+## Second derivative: careful
+
+> [!key] Second derivative
+> $\frac{d^{2}y}{dx^{2}} =$ **[$\frac{d}{dt}$ of $\frac{dy}{dx}$] / $\frac{dx}{dt}$**
+
+You divide by $\frac{dx}{dt}$ *again*. Forgetting that is the classic error.
+
+**Example 3 (worked).** Same curve: $\frac{dy}{dx} = \tfrac{3}{2}\left(t - \frac{1}{t}\right)$
+
+- $\frac{d}{dt}$ of that: $\tfrac{3}{2}\left(1 + \frac{1}{t^{2}}\right)$
+- Divide by $2t$: $\frac{d^{2}y}{dx^{2}} =$ **$\frac{\tfrac{3}{4}\left(1 + \frac{1}{t^{2}}\right)}{t}$**
+- At $t = 2$: $\frac{\tfrac{3}{4}(\tfrac{5}{4})}{2} = \tfrac{15}{32} > 0$, so it's concave up there
+
+> [!question] Example 4
+> $x = 2t$, $y = t^{2} + 4t$. Find $\frac{dy}{dx}$ and $\frac{d^{2}y}{dx^{2}}$.
+
+> [!answer]- Check
+> $\frac{dy}{dx} = \frac{2t + 4}{2} =$ **$t + 2$**. $\frac{d^{2}y}{dx^{2}} = \tfrac{1}{2}$. *Not 1.*
+
+## Length
+
+> [!key] Arc length
+> **$L = \int\sqrt{\left(\frac{dx}{dt}\right)^{2} + \left(\frac{dy}{dt}\right)^{2}}\,dt$**
+
+> [!question] Example 5
+> Find the length of $x = 3 \cos t$, $y = 3 \sin t$ from $t = 0$ to $2\pi$. Which shape is it?
+
+> [!answer]- Check
+> $\sqrt{9 \sin^{2} t + 9 \cos^{2} t} = 3$, so $L =$ **$6\pi$**: the circumference of a circle of radius 3 ✓
+=== Unit 9 Parametric, Polar, Vectors (BC)/Notes 2, Vectors and Motion in a Plane
+> [!question] Warm up
+> You walk 3 m east, then 4 m north. How far are you from the start?
+
+> [!answer]- Check
+> **5 m**. You'll use that triangle on this whole page.
+
+Everything from motion on a line still works. You just do it twice, once for $x$ and once for $y$.
+
+> [!question] Fill in the gaps
+> Position $\langle x(t),\, y(t)\rangle$. Velocity: ______ . Acceleration: ______ .
+> Speed $=$ ______ . Total distance $=$ ______ .
+
+> [!answer]- Check
+> **$\langle x'(t),\, y'(t)\rangle$** · **$\langle x''(t),\, y''(t)\rangle$** · **$\sqrt{(x')^{2} + (y')^{2}}$** · **$\int$ (speed) $dt$**
+
+> [!warning] Speed is one number
+> Velocity is a vector with two parts. Speed is its *length*. "Find the speed" with ⟨3, 4⟩ as the answer earns nothing. It's 5.
+
+**Example 1 (worked).** $x = t^{3} - t$, $y = 4t^{2}$. At $t = 1$:
+
+- Velocity $\langle3t^{2} - 1,\, 8t\rangle=$ **⟨2, 8⟩**
+- Speed $\sqrt{4 + 64} =$ **$\sqrt{68}$**
+- Acceleration $\langle6t,\, 8\rangle=$ **⟨6, 8⟩**
+
+> [!question] Example 2
+> $v(t) = \langle2t,\, 3t^{2} - 3\rangle$, and at $t = 0$ the particle is at $(1,\, 5)$.
+> (a) Where is it at $t = 2$? (b) When is it moving straight sideways? (c) Write the distance travelled from $t = 0$ to $t = 2$ as an integral.
+
+> [!answer]- Check
+> (a) $x = 1 + \int_{0}^{2} 2t\,dt = 5$. $y = 5 + \int_{0}^{2} (3t^{2} - 3)\,dt = 5 + 2 = 7$. **$(5,\, 7)$**
+> (b) $y' = 0$ and $x' \ne0$: **$t = 1$**
+> (c) **$\int_{0}^{2} \sqrt{4t^{2} + (3t^{2} - 3)^{2}}\,dt$**
+
+> [!question] Example 3
+> For the same particle, find the slope of the path at $t = 2$. Is it moving left or right then?
+
+> [!answer]- Check
+> $\frac{y'}{x'} = \tfrac{9}{4}$. **Right**, because $x'(2) = 4 > 0$.
+
+> [!mistake] What's wrong?
+> "Total distance $= \sqrt{(x(2) - x(0))^{2} + (y(2) - y(0))^{2}}$"
+
+> [!answer]- Check
+> That's the straight-line distance between the ends. The *path* curves, so you need the integral of the speed.
+=== Unit 9 Parametric, Polar, Vectors (BC)/Notes 3, Polar Curves
+> [!question] Warm up
+> A friend says "walk 4 steps, 30° left of straight ahead". How is that different from $(x,\, y)$?
+
+> [!answer]- Check
+> It's a **distance and an angle**. That's polar: $(r,\, \theta)$.
+
+![[polar.svg|r changes as the angle goes around]]
+
+> [!question] Fill in the gaps
+> $x =$ ______ , $y =$ ______ , and $x^{2} + y^{2} =$ ______ .
+
+> [!answer]- Check
+> **$r \cos\theta$** · **$r \sin\theta$** · **$r^{2}$**
+
+> [!question] Example 1
+> (a) Change $(r,\, \theta) = \left(4,\, \frac{\pi}{6}\right)$ to $(x,\, y)$. (b) Which curve is $r = 6 \cos\theta$?
+
+> [!hint]- For (b)
+> Multiply both sides by $r$.
+
+> [!answer]- Check
+> (a) **$\left(2\sqrt{3},\, 2\right)$**.
+> (b) $r^{2} = 6r \cos\theta\to x^{2} + y^{2} = 6x \to(x - 3)^{2} + y^{2} = 9$: a **circle** of radius 3 centered at $(3,\, 0)$.
+
+## Slope
+
+$x = r \cos\theta$ and $y = r \sin\theta$ both depend on $\theta$. So it's a parametric curve, with $\theta$ playing the part of $t$.
+
+> [!key] Slope of a polar curve
+> $\frac{dy}{dx} =$ **$\frac{\frac{dy}{d\theta}}{\frac{dx}{d\theta}}$**, using the product rule on $r \sin\theta$ and $r \cos\theta$
+
+**Example 2 (worked).** $r = 1 + \cos\theta$ at $\theta= \frac{\pi}{2}$
+
+- $r = 1$ and $\frac{dr}{d\theta} = -\sin\theta= -1$
+- $\frac{dy}{d\theta} = r' \sin\theta+ r \cos\theta= -1 + 0 = -1$
+- $\frac{dx}{d\theta} = r' \cos\theta- r \sin\theta= 0 - 1 = -1$
+- $\frac{dy}{dx} =$ **$1$**
+
+> [!question] Example 3. What does $\frac{dr}{d\theta}$ tell you?
+> For $r = 1 + \cos\theta$, $\frac{dr}{d\theta}$ is negative at $\theta= \frac{\pi}{3}$. Is the curve getting closer to the origin or farther away?
+
+> [!answer]- Check
+> $r = 1.5$ is positive and getting smaller, so it's **closer to the origin**.
+
+## Area
+
+A thin slice is a pizza slice, not a rectangle. Its area is $\tfrac{1}{2}r^{2}$ times the angle.
+
+> [!key] Polar area
+> **$A = \tfrac{1}{2} \int_{\alpha}^{\beta} r^{2}\,d\theta$**
+
+> [!question] Fill in the gap
+> Between two curves: $\tfrac{1}{2} \int$ [______ ² − ______ ²] dθ
+
+> [!answer]- Check
+> **outer** · **inner**. As with washers, subtract the *squares*.
+
+**Example 4 (worked).** One petal of $r = 2 \sin3\theta$
+
+- A petal starts and ends where $r = 0$: $\theta= 0$ and $\theta= \frac{\pi}{3}$
+- $\tfrac{1}{2} \int_{0}^{\pi/3} 4 \sin^{2}(3\theta)\,d\theta$
+- $\sin^{2} u = \frac{1 - \cos2u}{2}$, so it's $\int_{0}^{\pi/3} (1 - \cos6\theta)\,d\theta=$ **$\frac{\pi}{3}$**
+
+> [!question] Example 5
+> The area inside $r = 1 + \cos\theta$
+
+> [!hint]- Expand it
+> $(1 + \cos\theta)^{2} = 1 + 2 \cos\theta+ \cos^{2} \theta$, and $\cos^{2} \theta= \frac{1 + \cos2\theta}{2}$.
+
+> [!answer]- Check
+> $\tfrac{1}{2} \int_{0}^{2\pi} (\tfrac{3}{2} + 2 \cos\theta+ \tfrac{1}{2} \cos2\theta)\,d\theta= \tfrac{1}{2} \cdot3\pi=$ **$\frac{3\pi}{2}$**
+
+> [!question] Example 6. Set up only
+> The area inside $r = 3 \sin\theta$ and outside $r = 1 + \sin\theta$
+
+> [!answer]- Check
+> They cross where $3 \sin\theta= 1 + \sin\theta$, so $\sin\theta= \tfrac{1}{2}$: $\theta= \frac{\pi}{6}$ and $\frac{5\pi}{6}$.
+> **$\tfrac{1}{2} \int_{\pi/6}^{5\pi/6} [(3 \sin\theta)^{2} - (1 + \sin\theta)^{2}]\,d\theta$**
+=== Unit 9 Parametric, Polar, Vectors (BC)/Practice
+> [!question] 1.
+> $x = e^{2t}$, $y = t \cdot e^{t}$. Find $\frac{dy}{dx}$ at $t = 0$.
+
+> [!answer]- Check
+> $\frac{e^{t} + t \cdot e^{t}}{2e^{2t}} =$ **$\tfrac{1}{2}$**
+
+> [!question] 2.
+> $x = t^{3}$, $y = t^{2}$. Find $\frac{d^{2}y}{dx^{2}}$ in terms of $t$.
+
+> [!answer]- Check
+> $\frac{dy}{dx} = \frac{2}{3t}$. $\frac{d}{dt}$ gives $-\frac{2}{3t^{2}}$. Divide by $3t^{2}$: **$-\frac{2}{9t^{4}}$**
+
+> [!question] 3.
+> Find the length of $x = t^{2}$, $y = \tfrac{2}{3}t^{3}$ from $t = 0$ to $\sqrt{3}$.
+
+> [!answer]- Check
+> $\sqrt{4t^{2} + 4t^{4}} = 2t\sqrt{1 + t^{2}}$. $[\tfrac{2}{3}(1 + t^{2})^{3/2}] = \tfrac{2}{3}(8 - 1) =$ **$\tfrac{14}{3}$**
+
+> [!question] 4.
+> $v(t) = \langle\cos t,\, 2 \sin t\rangle$, and the particle is at $(0,\, 0)$ when $t = 0$. Where is it at $t = \pi$?
+
+> [!answer]- Check
+> $x = \sin\pi= 0$, $y = -2 \cos\pi+ 2 = 4$: **$(0,\, 4)$**
+
+> [!question] 5.
+> For the particle in 4, find the speed at $t = \frac{\pi}{2}$ and the acceleration at $t = 0$.
+
+> [!answer]- Check
+> Velocity ⟨0, 2⟩: speed **$2$**. Acceleration $\langle-\sin t,\, 2 \cos t\rangle=$ **⟨0, 2⟩**
+
+> [!question] 6.
+> Write $r = \frac{4}{\sin\theta}$ with $x$ and $y$.
+
+> [!answer]- Check
+> $r \sin\theta= 4$: **$y = 4$**, a horizontal line
+
+> [!question] 7.
+> The area inside $r = 4 \cos\theta$. Check it with geometry.
+
+> [!answer]- Check
+> $\tfrac{1}{2} \int_{-\pi/2}^{\pi/2} 16 \cos^{2} \theta\,d\theta=$ **$4\pi$**. It's a circle of radius 2 ✓. *(From 0 to $2\pi$ you'd trace it twice and get $8\pi$.)*
+
+> [!question] 8.
+> The area of one petal of $r = \cos2\theta$
+
+> [!answer]- Check
+> $\tfrac{1}{2} \int_{-\pi/4}^{\pi/4} \cos^{2}(2\theta)\,d\theta=$ **$\frac{\pi}{8}$**
+
+> [!question] 9. True or false? Why?
+> If $\frac{dx}{dt} = 0$ and $\frac{dy}{dt} = 0$ at the same moment, the path has a vertical tangent there.
+
+> [!answer]- Check
+> **False.** $\tfrac{0}{0}$ doesn't tell you. The particle is stopped for an instant, and you'd need a limit to find the slope.
+=== Unit 9 Parametric, Polar, Vectors (BC)/Quiz, 16 Points
+**25 minutes. No calculator. Notes closed.**
+
+> [!question] 1. (8 points)
+> A particle has $x(t) = t^{2} - 4t$ and $y(t) = t^{3} - 3t$ for $t \ge0$.
+> (a) Find its velocity and speed at $t = 3$.
+> (b) When is its path vertical?
+> (c) Write the tangent line at $t = 3$.
+> (d) Set up the distance it travels from $t = 0$ to $t = 3$.
+
+> [!answer]- Solutions
+> (a) 1 point: **⟨2, 24⟩**. 1 point: **$\sqrt{4 + 576} = \sqrt{580}$**
+> (b) 1 point: $x' = 2t - 4 = 0$, so **$t = 2$**. 1 point: checking that $y'(2) = 9 \ne0$.
+> (c) 1 point: the point $(-3,\, 18)$. 1 point: slope $\tfrac{24}{2} = 12$, so **$y - 18 = 12(x + 3)$**
+> (d) 2 points: **$\int_{0}^{3} \sqrt{(2t - 4)^{2} + (3t^{2} - 3)^{2}}\,dt$**. Lose one for wrong or missing limits.
+
+> [!question] 2. (8 points) $r = 2 + 2 \sin\theta$
+> (a) Find the area it encloses.
+> (b) Find $\frac{dy}{dx}$ at $\theta= 0$.
+> (c) Set up the area inside this curve and outside $r = 2$.
+
+> [!answer]- Solutions
+> (a) 1 point: $\tfrac{1}{2} \int_{0}^{2\pi} (2 + 2 \sin\theta)^{2}\,d\theta$. 1 point: expanding to $4 + 8 \sin\theta+ 4 \sin^{2} \theta$. 1 point: **$6\pi$**
+> (b) 1 point: $\frac{dy}{d\theta} = r' \sin\theta+ r \cos\theta= 2$. 1 point: $\frac{dx}{d\theta} = r' \cos\theta- r \sin\theta= 2$. 1 point: **$1$**
+> (c) 1 point: crossing where $\sin\theta= 0$, so 0 and $\pi$. 1 point: **$\tfrac{1}{2} \int_{0}^{\pi} [(2 + 2 \sin\theta)^{2} - 4]\,d\theta$**
+
+**14 to 16:** you've finished the course. Go to the exam review. **11 to 13:** redo what you missed tomorrow. **Under 11:** go over the formulas in the three green boxes on each page, then try again.
+=== Unit Review The Exam/How the Exam Works
+Checked against the College Board's pages for the **May 2027** exams (Monday, May 10). AB and BC are on the same day with the *same* times and numbers of questions. They changed this year, so older books are out of date.
 
 | Part | Questions | Time | Calculator | Worth |
 |---|---|---|---|---|
 | Multiple choice A | 29 | 62 min | No | together |
-| Multiple choice B | 13 | 38 min | **Yes** | **50%** |
+| Multiple choice $B$ | 13 | 38 min | **Yes** | **50%** |
 | Free response A | 2 | 30 min | **Yes** | together |
-| Free response B | 4 | 60 min | No | **50%** |
+| Free response $B$ | 4 | 60 min | No | **50%** |
 
 It's a *hybrid* exam: you answer multiple choice and read the questions in the Bluebook app, and **handwrite** the free response in a booklet.
 
@@ -1531,12 +4107,14 @@ It's a *hybrid* exam: you answer multiple choice and read the questions in the B
 
 | Usually about | Practice in |
 |---|---|
-| A rate in and out, in context | Units 6 and 8 |
-| Area and volume | Unit 8 |
-| A table: estimate a derivative, a Riemann sum, IVT or MVT | Units 1, 2, 5, 6 |
-| A graph of f, with g = ∫f | Units 5 and 6 |
-| A particle moving | Units 4 and 8 |
+| A rate in and out, in context | Unit 6 |
+| Area and volume | Unit 6 |
+| A table: estimate a derivative, a Riemann sum, IVT or MVT | Units 1, 2, 4, 5 |
+| A graph of $f$, with $g = \int f$ | Units 4 and 5 |
+| A particle moving | Units 4 and 5 |
 | Differential equation, or implicit differentiation | Units 3 and 7 |
+| **BC:** a particle in the plane, or a polar curve | Unit 9 |
+| **BC:** a series, very often the last question | Unit 8 |
 
 Each is worth 9 points, and you earn them **one at a time**. A blank earns nothing, while a correct setup alone may earn 2 or 3.
 
@@ -1550,7 +4128,7 @@ Graph, solve an equation, find a derivative at a point, evaluate a definite inte
 - [ ] Fresh batteries or a full charge, and a spare if you can
 - [ ] Bluebook installed and tried at least once
 - [ ] Rules in Unit 2 written from memory without a miss
-=== Unit 9 The Exam/What Loses Points
+=== Unit Review The Exam/What Loses Points
 From the College Board's own report on the 2025 exam, by the person in charge of grading.
 
 ## Not answering the question asked
@@ -1563,67 +4141,87 @@ From the College Board's own report on the 2025 exam, by the person in charge of
 
 | Loses | Earns |
 |---|---|
-| "It's increasing" | "**f ′ > 0** on (2, 5), so f is increasing" |
-| "A max because A′ changes sign" (for an *absolute* max) | A table with both ends and every critical point |
-| "By the IVT, yes" | "R is continuous, and 150 < 155 < 162, so by the IVT..." |
-| "Speeding up because a > 0" | "Speeding up because v(2) > 0 **and** a(2) > 0" |
+| "It's increasing" | "**$f' > 0$** on $(2,\, 5)$, so $f$ is increasing" |
+| "A max because $A'$ changes sign" (for an *absolute* max) | A table with both ends and every critical point |
+| "By the IVT, yes" | "$R$ is continuous, and $150 < 155 < 162$, so by the IVT..." |
+| "Speeding up because a $> 0$" | "Speeding up because $v(2) > 0$ **and** $a(2) > 0$" |
 
 ## Notation
 
-- Missing **dx**, or missing limits
-- Renaming a function without saying so. If they call it x_H(t), so should you.
-- Dropping parentheses: 2t − 4·e^(...) isn't (2t − 4)·e^(...)
-- "=" between things that aren't equal. Use ≈ for estimates.
+- Missing **$dx$**, or missing limits
+- Renaming a function without saying so. If they call it $x$_$H(t)$, so should you.
+- Dropping parentheses: $2t - 4 \cdot e^{\dots}$ isn't $(2t - 4) \cdot e^{\dots}$
+- "$=$" between things that aren't equal. Use $\approx$ for estimates.
 - Fewer than three correct decimals
 
 ## Time
 
-- **Don't simplify.** 2(3) + 4(5) is a full-credit answer. Every year people do the calculus right, then lose the point to arithmetic.
+- **Don't simplify.** $2(3) + 4(5)$ is a full-credit answer. Every year people do the calculus right, then lose the point to arithmetic.
 - Part (c) usually doesn't need (b)'s answer. If you're stuck, go on. If it does, make up a sensible answer to (b) and use it.
 - Cross out neatly, don't erase. Crossed-out work isn't graded, so don't cross it out unless you've replaced it.
-=== Unit 9 The Exam/Formulas on One Page
+=== Unit Review The Exam/Formulas on One Page
 Cover the right side and say it aloud. These also work as flashcards.
 
-- **Definition of the derivative:** lim h→0 of [f(x+h) − f(x)]/h
-- **Product rule:** f ′g + fg′
-- **Quotient rule:** (f ′g − fg′)/g²
-- **Chain rule:** f ′(g(x))·g′(x)
-- **Derivative of an inverse at b:** 1/f ′(f⁻¹(b))
-- **Tangent line at a:** y − f(a) = f ′(a)(x − a)
-- **Mean Value Theorem:** f ′(c) = (f(b) − f(a))/(b − a), if continuous and differentiable
-- **Intermediate Value Theorem:** a continuous f hits every value between f(a) and f(b)
-- **Average value:** (1/(b−a)) ∫ from a to b of f dx
-- **Net change:** f(b) = f(a) + ∫ from a to b of f ′ dx
-- **Derivative of an integral from a to g(x):** f(g(x))·g′(x)
-- **Displacement:** ∫ v dt
-- **Total distance:** ∫ |v| dt
-- **Disk:** π∫R² dx
-- **Washer:** π∫(R² − r²) dx
-- **Solution of dy/dt = ky:** y = y₀eᵏᵗ
-- **Speeding up:** v and a have the same sign
+- **Definition of the derivative:** $\lim_{h\to0} \frac{f(x + h) - f(x)}{h}$
+- **Product rule:** $f'g$ + fg′
+- **Quotient rule:** ($f'g$ − fg′)/$g^{2}$
+- **Chain rule:** $f'(g(x)) \cdot g'(x)$
+- **Derivative of an inverse at $b$:** $\frac{1}{f'}(f^{-1}(b))$
+- **Tangent line at a:** $y - f(a) = f'(a)(x - a)$
+- **Mean Value Theorem:** $f'(c) = \frac{f(b) - f(a)}{b - a}$, if continuous and differentiable
+- **Intermediate Value Theorem:** a continuous $f$ hits every value between $f(a)$ and $f(b)$
+- **Average value:** $\frac{1}{b - a} \int_{a}^{b} f\,dx$
+- **Net change:** $f(b) = f(a) + \int_{a}^{b} f'\,dx$
+- **Derivative of an integral from a to $g(x)$:** $f(g(x)) \cdot g'(x)$
+- **Displacement:** $\int v\,dt$
+- **Total distance:** $\int|v|\,dt$
+- **Disk:** $\pi\int R^{2}\,dx$
+- **Washer:** $\pi\int(R^{2} - r^{2})\,dx$
+- **Solution of $\frac{dy}{dt} =$ ky:** $y = y_{0}e^{kt}$
+- **Speeding up:** $v$ and a have the same sign
 - **Tangent line estimate when concave up:** too small
 - **Trapezoid sum when concave up:** too big
 
+## More for BC
+
+- **By parts:** $\int u\,dv = uv - \int v\,du$
+- **Arc length:** $\int_{a}^{b} \sqrt{1 + [f'(x)]^{2}}\,dx$
+- **Euler's method:** new $y =$ old $y$ + slope$\cdot\Delta x$
+- **Logistic, $\frac{dP}{dt} = kP\left(1 - \frac{P}{L}\right)$:** heads for $L$, and grows fastest at $P = \frac{L}{2}$
+- **Parametric slope:** $\frac{\frac{dy}{dt}}{\frac{dx}{dt}}$
+- **Parametric second derivative:** [$\frac{d}{dt}$ of $\frac{dy}{dx}$]/$\frac{dx}{dt}$
+- **Speed in a plane:** $\sqrt{(x')^{2} + (y')^{2}}$
+- **Polar area:** $\tfrac{1}{2} \int_{\alpha}^{\beta} r^{2}\,d\theta$
+- **Geometric series:** $\frac{a}{1 - r}$, when $|r| < 1$
+- **$p$-series converges when:** $p > 1$
+- **Ratio test converges when:** the limit is less than 1
+- **Alternating series error:** at most the first term left out
+- **Taylor coefficient of $(x - a)^{n}$:** $\frac{f^{(n)}(a)}{n!}$
+- **Lagrange error bound:** $M \cdot\frac{|x - a|^{n+1}}{(n + 1)!}$
+- **Maclaurin series for the exponential:** $e^{x} = 1 + x + \frac{x^{2}}{2!} + \frac{x^{3}}{3!} + \dots$
+- **Maclaurin series for sine:** $\sin x = x - \frac{x^{3}}{3!} + \frac{x^{5}}{5!} - \dots$
+- **Maclaurin series for cosine:** $\cos x = 1 - \frac{x^{2}}{2!} + \frac{x^{4}}{4!} - \dots$
+
 ## Trig values to know without thinking
 
-| | 0 | π/6 | π/4 | π/3 | π/2 |
+| | 0 | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
 |---|---|---|---|---|---|
-| sin | 0 | 1/2 | √2/2 | √3/2 | 1 |
-| cos | 1 | √3/2 | √2/2 | 1/2 | 0 |
-| tan | 0 | √3/3 | 1 | √3 | none |
+| $\sin$ | 0 | $\tfrac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | 1 |
+| $\cos$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\tfrac{1}{2}$ | 0 |
+| $\tan$ | 0 | $\frac{\sqrt{3}}{3}$ | 1 | $\sqrt{3}$ | none |
 
-sin²x + cos²x = 1. sin 2x = 2 sin x cos x. cos 2x = 1 − 2 sin²x.
-=== Unit 9 The Exam/Six-Week Plan and Channels
+$\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^{2} x$.
+=== Unit Review The Exam/Six-Week Plan and Channels
 | Week | Topics | Do |
 |---|---|---|
-| 1 | Units 1 to 3 | All practice sets here. 20 derivatives a day until they're automatic. |
-| 2 | Units 4 and 5 | One related rates and one optimization a day |
-| 3 | Unit 6 | u-substitution drills. Two "graph of f" free-response questions. |
-| 4 | Units 7 and 8 | One differential equation, one volume a day |
-| 5 | Mixed | One full free-response set, timed, **graded with the real rubric** |
-| 6 | Mixed | One full practice exam. Fix only what you missed. |
+| 1 | Units 1 to 3 | All three quizzes. 20 derivatives a day until they're automatic. |
+| 2 | Unit 4 | One related rates and one optimization a day |
+| 3 | Unit 5 | Ten integrals a day. Two "graph of $f$" free-response questions. |
+| 4 | Units 6 and 7 | One differential equation, one volume a day |
+| 5 | **BC:** Units 8 and 9. **AB:** your weakest unit. | BC: name the test for ten series a day |
+| 6 | Mixed | One full practice exam, timed, **graded with the real rubric**. Fix only what you missed. |
 
-**The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides. Grade yourself strictly. You'll learn exactly what earns a point.
+**The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides ([BC ones](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) too). Grade yourself strictly. You'll learn exactly what earns a point.
 
 ## Channels
 
@@ -1633,6 +4231,7 @@ sin²x + cos²x = 1. sin 2x = 2 sin x cos x. cos 2x = 1 − 2 sin²x.
 | [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Patient, step by step, for any one topic |
 | [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind |
 | [Professor Leonard, Calculus 1](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, clear lectures if you missed class |
+| [Professor Leonard, Calculus 2](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) | **BC:** series and integration, slowly and fully |
 | [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to "how do I do this one?" |
 | [AP Daily, from the College Board](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Exam review by AP teachers |
 
@@ -1641,94 +4240,161 @@ sin²x + cos²x = 1. sin 2x = 2 sin x cos x. cos 2x = 1 − 2 sin²x.
 Pause **before** they solve it and try. Then compare. Ten minutes like this beats an hour of nodding along.
 
 [Desmos](https://www.desmos.com/calculator) is free. Whenever something confuses you, graph it.
-=== Unit 9 The Exam/Mixed Practice Test
+=== Unit Review The Exam/Mixed Practice Test (AB)
 Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
 
-1. lim x→0 of (tan 3x)/(2x) =
-   a) 2/3
-   b) 0
-   c) does not exist
-   d) 3/2
+1. $\lim_{x\to0} \frac{\tan3x}{2x} =$
+   a) $\tfrac{2}{3}$
+   $b$) 0
+   $c$) does not exist
+   $d$) $\tfrac{3}{2}$
 
-2. If f(x) = x²·e^(2x), then f ′(1) =
-   a) 3e²
-   b) 2e²
-   c) 4e²
-   d) e²
+2. If $f(x) = x^{2} \cdot e^{2x}$, then $f'(1) =$
+   a) $3e^{2}$
+   $b$) $2e^{2}$
+   $c$) $4e^{2}$
+   $d$) $e^{2}$
 
-3. The function f is continuous on [1, 6] with f(1) = 4 and f(6) = −2. Which *must* be true?
-   a) f ′(c) = −6/5 for some c
-   b) f is decreasing
-   c) f has a maximum at x = 1
-   d) f(c) = 0 for some c
+3. The function $f$ is continuous on [1, 6] with $f(1) = 4$ and $f(6) = -2$. Which *must* be true?
+   a) $f'(c) = -\tfrac{6}{5}$ for some $c$
+   $b$) $f$ is decreasing
+   $c$) $f$ has a maximum at $x = 1$
+   $d$) $f(c) = 0$ for some $c$
 
-4. If x²y + y³ = 10, then dy/dx at (3, 1) =
-   a) −2
-   b) −1/2
-   c) −2/3
-   d) 1/2
+4. If $x^{2}y + y^{3} = 10$, then $\frac{dy}{dx}$ at $(3,\, 1) =$
+   a) $-2$
+   $b$) $-\tfrac{1}{2}$
+   $c$) $-\tfrac{2}{3}$
+   $d$) $\tfrac{1}{2}$
 
-5. A function has f ′(x) = (x + 2)(x − 3)². Where does f have a relative minimum?
-   a) x = −2 only
-   b) nowhere
-   c) x = 3 only
-   d) x = −2 and x = 3
+5. A function has $f'(x) = (x + 2)(x - 3)^{2}$. Where does $f$ have a relative minimum?
+   a) $x = -2$ only
+   $b$) nowhere
+   $c$) $x = 3$ only
+   $d$) $x = -2$ and $x = 3$
 
-6. ∫ from 0 to π/2 of cos x·e^(sin x) dx =
-   a) e − 1
-   b) 1
-   c) e
-   d) 1 − e
+6. $\int_{0}^{\pi/2} \cos x \cdot e^{\sin x}\,dx =$
+   a) $e - 1$
+   $b$) 1
+   $c$) e
+   $d$) $1 - e$
 
-7. If g(x) = ∫ from 2 to x² of √(1 + t³) dt, then g′(1) =
-   a) 2√2
-   b) √2
-   c) 3
-   d) 0
+7. If $g(x) = \int_{2}^{x^{2}} \sqrt{1 + t^{3}}\,dt$, then $g'(1) =$
+   a) $2\sqrt{2}$
+   $b$) $\sqrt{2}$
+   $c$) 3
+   $d$) 0
 
-8. A particle has v(t) = t² − 4t + 3. On which interval is it slowing down?
-   a) (0, 2)
-   b) (0, 1)
-   c) (1, 2)
-   d) (3, 5)
+8. A particle has $v(t) = t^{2} - 4t + 3$. On which interval is it slowing down?
+   a) $(0,\, 2)$
+   $b$) $(0,\, 1)$
+   $c$) $(1,\, 2)$
+   $d$) $(3,\, 5)$
 
-9. The table shows f, which is increasing and concave up. Which estimate of ∫ f is certainly too *small*?
+9. The table shows $f$, which is increasing and concave up. Which estimate of $\int f$ is certainly too *small*?
    a) right Riemann sum
-   b) trapezoidal sum
-   c) left Riemann sum
-   d) none of them
+   $b$) trapezoidal sum
+   $c$) left Riemann sum
+   $d$) none of them
 
-10. The solution of dy/dx = 2xy with y(0) = 5 is
-    a) y = e^(x²) + 4
-    b) y = 5e^(2x)
-    c) y = 5e^(x²)
-    d) y = x² + 5
+10. The solution of $\frac{dy}{dx} = 2xy$ with $y(0) = 5$ is
+    a) $y = e^{x^{2}} + 4$
+    $b$) $y = 5e^{2x}$
+    $c$) $y = 5e^{x^{2}}$
+    $d$) $y = x^{2} + 5$
 
-11. The region between y = x² and y = 4 is the base of a solid with square cross-sections perpendicular to the **y-axis**. Its volume is
-    a) π∫ from 0 to 4 of y dy
-    b) ∫ from 0 to 4 of 4y dy
-    c) ∫ from 0 to 4 of y dy
-    d) ∫ from −2 to 2 of (4 − x²)² dx
+11. The region between $y = x^{2}$ and $y = 4$ is the base of a solid with square cross-sections perpendicular to the **$y$-axis**. Its volume is
+    a) $\pi\int_{0}^{4} y\,dy$
+    $b$) $\int_{0}^{4} 4y\,dy$
+    $c$) $\int_{0}^{4} y\,dy$
+    $d$) $\int_{-2}^{2} (4 - x^{2})^{2}\,dx$
 
-12. f(3) = 2, f ′(3) = 5, and f ″ < 0 everywhere. The tangent line estimate of f(3.1) is
+12. $f(3) = 2$, $f'(3) = 5$, and $f'' < 0$ everywhere. The tangent line estimate of $f(3.1)$ is
     a) 7.5, too small
-    b) 2.5, too small
-    c) 2.05, too big
-    d) 2.5, too big
+    $b$) 2.5, too small
+    $c$) 2.05, too big
+    $d$) 2.5, too big
 
 ## Answers
 
-1. **d.** tan 3x behaves like 3x near 0, so 3x/2x.
-2. **c.** f ′ = 2x·e^(2x) + 2x²·e^(2x) = 2e² + 2e².
-3. **d.** IVT: 0 is between 4 and −2. (a) needs *differentiable*, which wasn't given.
-4. **b.** 2xy + x²y′ + 3y²y′ = 0 → 6 + 9y′ + 3y′ = 0 → −1/2.
-5. **a.** f ′ changes from − to + at −2. At 3 the square keeps the sign the same.
-6. **a.** u = sin x, from 0 to 1: e − 1.
-7. **a.** √(1 + (x²)³)·2x at 1 = √2·2.
-8. **b.** v > 0 and a = 2t − 4 < 0 on (0, 1): opposite signs. On (1, 2) both are negative, so it speeds up.
-9. **c.** Increasing: left is too low, right too high. Concave up: trapezoids too high.
-10. **c.** ln|y| = x² + C, and C = ln 5.
-11. **b.** At height y the width is 2√y, so the square's area is 4y.
-12. **d.** 2 + 5(0.1) = 2.5. Concave down means the tangent's above the curve.
+1. **$d$.** $\tan3x$ behaves like $3x$ near 0, so $\frac{3x}{2x}$.
+2. **$c$.** $f' = 2x \cdot e^{2x} + 2x^{2} \cdot e^{2x} = 2e^{2} + 2e^{2}$.
+3. **$d$.** IVT: 0 is between 4 and $-2$. (a) needs *differentiable*, which wasn't given.
+4. **$b$.** $2xy + x^{2}y' + 3y^{2}y' = 0 \to6 + 9y' + 3y' = 0 \to-\tfrac{1}{2}$.
+5. **a.** $f'$ changes from − to + at $-2$. At 3 the square keeps the sign the same.
+6. **a.** $u = \sin x$, from 0 to 1: $e - 1$.
+7. **a.** $\sqrt{1 + (x^{2})^{3}} \cdot2x$ at $1 = \sqrt{2} \cdot2$.
+8. **$b$.** $v > 0$ and $a = 2t - 4 < 0$ on $(0,\, 1)$: opposite signs. On $(1,\, 2)$ both are negative, so it speeds up.
+9. **$c$.** Increasing: left is too low, right too high. Concave up: trapezoids too high.
+10. **$c$.** $\ln|y| = x^{2} + C$, and $C = \ln5$.
+11. **$b$.** At height $y$ the width is $2\sqrt{y}$, so the square's area is $4y$.
+12. **$d$.** $2 + 5(0.1) = 2.5$. Concave down means the tangent's above the curve.
 
 **Score:** 10 or more, you're ready for free response. 7 to 9, review what you missed. Under 7, go back to that unit's first book.
+=== Unit Review The Exam/Mixed Practice Test (BC)
+Ten questions on the BC-only topics, 20 minutes, no calculator. Do each on paper, then open it.
+
+> [!question] 1.
+> $\int x \cdot e^{3x}\,dx$
+
+> [!answer]- Check
+> By parts: **$\tfrac{1}{3}x \cdot e^{3x} - \tfrac{1}{9}e^{3x} + C$** (Unit 5, Notes 6)
+
+> [!question] 2.
+> $\int_{2}^{\infty} \frac{1}{x^{2}}\,dx$
+
+> [!answer]- Check
+> $\lim_{b\to\infty} \left(-\frac{1}{b} + \tfrac{1}{2}\right) =$ **$\tfrac{1}{2}$** (Unit 5, Notes 7)
+
+> [!question] 3.
+> $\frac{dP}{dt} = 0.4P\left(1 - \frac{P}{250}\right)$. At which $P$ is the population growing fastest, and how fast is that?
+
+> [!answer]- Check
+> **$P = 125$**, and $0.4(125)(\tfrac{1}{2}) =$ **$25$** (Unit 7, Notes 3)
+
+> [!question] 4.
+> $\frac{dy}{dx} = y - x$, $y(0) = 2$. Estimate $y(1)$ with two equal Euler steps.
+
+> [!answer]- Check
+> Slope 2: $y(0.5) \approx3$. Slope 2.5: $y(1) \approx$ **$4.25$** (Unit 7, Notes 1)
+
+> [!question] 5.
+> $x = 3t^{2}$, $y = t^{3} + 1$. Find $\frac{d^{2}y}{dx^{2}}$ at $t = 2$.
+
+> [!answer]- Check
+> $\frac{dy}{dx} = \frac{3t^{2}}{6t} = \frac{t}{2}$. Then $\frac{\tfrac{1}{2}}{6t} = \frac{1}{12t}$, so **$\tfrac{1}{24}$** (Unit 9, Notes 1)
+
+> [!question] 6.
+> Which converge? (a) $\sum\frac{1}{n^{1/3}}$
+> (b) $\sum\frac{(-1)^{n}}{n^{1/3}}$
+> (c) $\sum\frac{3^{n}}{n!}$
+> (d) $\sum\frac{n + 1}{n}$
+
+> [!answer]- Check
+> **(b) and (c).** (a) is a $p$-series with $p < 1$. (d) has terms going to 1. (Unit 8, Notes 2 to 4)
+
+> [!question] 7.
+> Find the interval of convergence of $\sum_{n=1}^{\infty} \frac{x^{n}}{n \cdot5^{n}}$.
+
+> [!answer]- Check
+> $|x| < 5$. At 5 it's harmonic, at $-5$ it alternates: **$-5 \le x < 5$** (Unit 8, Notes 4)
+
+> [!question] 8.
+> The third-degree Taylor polynomial of $f$ at 0 is $4 - x + 5x^{2} - 2x^{3}$. Find f ‴(0).
+
+> [!answer]- Check
+> $-2 \cdot3! =$ **$-12$** (Unit 8, Notes 5)
+
+> [!question] 9.
+> First three nonzero terms of the Maclaurin series for $x \cdot e^{-x}$
+
+> [!answer]- Check
+> **$x - x^{2} + \frac{x^{3}}{2}$** (Unit 8, Notes 6)
+
+> [!question] 10.
+> The area inside $r = 2 \cos\theta$
+
+> [!answer]- Check
+> A circle of radius 1: **$\pi$**. As an integral, $\tfrac{1}{2} \int_{-\pi/2}^{\pi/2} 4 \cos^{2} \theta\,d\theta$. (Unit 9, Notes 3)
+
+**Score:** 9 or 10, you're ready for real free-response questions. 6 to 8, go back to the pages named beside what you missed. Under 6, spend this week on Units 8 and 9.
