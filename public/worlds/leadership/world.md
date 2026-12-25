@@ -5,6 +5,12 @@
 2. **Does it already exist?** If so, join it and add a project. Half the clubs at most schools have three members and a president.
 3. **Would six people come next Tuesday?** Ask them by name. If not, change the idea.
 
+> [!question] Warm up
+> Think of a club or team you quit. *Why* did you stop going? And one you stayed in?
+
+> [!answer]- Check
+> Most people stop because there was nothing for them to **do**, or nobody noticed when they were missing. They stay for the opposite reasons. Everything in this world is about those two things: give people a real job, and notice them.
+
 ## One sentence
 
 > "We [**do what**] so that [**who**] can [**result**]."
@@ -27,6 +33,9 @@ Posters get you almost nobody. **Personal invitations** work:
 > "You're the best artist I know. We need someone for our game's characters. Will you come Tuesday, just once?"
 
 It names a *reason*, a *job* and a *small ask*.
+
+> [!why] Why does one personal invitation beat twenty posters?
+> A poster is meant for everyone, so nobody feels it's meant for *them*. "You're the best artist I know" says you've seen what they can do. It's also hard to ignore a person, and easy to ignore a wall.
 === Unit 1 Starting a Club/The First Three Meetings
 People decide whether to come back in the first ten minutes.
 
@@ -41,6 +50,9 @@ People decide whether to come back in the first ten minutes.
 | 35 to 40 | Everyone picks one small thing for next time |
 
 No officer elections. No reading out rules. No slides about the club's structure.
+
+> [!why] Why no elections at the first meeting?
+> Nobody knows anyone yet, so people vote for the loudest or the most popular. The ones who lose don't come back. Wait a month, and you'll *see* who does the work. Then the title only describes what's already true.
 
 ## Meeting 2: give away jobs
 
@@ -61,6 +73,33 @@ They will. Normal: 30 come to the first, 12 to the third. Those 12 *are* your cl
 ## Keep it alive after you leave
 
 From January, every officer has a younger partner. By May that partner runs a meeting alone while you sit at the back.
+=== Unit 1 Starting a Club/Practice, Fix This Club
+> **The Photography Club.** At the first meeting, the president showed eleven slides about the rules, and they elected five officers. Twenty-six people came. At the second meeting they talked about what to do this year. At the fourth there were six people, all officers.
+
+> [!question] 1. What did each person *do* at the first two meetings?
+
+> [!answer]- Check
+> They sat. In a club about *taking photographs*, nobody took one. That's the whole diagnosis.
+
+> [!question] 2. Plan a better first meeting, 40 minutes
+
+> [!answer]- One way
+> Greet at the door. "Show us a photo on your phone you like" (5 min). "We take pictures of people in this school whom nobody notices, and hang them in the hall." (1 min) Out in pairs: *photograph someone's hands at work* (20 min). Put them all on a screen, and each pair says one sentence (10 min). "Next week we print eight. **Who'll ask the cook if we may hang hers?**"
+
+> [!question] 3. Six people are left. What do you do on Monday?
+
+> [!answer]- One way
+> Forget the twenty. Do *one* real thing with six: eight prints in the hall, by Friday, with names. Then each of the six brings **one** person: "We need someone who..." A small club that did something draws more people than a large one that talks.
+
+> [!question] 4. Write the one sentence
+
+> [!answer]- One way
+> "We photograph people nobody notices so that everyone at school is seen at least once."
+
+> [!why] Why does that sentence help more than a set of rules?
+> When someone suggests a trip to the zoo, you don't need a vote. Ask, "does it do *that*?" A clear purpose makes most decisions for you.
+
+**Now your club, or one you're in.** Finish: "*We ... so that ... can ...*" Ask three members to do it as well, without talking. If the four answers differ, you've found your next meeting's agenda.
 === Unit 2 Leading People/Running a Good Meeting
 ## Should it be a meeting?
 
@@ -82,6 +121,9 @@ Send it the day before. When every question's answered, go home, even if it's ea
 - Someone's talking for five minutes: "That's useful. Let me stop you there and hear two others."
 - Off topic: write it on a "later" list, and really come back to it
 
+> [!why] Why write the agenda as questions?
+> "Fundraiser" can be talked about forever, because there's no way to be finished. "**Which** of these two, and **who** leads it?" ends the moment it's answered. You'll save half an hour a week, just with question marks.
+
 ## Deciding
 
 1. What's the question?
@@ -89,6 +131,9 @@ Send it the day before. When every question's answered, go home, even if it's ea
 3. What would make each one fail?
 4. Decide: agreement if you can, a vote if you can't, the leader when it's urgent
 5. **Who does what by when**
+
+> [!why] Why ask what would make each one fail?
+> Nobody likes to say "your idea is bad". But if you ask *everyone* to find weak points in *every* idea, it's a game, and not an attack. You'll hear the problem now, and not on the day.
 
 ## End with three lines
 
@@ -116,6 +161,9 @@ Tell them:
 
 Then *leave them alone*. If it's 80% as good as yours, it's done.
 
+> [!why] Why is 80% as good as yours still "done"?
+> If you redo it, they learn that their work doesn't count, and next time they'll do less. If you leave it, they'll own it, and by the third time it's better than yours. You're not only making a poster. You're making someone who can make posters.
+
 ## What should you do yourself?
 
 ![[matrix.svg|Be honest about which box you were in today]]
@@ -137,6 +185,9 @@ Second time: make the job smaller, or give it to someone else, kindly and clearl
 > "In today's meeting you answered before Mia finished, twice. *(what I saw)* She stopped offering ideas. *(what it did)* Could you wait until she's done and ask her one question? *(next)*"
 
 Not "you're so rude". Talk about an **action**, never a character. Praise in public, correct in private, soon.
+
+> [!why] Why talk about an action and not a character?
+> "You're rude" can't be fixed by Tuesday, so all they can do is defend themselves. "You answered before Mia finished" is a fact, and small, and by the next meeting it can be different.
 
 ## Taking it
 
@@ -163,6 +214,39 @@ Go first: "I think I handled Tuesday badly. I'm sorry I decided without asking. 
 ## When it's bigger than you
 
 Bullying, threats, someone who might be hurt or might hurt themselves: **tell a trusted adult right away.** Keeping that secret isn't loyalty. It isn't a member's job, or yours, to carry it alone. In the US anyone can call or text **988**.
+=== Unit 2 Leading People/Practice, Say It Better
+Each of these was meant well. Say it so that it works.
+
+> [!question] 1. "Can someone take care of the posters?"
+
+> [!answer]- One way
+> "**Leo**, could you do the posters? Letter size, the date readable from across the hall, up by **Thursday**. Show me a sketch on Tuesday, and then do as you like." A name, what done looks like, a day, a check, and a level.
+
+> [!why] Why does "someone" mean "no one"?
+> Everyone in the room thinks that someone else will do it. The bigger the group, the surer they are. A name ends that at once.
+
+> [!question] 2. "Great job, everybody!"
+
+> [!answer]- One way
+> "Rosa noticed that the soup would run out, and cut the bread smaller. **That's why the last twenty people got to eat.**" Now all of them know what good looks like.
+
+> [!question] 3. "You're always late, and it's disrespectful."
+
+> [!answer]- One way
+> "The last three Tuesdays you came at 3:40. We'd already chosen teams, so you got what was left. **Is something in the way? Would 3:30 work better?**" Perhaps there's a bus. You won't know until you ask.
+
+> [!question] 4. An agenda: "1. Trip. 2. Money. 3. Other."
+
+> [!answer]- One way
+> "1. **Which** of the two museums, and who calls? (10 min) 2. We're $140 short. **What do we cut, or whom do we ask?** (15 min) 3. **What's one thing that annoyed you this month?** (5 min)"
+
+> [!question] 5. Two members have stopped speaking since one of them deleted the other's work. What do you do first?
+
+> [!answer]- One way
+> Speak to each **alone**, today. Not "who's right?" but "**what happened, and what do you need?**" Often one needs an apology and the other needs to know that it was an accident. Bring them together only when you know what each will say.
+
+> [!why] Why not bring them together at once?
+> In front of the other, each has to *win*. Alone, they can admit things.
 === Unit 3 Events/Planning an Event
 ![[event.svg|Start at the day and walk back]]
 
@@ -177,6 +261,9 @@ Bullying, threats, someone who might be hurt or might hurt themselves: **tell a 
 | **In charge** | Ana (overall), Leo (food), Priya (money), Sam (people) |
 
 One person is in charge of each thing. "We all will" means nobody will.
+
+> [!why] Why plan backward from the day?
+> Going forward, everything seems to have plenty of time. Going backward, you find the one thing that must happen *first*: the posters need the room number, the room needs a signature, and the signature takes two weeks. So you begin today.
 
 ## The checks people forget
 
@@ -229,6 +316,12 @@ One person is in charge of each thing. "We all will" means nobody will.
 
 **Think in dollars per hour of volunteer time.** Twenty people for five hours to make $200 is $2 an hour. One good sponsor email took ten minutes.
 
+> [!question] Your turn
+> A car wash: 15 people for 4 hours, and you make $300. One sponsor letter: 20 minutes, and one in five shops gives $100. Which is better?
+
+> [!answer]- Check
+> Car wash: 60 hours of work, so **$5 an hour**. Letters: five letters take 100 minutes for $100, so **$60 an hour**. But the car wash brings people *together*. If you need money, write letters. If you need a team, wash cars. Know which one you're after.
+
 ## Asking a business
 
 > "Hi, I'm Priya from Lincoln High's robotics club, two blocks away. Twenty of us are building a robot for a March competition, and parts cost $900. Would you sponsor us for $100? Your name goes on the robot and our shirts, and 400 people will see it on March 9. May I come by Thursday to show you?"
@@ -242,6 +335,43 @@ Who, what, exact amount, what they get, next step. Visit in person if you can. S
 - Ask ten people to each bring three
 - Post *people*, not logos
 - Remind them the day before **and** an hour before
+=== Unit 3 Events/Practice, Plan a Game Night
+> Your club wants a **board game night** for new students, in five weeks. You've $60, eight members, and the cafeteria, if you ask.
+
+> [!question] 1. What does success mean? Give two numbers.
+
+> [!answer]- One way
+> "**40 people come, half of them new. And 10 of the new ones come to our next meeting.**" The second matters more. Without it you'd have had a nice evening, and nothing would change.
+
+> [!question] 2. Plan backward. What must happen in each week?
+
+> [!answer]- One way
+> | Weeks before | Must be done |
+> |---|---|
+> | 0 | Tables, games, name tags, **a person at the door** |
+> | 1 | Every member has asked 3 people *in person*. Snacks bought. |
+> | 2 | Posters up. Games borrowed, with names on them. |
+> | 3 | Counselor has told the new students |
+> | 4 | Date and room **confirmed in writing** |
+> | 5 | Ask for the room, today |
+
+> [!question] 3. Budget. Snacks cost $1.20 a person, posters $8. How many people can you feed?
+
+> [!answer]- Check
+> 60 − 8 = 52. 52 ÷ 1.20 = 43. So 40 is just possible, with $4 left. If you want 60 people, find a sponsor for the snacks: that's a **ten-minute conversation** with the pizza place.
+
+> [!question] 4. What could go wrong? Name three things, and what you'd do.
+
+> [!answer]- One way
+> **Twelve people come:** use one big table, and it feels full. **New students stand by the wall:** two members have only this job: "We need a fourth. Do you know this one? Neither do we." **Someone else has the room:** you have it in writing, and you know who holds the key.
+
+> [!why] Why give two people the job of talking to those by the wall?
+> At every event, members talk to their friends, because that's comfortable. The new ones, *for whom you made it*, watch. If it isn't somebody's job, it won't happen, and nobody will notice that it didn't.
+
+> [!question] 5. It's the day after. What three things do you do?
+
+> [!answer]- Check
+> Thank people by name for something exact. Count the money with two people. And write *keep, stop, try* on one page, while you all still remember.
 === Unit 4 Service/Projects That Actually Help
 ## Ask first
 
@@ -265,6 +395,9 @@ Small and **regular** beats big and once. Two hours every Saturday for a year ch
 3. **Smallest test:** one table, one week, two hosts
 4. **Measure:** how many came back?
 5. Fix it, grow it, **teach someone else to run it**
+
+> [!why] Why does small and regular beat big and once?
+> People who need help need to **count on** it. A tutor who comes every Saturday becomes someone a child tells things to. A crowd that comes once leaves behind a freshly painted wall, and nobody to talk to on Monday.
 
 ## Dignity
 
@@ -294,6 +427,9 @@ Where, when, what they'll do, who with, what to bring, and proof it works.
 4. Safety: gloves, water, where to go if hurt
 5. Pair new people with someone who's been before
 
+> [!why] Why say who it helps before you say what to do?
+> Pulling weeds is boring. "Last year the path was closed, and the school bus had to go around" makes the same weeds matter. People forgive cold, mud and bad snacks if they know *why*.
+
 ## During
 
 - Too many people? Have a **second job** ready. Nothing loses volunteers like standing around.
@@ -319,6 +455,34 @@ Where, when, what they'll do, who with, what to bring, and proof it works.
 | Feb 8 | 14 | 35 | 60 trees | 54 alive in March |
 
 Two years of this table gets you grants, sponsors and a principal's yes.
+=== Unit 4 Service/Practice, Is It Really Helping
+> [!question] 1. A group flies abroad for a week to paint a school. The trip costs $2,000 each. What would you ask?
+
+> [!answer]- Check
+> "**Did the school ask for paint?** What would $2,000 buy there?" It could pay local painters, and a teacher for months. The travelers may learn a lot, and that's fine, but then call it *learning*.
+
+> [!question] 2. You collect 400 cans of food. The food bank thanks you and looks tired. What did you miss?
+
+> [!answer]- Check
+> To ask. They may have 2,000 cans, and no milk, no diapers, and nobody to drive on Thursdays. They can often buy far more with a dollar than you can. The best question in service is, "**What do you run out of?**"
+
+> [!question] 3. "Some older people near our school are lonely." Design the smallest test.
+
+> [!answer]- One way
+> Ask five of them, through the center they already go to: *what do you miss?* Say it's playing cards. **One table, one Wednesday, three students, four weeks.** Count: how many came *back*? If it's most of them, add a table. If it isn't, ask why.
+
+> [!question] 4. Rewrite for your record: "Volunteered at the library, 60 hours"
+
+> [!answer]- One way
+> "Read with three second-graders each week for a year. Two now choose books by themselves. Wrote a one-page guide, and four new readers use it."
+
+> [!why] Why does what changed matter more than the hours?
+> Hours say what it cost *you*. The change says what it did for *them*, and that was the point. It's also what makes the next leader, or a sponsor, want to go on with it.
+
+> [!question] 5. You leave for college in June. What must be true by May?
+
+> [!answer]- Check
+> Somebody else has already run it **without you**, twice. The contacts, the passwords and the one-page guide aren't in your head. If it stops when you leave, you weren't running a project. You *were* the project.
 === Unit 5 Speaking and Elections/Speaking So People Listen
 ## Build it backwards
 
@@ -328,6 +492,9 @@ What should they **do** when you sit down? Write that sentence first. Everything
 > 2. **Problem:** why it matters to *them* (30 s)
 > 3. **Idea:** one, clear (60 s)
 > 4. **Do this:** exactly one action (10 s)
+
+> [!why] Why only one idea?
+> A listener can't turn back the page. If you give three ideas, they remember the last, or the funniest. If you give one, three times in different clothes, they can tell a friend at lunch, and that's how ideas travel.
 
 ## Before
 
@@ -379,6 +546,9 @@ A trial is the magic word. It's much easier to say yes to something that ends.
 
 **If it's no:** "What would need to be true for this to be a yes?" Then go and make it true.
 
+> [!why] Why does "for three weeks" change a no into a yes?
+> A principal who says yes *forever* must live with it if it goes wrong. For three weeks they risk almost nothing, and "no" begins to look unreasonable. By the end you've got numbers, and nobody wants to stop something that works.
+
 ## Representing everyone
 
 - Ask people who *don't* come to meetings. Sit at a different lunch table each week.
@@ -394,6 +564,35 @@ A trial is the magic word. It's much easier to say yes to something that ends.
 > Thank you, Priya Shah, 11th grade
 
 One request, all details, a date, polite. Follow up once after three school days.
+=== Unit 5 Speaking and Elections/Practice, Speech Doctor
+> [!question] 1. An election speech. What would you cut?
+> "Hi, um, I'm Alex, and I'm running for president because I think I'd be a good leader. I'm hardworking, responsible and passionate. If you elect me I'll get better food, longer breaks, more dances and a new gym. Thanks!"
+
+> [!answer]- Check
+> Nearly all of it. The three words could be said by anyone, and everybody knows that no student gets a new gym. A promise you can't keep makes people doubt the ones you can.
+
+> [!question] 2. Now rewrite it: one real problem, one thing already done, one promise you can keep
+
+> [!answer]- One way
+> "**The water fountain by the gym has been broken since October.** I know, because I filled in the form for it, twice. Then I walked to the office with a photo and forty signatures, and it'll be fixed on Friday.
+> I'm Alex. I'm not good at speeches. I'm good at going back to the office. **Every month I'll take your one most annoying small problem, and I won't stop until it's fixed or I can tell you exactly who said no.** Bring me the first one tomorrow."
+
+> [!question] 3. Turn this into *one* sentence for a principal: "We'd kind of like it if maybe there could be more places to sit at lunch"
+
+> [!answer]- One way
+> "**Could we open the courtyard at lunch for three weeks in May? Two of us will be there each day to pick up trash.**" What, where, how long, and their worry already answered.
+
+> [!question] 4. The principal says no. What do you say?
+
+> [!answer]- One way
+> "I understand. **What would have to be true for this to be a yes?**" If it's supervision, find a teacher who'd like to eat outside. Thank them either way. You'll be back.
+
+> [!why] Why does work already done convince people more than a promise?
+> A promise asks them to believe in the future. The fountain is a *fact*. Anyone can check it, and from one small fact people guess the rest.
+
+## Ten minutes a day, for a week
+
+Mon: write only the last sentence. Tue: add the moment at the start. Wed: say it standing, three times. Thu: cut a third. Fri: say it to someone who'll tell you when they got bored.
 === Unit 6 Yourself/Time, Burnout and Growing
 ## You can't do six things well
 
@@ -407,6 +606,9 @@ Sunday evening:
 - [ ] When, exactly, will I do each? *Put them in the calendar.*
 - [ ] Who's waiting for me?
 - [ ] What can I hand over or drop?
+
+> [!why] Why decide what you'll stop?
+> Your week is already full, or you'd be bored. So whatever you add pushes something out. If you don't choose, it'll be **sleep**, and then everything gets worse at once.
 
 ## Signs you're overdoing it
 
@@ -460,3 +662,32 @@ Read one. Decide what you'd say, **aloud**, before you look below.
 ## A question for the end of each month
 
 *What am I avoiding?* Do that one first tomorrow.
+=== Unit 6 Yourself/Practice, A Week in Your Shoes
+> **Sunday night.** You're captain of one team and president of a club. This week: a chemistry test on Thursday, the club's bake sale on Friday, a game on Saturday, your cousin's birthday on Wednesday. Sam hasn't sent the list of bakers. You slept five hours.
+
+> [!question] 1. What are the three things that matter?
+
+> [!answer]- One way
+> The test, the bake sale, the birthday. The game matters too, but it needs nothing from you *before* Saturday except sleep.
+
+> [!question] 2. What can you hand over, and to whom?
+
+> [!answer]- One way
+> The whole bake sale list. Tonight: "**Sam, I need to know by tomorrow at lunch if you've got ten bakers. If it's hard, tell me now, and Mia will do it with you.**" That's one message, and it isn't a complaint.
+
+> [!question] 3. Where does chemistry go?
+
+> [!answer]- Check
+> In the calendar, with times: Monday 4:30 to 5:30, Tuesday the same, and *not* on Wednesday, because of the birthday. "I'll study this week" means midnight on Wednesday.
+
+> [!question] 4. It's Tuesday, and you're crying about a broken printer. What's really going on?
+
+> [!answer]- Check
+> It isn't the printer. You've slept too little for too long. **Say it to someone**: a parent, your co-captain, a teacher. Cut one thing this week. Nobody will remember the posters. They'll remember if you fell apart.
+
+> [!why] Why is asking for help part of leading?
+> The others copy you. If you never rest and never ask, they'll think that's what it takes, and they'll quit, or do the same. If you say "I can't do this one, who can?", you've shown them how a group works.
+
+## Ask yourself on Friday
+
+*What did I do that only I could do? What did I do that somebody else would've liked to do?* Hand over the second list, a bit more every week.

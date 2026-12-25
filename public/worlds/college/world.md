@@ -10,9 +10,18 @@ There's no secret formula. But most colleges look at things in roughly this orde
 
 Most colleges in the US admit **more than half** of those who apply. The famous ones that take 5% are a tiny part of the picture.
 
+> [!question] Warm up
+> Two students have the same grades. One took the easiest classes, and the other the hardest their school had. Whom would you trust to manage college physics?
+
+> [!answer]- Check
+> The second, and that's why the *classes* are read along with the grades. A college is asking one question above all: **if we take this person, will they manage, and will they add something here?** Everything you send is a piece of the answer.
+
 ## What "holistic" means
 
 They read you *in context*: your school, your family duties, what was available. Someone who took all four AP classes their school had isn't behind someone who took nine of thirty. Caring for a brother every afternoon **is** an activity.
+
+> [!why] Why do they read you against your own school?
+> Nobody can take a class that isn't offered. So the question isn't "how much did you do?" but "**what did you do with what you had?**" Your school sends a page describing itself, so they'll know.
 
 ## What you can still change
 
@@ -46,6 +55,9 @@ They read you *in context*: your school, your family duties, what was available.
 | Course catalog | Would you want these classes? |
 | Student newspaper | What people argue about |
 
+> [!why] Why is a famous name a poor way to choose?
+> Rankings mostly measure how many people a college turns away and what its professors publish. They don't measure if *you'll* get into the classes you want, know a teacher by name, or graduate without debts you can't pay. Those you have to look up yourself.
+
 ## Visits, in person or online
 
 Ask **students**, not guides:
@@ -72,6 +84,9 @@ Only if you're above most of their students **and** can afford it **and** the su
 
 **ED warning:** you can't compare offers. If comparing money matters to your family, think hard before using it.
 
+> [!why] Why do colleges like Early Decision so much?
+> You promise to come. A college never knows how many of those it admits will really turn up, so a sure yes is worth a lot to it. But a promise works both ways: once you've made it, you can't tell them that another college offered more money.
+
 ## What each one needs
 
 - [ ] Application form
@@ -90,6 +105,37 @@ Only if you're above most of their students **and** can afford it **and** the su
 | | | | | | | | |
 
 Submit **three days early**. Websites crash on deadline night every year.
+=== Unit 1 The Big Picture/Practice, Build a List With Dana
+> **Dana** has a 3.7 average, took five of the seven AP classes at school, and scored 1320 on the SAT. Wants marine biology, likes small classes. The family can pay about **$15,000 a year**. Lives in a state with a good public university.
+
+> [!question] 1. Sort these: likely, match or reach? (Made-up colleges.)
+> **A.** Admits 78%. Middle scores 1080 to 1290. In-state, $14,000 after aid.
+> **B.** Admits 45%. Middle scores 1250 to 1420. Net price about $19,000.
+> **C.** Admits 7%. Middle scores 1480 to 1560. Meets full need.
+> **D.** Admits 70%. Middle scores 1100 to 1300. Net price $38,000.
+
+> [!answer]- Check
+> **A is a likely**: above most students there, *and* affordable. **B is a match**, if there's a scholarship. **C is a reach** for everyone, whatever their grades. **D looks like a likely, but isn't**: a place you can't pay for isn't a safe choice.
+
+> [!question] 2. The list is four reaches, one match and A. What's wrong with it?
+
+> [!answer]- Check
+> Too much hangs on luck. Better: **2 or 3 reaches, 4 matches, 2 or 3 likelies**, and she should be *glad* to go to each one. The likelies deserve the most care, because that's where people often end up.
+
+> [!question] 3. What should Dana look up about A before calling it safe?
+
+> [!answer]- Check
+> Is marine biology harder to enter than the college itself? Is the scholarship for all four years, and what grades keep it? How big are the first-year classes?
+
+> [!question] 4. Should Dana apply Early Decision to C?
+
+> [!answer]- Check
+> Only if the net price calculator says it's affordable, *and* it's truly the first choice. With a limit of $15,000, being able to **compare offers** may be worth more than a better chance.
+
+> [!why] Why spend most time on the "likely" ones?
+> Everyone daydreams about the reach. But if you find a likely that you *love*, with a good lab and a price you can pay, then you've already won in October, and everything else is extra.
+
+**Now yours.** Three columns. For each college write its middle scores, its net price for *your* family, and one thing you'd do there on a Wednesday.
 === Unit 2 Activities/What Counts and How to Go Deep
 ## Everything counts
 
@@ -110,6 +156,9 @@ Jobs, babysitting your sisters, translating for your grandparents, fixing bikes,
 
 > *Example:* joined the library volunteers → noticed no books in Spanish → asked, found $300, bought 40 → set up a yearly request in the library's budget. No title needed.
 
+> [!why] Why does depth say more than a long list?
+> Joining takes an afternoon. Staying for three years, when it's raining and nobody's watching, shows something you can't fake. And the longer you stay, the more you *see*: only someone who knows the library well notices which books are missing.
+
 ## Starting late?
 
 Eleventh grade is fine. Take the thing you already do and **push it one step outward**: teach it, sell it, enter it, publish it, organize it.
@@ -122,7 +171,7 @@ A job is as good as an expensive program, and often better. Colleges know that p
 
 Lots of real ones are free to enter: Scholastic Art and Writing, math contests, Science Olympiad, essay contests from your library or local paper. If you have none, leave it blank and don't worry.
 === Unit 2 Activities/Writing the Activities List
-The Common App gives you up to **10 activities**, with about 50 characters for your role, 100 for the organization, and **150 for what you did**. That's one tweet's half. Every word works.
+The Common App gives you up to **10 activities**, with about 50 characters for your role, 100 for the organization, and **150 for what you did**. That's about one long sentence, so every word has to work.
 
 ## Verb + what + how much + result
 
@@ -142,11 +191,48 @@ The Common App gives you up to **10 activities**, with about 50 characters for y
 - Present tense if you still do it
 - Hours: honest guesses. 25 hours a week for *each* of five things isn't believable.
 
+> [!question] Your turn
+> Make it fit: "I started a small business where I fix people's phones, and I've fixed a lot of them for students at my school, and I use the money to help my family." (150 characters)
+
+> [!answer]- One way
+> "Repair phones from my kitchen table: 140 fixed in 2 yrs, half the shop price. Taught my cousin the trade. Pays our internet and my bus pass." It's 140 characters, with four facts and a kitchen table.
+
 ## The Additional Information box (300 words)
 
 For facts that don't fit elsewhere: a schedule change, a project's details, a course your school doesn't offer. **Not a second essay.** Most people leave it blank, and that's fine.
 
 There's a separate question (250 words) for **challenges and circumstances**, such as illness, moving, or family duties that affected your grades. Say what happened, when, and what's changed. Plain facts are strongest.
+=== Unit 2 Activities/Practice, Rewrite These Lines
+Each must fit in 150 characters. Write yours first, and count.
+
+> [!question] 1. "I was in the school orchestra for four years and I play the cello and we did many concerts"
+
+> [!answer]- One way
+> "Cello, 4 yrs. Started 'lunch strings': we play in the hallway on Fridays. Taught 3 beginners; one now sits next to me." It's 118 characters. The *hallway* is what they'll remember.
+
+> [!question] 2. "I work at my parents' shop sometimes"
+
+> [!answer]- One way
+> "Weekends at family grocery since age 12: stock, register, translate for suppliers. Moved our orders from paper to a spreadsheet." It's 128 characters. "Sometimes" hid a real job.
+
+> [!question] 3. "Founder and CEO of a nonprofit to end hunger"
+
+> [!answer]- One way
+> What did it really *do*? "Pick up unsold bread from 2 bakeries every Tuesday and drive it to a shelter: about 40 loaves a week, 14 months." The plain version is far more impressive.
+
+> [!why] Why does the big title make them doubt you?
+> They read hundreds of "founders". Forty loaves on a Tuesday can be checked, and pictured. Big words ask for trust. Small facts earn it.
+
+> [!question] 4. Which of these goes first on the list?
+> Student council (1 year, 1 hour a week). Grocery (5 years, 12 hours). Math club (3 years, 2 hours). Drawing comics at home (6 years, 5 hours).
+
+> [!answer]- Check
+> The grocery or the comics, whichever *you* would be sorry to lose. Order by what matters to you. And yes, drawing alone in your room counts.
+
+> [!question] 5. Push one a step outward: "I draw comics at home"
+
+> [!answer]- One way
+> Print ten copies of eight pages and leave them in the library. Or draw the school's lunch rules as a comic. Or teach three children at the community center. **One** of these, this month.
 === Unit 3 Essays/Finding Your Topic
 The essay isn't about your biggest achievement. It answers: ***what's it like to know you?***
 
@@ -167,6 +253,9 @@ The essay isn't about your biggest achievement. It answers: ***what's it like to
 1. Could someone else in your class have written it? *Then go smaller.*
 2. Does it show how you **think**, not only what happened?
 3. Would you be happy to talk about it for ten minutes?
+
+> [!why] Why isn't the biggest achievement the best topic?
+> They've already read it in your activities list. The essay is the only place where they can hear your *voice*. A prize shows what you did. The way you fix a dryer shows who'd be living down the hall.
 
 ## Small is strong
 
@@ -200,6 +289,9 @@ The essay isn't about your biggest achievement. It answers: ***what's it like to
 
 *Why it works:* exact details, a voice, no complaint, and by the last line we already like this person. The rest could go on to why they fix things, or how they notice who needs help.
 
+> [!why] Why begin in the middle of something?
+> Your reader has twenty more to read before lunch. "I've always been a curious person" gives them nothing to see. "You hold the door, count to four, and kick low on the left" does, and now they want to know why you know that.
+
 ## Drafting
 
 - **Draft 1:** too long, badly spelled, done in one sitting
@@ -228,6 +320,9 @@ Usually 100 to 400 words each. They decide more than people expect, because they
 
 Find it in: the course catalog, a professor's page, a club's own site, the student paper. **Two real details** beat ten buzzwords. Check it's still true this year.
 
+> [!why] Why do they ask "Why us?" at all?
+> To see if you've *looked*. Someone who knows about the frog lab will probably come, and will use what's there. Someone who writes "beautiful campus" could be sending the same page to twenty places, and usually is.
+
 ## "Why this subject?"
 
 A moment you got curious → what you did about it → a question you still have.
@@ -247,6 +342,45 @@ Be honest and a bit surprising. Nobody believes everyone's favorite book is *Uly
 ## Reuse, carefully
 
 Group similar questions across colleges and write one strong version of each. **Then check the college's name.** Wrong names happen every year.
+=== Unit 3 Essays/Practice, Essay Surgery
+## 1. Which opening would you keep reading?
+
+> **A.** "Throughout my life, I have always been passionate about helping others."
+> **B.** "My grandfather keeps his broken radios in the bathtub."
+> **C.** "Webster's Dictionary defines courage as..."
+
+> [!answer]- Check
+> **B.** You have at least two questions already. A could've been written by anyone, and C was written by the dictionary.
+
+## 2. Fix this paragraph
+
+> "Volunteering at the hospital was an eye-opening experience that taught me the importance of compassion. I realized that I was truly making a difference in people's lives, and it made me who I am today."
+
+> [!question] What's the one question you'd ask the writer?
+
+> [!answer]- One way
+> "**What did you actually do on one afternoon?**" Then perhaps: "Mr. Odell in room 12 wanted the crossword read to him, but not the answers. If I guessed one, he'd close his eyes until I took it back. I'd come to be useful. It took me until March to learn to be *quiet*." The compassion is there, and the word isn't.
+
+> [!why] Why take out words like "compassion" and "passionate"?
+> They're the **conclusion**. If you hand it over, the reader has nothing to do. If you show Mr. Odell closing his eyes, they reach it themselves, and then they believe it.
+
+## 3. Where's the turn?
+
+> "I love baking. I bake every weekend. I've made more than 50 kinds of bread. My friends love my bread. Baking makes me happy."
+
+> [!question] What's missing, and what could it be?
+
+> [!answer]- One way
+> Nothing *changes*. Ask: when did it go wrong? When did you see it differently? "The sourdough died in the week my parents split up, because nobody fed it. I started a new one, and wrote its feeding times on the fridge, next to whose weekend it was." Now it's about looking after something.
+
+## 4. "Why us?", made real
+
+> [!question] You love maps. The college has a map library and a class on the history of borders. Write two sentences.
+
+> [!answer]- One way
+> "I'd like to find the 1890 map of my own town in your map library, because our street isn't on ours. Then I'd take it to the class on borders, and ask who decided."
+
+**Tonight:** 20 minutes on "a small thing that makes me angry". Don't stop, and don't reread until tomorrow.
 === Unit 4 Tests/SAT or ACT
 Many colleges are **test-optional**, some require scores again, and some don't look at all. Check each one's own page this year.
 
@@ -269,6 +403,9 @@ The SAT **adapts**: do well in the first half, and the second is harder but wort
 ## How to choose
 
 Take **one full practice test of each**, timed, a week apart. Compare with an official conversion table. Then do only the one you're better at.
+
+> [!why] Why take both practice tests before choosing?
+> They measure nearly the same things at different speeds. Some people think better with more time and trickier questions, others with plain questions and a clock. You can't know which you are by *thinking* about it. It costs two mornings, and saves you months on the wrong one.
 
 ## Send scores?
 
@@ -302,6 +439,9 @@ First try in spring of 11th grade, again in summer or early fall. Most people go
 
 Keep a mistake notebook. Redo each one a week later **without looking**. Doing 500 new questions and never reviewing is why scores don't move.
 
+> [!why] Why does sorting mistakes beat doing more questions?
+> A new question tests what you already know. A mistake shows you exactly what you *don't*. If you do 500 questions and make the same four kinds of mistake, you've practiced making them.
+
 ## Reading and Writing tips
 
 - Answer in your own words **before** seeing choices
@@ -319,6 +459,50 @@ Keep a mistake notebook. Redo each one a week later **without looking**. Doing 5
 - [ ] Charged laptop with the app already set up, ID, admission ticket, calculator, snack
 - [ ] No new studying the night before
 - [ ] No penalty for guessing: **answer everything**
+=== Unit 4 Tests/Practice, Mistakes Worth Making
+Try each, and then *name the kind of mistake* you made, or nearly made.
+
+> [!question] 1. Punctuation: which is correct?
+> a) The bus was late, we walked.
+> b) The bus was late; we walked.
+> c) The bus was late we walked.
+
+> [!answer]- Check
+> **b).** Both halves could stand alone as sentences, and a comma can't hold two sentences together. A period, a semicolon, or "comma + so" can. That single rule is behind a great many questions.
+
+> [!question] 2. If 3x + 7 = 25, what is **6x**?
+
+> [!answer]- Check
+> 3x = 18, so 6x = **36**. If you wrote 6, you solved for *x* and stopped: **misread**. Underline what they ask for.
+
+> [!question] 3. A price is raised 20% and then cut 20%. Compared with the start it's
+> a) the same
+> b) 4% lower
+> c) 4% higher
+> d) 20% lower
+
+> [!answer]- Check
+> **b).** Take 100 → 120 → 96. The cut is 20% of a *larger* number. When there's no number, **use 100**.
+
+> [!question] 4. Reading
+> "Although the bridge was celebrated as a triumph, its builders were privately uneasy; within a year they'd ordered extra supports."
+> The text suggests that the builders
+> a) regretted building the bridge
+> b) had doubts about its strength
+> c) didn't like the celebration
+
+> [!answer]- Check
+> **b).** "Extra supports" proves it. a) goes too far, and c) sounds clever, but no word supports it. Put your finger on the *proof* before you choose.
+
+> [!question] 5. The line y = 2x + 3 meets y = x² at which positive x?
+
+> [!answer]- Check
+> x² − 2x − 3 = 0, so (x − 3)(x + 1) = 0 and **x = 3**. Or graph both in Desmos and click where they cross. It takes ten seconds, and there's no shame in it.
+
+> [!why] Why name the kind of mistake?
+> "I'm bad at math" can't be fixed. "I solve for the wrong thing" can, by Thursday, with an underline. Most people find that *two* kinds make up most of their lost points.
+
+Free practice that's really from the test makers: full tests in **Bluebook**, and Khan Academy's official SAT practice. For the ACT, use its own free test first.
 === Unit 5 People/Recommendations and Interviews
 ## Who to ask
 
@@ -340,6 +524,9 @@ One page, right after they say yes:
 - Something they may not know about you
 
 Remind them two weeks before. Then a **handwritten thank-you**, and tell them where you got in. Almost nobody does.
+
+> [!why] Why not the teacher who gave you the easiest A?
+> What could they write? "Got an A." The teacher who watched you fail the first test, come to every help session and explain it to someone else by spring has a **story**. That's what makes a letter worth reading.
 
 ## Your counselor writes one too
 
@@ -407,6 +594,37 @@ Only ask what isn't already on the website.
 ## Your email address
 
 Use a plain one with your name, only for college, and **check it every day**, spam folder too. Interview invitations expire.
+=== Unit 5 People/Practice, Weak Answers and Better Ones
+> [!question] 1. "Tell me about yourself."
+> "Well, I'm a senior, I have a 3.8, and I'm in student council."
+
+> [!answer]- One way
+> They have that on paper. "I grew up above my aunt's hair salon, so I've been listening to other people's stories since I was four. I think that's why I like history. I'm looking for somewhere with small classes, where people *argue*." Where from, what you love, what you want.
+
+> [!question] 2. "What's your weakness?"
+> "I'm a perfectionist and I work too hard."
+
+> [!answer]- One way
+> "I say yes too fast. Last spring I'd promised three people the same Saturday. **Now I say 'let me check, and tell you tonight.'**" Something true, small, and what you do about it.
+
+> [!question] 3. "Any questions for me?"
+> "No, I think you've covered everything."
+
+> [!answer]- One way
+> "What did you change your mind about while you were there?" People love to be asked something real. And you'll learn more from that than from the website.
+
+> [!question] 4. The teacher you wanted says, "I'm very busy, but I suppose I could."
+
+> [!answer]- One way
+> "Thank you for being honest. I can see it's a full month, so I'll ask someone else." A lukewarm letter hurts more than it helps. They've done you a favor.
+
+> [!question] 5. Write the three moments for your recommender's page
+
+> [!answer]- What makes a good one
+> Not "I participated a lot". "**In October I got 58 on the first lab report. You wrote 'why?' eleven times in the margin. I still ask it.**" Remind them of a day they were there for.
+
+> [!why] Why give the teacher moments, and not a list of prizes?
+> They have a hundred students. A list makes them write a list. A moment brings back the day, and then they'll write about *you*.
 === Unit 6 Money/Paying for College
 ![[net-price.svg|Never cross a college off because of the listed price]]
 
@@ -419,6 +637,9 @@ Use a plain one with your name, only for college, and **check it every day**, sp
 | **Work-study** | No, you earn it | Job on campus |
 | **Federal student loans** | **Yes** | Lower risk, limits each year |
 | **Private loans** | **Yes** | Last choice. Often need a parent to sign. |
+
+> [!why] Why is the listed price not the real one?
+> Many private colleges set a high price and then take money off for nearly everyone, more for those who earn less. So a "$80,000" college can cost your family less than a "$30,000" one. **Until you've run the net price calculator, you don't know the price.**
 
 ## Forms
 
@@ -465,6 +686,9 @@ Ask your counselor for the local list. Do those first.
 - Two hours every Sunday from September to March
 - Small ones add up: $500 is a semester of books
 
+> [!why] Why start with the small, local ones?
+> A national prize of $20,000 with 40,000 entries is worth 50 cents per entry, on average. A local one of $500 with ten entries is worth **$50**. Same essay.
+
 ## Smell a scam
 
 - You must **pay to apply**
@@ -482,6 +706,39 @@ Ask your counselor for the local list. Do those first.
 - **ROTC**, apprenticeships, employers who pay tuition
 
 Not going straight away is a real option as well. Work, service, training: college will still be there.
+=== Unit 6 Money/Practice, Compare Two Offers
+Made up, but laid out the way real letters are.
+
+> **College A.** "Congratulations! Your award: **$42,000 a year!**" Cost of attendance: $68,000. The award: grant $24,000, federal loan $5,500, work-study $2,500, *parent loan $10,000*.
+> **College B.** "Your award: **$9,000**." Cost of attendance: $29,000. The award: grant $9,000 a year for four years, if you keep a 3.0.
+
+> [!question] 1. What does your family really pay in the first year?
+
+> [!answer]- Check
+> **A:** 68,000 − 24,000 = **$44,000**. Loans are your own money, later, with interest. Work-study is a job. **B:** 29,000 − 9,000 = **$20,000**. The letter with the bigger number costs more than twice as much.
+
+> [!question] 2. Over four years, what's the difference?
+
+> [!answer]- Check
+> 4 × 24,000 = **$96,000**, before prices rise. That's what to put on the table when you ask, "is A worth it?" For some subjects and some people it might be. Now you know the question.
+
+> [!question] 3. What must you ask each of them?
+
+> [!answer]- Check
+> **A:** Is the grant the *same* each year? **B:** What happens if I get a 2.9 in one hard term? Is there a second chance? Both: what do books, travel and health insurance really cost?
+
+> [!question] 4. A is your first choice. Write the three sentences.
+
+> [!answer]- One way
+> "College A is where I most want to be. We can pay $20,000 a year, and another college's offer comes to that, attached. My mother's hours were cut in January, which isn't in the form. **Is there any way to review my aid?**" Polite, exact, with a reason and proof.
+
+> [!why] Why do letters call a loan an "award"?
+> It makes the number look larger. There's no single form that every college has to use. So ignore the big number, and always ask: **which of these do we *not* pay back?**
+
+> [!question] 5. You want to be a teacher and expect to earn about $45,000 in your first year. How much might you safely borrow in *all four years* together?
+
+> [!answer]- Check
+> A common guide says: less than one year's pay, so well under **$45,000**, and less is better. Four years of the federal loan limits for students come to about $27,000. If a plan needs far more than that, look again at the plan.
 === Unit 7 Deciding/Waiting, Choosing, and After
 ## Decisions
 
@@ -500,6 +757,9 @@ Not going straight away is a real option as well. Work, service, training: colle
 4. Flip a coin. *Notice what you hoped for while it was in the air.*
 
 Then pay one deposit, and tell the others no, kindly. Someone's waiting for your place.
+
+> [!why] Why imagine a rainy Tuesday?
+> Everyone's kind on visiting day, and the sun's been ordered. You'll live there on ordinary days: which room would you be sitting in, with whom, and what would you be working on? If you can see it, that's a good sign.
 
 ## Keep going
 
@@ -568,3 +828,31 @@ Homesickness usually peaks around **October** and passes for most. Tell someone.
 ## Pack less than you think
 
 A fan, a long extension cord, shower shoes, a doctor's note of your medicines, one thing from home. You can buy the rest there.
+=== Unit 7 Deciding/Practice, What Would You Do
+> [!question] 1. You're put on the waitlist at your first choice. It's April 20. What do you do by May 1?
+
+> [!answer]- Check
+> Accept the place on the list. Write one short letter: *still my first choice, and here's what's new.* And **pay the deposit at the best college that said yes**. Then begin to like that one. If the list moves, it's a happy surprise.
+
+> [!question] 2. A was your dream. It said no. B said yes, and you feel nothing. What now?
+
+> [!answer]- One way
+> Be sad for a few days, properly. Then talk to two *students* at B, and find one class, one club and one place to sit. It's hard to love a name on a letter. It's easier to love a room with people in it.
+
+> [!question] 3. Your friends all got into the same place. You prefer another. They're upset.
+
+> [!answer]- One way
+> "I'll miss you, and I'll visit in October." By November everyone will have new friends, *and* still have you. Choose the place for the classes and the price, because you'll have those for four years.
+
+> [!question] 4. It's October of your first year. You've failed your first chemistry test, and you eat alone. Whom do you talk to, and in what order?
+
+> [!answer]- One way
+> **The professor**, this week: "I studied, and it didn't work. What do people who do well do?" **The tutoring center**, the same day. **Someone at home**, tonight. **The person next to you in lab**: "Did you get number four?" And if it stays dark for more than a couple of weeks, **the counseling center**. That's what it's for.
+
+> [!why] Why go in the first bad week, and not later?
+> In October everything can still be mended: there's time before the final, and you can still drop the class. In December they can only be sorry with you.
+
+> [!question] 5. You get in everywhere. How do you choose?
+
+> [!answer]- Check
+> Cost over four years. Then the *department* you'd be in, not the whole college. Then the rainy Tuesday. If two are still equal, both are right, so choose, and don't look back.
