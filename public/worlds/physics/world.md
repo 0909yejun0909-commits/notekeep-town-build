@@ -247,7 +247,7 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 > An object can have zero velocity and still have ______ .
 
 > [!answer]- Check
-> **position** · **velocity** · **acceleration**. Think of a ball at the very top of its path.
+> **position**; **velocity**; **acceleration**. Think of a ball at the very top of its path.
 
 ## Three questions about any motion
 
@@ -368,7 +368,7 @@ So really you have two separate problems happening at the same time: a car drivi
 > The two motions share only the ______ .
 
 > [!answer]- Check
-> **$0$** · **$v_{x}t$** · **$g$, down** · **time**
+> **$0$**; **$v_{x}t$**; **$g$, down**; **time**
 
 > [!key] The method
 > 1. Split $v_{0}$: $v_{0x} = v_{0} \cos\theta$ and $v_{0y} = v_{0} \sin\theta$
@@ -486,7 +486,7 @@ Push a book across a table and let go: it stops. So it seems that moving things 
 > 3. If A pushes on $B$, $B$ pushes on A just as ______ , the ______ way.
 
 > [!answer]- Check
-> **doesn't change** · **$\sum\frac{F}{m}$** · **net force** · **hard** · **opposite**
+> **doesn't change**; **$\sum\frac{F}{m}$**; **net force**; **hard**; **opposite**
 
 ## Free-body diagrams
 
@@ -553,7 +553,7 @@ Gravity still points straight down, but on a ramp the block can't move straight 
 > On a steeper ramp, the first gets ______ and the normal force gets ______ .
 
 > [!answer]- Check
-> **$mg \sin\theta$** · **$mg \cos\theta$** · **bigger** · **smaller**
+> **$mg \sin\theta$**; **$mg \cos\theta$**; **bigger**; **smaller**
 
 **Example 1 (worked).** A block slides down a ramp with $\sin\theta= 0.6$, $\cos\theta= 0.8$ and $\mu_{k} = 0.25$.
 
@@ -612,7 +612,7 @@ How big? Going twice as fast, you turn through twice as big a change of velocity
 > A car on a flat curve: ______ . A satellite: ______ . A ball on a string: ______ .
 
 > [!answer]- Check
-> **static friction** · **gravity** · **tension**
+> **static friction**; **gravity**; **tension**
 
 **Example 1 (worked).** A 1000 kg car rounds a flat curve of radius 50 m. With $\mu_{s} = 0.80$, what's its top speed?
 
@@ -753,7 +753,7 @@ Hold a heavy bag still, and you get tired, but the bag gains nothing. Lift it, a
 > A force along the motion does ______ work. Against the motion: ______ . At a right angle: ______ .
 
 > [!answer]- Check
-> **positive** · **negative** · **zero**
+> **positive**; **negative**; **zero**
 
 **Example 1 (worked).** A 1000 kg car at 20 m/s brakes to a stop in 40 m. Find the braking force.
 
@@ -832,7 +832,7 @@ Climb the stairs slowly or run up: you gain the same $mgh$. But running leaves y
 > Power is energy per ______ : $P =$ ______ , or $P =$ ______ at a steady speed. 1 watt $= 1$ ______ .
 
 > [!answer]- Check
-> **second** · **$\frac{W}{t}$** · **$Fv$** · **$\frac{J}{s}$**
+> **second**; **$\frac{W}{t}$**; **$Fv$**; **$\frac{J}{s}$**
 
 > [!question] Example 5
 > A 60 kg student runs up 3.0 m of stairs in 4.0 s. Find their power.
@@ -931,7 +931,7 @@ A slow truck and a fast ball can both be hard to stop. If you ask **how long** y
 > Force × time gives a change in ______ . Force × distance gives a change in ______ .
 
 > [!answer]- Check
-> **momentum** · **kinetic energy**. Mixing these up is one of the most common errors.
+> **momentum**; **kinetic energy**. Mixing these up is one of the most common errors.
 
 **Example 1 (worked).** A 0.15 kg ball comes in at 40 m/s and leaves at 50 m/s the other way. The bat touches it for 0.0010 s.
 
@@ -979,7 +979,7 @@ That works for *any* collision, however messy. You needn't know the forces at al
 > Elastic: kinetic energy is ______ . Inelastic: some is ______ . Sticking together loses the ______ .
 
 > [!answer]- Check
-> **kept** · **lost** (to heat, sound and dents) · **most**
+> **kept**; **lost** (to heat, sound and dents); **most**
 
 **Example 1 (worked).** A 1000 kg car at 20 m/s hits a parked 1500 kg car, and they stick.
 
@@ -1172,7 +1172,7 @@ And only the part of your push that points *along the circle* does anything. Pus
 > Torque is biggest when the force is ______ to the arm. A force pointing straight at the axis gives ______ torque.
 
 > [!answer]- Check
-> **at a right angle** · **no**
+> **at a right angle**; **no**
 
 > [!key] Balance
 > $\sum\tau= 0$ around **any** point you like, and $\sum F = 0$
@@ -1457,7 +1457,7 @@ Pull a mass to the side and let go. The spring pulls it back, hardest when it's 
 > A spring's period depends on ______ and ______ , not on gravity. A pendulum's depends on ______ and ______ , not on mass. Neither depends on the ______ .
 
 > [!answer]- Check
-> **m**, **$k$** · **$L$**, **$g$** · **amplitude**
+> **m**, **$k$**; **$L$**, **$g$**; **amplitude**
 
 ![[shm.svg|Where it's fast, and where it's pushed hardest]]
 
@@ -1623,7 +1623,7 @@ At any depth, the water there has to hold up **all the water above it**. Go twic
 > Pressure depends on the ______ , not on the container's ______ . Density is $\rho=$ ______ .
 
 > [!answer]- Check
-> **depth** · **shape** · **$\frac{m}{V}$**
+> **depth**; **shape**; **$\frac{m}{V}$**
 
 **Example 1 (worked).** How big is the pressure 10 m down in water? ($\rho= 1000$ kg/m³, $P_{0} = 100{,}000$ Pa)
 

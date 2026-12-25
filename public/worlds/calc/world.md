@@ -314,13 +314,18 @@ Ten questions on the BC-only topics, 20 minutes, no calculator. Do each on paper
 > The average rate of change of $f$ from a to $b$ is ______ . On a graph, it's the ______ of the line through two points.
 
 > [!answer]- Check
-> **$\frac{f(b) - f(a)}{b - a}$** · **slope** (that line is called a *secant*)
+> **$\frac{f(b) - f(a)}{b - a}$**; **slope** (that line is called a *secant*)
 
 **Example 1 (worked).** $f(x) = x^{2} + 2x$. Average rate of change from 1 to 4:
 
 $f(4) = 24$ and $f(1) = 3$, so $\frac{24 - 3}{4 - 1} =$ **$7$**
 
+> [!why] Why isn't an average rate good enough?
+> You drive 60 km in one hour. Your average was 60 km/h, but at some moments you stood at a light and at others you did 100. To know how fast you were going *at 2:15*, you'd have to look at a tiny piece of time around 2:15. The smaller the piece, the better the answer. But make it exactly zero, and you get $\frac{0}{0}$, which means nothing. That problem is the reason limits exist.
+
 ## What a limit is
+
+A limit asks: **where is the graph heading?** Not where it *is*, but where it would have to be if it kept doing what it's doing. Put your finger over the point and look at both sides. If they both lead to the same height, that's the limit. What's under your finger doesn't matter: it could be a hole, or a dot somewhere else.
 
 ![[limit.svg|The dot at 4.4 changes nothing about the limit]]
 
@@ -333,7 +338,7 @@ $f(4) = 24$ and $f(1) = 3$, so $\frac{24 - 3}{4 - 1} =$ **$7$**
 > In the picture, the limit at 2 is ______ , but $f(2)$ is ______ .
 
 > [!answer]- Check
-> **left**, **right**, **equal** · **$3$** · **$4.4$**
+> **left**, **right**, **equal**; **$3$**; **$4.4$**
 
 **Example 2.** Use this table to estimate $\lim_{x\to2} g(x)$.
 
@@ -361,7 +366,7 @@ $f(4) = 24$ and $f(1) = 3$, so $\frac{24 - 3}{4 - 1} =$ **$7$**
 > 3. The function keeps ______ , like $\sin\left(\frac{1}{x}\right)$ near 0.
 
 > [!answer]- Check
-> **different** · **bound** (it runs off to $\infty$ or $-\infty$) · **jumping up and down** (oscillating)
+> **different**; **bound** (it runs off to $\infty$ or $-\infty$); **jumping up and down** (oscillating)
 
 > [!mistake] What's wrong?
 > "$f(3)$ isn't defined, so $\lim_{x\to3} f(x)$ doesn't exist."
@@ -383,9 +388,12 @@ $f(4) = 24$ and $f(1) = 3$, so $\frac{24 - 3}{4 - 1} =$ **$7$**
 > You get (not zero)/0: check each side, because it goes to ______ .
 
 > [!answer]- Check
-> **that's the answer** · **more work to do** · **$\infty$ or $-\infty$**
+> **that's the answer**; **more work to do**; **$\infty$ or $-\infty$**
 
 If it's $\frac{0}{0}$, you have four tools:
+
+> [!why] Why does $\frac{0}{0}$ mean "keep working"?
+> Say the answer is $\frac{0}{0} = c$. Then $0 = c \times0$, which is true for *every* $c$. So $\frac{0}{0}$ could be anything, and by itself it tells you nothing. It only says that top and bottom are both shrinking to 0. The real question is **which shrinks faster**, and by how much. Simplify, and you see it.
 
 > [!key] When you get $\frac{0}{0}$
 > 1. **Factor** and cancel
@@ -394,6 +402,9 @@ If it's $\frac{0}{0}$, you have four tools:
 > 4. **Trig limits**, when there's a sine
 
 **Example 1 (worked, factor).** $\lim_{x\to5} \frac{x^{2} - 25}{x - 5}$
+
+> [!why] Why are you allowed to cancel?
+> Cancelling $(x - 5)$ would be wrong *at* $x = 5$, since you'd be dividing by 0. But a limit never looks at $x = 5$, only at numbers near it. There, $x - 5$ isn't zero, so it's fine. The two functions agree everywhere except at the hole, and so they're heading for the same height.
 
 $= \lim\frac{(x - 5)(x + 5)}{x - 5} = \lim(x + 5) =$ **$10$**
 
@@ -421,6 +432,9 @@ $= \lim\frac{(x - 5)(x + 5)}{x - 5} = \lim(x + 5) =$ **$10$**
 
 ## Trig limits
 
+> [!why] Why is $\sin x$ almost $x$?
+> On a circle of radius 1, $x$ is the length of a small *arc*, and $\sin x$ is the *straight* height beside it. For a tiny arc, the curve has no room to bend, so the two are nearly the same length. Their ratio heads for 1. (It only works in radians, because only then is the angle equal to the arc's length.)
+
 > [!key] Learn these two
 > $\lim_{x\to0} \frac{\sin x}{x} =$ **$1$**
 > $\lim_{x\to0} \frac{1 - \cos x}{x} =$ **$0$**
@@ -445,7 +459,9 @@ The angle and the bottom have to **match**. Make them match, then fix what you c
 > If $g(x) \le f(x) \le h(x)$ near a, and $g$ and $h$ have the ______ limit $L$, then the limit of $f$ is ______ .
 
 > [!answer]- Check
-> **same** · **$L$**
+> **same**; **$L$**
+
+If two people always walk on your left and right, and they both arrive at the same door, then you arrive there too, however much you wobble between them. That's the whole theorem. It's useful for something that wiggles forever, such as $\sin\left(\frac{1}{x}\right)$, when it's trapped between two things that close in.
 
 > [!question] Example 6
 > Find $\lim_{x\to0} x^{2} \cdot\cos\left(\frac{1}{x}\right)$. Show the squeeze.
@@ -465,7 +481,9 @@ The angle and the bottom have to **match**. Make them match, then fix what you c
 > $f$ is continuous at a when: (1) ______ exists, (2) ______ exists, and (3) they're ______ .
 
 > [!answer]- Check
-> **$f(a)$** · **$\lim_{x\to a} f(x)$** · **equal**
+> **$f(a)$**; **$\lim_{x\to a} f(x)$**; **equal**
+
+Think of the three conditions as a checklist for a road with no gap. **Is there road here** (does $f(a)$ exist)? **Do both sides lead to the same height** (does the limit exist)? **And is the road at that height** (are they equal)? Each kind of break fails a different one.
 
 ![[discontinuities.svg|Know these three by sight]]
 
@@ -493,6 +511,8 @@ The angle and the bottom have to **match**. Make them match, then fix what you c
 > The bottom is $(x - 2)(x + 2)$. At **$x = 2$**, it cancels: a **removable** hole, at height $\frac{1}{4}$. At **$x = -2$**, nothing cancels: a **vertical asymptote**.
 
 ## Intermediate Value Theorem
+
+You were 100 cm tall at age 4 and 170 cm at 16. At some moment, you were exactly 150 cm. You can't skip a height, because you grow **without jumps**. That's the Intermediate Value Theorem. It's also why "continuous" must be in your answer: something that can jump, like the money in your pocket, *can* skip values.
 
 > [!key] IVT
 > If $f$ is **continuous on [a, b]** and $N$ is **between $f(a)$ and $f(b)$**, then $f(c) = N$ for some $c$ in $(a,\, b)$.
@@ -525,11 +545,14 @@ Each of those three lines earns something. The word *continuous* is the one peop
 
 ## Vertical asymptotes
 
+> [!why] Why does dividing by almost zero explode?
+> $\frac{1}{0.1} = 10$, $\frac{1}{0.01} = 100$, $\frac{1}{0.001} = 1000$. "How many tiny pieces fit into 1?" The tinier the piece, the more fit. So if the bottom goes to 0 and the top doesn't, the fraction grows without end. Its **sign** depends on which side you come from.
+
 > [!question] Fill in the gaps
 > There's a vertical asymptote where the bottom is ______ and the top is ______ after you've cancelled.
 
 > [!answer]- Check
-> **zero** · **not zero**
+> **zero**; **not zero**
 
 **Example 1 (worked).** $\lim_{x\to3^{-}} \frac{x}{x - 3}$
 
@@ -555,10 +578,15 @@ These are the **horizontal asymptotes**. Only the fastest-growing term on the to
 > Top grows faster: it goes to ______ .
 
 > [!answer]- Check
-> **$0$** · **ratio of the leading coefficients** · **$\infty$ or $-\infty$**
+> **$0$**; **ratio of the leading coefficients**; **$\infty$ or $-\infty$**
+
+**Only the biggest term matters.** At $x = 1000$, $x^{3}$ is a billion, and $5x^{2}$ is only 5 million: half a percent of it. At a million, it's nothing at all. So far out, a polynomial is as good as its top term, and you can cross out the rest. Then compare: same power on top and bottom, and what's left is the ratio of their numbers. A bigger power below, and the fraction shrinks to 0.
+
+> [!why] Why does $e^{x}$ beat every power?
+> $x^{100}$ grows by *adding* to its base. $e^{x}$ grows by *multiplying*: each step makes it 2.7 times bigger, however big it is already. Go from $x = 1000$ to 1001, and $x^{100}$ grows by about 10%, but $e^{x}$ by 170%. Sooner or later multiplying always wins.
 
 > [!key] Who wins, slowest to fastest
-> $\ln x$ · powers of $x$ · exponentials like $e^{x}$
+> $\ln x$; powers of $x$; exponentials like $e^{x}$
 
 > [!question] Example 3
 > As $x \to\infty$: (a) $\frac{4x^{2} - x}{3x^{2} + 5}$ (b) $\frac{7x + 1}{x^{2} - 2}$ (c) $\frac{x^{5}}{e^{x}}$ (d) $\frac{2 + 3e^{x}}{5 - e^{x}}$
@@ -573,6 +601,9 @@ These are the **horizontal asymptotes**. Only the fastest-growing term on the to
 > (d) **$-3$**
 
 ## The trap at $-\infty$
+
+> [!why] Why does the sign flip on the left?
+> $\sqrt{x^{2}}$ isn't $x$. It's **$|x|$**, because a root is never negative. For $x = -5$, $\sqrt{25} = 5 =$ **$-x$**. So on the far left you have to replace $\sqrt{x^{2}}$ by $-x$.
 
 **Example 4 (worked).** $f(x) = \frac{3x}{\sqrt{x^{2} + 1}}$
 
@@ -721,6 +752,12 @@ A ball has rolled **$t^{2}$** meters after $t$ seconds. Its *average* speed from
 
 ![[tangent.svg|The red line through two points swings toward the green line, which touches at one]]
 
+## The one idea of the derivative
+
+Take two points on the curve and draw the line through them. Its slope is an average rate, which you can calculate. Now slide the second point toward the first. The line swings, and settles on one position: it touches the curve and has just its steepness there. The slope it settles on is the **derivative**.
+
+Another way to see it: zoom in on a smooth curve. It gets straighter and straighter, until on your screen it's a line. The derivative is the slope of that line. That's why it only works where the curve *is* smooth. Zoom in on a corner, and it stays a corner forever.
+
 > [!key] Definition of the derivative
 > $f'(x) = \lim_{h\to0}$ of **$\frac{f(x + h) - f(x)}{h}$**
 > It's the slope of the tangent line, and the instant rate of change. Learn this one by heart.
@@ -801,7 +838,10 @@ A ball has rolled **$t^{2}$** meters after $t$ seconds. Its *average* speed from
 > **Break:** the function isn't ______ there.
 
 > [!answer]- Check
-> **different numbers** · **$+\infty$** and **$-\infty$** · **the same infinity** · **continuous**
+> **different numbers**; **$+\infty$** and **$-\infty$**; **the same infinity**; **continuous**
+
+> [!why] Why can't there be a derivative at a jump?
+> The slope is (change in height)/(tiny $h$). At a jump the change in height stays big while $h$ goes to 0. So the fraction explodes. To have a slope at all, the two points must first come *together*.
 
 > [!key] Differentiable means continuous
 > If $f'(a)$ exists, then $f$ is continuous at a.
@@ -851,9 +891,18 @@ From the definition, $x^{2}$ gives $2x$ and $x^{3}$ gives $3x^{2}$. The same ste
 > **Sum:** $(f + g)' =$ ______
 
 > [!answer]- Check
-> **$0$** · **$n \cdot x^{n-1}$** · **$c \cdot f'$** · **$f' + g'$**
+> **$0$**; **$n \cdot x^{n-1}$**; **$c \cdot f'$**; **$f' + g'$**
 
 **Why does the power come down?** $(x + h)^{4}$ is four brackets multiplied. To get exactly one $h$, take it from one of the **$4$** brackets and take $x$ from the other **$3$**. That gives $4x^{3}h$. Terms with more h's still have an $h$ after dividing, so they vanish.
+
+## Where the power rule comes from
+
+Take a square with side $x$. Its area is $x^{2}$. Make each side a tiny bit $h$ longer. You gain a strip along the top $(x \cdot h)$, another along the side $(x \cdot h)$ and a tiny corner $(h \cdot h)$. So the area grows by $2xh$, plus a corner too small to matter. For each unit of $h$, that's **$2x$**.
+
+A cube gains three slabs, each $x^{2}$ in area: **$3x^{2}$**. The pattern goes on: $n$ strips of size $x^{n-1}$. So the rule isn't a trick with exponents. It counts the sides that are growing.
+
+> [!why] Why is the derivative of a constant 0?
+> A derivative is how fast something changes. A constant doesn't.
 
 > [!key] Rewrite first
 > The power rule only works on powers. Before anything else:
@@ -896,6 +945,8 @@ $y' = 1 + 4x^{-2} =$ **$1 + \frac{4}{x^{2}}$**
 
 ## Horizontal tangents
 
+At the top of a hill, you're neither going up nor down. The tangent is flat, so its slope is 0. That's why *derivative $= 0$* is how you hunt for tops and bottoms.
+
 > [!question] Example 3
 > Find the *points* where $y = 2x^{3} - 3x^{2} - 12x + 5$ has a horizontal tangent.
 
@@ -924,7 +975,7 @@ The derivative of $f'$ is the **second derivative**, $f''$ or $\frac{d^{2}y}{dx^
 > The object speeds up when velocity and acceleration have ______ signs.
 
 > [!answer]- Check
-> **position** · **velocity** · **absolute value** · **the same**
+> **position**; **velocity**; **absolute value**; **the same**
 
 **Example 5.** $s(t) = t^{3} - 6t^{2} + 9t$, in meters, for $t \ge0$ seconds.
 
@@ -982,6 +1033,8 @@ Can you just multiply the two derivatives? **Test it** on $x \cdot x^{2}$, which
 
 Here's what really happens. A rectangle has sides $f$ and $g$, and both grow a little:
 
+You might guess that the derivative of a product is the product of the derivatives. Test it: $x \cdot x$ is $x^{2}$, whose derivative is $2x$. But $1 \cdot1 = 1$. So the guess is wrong. Look at the picture to see why. A rectangle with sides $f$ and $g$ grows in **two** places at once: a strip because $f$ got bigger (that strip is $g$ long), and a strip because $g$ did ($f$ long).
+
 ![[product-strips.svg|Two strips of new area, and a corner too small to matter]]
 
 > [!key] Product rule
@@ -1003,6 +1056,9 @@ Here's what really happens. A rectangle has sides $f$ and $g$, and both grow a l
 ## The quotient rule
 
 If $q = \frac{f}{g}$, then $q \cdot g = f$. Use the product rule on that and solve for $q'$:
+
+> [!why] Where does the minus sign come from?
+> If the top grows, the fraction grows. If the **bottom** grows, the fraction gets *smaller*, since you're sharing among more. So the bottom's change counts against you. And the order matters: top's derivative first.
 
 > [!key] Quotient rule
 > $\left(\frac{f}{g}\right)$′ $=$ **$\frac{f' \cdot g - f \cdot g'}{g^{2}}$**
@@ -1079,6 +1135,8 @@ No formulas this time. It's one of the most common AP questions.
 
 ## Sine and cosine
 
+Follow the sine curve and write down only its *slope*. At 0 it climbs as steeply as it ever does: 1. At the top of the wave it's flat: 0. Going down through the middle: $-1$. At the bottom: 0. Now plot those numbers: 1, 0, $-1$, 0, 1. That's the **cosine**. Do the same to cosine, and you get sine upside down.
+
 ![[sine-slopes.svg|Top: sin x with its slope marked. Bottom: those slopes, plotted.]]
 
 > [!question] Fill in the gaps
@@ -1086,7 +1144,7 @@ No formulas this time. It's one of the most common AP questions.
 > Just after $x = 0$, $\cos x$ is going ______ , so its derivative needs a ______ sign.
 
 > [!answer]- Check
-> **$\cos x$** · **down** · **minus**
+> **$\cos x$**; **down**; **minus**
 
 > [!key] Learn these six
 > $(\sin x)' = \cos x$
@@ -1117,7 +1175,13 @@ The definition on $a^{x}$ gives $a^{x}$ · $\frac{a^{h} - 1}{h}$. The second par
 > For base e, the slope always equals the ______ . For any other base, multiply by ______ .
 
 > [!answer]- Check
-> **height** · **$\ln a$**. ($\ln2 = 0.693$ and $\ln3 = 1.099$.)
+> **height**; **$\ln a$**. ($\ln2 = 0.693$ and $\ln3 = 1.099$.)
+
+> [!why] What's so special about e?
+> A population that doubles every day grows faster the bigger it is: its *growth rate is proportional to its size*. For $2^{x}$, the slope is 0.69 times the height. For $3^{x}$, 1.10 times. Somewhere between is a base where the slope **equals** the height. That number is $e = 2.718\dots$ So $e^{x}$ is its own derivative. It wasn't luck: e was *chosen* for that.
+
+> [!why] Why is the derivative of $\ln x$ equal to $\frac{1}{x}$?
+> $\ln x$ asks "what power of e gives $x$?" It's $e^{x}$ with the axes swapped, so its slope is the other one's, turned upside down. On $e^{x}$, the slope at height $x$ is $x$. So on $\ln x$, it's $\frac{1}{x}$.
 
 > [!key] And these four
 > $(e^{x})' = e^{x}$
@@ -1492,6 +1556,10 @@ The power rule alone would give $2(3x + 1) = 6x + 2$. The truth is $18x + 6$, wh
 
 Think of gears. If gear A turns gear B 3 times as fast, and $B$ turns C 2 times as fast, then A turns C 6 times as fast. **Rates multiply.**
 
+**Think of gears.** Turn the first gear once, and the second turns 3 times. Turn the second once, and the third turns 2 times. So one turn of the first gives $3 \times2 =$ **$6$** turns of the third. The rates *multiply*.
+
+In $\sin(3x)$, the inside changes 3 times as fast as $x$. So the sine runs through its ups and downs 3 times as fast, and its slopes are 3 times as steep. Leaving out the inside's derivative is forgetting that first gear.
+
 > [!key] Chain rule
 > $[f(g(x))]' =$ **$f'(g(x)) \cdot g'(x)$**
 > Derivative of the outside with the inside *left alone*, times the derivative of the inside.
@@ -1597,6 +1665,8 @@ $h'(1) = f'(g(1)) \cdot g'(1) = f'$(**$3$**)$\cdot(-2) = 5(-2) =$ **$-10$**
 
 If $f$ goes through $(2,\, 7)$, its inverse goes through $(7,\, 2)$. Up and across trade places, so the slope m becomes $\frac{1}{m}$.
 
+An inverse function swaps input and output, so its graph is the same curve with the axes swapped. A line that goes up 5 for each 1 across becomes one that goes up 1 for each 5 across. Slope 5 becomes slope **$\frac{1}{5}$**. The only care you need: the same point is called $(a,\, b)$ on one graph and $(b,\, a)$ on the other.
+
 > [!key] Derivative of an inverse
 > If $g = f^{-1}$, then **$g'(b) = \frac{1}{f'}(g(b))$**
 
@@ -1604,7 +1674,7 @@ If $f$ goes through $(2,\, 7)$, its inverse goes through $(7,\, 2)$. Up and acro
 > To find $g'(b)$: first find a with $f(a) =$ ______ . Then $g'(b) = 1$/ ______ .
 
 > [!answer]- Check
-> **$b$** · **$f'(a)$**
+> **$b$**; **$f'(a)$**
 
 **Example 1 (worked).** $f(x) = x^{3} + 2x - 1$, and $g = f^{-1}$. Find $g'(2)$.
 
@@ -1666,7 +1736,10 @@ In $x^{2} + y^{2} = 25$, $y$ depends on $x$ even though nobody solved for it. So
 > $\frac{d}{dx}$ of $x^{3}$ is ______ . $\frac{d}{dx}$ of $y^{3}$ is ______ . $\frac{d}{dx}$ of $xy$ is ______ .
 
 > [!answer]- Check
-> **$3x^{2}$** · **$3y^{2}\left(\frac{dy}{dx}\right)$** · **$y + x\left(\frac{dy}{dx}\right)$**, by the product rule
+> **$3x^{2}$**; **$3y^{2}\left(\frac{dy}{dx}\right)$**; **$y + x\left(\frac{dy}{dx}\right)$**, by the product rule
+
+> [!why] Why does every $y$ get an extra $\frac{dy}{dx}$?
+> On a circle, when you move $x$, $y$ has to move too, to stay on the curve. So $y$ is secretly a *function of $x$*, even though nobody has solved for it. By the chain rule, the derivative of $y^{2}$ is $2y$ (outside) times the derivative of $y$ (inside), and that's $\frac{dy}{dx}$. For $x^{2}$ the inside is $x$, and its derivative is just 1.
 
 > [!key] Steps
 > 1. $\frac{d}{dx}$ of **both sides**
@@ -1702,7 +1775,7 @@ In $x^{2} + y^{2} = 25$, $y$ depends on $x$ even though nobody solved for it. So
 > The tangent is horizontal where the ______ of $\frac{dy}{dx}$ is 0. It's vertical where the ______ is 0. In both cases the point must also be ______ .
 
 > [!answer]- Check
-> **top** (and the bottom isn't) · **bottom** (and the top isn't) · **on the curve**
+> **top** (and the bottom isn't); **bottom** (and the top isn't); **on the curve**
 
 > [!question] Example 4
 > For $x^{2} + 4y^{2} = 20$, find the points with a horizontal tangent and the points with a vertical tangent.
@@ -1847,6 +1920,11 @@ In $x^{2} + y^{2} = 25$, $y$ depends on $x$ even though nobody solved for it. So
 
 Two things change together because an equation ties them. If you know how fast one changes, you can find the other.
 
+Blow up a balloon at a steady rate. At first it grows quickly, and later you hardly see it. The volume goes up steadily, but the radius doesn't. The two are tied together by a formula, $V = \frac{4}{3}\pi r^{3}$, that's true at *every* moment. So if you differentiate both sides with respect to **time**, you get a formula that ties their *rates* together.
+
+> [!why] Why must you wait before plugging in the numbers?
+> "The radius is 5" is true for one instant. Plug it in first, and you've turned $r$ into a constant, whose rate is 0. You'd be describing a balloon that isn't growing. Differentiate while everything can still move, then freeze the picture.
+
 > [!key] Steps
 > 1. **Draw** it. Letters for what changes, numbers for what never changes.
 > 2. Write what you **know** and **want**, as rates
@@ -1859,7 +1937,7 @@ Two things change together because an equation ties them. If you know how fast o
 > Numbers for "that moment" go in ______ you differentiate. If you do it sooner, a changing quantity turns into a ______ , and its rate becomes 0.
 
 > [!answer]- Check
-> **after** · **constant**
+> **after**; **constant**
 
 **Example 1 (worked).** A 13 m ladder leans on a wall. Its foot slides out at 2 m/s. How fast is the top falling when the foot is 5 m out?
 
@@ -1915,13 +1993,15 @@ Two things change together because an equation ties them. If you know how fast o
 
 ## Mean Value Theorem
 
+Two police cars stand 10 km apart. You pass the first at 2:00 and the second at 2:05. They never see you speeding, but you get a ticket. Why? You averaged 120 km/h. If you'd always been slower, you couldn't have made it. If you'd always been faster, you'd have come sooner. So at **some moment** you were going *exactly* 120. That's the Mean Value Theorem.
+
 ![[mvt.svg|Somewhere, the instant rate equals the average rate]]
 
 > [!question] Fill in the gaps
 > If $f$ is ______ on [a, b] and ______ on $(a,\, b)$, then for some $c$ inside, $f'(c) =$ ______ .
 
 > [!answer]- Check
-> **continuous** · **differentiable** · **$\frac{f(b) - f(a)}{b - a}$**
+> **continuous**; **differentiable**; **$\frac{f(b) - f(a)}{b - a}$**
 
 **Example 1 (worked).** $f(x) = x^{3} - x$ on [0, 2]. Find the $c$ from the MVT.
 
@@ -1951,6 +2031,9 @@ Two things change together because an equation ties them. If you know how fast o
 
 ## Extreme Value Theorem
 
+> [!why] Why check only critical points and endpoints?
+> Suppose the highest point is somewhere in the middle, and the curve is smooth there. If it were still climbing, a step to the right would be higher. If it were falling, a step to the left would. So it can only be flat: $f' = 0$. The only other chances are a corner (no $f'$), or the *edges*, where you simply ran out of road.
+
 > [!key] EVT
 > If $f$ is **continuous** on a **closed** interval [a, b], then $f$ has an absolute max *and* an absolute min there.
 
@@ -1959,7 +2042,7 @@ Two things change together because an equation ties them. If you know how fast o
 > An absolute max or min can only be at a ______ or an ______ .
 
 > [!answer]- Check
-> **$0$** · **undefined** · **critical point** · **endpoint**
+> **$0$**; **undefined**; **critical point**; **endpoint**
 
 **Example 5 (worked).** Absolute extremes of $f(x) = x^{3} - 6x^{2} + 5$ on $[-1,\, 5]$.
 
@@ -1995,7 +2078,7 @@ Absolute max **5 at $x = 0$**. Absolute min **$-27$ at $x = 4$**. *The table is 
 > $f'$ changes + to −: relative ______ . $f'$ changes − to +: relative ______ . No change: ______ .
 
 > [!answer]- Check
-> **increasing** · **decreasing** · **max** · **min** · **neither**
+> **increasing**; **decreasing**; **max**; **min**; **neither**
 
 **Example 1 (worked).** $f(x) = x^{4} - 8x^{2}$. Test one number between each pair of critical points.
 
@@ -2008,14 +2091,22 @@ Relative min at **$x = -2$** and **$x = 2$**, where $f'$ changes from − to +. 
 > [!warning] A sign chart isn't a reason
 > It's fine for *you*. For points, say it in words: "$f$ has a relative min at $x = 2$ because **$f'$ changes from negative to positive** there."
 
+> [!why] Why isn't $f' = 0$ enough for a max?
+> A flat spot could be a hilltop, a valley, or a ledge where you rest before climbing on (like $x^{3}$ at 0). You need to know what happens on **both sides**: up then down is a top. That's why a sign *change* is what earns the point.
+
 ## What $f''$ tells you
+
+$f''$ is how the *slope* is changing. If it's positive, the slope keeps growing: from steep down, to flat, to steep up. That bends the curve like a cup. If it's negative, the slope keeps shrinking, and you get an arch. Where it switches, the curve changes its bend: an inflection point.
+
+> [!why] So why does $f'' > 0$ mean a minimum?
+> You're standing at a flat spot, and the curve bends like a cup there. Then it goes up on both sides. You're at the bottom.
 
 > [!question] Fill in the gaps
 > $f'' > 0$: concave ______ , and $f'$ is ______ . $f'' < 0$: concave ______ , and $f'$ is ______ .
 > An inflection point is where concavity ______ .
 
 > [!answer]- Check
-> **up** · **increasing** · **down** · **decreasing** · **changes**
+> **up**; **increasing**; **down**; **decreasing**; **changes**
 
 > [!question] Example 2
 > For $f(x) = x^{4} - 8x^{2}$, where is $f$ concave down? Find the inflection points' $x$-values.
@@ -2052,7 +2143,7 @@ You'll be shown the graph of **$f'$** and asked about **$f$**. Write "THIS IS $f
 > $f$ has an inflection point where the graph ______ .
 
 > [!answer]- Check
-> **above the $x$-axis** · **crosses from above to below** · **going up** · **turns** (its own max or min)
+> **above the $x$-axis**; **crosses from above to below**; **going up**; **turns** (its own max or min)
 
 > [!question] Example 5
 > The graph of $f'$ is a straight line from $(0,\, 4)$ to $(6,\, -2)$.
@@ -2076,12 +2167,15 @@ You'll be shown the graph of **$f'$** and asked about **$f$**. Write "THIS IS $f
 > [!answer]- Check
 > $v = 3t^{2} - 6t \to$ **$-3$**. $a = 6t - 6 \to$ **$0$**
 
+> [!why] When is a particle speeding up?
+> Acceleration is a push. Push something in the direction it's already going, and it speeds up. Push against it, and it slows down. So compare the **signs** of $v$ and a: the same means speeding up. A negative acceleration alone tells you nothing.
+
 > [!question] Fill in the gaps
 > At rest: ______ . Moving right: ______ . Changes direction: $v$ ______ .
 > Speeding up: $v$ and a have ______ . Slowing down: ______ .
 
 > [!answer]- Check
-> **$v = 0$** · **$v > 0$** · **changes sign** · **the same sign** · **opposite signs**
+> **$v = 0$**; **$v > 0$**; **changes sign**; **the same sign**; **opposite signs**
 
 **Example 1 (worked).** $x(t) = t^{3} - 9t^{2} + 15t + 2$ for $0 \le t \le6$.
 
@@ -2123,6 +2217,8 @@ $|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
 
 > [!answer]- Check
 > $f' = 6 - 2x = 0$ at 3. $f(0) = 0$, $f(3) = 9$, $f(5) = 5$. **9 at $x = 3$**
+
+Why is there a best answer at all? Take the pen with 60 m of fence. Make it very thin, and there's no area. Make it very wide, and it has no depth, so again no area. Somewhere between it must rise and fall again. At the best spot, a tiny change neither helps nor hurts. That's what *derivative $= 0$* says.
 
 > [!key] Steps
 > 1. Draw and label
@@ -2169,7 +2265,7 @@ $|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
 > "$A'$ changes from + to − at $x = 2$" only proves a ______ max. For an *absolute* max, compare the ______ , or say $A' > 0$ for **all** $x$ before and $A' < 0$ for **all** $x$ after.
 
 > [!answer]- Check
-> **relative** · **endpoints**
+> **relative**; **endpoints**
 === Unit 4 Using Derivatives/Notes 6, Linearization and L'Hospital
 > [!question] Warm up
 > Tangent line to $y = \sqrt{x}$ at $x = 16$?
@@ -2184,12 +2280,15 @@ $|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
 
 **Example 1 (worked).** Estimate $\sqrt{16.4}$: $4 + \frac{1}{8}(0.4) =$ **$4.05$**. (Really 4.0497.)
 
+> [!why] Why is the estimate too big here?
+> $\sqrt{x}$ bends like an arch, so it falls away *below* its tangent line. Any estimate from the tangent sits above the curve: too big. If a curve bends like a cup, its tangent lies below: too small.
+
 > [!question] Fill in the gaps
 > If $f$ is concave ______ , the tangent line is above the curve, and the estimate is too ______ .
 > If $f$ is concave ______ , it's below, and the estimate is too ______ .
 
 > [!answer]- Check
-> **down**, **big** · **up**, **small**
+> **down**, **big**; **up**, **small**
 
 > [!question] Example 2
 > $f(2) = 5$, $f'(2) = -3$ and $f''(x) > 0$ for all $x$. Estimate $f(2.1)$. Too big or too small? Why?
@@ -2198,6 +2297,9 @@ $|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
 > $5 - 3(0.1) =$ **$4.7$**. **Too small**, because $f'' > 0$ means $f$ is concave up, so the tangent line lies below the graph.
 
 ## L'Hospital's Rule
+
+> [!why] Why does L'Hospital's rule work?
+> Two runners cross the same line at the same moment: both functions are 0 at a. A tiny bit later, how do their distances compare? It depends only on **how fast each was going**. In a tiny time $h$, $f$ has moved about $f'(a) \cdot h$ and $g$ about $g'(a) \cdot h$. Divide, and the $h$ cancels. If they aren't both at 0 to begin with, that argument falls apart, and so does the rule.
 
 > [!key] Only for $\frac{0}{0}$ or $\frac{\infty}{\infty}$
 > $\lim\frac{f}{g} = \lim$ **$\frac{f'}{g'}$**. Top and bottom *separately*. It isn't the quotient rule.
@@ -2225,7 +2327,7 @@ $|9 - 2| + |-23 - 9| + |-16 + 23| = 7 + 32 + 7 =$ **$46$**
 > $0 \cdot\infty$: rewrite it as a ______ . $1^{\infty}$, $0^{0}$ or $\infty^{0}$: take the ______ first.
 
 > [!answer]- Check
-> **fraction** · **natural log**
+> **fraction**; **natural log**
 
 > [!question] Example 5
 > (a) $\lim_{x\to0^{+}} x \cdot\ln x$
@@ -2356,7 +2458,7 @@ If the rate keeps changing, cut the time into short pieces, pretend it's steady 
 > Each piece adds ______ times ______ . As the pieces get thinner, the sum becomes the ______ .
 
 > [!answer]- Check
-> **height** · **width** · **integral**
+> **height**; **width**; **integral**
 
 **Example 1 (worked).** $R(t)$ is how fast a printer prints, in pages per minute.
 
@@ -2389,6 +2491,8 @@ The widths are **2, 6 and 2**. They're not equal, so check every time.
 > [!answer]- Check
 > Pieces [0, 2] and [2, 4], midpoints 1 and 3: $2(8) + 2(3) =$ **$22$**
 
+Don't memorize it. **Draw it.** On a rising curve, each left rectangle takes its height from the low end of its piece. So it misses a bit on the right. Every one is too small, and so is the sum.
+
 ## Too big or too small?
 
 > [!question] Fill in the gaps
@@ -2396,12 +2500,17 @@ The widths are **2, 6 and 2**. They're not equal, so check every time.
 > $f$ concave up: trapezoids are too ______ .
 
 > [!answer]- Check
-> **small** · **big** · **big**. (Decreasing or concave down: the other way round.)
+> **small**; **big**; **big**. (Decreasing or concave down: the other way round.)
 
 ## From a sum to an integral
 
 > [!key] Definition of the definite integral
 > $\int_{a}^{b} f(x)\,dx = \lim_{n\to\infty}$ of **$\sum f(a + k\Delta x) \cdot\Delta x$**, with $\Delta x = \frac{b - a}{n}$
+
+> [!why] Why do the errors disappear?
+> Each rectangle misses a little corner. Cut the pieces in half, and you have twice as many corners, but each is only about a *quarter* as big (half as wide and half as tall). So the total error is halved. Keep going, and it heads for 0.
+
+The strange sign $\int$ is a stretched $S$, for *sum*. $f(x)\,dx$ is one thin rectangle: height times a tiny width. So the integral sign says just what it does: "add up all of these."
 
 **Example 4 (worked).** $\lim_{n\to\infty} \sum\left(2 + \frac{3k}{n}\right)^{2} \cdot\frac{3}{n}$
 
@@ -2451,9 +2560,9 @@ The widths are **2, 6 and 2**. They're not equal, so check every time.
 > $\int\frac{1}{1 + x^{2}}\,dx =$ ______
 
 > [!answer]- Check
-> **$\frac{x^{n+1}}{n + 1} + C$** · **$\ln|x| + C$**
-> **$e^{x} + C$** · **$\sin x + C$** · **$-\cos x + C$**
-> **$\tan x + C$** · **$\arctan x + C$**
+> **$\frac{x^{n+1}}{n + 1} + C$**; **$\ln|x| + C$**
+> **$e^{x} + C$**; **$\sin x + C$**; **$-\cos x + C$**
+> **$\tan x + C$**; **$\arctan x + C$**
 
 *Always check by differentiating. It takes five seconds.*
 
@@ -2477,6 +2586,14 @@ The widths are **2, 6 and 2**. They're not equal, so check every time.
 
 > [!key] FTC
 > $\int_{a}^{b} f(x)\,dx =$ **$F(b) - F(a)$**, where $F' = f$
+
+## Why area and slope are opposites
+
+This is the most surprising fact in calculus, so look at it slowly. Let $A(x)$ be the area under a curve from a up to $x$. Move x a tiny bit $h$ to the right. What's added is a thin strip: about $f(x)$ tall and $h$ wide. So the area grows by $f(x) \cdot h$, and its rate of growth is **$f(x)$**.
+
+In words: *the area grows exactly as fast as the curve is high.* So the derivative of the area is the curve. To find an area, you need a function whose derivative is $f$. That's why undoing derivatives finds areas.
+
+![[ftc-strip.svg|Move x a little, and one thin strip is added]]
 
 Why? $F$ is the total so far, and $f$ is its rate. Add up all the little changes and you get the *whole* change.
 
@@ -2520,8 +2637,10 @@ Why? $F$ is the total so far, and $f$ is its rate. Add up all the little changes
 
 ## Differentiating an integral
 
+$g(x) = \int_{0}^{x} f(t)\,dt$ is an ordinary function. You put in $x$, and out comes the area so far. Its derivative asks how fast the area is growing as you move the right edge. That's the height of the curve **at the edge**, $f(x)$. If the edge itself moves at a different speed, as with $x^{3}$, the chain rule multiplies by that speed.
+
 > [!key] The other half of the theorem
-> $\frac{d}{dx}$ of ∫ from a to **$x$** of $f(t)\,dt =$ **$f(x)$**
+> $\frac{d}{dx}\int_a^{x} f(t)\,dt = f(x)$
 
 With something else on top, use the chain rule: $\frac{d}{dx}$ of $\int_{a}^{g(x)} f(t)\,dt =$ **$f(g(x)) \cdot g'(x)$**
 
@@ -2547,7 +2666,7 @@ It's on nearly every exam: *$g(x) = \int_{0}^{x} f(t)\,dt$*, and you're given th
 > $g(4)$ is the ______ under $f$ from 0 to 4. $g'(4)$ is the ______ of $f$ at 4. $g''(4)$ is the ______ of $f$ at 4.
 
 > [!answer]- Check
-> **area** · **height** · **slope**. First, write **$g' = f$** on your paper. That alone can earn a point.
+> **area**; **height**; **slope**. First, write **$g' = f$** on your paper. That alone can earn a point.
 
 **Example 3.** The graph of $f$ is made of straight lines through $(0,\, 2)$, $(2,\, 2)$, $(4,\, -2)$ and $(6,\, 0)$. $g(x) = \int_{0}^{x} f(t)\,dt$.
 
@@ -2579,6 +2698,11 @@ It's on nearly every exam: *$g(x) = \int_{0}^{x} f(t)\,dt$*, and you're given th
 
 > [!answer]- Check
 > **$5(x^{2} + 3)^{4} \cdot2x$**. So $\int5(x^{2} + 3)^{4} \cdot2x\,dx$ must be $(x^{2} + 3)^{5} + C$. You just ran the chain rule backwards.
+
+Each derivative rule gives an integration rule when you read it backward. The chain rule gives $F(u(x)) \to f(u(x)) \cdot u'(x)$. So when you see something inside something else, *with the inside's derivative standing next to it*, you're looking at a finished chain rule. Substitution rolls it back up.
+
+> [!why] Why must you replace $dx$ too?
+> $dx$ is the width of a strip in the world of $x$. When you change to $u$, the strips get stretched. If $u = 2x$, each strip is twice as wide in $u$. So $du = 2\,dx$, and leaving out the 2 would give twice the area.
 
 > [!key] Steps
 > 1. $u =$ the *inside*
@@ -2666,6 +2790,8 @@ No need to go back to $x$. *Leaving 0 and 2 on a $u$-integral loses a point.*
 
 To average a list, you add it up and divide by how many there are. For a function, the integral does the adding, and you divide by the *length*.
 
+To average ten numbers you add them and divide by ten. A curve has infinitely many heights. Adding them all up is what $\int$ does, and dividing by the length $b - a$ does the rest. As a picture: pour the area flat, like sand in a box. The level it settles at is the average value.
+
 > [!key] Average value of $f$ on [a, b]
 > **$\frac{1}{b - a} \cdot\int_{a}^{b} f(x)\,dx$**
 
@@ -2693,7 +2819,7 @@ To average a list, you add it up and divide by how many there are. For a functio
 > Position at $b =$ ______ $+\int_{a}^{b} v(t)\,dt$.
 
 > [!answer]- Check
-> **$v(t)$** · **$|v(t)|$** · **position at a**
+> **$v(t)$**; **$|v(t)|$**; **position at a**
 
 **Example 4.** $v(t) = 3t^{2} - 12t + 9$ for $0 \le t \le4$, and $x(0) = 2$.
 
@@ -2721,6 +2847,8 @@ To average a list, you add it up and divide by how many there are. For a functio
 > $e^{x} + x \cdot e^{x}$. So $\int(e^{x} + x \cdot e^{x})\,dx = x \cdot e^{x}$, which means $\int x \cdot e^{x}\,dx =$ **$x \cdot e^{x} - e^{x} + C$**. That's integration by parts.
 
 $u$-substitution undoes the *chain* rule. This undoes the *product* rule.
+
+It's the product rule, backward. $(uv)' = u'v + uv'$. Integrate both sides: $uv = \int v\,du + \int u\,dv$. Move one over, and there it is. You trade one integral for another, so choose $u$ so that the new one is **easier**: something that gets simpler when you differentiate it, like $x$ or $\ln x$.
 
 > [!key] By parts
 > **$\int u\,dv = uv - \int v\,du$**
@@ -2793,6 +2921,8 @@ Multiply each $u$ by the $dv$ *one row down*, with its sign: **$x^{2}e^{x} - 2x 
 
 ## Partial fractions
 
+You can add $\frac{1}{2} + \frac{1}{3} = \frac{5}{6}$. This does the reverse: it starts with the $\frac{5}{6}$ and asks which simple fractions made it. Why bother? Because nobody knows an antiderivative for the big fraction at sight, but each small one is just a logarithm.
+
 **Example 1 (worked).** $\int\frac{4x - 5}{(x - 2)(x + 1)}\,dx$
 
 1. Write it as $\frac{A}{x - 2} + \frac{B}{x + 1}$
@@ -2839,6 +2969,9 @@ $= \lim_{b\to\infty} \left[-\frac{1}{x}\right]_{1}^{b} = \lim\left(-\frac{1}{b} 
 > (a) $\lim\ln b = \infty$: **diverges**
 > (b) $\lim\left[-\frac{1}{2}e^{-2b} + \frac{1}{2}\right] =$ **$\frac{1}{2}$**
 > (c) By parts: $\lim[-x \cdot e^{-x} - e^{-x}]_{0}^{b} =$ **$1$**. ($\frac{b}{e^{b}} \to0$, by L'Hospital's.)
+
+> [!why] How can an endless region have a finite area?
+> Eat half a cake, then half of what's left, and so on. You go on forever and never eat more than one cake. If the slices shrink **fast enough**, the total stays finite. $\frac{1}{x^{2}}$ shrinks fast enough. $\frac{1}{x}$ doesn't: from 1 to 2, 2 to 4, 4 to 8, each stretch adds the *same* area, 0.69, and there are infinitely many.
 
 > [!key] Remember this one
 > $\int_{1}^{\infty} \frac{1}{x^{p}}\,dx$ converges if **$p > 1$**, and diverges if **$p \le1$**. You'll need it for series.
@@ -2978,7 +3111,9 @@ Name the method *before* you start: power rule, $u$-sub, parts or partial fracti
 > Each strip's height is ______ minus ______ , and its width is ______ .
 
 > [!answer]- Check
-> **top** · **bottom** · **$dx$**
+> **top**; **bottom**; **$dx$**
+
+Every use of integrals is the same move. **Cut it into thin pieces you can handle, write one piece, and add.** Here one piece is a strip $dx$ wide, and it reaches from the bottom curve to the top curve. So its height is top − bottom. That works even below the axis, because a height is always a difference.
 
 > [!key] Area between curves
 > **$\int$ (top − bottom) $dx$**, or sideways: **$\int$ (right − left) $dy$**
@@ -3015,6 +3150,8 @@ Name the method *before* you start: power rule, $u$-sub, parts or partial fracti
 
 A tiny piece of curve is the long side of a right triangle with sides $dx$ and $dy$.
 
+A tiny bit of curve is practically straight. It goes $dx$ across and $dy$ up, so by Pythagoras its length is √(dx² + dy²). Pull out $dx$, and you have $\sqrt{1 + \left(\frac{dy}{dx}\right)^{2}}\,dx$. Then add them all up.
+
 > [!key] Arc length
 > **$L = \int_{a}^{b} \sqrt{1 + [f'(x)]^{2}}\,dx$**
 
@@ -3043,6 +3180,8 @@ A tiny piece of curve is the long side of a right triangle with sides $dx$ and $
 
 ![[volumes.svg|Three shapes, three setups]]
 
+Think of a loaf of bread. One slice has an area A and a thickness $dx$, so its volume is A $dx$. The loaf is all its slices together: $\int A\,dx$. The only work is finding the area of *one* slice. The integral part is always the same.
+
 ## Known cross-sections
 
 The region is the *floor*. The slices stand up on it.
@@ -3052,7 +3191,7 @@ The region is the *floor*. The slices stand up on it.
 > Equilateral triangle: $A =$ ______ . Isosceles right triangle with a leg $s$: $A =$ ______ .
 
 > [!answer]- Check
-> **$s^{2}$** · **$\frac{\pi}{8}s^{2}$** · **$\left(\frac{\sqrt{3}}{4}\right)s^{2}$** · **$\frac{1}{2}s^{2}$**
+> **$s^{2}$**; **$\frac{\pi}{8}s^{2}$**; **$\left(\frac{\sqrt{3}}{4}\right)s^{2}$**; **$\frac{1}{2}s^{2}$**
 
 **Example 1 (worked).** The floor is the region between $y = \sqrt{x}$ and the $x$-axis, from 0 to 4. Slices perpendicular to the $x$-axis are squares.
 
@@ -3077,6 +3216,11 @@ $s = \sqrt{x}$, so $V = \int_{0}^{4} \left(\sqrt{x}\right)^{2}\,dx = \int x\,dx 
 ## Disks and washers
 
 Spin the region around a line. Now each slice is a circle, or a circle with a hole.
+
+Spin a strip around an axis, and it sweeps out a coin. The coin's radius is how far the curve is from the axis, so its area is $\pi R^{2}$. If there's a gap between the region and the axis, the coin has a hole: $\pi R^{2} - \pi r^{2}$.
+
+> [!why] Why isn't it $\pi(R - r)^{2}$?
+> That would be a *solid* coin as wide as the ring is thick. You want the big coin with the small one cut out, so subtract **areas**. For $R = 5$, $r = 3$: $25\pi- 9\pi= 16\pi$, not $4\pi$.
 
 > [!key] Disk and washer
 > **$V = \pi\int R^{2}\,dx$** when the region touches the axis.
@@ -3116,6 +3260,8 @@ The AP exam never *requires* shells. But your class may, and they turn some awfu
 
 ![[shells.svg|A thin strip, spun around the axis, makes a can with no ends]]
 
+Take the label off a soup can and lay it flat: a rectangle. It's $2\pi r$ long (once around) and $h$ tall. If it's $dx$ thick, its volume is $2\pi r \cdot h \cdot dx$. The solid is made of cans inside cans. Add them up.
+
 > [!key] Shell method
 > **$V = 2\pi\int$ (radius)(height) $dx$**
 > The strip runs *parallel* to the axis.
@@ -3124,7 +3270,7 @@ The AP exam never *requires* shells. But your class may, and they turn some awfu
 > Disks and washers use strips ______ to the axis. Shells use strips ______ to it.
 
 > [!answer]- Check
-> **perpendicular** · **parallel**
+> **perpendicular**; **parallel**
 
 **Example 1 (worked).** The region under $y = 3x - x^{2}$, around the **$y$-axis**
 
@@ -3156,6 +3302,11 @@ The AP exam never *requires* shells. But your class may, and they turn some awfu
 
 Now let both rates change with time. The idea doesn't change.
 
+A bathtub with the tap on and the drain open: each moment, some comes in and some goes out. What counts is the **difference** of the rates. Add up that difference over time, and you have the change. Then add what was there at the start.
+
+> [!why] Why is it fullest when the two rates are equal?
+> While more comes in than goes out, it rises. When less does, it falls. So it changes from rising to falling at the moment they **match**.
+
 > [!key] Amount
 > $A(t) =$ **start** $+\int_{0}^{t}$ of [**in(x) − out(x)**] $dx$, so $A'(t) =$ in(t) − out(t)
 
@@ -3163,7 +3314,7 @@ Now let both rates change with time. The idea doesn't change.
 > The amount is increasing when ______ . It can have a max or min when ______ , or at an ______ .
 
 > [!answer]- Check
-> **in $>$ out** · **in $=$ out** · **endpoint**
+> **in $>$ out**; **in $=$ out**; **endpoint**
 
 **Example 1.** People enter a museum at $E(t) = 120 - 10t$ people per hour and leave at $L(t) = 40 + 6t$, for $0 \le t \le8$. At $t = 0$ there are 30 people inside.
 
@@ -3301,6 +3452,8 @@ $R$ is the region between $y = 6x - x^{2}$ and $y = 2x$.
 
 ## Slope fields
 
+An ordinary equation asks for a number. A differential equation asks for a whole **curve**, and it gives you only one kind of clue: at each point, which way the curve must be heading. A slope field draws that clue as little lines. It's like a field of signposts: stand anywhere, follow the arrow, look at the next one, and follow it. The path you walk is a solution. Start somewhere else, and you get another one.
+
 ![[slope-field.svg|Drop a leaf at the starting point and let it follow the lines]]
 
 > [!question] Fill in the gaps
@@ -3308,7 +3461,7 @@ $R$ is the region between $y = 6x - x^{2}$ and $y = 2x$.
 > The lines are flat where $\frac{dy}{dx} =$ ______ .
 
 > [!answer]- Check
-> **$y$** · **$x$** · **$0$**
+> **$y$**; **$x$**; **$0$**
 
 > [!question] Example 1. Which equation?
 > A slope field is flat along the whole line $y = x$, with positive slopes below that line and negative ones above. Is it $\frac{dy}{dx} = x + y$, $x - y$, or $xy$?
@@ -3337,6 +3490,8 @@ $R$ is the region between $y = 6x - x^{2}$ and $y = 2x$.
 
 You know where you are and which way it slopes. Take a small step that way, then look at the slope again.
 
+Euler's method *is* that walk, with big steps. Take the slope where you stand, walk straight for a step, and look at the new signpost. The path you make is a bit off, because the real curve bends while you go straight. Smaller steps, smaller error.
+
 > [!key] One step
 > new $y =$ old $y$ + **(slope at the old point)$\cdot\Delta x$**
 
@@ -3358,13 +3513,19 @@ You know where you are and which way it slopes. Take a small step that way, then
 > If the solution is concave up, every step follows a tangent line that lies ______ the curve, so Euler's estimate is too ______ .
 
 > [!answer]- Check
-> **below** · **small**
+> **below**; **small**
 === Unit 7 Differential Equations/Notes 2, Separating Variables
 > [!question] Warm up
 > Solve $\ln|y| = 2x + C$ for $y$.
 
 > [!answer]- Check
 > $|y| = e^{2x + C} = e^{C} \cdot e^{2x}$, so **$y = Ae^{2x}$**, where A can be any number except 0.
+
+> [!why] Why must you separate first?
+> You can only add up what you can see. In $\int y\,dx$, you'd need to know $y$ at every $x$, but $y$ is just what you don't know. With all the y's beside $dy$ and all the x's beside $dx$, each side is an ordinary integral.
+
+> [!why] Why does $+C$ go in right away?
+> The clue says how the curve bends, not where it starts, so there's a whole family of answers. $C$ picks one. If you add it at the end, after solving for $y$, it lands in the wrong place: $e^{x + C}$ is $C \cdot e^{x}$, not $e^{x} + C$.
 
 > [!key] Steps, always in this order
 > 1. **Separate:** every $y$ with $dy$, every $x$ with $dx$
@@ -3431,6 +3592,8 @@ You know where you are and which way it slopes. Take a small step that way, then
 
 ## Exponential
 
+Money in a bank, bacteria, radioactive atoms: what they share is that **the more there is, the faster it changes**. Twice as many bacteria have twice as many babies. Written down, that's $\frac{dy}{dt} =$ ky. And the only functions whose rate is proportional to themselves are exponentials, because that's just what e was made for.
+
 > [!key] Use this straight away
 > $\frac{dy}{dt} =$ ky means **$y = y_{0} \cdot e^{kt}$**
 
@@ -3456,6 +3619,8 @@ You know where you are and which way it slopes. Take a small step that way, then
 
 Nothing grows forever. Food and space run out, and growth slows near a limit $L$, the *carrying capacity*.
 
+Nothing doubles forever. As a pond fills up, each fish finds less food. The factor $\left(1 - \frac{P}{L}\right)$ is **the share of room that's left**. Early on, it's about 1, and growth looks exponential. When half full, $\frac{1}{2}$. When full, 0, and growth stops.
+
 ![[logistic.svg|Fastest growth is halfway up]]
 
 > [!key] Logistic
@@ -3466,7 +3631,7 @@ Nothing grows forever. Food and space run out, and growth slows near a limit $L$
 > $P$ grows fastest when $P =$ ______ . That's also where the graph has an ______ .
 
 > [!answer]- Check
-> **$L$** · **$\frac{L}{2}$** · **inflection point**
+> **$L$**; **$\frac{L}{2}$**; **inflection point**
 
 **Example 4 (worked).** $\frac{dP}{dt} = 0.3P\left(1 - \frac{P}{600}\right)$, $P(0) = 50$
 
@@ -3590,7 +3755,7 @@ $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \dots$
 > A series converges if its ______ sums head for a finite number.
 
 > [!answer]- Check
-> **sequence** · **series** · **partial** (the running totals)
+> **sequence**; **series**; **partial** (the running totals)
 
 > [!question] Example 1. Sequences: just take a limit
 > (a) $a_{n} = \frac{3n + 1}{2n - 5}$
@@ -3602,7 +3767,12 @@ $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \dots$
 > (b) **Diverges**, it keeps jumping
 > (c) **$0$**
 
+> [!why] How can you add infinitely many numbers?
+> You can't, really. What you can do is add the first 10, the first 100, the first 1000, and watch. If those totals settle down at some number, we *call* that the sum. If they don't, there's no sum.
+
 ## The first test, always
+
+If a total is settling down, the amounts you're still adding must be shrinking to nothing. If they don't shrink to 0, the total can't settle. But careful, it only works that way round. Shrinking terms are *needed*, but they're not *enough*. (The next notes show the famous example, $\frac{1}{n}$.)
 
 > [!key] nth-term test
 > If the terms *don't* go to 0, the series **diverges**.
@@ -3619,6 +3789,8 @@ $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \dots$
 ## Geometric series
 
 Each term is the one before, times $r$.
+
+**Where $\frac{a}{1 - r}$ comes from.** Write $S = a + ar + ar^{2} + \dots$ Multiply everything by $r$: rS $= ar + ar^{2} + \dots$ It's the same list without the first term! Subtract: $S$ − rS $= a$. So $S = \frac{a}{1 - r}$. It only makes sense if the terms die out, so $|r| < 1$.
 
 > [!key] Geometric
 > a $+ar + ar^{2} + \dots$ converges when **$|r| < 1$**, and the sum is **$\frac{a}{1 - r}$**, where a is the *first term*.
@@ -3675,6 +3847,8 @@ $1 + \frac{1}{2} + \frac{1}{3} + \frac{1}{4} + \dots$ The terms go to 0. Surely 
 
 ## Integral test and $p$-series
 
+Draw $\frac{1}{n}$ as rectangles, each 1 wide. Their total area *is* the sum. The curve $\frac{1}{x}$ runs right along their corners. So if the area under the curve is endless, the rectangles' is too, and if it's finite, so is theirs. The two always go together.
+
 > [!key] Integral test
 > If $f$ is **positive, continuous and decreasing**, then $\sum f(n)$ and $\int_{1}^{\infty} f(x)\,dx$ do the *same* thing.
 
@@ -3705,7 +3879,7 @@ $1 + \frac{1}{2} + \frac{1}{3} + \frac{1}{4} + \dots$ The terms go to 0. Surely 
 > Smaller than a ______ series: converges. Bigger than a ______ series: diverges. The other two cases tell you ______ .
 
 > [!answer]- Check
-> **convergent** · **divergent** · **nothing**
+> **convergent**; **divergent**; **nothing**
 
 **Example 3 (worked).** $\sum\frac{1}{n^{2} + 5}$
 
@@ -3720,6 +3894,8 @@ $0 < \frac{1}{n^{2} + 5} < \frac{1}{n^{2}}$, and $\sum\frac{1}{n^{2}}$ converges
 ## Limit comparison
 
 When the inequality points the wrong way, compare *sizes in the long run* instead.
+
+Far out, only the biggest terms matter, just as with limits at infinity. If $\frac{a_{n}}{b_{n}}$ settles at a number like 2, then from some point on $a_{n}$ is about $2b_{n}$. A list that's twice as big as a finite one is finite, and twice an endless one is endless. So they share the same fate.
 
 > [!key] Limit comparison
 > If $a_{n}$, $b_{n} > 0$ and $\lim\frac{a_{n}}{b_{n}}$ is a **finite number bigger than 0**, both series do the same thing.
@@ -3758,6 +3934,10 @@ Now flip every other sign: $1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \dots$
 > [!answer]- Check
 > 1, 0.5, 0.833, 0.583, ... They swing back and forth, with **smaller and smaller swings**. They close in on one number (it's $\ln2 \approx0.693$).
 
+Walk one step forward, half a step back, a third forward, a quarter back. Each step is shorter than the last, so you never get past where you turned around before. You're caught between walls that keep closing in. If the steps shrink to 0, the walls meet, and **you must be heading for one spot**.
+
+That picture also gives you the error. The next step would carry you *past* the target. So you're never farther from it than the length of that step.
+
 > [!key] Alternating series test
 > $\sum(-1)^{n}b_{n}$ with $b_{n} > 0$ converges if (1) $b_{n}$ is **decreasing** and (2) **$\lim b_{n} = 0$**.
 
@@ -3778,7 +3958,7 @@ Take away the minus signs and ask again.
 > $\sum|a_{n}|$ diverges, but $\sum a_{n}$ converges: it converges ______ .
 
 > [!answer]- Check
-> **absolutely** · **conditionally** (it *needs* the minus signs)
+> **absolutely**; **conditionally** (it *needs* the minus signs)
 
 > [!question] Example 2. Absolute, conditional or divergent?
 > (a) $\sum\frac{(-1)^{n}}{n}$
@@ -3821,6 +4001,8 @@ $1 - \frac{1}{8} + \frac{1}{27} \approx0.912$. The next term is $\frac{1}{64}$, 
 
 In a geometric series each term is $r$ times the last. The ratio test asks: *in the long run, is this one like a geometric series?*
 
+In a geometric series, each term is $r$ times the last, and it converges if $|r| < 1$. Other series aren't exactly geometric, but many become *nearly* geometric far out. The ratio test asks: **what does the ratio settle down to?** Below 1, it shrinks like a geometric series, and it converges. Above 1, the terms grow. Exactly 1 is too close to call: $\frac{1}{n}$ and $\frac{1}{n^{2}}$ both give 1, and one diverges while the other converges.
+
 > [!key] Ratio test
 > $L = \lim\left|\frac{a_{n+1}}{a_{n}}\right|$. **$L < 1$**: converges absolutely. **$L > 1$**: diverges. **$L = 1$**: no conclusion.
 > Use it for factorials and nth powers. For plain powers of $n$ it always gives 1, so don't bother.
@@ -3844,6 +4026,9 @@ $\left|\frac{a_{n+1}}{a_{n}}\right| = \left[\frac{(n + 1)^{2}}{3^{n+1}}\right] \
 ## Power series
 
 Now put an $x$ in it: $\sum c_{n}(x - a)^{n}$. For some $x$ it converges, for others it doesn't. *Which* $x$?
+
+> [!why] Why is there always an interval in the middle?
+> Each term has $(x - c)^{n}$ in it. Near $c$ that's a small number to a high power, which dies quickly. Far from $c$, it's a big number to a high power, which explodes. Somewhere between is the edge. At the edge itself the ratio is 1, so the test can't decide, and you have to check both ends by hand.
 
 > [!key] Finding the interval of convergence
 > 1. Ratio test, keeping $|x - a|$
@@ -3891,6 +4076,13 @@ A line can match the height and the slope. A parabola can match the *bend* too. 
 > [!answer]- Check
 > $P(0) = a$, $P'(0) = b$, $P''(0) = 2c$. So **$a = f(0)$, $b = f'(0)$, $c = \frac{f''(0)}{2}$**. A cubic term would need $\frac{f'''(0)}{6}$. That's where the **factorials** come from.
 
+## Matching a curve, one derivative at a time
+
+A tangent line has the right height and the right slope at one point. That's good for a short way, but the curve bends and the line doesn't. So add an $x^{2}$ term, chosen so that the *bend* (the second derivative) matches too. Now it follows the curve for longer. Add an $x^{3}$ term to match how the bend is changing, and so on.
+
+> [!why] Why are there factorials?
+> Differentiate $x^{3}$ three times: $3x^{2}$, $6x$, **$6$**. That $6 = 3!$ gets in the way. You want the third derivative to be f ‴(a), so divide by $3!$ first to cancel it.
+
 > [!key] Taylor polynomial centered at a
 > $P(x) = f(a) + f'(a)(x - a) + \left[\frac{f''(a)}{2!}\right](x - a)^{2} + \left[\frac{f'''(a)}{3!}\right](x - a)^{3} + \dots$
 > When $a = 0$ it's called a **Maclaurin** polynomial.
@@ -3927,6 +4119,8 @@ $P_{3} =$ **$(x - 1) - \frac{(x - 1)^{2}}{2} + \frac{(x - 1)^{3}}{3}$**
 
 ## Lagrange error bound
 
+Your polynomial has matched $n$ derivatives. What it's missing begins with the *next* one. So the error looks like the next term. You don't know exactly where that derivative should be taken, so be careful and use the **biggest** it could be. Then the true error can't be more.
+
 > [!key] How far off can $P$ be?
 > $|f(x) - P_{n}(x)| \le$ **$M \cdot\frac{|x - a|^{n+1}}{(n + 1)!}$**
 > $M$ is at least as big as $|f^{(n+1)}|$ anywhere between a and $x$. It looks just like the *next term*.
@@ -3950,6 +4144,9 @@ $P_{3} =$ **$(x - 1) - \frac{(x - 1)^{2}}{2} + \frac{(x - 1)^{3}}{3}$**
 > **$\frac{1}{1 - x}$**, for $|x| < 1$. It's geometric.
 
 ## Four to know by heart
+
+> [!why] Why does $\cos x$ have only even powers?
+> Cosine is the same on both sides of 0. So is $x^{2}$, but $x^{3}$ isn't: it's negative on the left. Any odd power would spoil the symmetry. Sine is the opposite: flip the side and it flips its sign, just as odd powers do.
 
 > [!key] Maclaurin series
 > $e^{x} = 1 + x + \frac{x^{2}}{2!} + \frac{x^{3}}{3!} + \dots= \sum$ **$\frac{x^{n}}{n!}$** (all $x$)
@@ -4143,6 +4340,8 @@ For 1 to 8, decide whether it converges, and **name the test**.
 
 Up and across both depend on $t$, so divide their rates.
 
+A bug walks on a sheet of paper. Its $x$ and $y$ each depend on the time. In a tiny moment it moves $dx$ across and $dy$ up. The slope of its path is up over across: **$\frac{dy}{dx}$**, and since both happen in the same $dt$, that's $\frac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}}$.
+
 > [!key] First derivative
 > $\frac{dy}{dx} =$ **$\frac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}}$**
 
@@ -4150,7 +4349,7 @@ Up and across both depend on $t$, so divide their rates.
 > The tangent is horizontal where ______ $= 0$, and vertical where ______ $= 0$ (if the other one isn't 0 too).
 
 > [!answer]- Check
-> **$\frac{dy}{dt}$** · **$\frac{dx}{dt}$**
+> **$\frac{dy}{dt}$**; **$\frac{dx}{dt}$**
 
 **Example 1 (worked).** $x = t^{2} + 1$, $y = t^{3} - 3t$. Tangent line at $t = 2$:
 
@@ -4165,6 +4364,9 @@ Up and across both depend on $t$, so divide their rates.
 > Horizontal: $3t^{2} - 3 = 0$, so $t = \pm1$: **$(2,\, -2)$ and $(2,\, 2)$**. Vertical: $2t = 0$, so $t = 0$: **$(1,\, 0)$**
 
 ## Second derivative: careful
+
+> [!why] Why divide by $\frac{dx}{dt}$ again?
+> The second derivative asks how the slope changes **as you go along $x$**. But your slope is a formula in $t$. So $\frac{d}{dt}$ tells you how it changes per *second*. Divide by how much $x$ changes per second, and you have it per unit of $x$.
 
 > [!key] Second derivative
 > $\frac{d^{2}y}{dx^{2}} =$ **[$\frac{d}{dt}$ of $\left(\frac{dy}{dx}\right)$] / $\left(\frac{dx}{dt}\right)$**
@@ -4202,12 +4404,14 @@ You divide by $\frac{dx}{dt}$ *again*. Forgetting that is the classic error.
 
 Everything from motion on a line still works. You just do it twice, once for $x$ and once for $y$.
 
+The two directions don't know about each other. So treat them as two separate one-dimensional problems that share a clock. Only at the end, when you want the **speed**, do they come together, by Pythagoras: $\frac{dx}{dt}$ across and $\frac{dy}{dt}$ up are the legs, and the speed is the hypotenuse.
+
 > [!question] Fill in the gaps
 > Position $\langle x(t),\, y(t)\rangle$. Velocity: ______ . Acceleration: ______ .
 > Speed $=$ ______ . Total distance $=$ ______ .
 
 > [!answer]- Check
-> **$\langle x'(t),\, y'(t)\rangle$** · **$\langle x''(t),\, y''(t)\rangle$** · **$\sqrt{(x')^{2} + (y')^{2}}$** · **$\int$ (speed) $dt$**
+> **$\langle x'(t),\, y'(t)\rangle$**; **$\langle x''(t),\, y''(t)\rangle$**; **$\sqrt{(x')^{2} + (y')^{2}}$**; **$\int$ (speed) $dt$**
 
 > [!warning] Speed is one number
 > Velocity is a vector with two parts. Speed is its *length*. "Find the speed" with ⟨3, 4⟩ as the answer earns nothing. It's 5.
@@ -4251,7 +4455,7 @@ Everything from motion on a line still works. You just do it twice, once for $x$
 > $x =$ ______ , $y =$ ______ , and $x^{2} + y^{2} =$ ______ .
 
 > [!answer]- Check
-> **$r \cos\theta$** · **$r \sin\theta$** · **$r^{2}$**
+> **$r \cos\theta$**; **$r \sin\theta$**; **$r^{2}$**
 
 > [!question] Example 1
 > (a) Change $(r,\, \theta) = \left(4,\, \frac{\pi}{6}\right)$ to $(x,\, y)$. (b) Which curve is $r = 6 \cos\theta$?
@@ -4266,6 +4470,8 @@ Everything from motion on a line still works. You just do it twice, once for $x$
 ## Slope
 
 $x = r \cos\theta$ and $y = r \sin\theta$ both depend on $\theta$. So it's a parametric curve, with $\theta$ playing the part of $t$.
+
+"Slope" means up over across, so you need $x$ and $y$. You always have them: $x = r \cos\theta$ and $y = r \sin\theta$. Now it's a parametric curve with $\theta$ as the clock.
 
 > [!key] Slope of a polar curve
 > $\frac{dy}{dx} =$ **$\frac{\dfrac{dy}{d\theta}}{\dfrac{dx}{d\theta}}$**, using the product rule on $r \sin\theta$ and $r \cos\theta$
@@ -4287,6 +4493,8 @@ $x = r \cos\theta$ and $y = r \sin\theta$ both depend on $\theta$. So it's a par
 
 A thin slice is a pizza slice, not a rectangle. Its area is $\frac{1}{2}r^{2}$ times the angle.
 
+Here you don't cut into strips but into thin **pizza slices**, because $\theta$ sweeps around like the hand of a clock. A whole pizza has area $\pi r^{2}$ for a full turn, $2\pi$. A slice with angle dθ is the part $\frac{d\theta}{2\pi}$ of it: $\pi r^{2} \times\frac{d\theta}{2\pi} = \frac{1}{2}r^{2}\,d\theta$. That's where the $\frac{1}{2}$ and the square come from.
+
 > [!key] Polar area
 > **$A = \frac{1}{2} \int_{\alpha}^{\beta} r^{2}\,d\theta$**
 
@@ -4294,7 +4502,7 @@ A thin slice is a pizza slice, not a rectangle. Its area is $\frac{1}{2}r^{2}$ t
 > Between two curves: $\frac{1}{2} \int$ [______ ² − ______ ²] dθ
 
 > [!answer]- Check
-> **outer** · **inner**. As with washers, subtract the *squares*.
+> **outer**; **inner**. As with washers, subtract the *squares*.
 
 **Example 4 (worked).** One petal of $r = 2 \sin3\theta$
 

@@ -205,7 +205,7 @@ There are two kinds of charge, and people named them + and −. Like charges pus
 > For a point charge, $E =$ ______ .
 
 > [!answer]- Check
-> **coulomb** · **$\frac{F}{q}$** · **away from** · **toward** · **$\frac{kq}{r^{2}}$**
+> **coulomb**; **$\frac{F}{q}$**; **away from**; **toward**; **$\frac{kq}{r^{2}}$**
 
 ![[field-lines.svg|Lines leave plus and end on minus. Closer together means stronger.]]
 
@@ -272,7 +272,7 @@ Before you integrate, look for **symmetry**. If each piece has a partner whose s
 > For a flat surface, $\Phi=$ ______ , where $\theta$ is between the field and the line ______ to the surface.
 
 > [!answer]- Check
-> **$EA \cos\theta$** · **straight out of (normal)**
+> **$EA \cos\theta$**; **straight out of (normal)**
 
 ## Why Gauss's law is true
 
@@ -439,7 +439,7 @@ Positive charges "roll downhill", toward lower $V$. Negative ones are odd: they 
 > Potential is the potential energy of each ______ : $V =$ ______ . It's measured in ______ . It has ______ direction.
 
 > [!answer]- Check
-> **coulomb** · **$\frac{U}{q}$** · **volts $\left(\frac{J}{C}\right)$** · **no**. It's just a number, so potentials simply add.
+> **coulomb**; **$\frac{U}{q}$**; **volts $\left(\frac{J}{C}\right)$**; **no**. It's just a number, so potentials simply add.
 
 > [!key] Two pairs to keep apart
 > Point charge: **$V = \frac{kq}{r}$** and $E = \frac{kq}{r^{2}}$
@@ -489,7 +489,7 @@ $E$ is how *steep* the potential is, and it points downhill. Walk along $E$, and
 > Moving along an equipotential takes ______ work.
 
 > [!answer]- Check
-> **Ed** · **no**
+> **Ed**; **no**
 
 **Example 1 (worked).** $V(x) = 3x^{2} - 12x$ (in volts). Find $E$, and where it's zero.
 
@@ -615,7 +615,7 @@ Extra charges all repel each other, so they get as far apart as they can: onto t
 > 4. Just outside, $E$ points ______ out, with size ______ .
 
 > [!answer]- Check
-> **$0$** · **surface** · **one** · **straight** · **$\frac{\sigma}{\varepsilon_{0}}$**
+> **$0$**; **surface**; **one**; **straight**; **$\frac{\sigma}{\varepsilon_{0}}$**
 
 > [!question] Why must $E$ be zero inside?
 > Say what would happen if it weren't.
@@ -677,7 +677,7 @@ Two metal plates, close but not touching. A battery pulls electrons off one and 
 > In series, the ______ is the same, and $\frac{1}{C} =$ ______ .
 
 > [!answer]- Check
-> **voltage** · **$C_{1} + C_{2}$** · **charge** · **$\frac{1}{C_{1}} + \frac{1}{C_{2}}$**
+> **voltage**; **$C_{1} + C_{2}$**; **charge**; **$\frac{1}{C_{1}} + \frac{1}{C_{2}}$**
 
 > [!question] Example 3
 > 3.0 μF and 6.0 μF are in series on a 12 V battery. Find the charge and voltage of each.
@@ -795,7 +795,7 @@ The battery makes one end of the wire "higher" (in volts) than the other, so the
 > $I =$ ______ . Ohm's law: ______ . A wire's resistance: $R =$ ______ . Power: $P =$ ______ $=$ ______ $=$ ______ .
 
 > [!answer]- Check
-> **$\frac{dQ}{dt}$** · **$V = IR$** · **$\frac{\rho L}{A}$** · **IV** · **$I^{2}R$** · **$\frac{V^{2}}{R}$**
+> **$\frac{dQ}{dt}$**; **$V = IR$**; **$\frac{\rho L}{A}$**; **IV**; **$I^{2}R$**; **$\frac{V^{2}}{R}$**
 
 > [!key] What the electrons do
 > $I = nqAv_{\text{d}}$. The drift speed $v_{\text{d}}$ is tiny, under a millimeter a second, but the field that pushes them starts everywhere at once.
@@ -816,7 +816,7 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 > Series: the same ______ , $R =$ ______ . Parallel: the same ______ , $\frac{1}{R} =$ ______ .
 
 > [!answer]- Check
-> **current** · **$R_{1} + R_{2}$** · **voltage** · **$\frac{1}{R_{1}} + \frac{1}{R_{2}}$**. (The opposite of capacitors.)
+> **current**; **$R_{1} + R_{2}$**; **voltage**; **$\frac{1}{R_{1}} + \frac{1}{R_{2}}$**. (The opposite of capacitors.)
 
 > [!question] Example 3
 > A 12 V battery feeds 2.0 Ω in series with a pair in parallel: 6.0 Ω and 3.0 Ω. Find the current in each.
@@ -996,7 +996,7 @@ A push that's always sideways can't speed you up or slow you down. It only turns
 > Because $F$ is always at a right angle to $v$, a magnetic field does ______ work. It can turn a charge, but never change its ______ .
 
 > [!answer]- Check
-> **no** · **speed**
+> **no**; **speed**
 
 **Example 1 (worked).** A charge $q$ moves at a right angle to a uniform $B$. Find its path.
 
@@ -1229,7 +1229,7 @@ That's why the current can't jump. A sudden jump would be an infinitely fast cha
 > The first instant after a switch closes, an inductor acts like a ______ . After a long time it acts like a ______ .
 
 > [!answer]- Check
-> **break** (its current can't jump) · **plain wire**. The opposite of a capacitor.
+> **break** (its current can't jump); **plain wire**. The opposite of a capacitor.
 
 **Example 1 (worked).** A battery, $R$ and $L$ in series. Find $I(t)$.
 
@@ -1241,7 +1241,7 @@ That's why the current can't jump. A sudden jump would be an infinitely fast cha
 > $\mathcal{E} = 12$ V, $R = 6.0$ Ω and $L = 3.0$ H. Find the final current, the time constant, and $\frac{dI}{dt}$ at the first instant.
 
 > [!answer]- Check
-> **2.0 A** · **0.50 s** $\cdot\mathcal{E} = L\left(\frac{dI}{dt}\right) \to$ **4.0 A/$s$**
+> **2.0 A**; **0.50 s** $\cdot\mathcal{E} = L\left(\frac{dI}{dt}\right) \to$ **4.0 A/$s$**
 
 > [!question] Example 3
 > Two paths in parallel on a 10 V battery: a 5.0 Ω resistor alone, and 2.0 Ω in series with an inductor. Find the battery's current at the first instant, and after a long time.

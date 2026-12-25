@@ -195,7 +195,7 @@ Going back up is adding. In each tiny $dt$, the position changes by $v\,dt$. Add
 > Going back: $\Delta v =$ ______ and $\Delta x =$ ______ .
 
 > [!answer]- Check
-> **derivative**: $v = \frac{dx}{dt}$ · **derivative**: $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}}$
+> **derivative**: $v = \frac{dx}{dt}$; **derivative**: $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}}$
 > $\Delta v = \int a\,dt \cdot\Delta x = \int v\,dt$
 
 ![[motion-graphs.svg|Slope takes you down a graph, area takes you back up]]
@@ -283,7 +283,7 @@ So really you have two separate problems happening at the same time: a car drivi
 > For a projectile, $a_{x} =$ ______ and $a_{y} =$ ______ . The only thing $x$ and $y$ share is ______ .
 
 > [!answer]- Check
-> **$0$** · **$-g$** · **time**
+> **$0$**; **$-g$**; **time**
 
 ![[projectile.svg|Same sideways speed the whole way, changing speed up and down]]
 
@@ -421,7 +421,7 @@ Push a book across a table and let go: it stops. So it seems that moving things 
 > 3. If A pushes $B$, then $B$ pushes A with ______ force, ______ direction.
 
 > [!answer]- Check
-> **constant** · **$ma$** $\left(= \frac{dp}{dt}\right)$ · **an equal**, **the opposite**
+> **constant**; **$ma$** $\left(= \frac{dp}{dt}\right)$; **an equal**, **the opposite**
 
 > [!key] Every force problem
 > 1. **One object at a time.** Draw it as a dot.
@@ -493,7 +493,7 @@ The block can't move into the ramp, so its acceleration points along it. Tilt yo
 > Along the ramp, gravity gives ______ . Into the ramp, it gives ______ , so $N =$ ______ .
 
 > [!answer]- Check
-> **$mg \sin\theta$** · **$mg \cos\theta$** · **$mg \cos\theta$**
+> **$mg \sin\theta$**; **$mg \cos\theta$**; **$mg \cos\theta$**
 
 **Example 1 (worked).** A block slides down a ramp with friction $\mu_{k}$. Find a.
 
@@ -583,7 +583,7 @@ How big? Going twice as fast, you turn through twice as big a change of velocity
 > Moving in a circle needs a net force pointing ______ , of size ______ . "Centripetal force" isn't a new force. It's the ______ of the real ones.
 
 > [!answer]- Check
-> **toward the center** · **$\frac{mv^{2}}{r}$** · **sum**
+> **toward the center**; **$\frac{mv^{2}}{r}$**; **sum**
 
 **Example 3 (worked).** A 0.50 kg ball on a 0.80 m string swings in a vertical circle. What's the slowest speed at the top that keeps the string tight?
 
@@ -719,7 +719,7 @@ Hold a heavy bag still, and you get tired, but the bag gains nothing. Lift it, a
 > A force at $90^{\circ}$ to the motion does ______ work.
 
 > [!answer]- Check
-> **$Fd \cos\theta$** · **$\int F\,dx$** · **area** · **no**
+> **$Fd \cos\theta$**; **$\int F\,dx$**; **area**; **no**
 
 > [!key] Work-energy theorem
 > **$W_{\text{net}} = \Delta K$**, with $K = \frac{1}{2}mv^{2}$
@@ -777,7 +777,7 @@ That gives you a shortcut. With forces, you'd have to follow the motion through 
 > For a conservative force, the work doesn't depend on the ______ . Gravity and springs are. ______ isn't.
 
 > [!answer]- Check
-> **path** · **Friction**
+> **path**; **Friction**
 
 **Why the minus sign.** Things are pushed toward *lower* potential energy, as a ball rolls downhill. If $U$ gets bigger to the right, $\frac{dU}{dx}$ is positive, and the force must point to the *left*. The steeper the hill, the harder the push. So a graph of $U$ is a landscape. Imagine a marble on it, and you can see every motion: valleys are stable, hilltops aren't, and the marble turns back where the ground gets as high as its total energy.
 
@@ -950,7 +950,7 @@ The center of mass is the average position, with each bit counted by its mass. F
 > With no outside force, the center of mass's velocity is ______ .
 
 > [!answer]- Check
-> **$\sum\frac{mx}{\sum}m$** · **$\frac{1}{M}\int x\,dm$** · **constant**
+> **$\sum\frac{mx}{\sum}m$**; **$\frac{1}{M}\int x\,dm$**; **constant**
 
 **Example 3 (worked).** A rod of length $L$ gets heavier toward one end: $\lambda= cx$ (mass per length). Find $x_{\text{cm}}$.
 
@@ -1002,7 +1002,7 @@ That works for *any* collision, however messy. You needn't know the forces at al
 > Elastic: ______ is kept as well. Perfectly inelastic: they ______ , and the *most* kinetic energy is lost.
 
 > [!answer]- Check
-> **kinetic energy** · **stick together**
+> **kinetic energy**; **stick together**
 
 > [!key] A shortcut for elastic collisions
 > The *relative* speed just turns around: **$v_{1} - v_{2} = -(v_{1}' - v_{2}')$**
@@ -1206,7 +1206,7 @@ And only the part of your push that points *along the circle* does anything. Pus
 > $\tau=$ ______ . Balanced: $\sum\tau=$ ______ *and* $\sum F =$ ______ . Unbalanced: $\sum\tau=$ ______ .
 
 > [!answer]- Check
-> **$rF \sin\theta$** · **$0$** · **$0$** · **$I\alpha$**
+> **$rF \sin\theta$**; **$0$**; **$0$**; **$I\alpha$**
 
 > [!why] Why may you choose the pivot?
 > If it isn't turning, it isn't turning around any point, so the torques add up to 0 wherever you measure from. Choose a point where an unknown force acts. Its arm is 0, and it drops out.
@@ -1405,7 +1405,7 @@ If that feels like a trick, look at one hand. It's moving around at some speed, 
 > A spinning object: $L =$ ______ . A moving particle: $L =$ ______ . It changes only if there's an outside ______ : $\tau=$ ______ .
 
 > [!answer]- Check
-> **$I\omega$** · **$mvr \sin\theta$** (or $mv$ times the closest distance) · **torque** · **$\frac{dL}{dt}$**
+> **$I\omega$**; **$mvr \sin\theta$** (or $mv$ times the closest distance); **torque**; **$\frac{dL}{dt}$**
 
 **Example 1 (worked).** A 100 kg disk ($R = 2.0$ m) turns at 3.0 rad/s. A 50 kg child drops straight onto the rim. Find the new $\omega$.
 
@@ -1538,7 +1538,7 @@ Pull a mass to the side and let go. The spring pulls it back, hardest when it's 
 > For a spring, $\omega^{2} =$ ______ , so $T =$ ______ . The amplitude makes ______ difference to $T$.
 
 > [!answer]- Check
-> **$\frac{k}{m}$** · **$2\pi\sqrt{\frac{m}{k}}$** · **no**
+> **$\frac{k}{m}$**; **$2\pi\sqrt{\frac{m}{k}}$**; **no**
 
 ![[shm.svg|Where it's fast, and where it's pushed hardest]]
 

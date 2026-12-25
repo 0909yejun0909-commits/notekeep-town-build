@@ -235,7 +235,7 @@ That's why the number on the periodic table has two meanings at once: the mass o
 > To go from grams to moles, ______ by the molar mass. From moles to particles, ______ by $6.022 \times10^{23}$.
 
 > [!answer]- Check
-> **divide** · **multiply**. Moles are always the middle step.
+> **divide**; **multiply**. Moles are always the middle step.
 
 **Example 1 (worked).** How many molecules are in 9.0 g of water?
 
@@ -277,7 +277,7 @@ A formula like $\mathrm{CO_{2}}$ is a statement about **counting**: one carbon f
 > Isotopes have the same number of ______ and a different number of ______ .
 
 > [!answer]- Check
-> **protons** · **neutrons**
+> **protons**; **neutrons**
 
 > [!why] Why are isotopes chemically the same?
 > Neutrons have no charge, so they don't pull on electrons. Chlorine-35 and chlorine-37 have the same 17 protons, so the same electrons in the same shells, so the same chemistry. Only the mass differs.
@@ -362,7 +362,7 @@ Every bit of light carries the same known energy. Part of it is used up pulling 
 > A peak's position tells you the ______ . Its height tells you ______ . The peak held most tightly is always ______ .
 
 > [!answer]- Check
-> **binding energy** (how hard it is to remove) · **how many electrons** · **$1s$**
+> **binding energy** (how hard it is to remove); **how many electrons**; **$1s$**
 
 > [!question] Example 3
 > A spectrum has peaks with heights 2, 2, 6, 2, 1, from the tightest to the loosest. Which element is it?
@@ -404,7 +404,7 @@ A stronger pull on electrons in the same shell drags them **closer**, and closer
 > Across a row, the ______ charge goes up. Down a group, there are more ______ .
 
 > [!answer]- Check
-> **effective nuclear** (what the outer electrons really feel) · **shells**
+> **effective nuclear** (what the outer electrons really feel); **shells**
 
 Try saying both in one breath before going on: *"Across: same shell, more protons, pulled in tighter. Down: new shell, farther out, held more loosely."* Then the table needs no memorizing.
 
@@ -547,7 +547,7 @@ What kind of bond you get depends on how evenly matched the two atoms are:
 > Metal + nonmetal: ______ . Two nonmetals: ______ . Metals: ions in a ______ of electrons.
 
 > [!answer]- Check
-> **ionic** (electrons transferred) · **covalent** (shared) · **sea**
+> **ionic** (electrons transferred); **covalent** (shared); **sea**
 
 **Why isn't the bond length zero?** Opposite charges pull harder the closer they get, so why don't the atoms crash into each other? Because the two *nuclei* are both positive, and so are pushed apart, harder and harder as they get close. At one distance the pull and the push balance. That's the bond length.
 
@@ -774,7 +774,7 @@ The more electrons there are, and the farther they are from their nucleus, the e
 > Hydrogen bonding: when H is bonded to ______ , ______ or ______ .
 
 > [!answer]- Check
-> **all**, **electrons** (a bigger cloud is more *polarizable*) · **polar** · **N**, **O**, **F**
+> **all**, **electrons** (a bigger cloud is more *polarizable*); **polar**; **N**, **O**, **F**
 
 > [!why] What does boiling have to do with it?
 > In a liquid, molecules jostle but can't leave, because their neighbors hold them. Heating makes them move faster. When enough of them move fast enough to break free of their neighbors, it boils. Stronger attractions need faster molecules, so a **higher temperature**.
@@ -872,7 +872,7 @@ In an ideal gas the molecules ignore each other. So each gas pushes on the walls
 > A real gas acts least ideal at ______ temperature and ______ pressure.
 
 > [!answer]- Check
-> **kinetic energy** · **faster** · **low** · **high**
+> **kinetic energy**; **faster**; **low**; **high**
 
 ## When "ideal" stops working
 
@@ -950,7 +950,7 @@ Every method of separating uses a **difference** between the substances. In chro
 > Filtering separates a ______ from a liquid. Distilling uses different ______ . Chromatography uses different ______ .
 
 > [!answer]- Check
-> **solid** · **boiling points** · **attractions** (to the paper and to the liquid)
+> **solid**; **boiling points**; **attractions** (to the paper and to the liquid)
 
 > [!question] Example 5
 > On polar paper, with a nonpolar liquid climbing it, which travels farther: a polar dye or a nonpolar one? Find $R_f$ if a spot moves 3.0 cm and the liquid 5.0 cm.
@@ -1107,7 +1107,7 @@ Most of those meetings lead nowhere. But when $\mathrm{Ag^{+}}$ meets $\mathrm{C
 > Strong acids to know: HCl, HBr, HI, ______ , ______ and $\mathrm{HClO_{4}}$.
 
 > [!answer]- Check
-> **$\mathrm{Na^{+}}$, $\mathrm{K^{+}}$** (group 1), **$\mathrm{NH_{4}^{+}}$** and **$\mathrm{NO_{3}^{-}}$** · **$\mathrm{HNO_{3}}$**, **$\mathrm{H_{2}SO_{4}}$**
+> **$\mathrm{Na^{+}}$, $\mathrm{K^{+}}$** (group 1), **$\mathrm{NH_{4}^{+}}$** and **$\mathrm{NO_{3}^{-}}$**; **$\mathrm{HNO_{3}}$**, **$\mathrm{H_{2}SO_{4}}$**
 
 **Example 1 (worked).** $\mathrm{Pb(NO_{3})_{2}}$ and KI solutions are mixed.
 
@@ -1215,7 +1215,7 @@ Losing and gaining always happen together, because electrons can't just float ar
 > OIL RIG: oxidation is ______ electrons, reduction is ______ them. The oxidation number of an element by itself is ______ .
 
 > [!answer]- Check
-> **losing** · **gaining** · **$0$**
+> **losing**; **gaining**; **$0$**
 
 > [!key] Oxidation numbers
 > O is usually $-2$, H is $+1$ with nonmetals, a simple ion is its charge, and they add up to the total charge.
@@ -1350,7 +1350,7 @@ That's why you can't read a rate law off the balanced equation. You have to **me
 > [A] doubles and the rate stays the same: order ______ . The rate doubles: order ______ . It goes up 4 times: order ______ .
 
 > [!answer]- Check
-> **$0$** · **$1$** · **$2$**. You're solving $2^m$ $=$ the change in rate.
+> **$0$**; **$1$**; **$2$**. You're solving $2^m$ $=$ the change in rate.
 
 **Example 1 (worked).** Find the rate law for $\mathrm{A + B \to C}$.
 
@@ -1451,7 +1451,7 @@ In a gas, each molecule hits another billions of times a second. If every hit wo
 > A higher temperature: more collisions have energy above ______ . A higher concentration: collisions are more ______ . A catalyst: gives another path with a ______ Eₐ.
 
 > [!answer]- Check
-> **Eₐ** · **frequent** · **lower**
+> **Eₐ**; **frequent**; **lower**
 
 ## Reactions happen in steps
 
@@ -1779,7 +1779,7 @@ One is getting slower, the other faster. Sooner or later they're **equally fast*
 > K much bigger than 1: mostly ______ at equilibrium. K much smaller than 1: mostly ______ .
 
 > [!answer]- Check
-> **products** · **reactants**. K doesn't say how *fast* it happens.
+> **products**; **reactants**. K doesn't say how *fast* it happens.
 
 > [!question] Example 1
 > Write K for (a) $\mathrm{N_{2}\,(g) + 3H_{2}\,(g) \rightleftharpoons 2NH_{3}\,(g)}$ (b) $\mathrm{CaCO_{3}\,(s) \rightleftharpoons CaO\,(s) + CO_{2}\,(g)}$.
@@ -1994,7 +1994,7 @@ Water does this to itself a little: $\mathrm{H_{2}O + H_{2}O \rightleftharpoons 
 > [$\mathrm{H^{+}}$] can be 1 or 0.00000000000001. pH $= -\log$[$\mathrm{H^{+}}$] squeezes that into 0 to 14 by counting the zeros. **Each step is ten times.** And because of the minus sign, *more* acid is a *lower* number.
 
 > [!key] pH tools
-> **pH $= -\log$[$\mathrm{H^{+}}$]** · $[\mathrm{H^+}] = 10^{-\mathrm{pH}}$ · **pH + pOH $= 14$** · **$K_{a} \times K_{b} = K_{w}$** (for a pair)
+> **pH $= -\log$[$\mathrm{H^{+}}$]**; $[\mathrm{H^+}] = 10^{-\mathrm{pH}}$; **pH + pOH $= 14$**; **$K_{a} \times K_{b} = K_{w}$** (for a pair)
 
 > [!question] Example 1
 > Find the pH of (a) 0.010 M HCl (b) 0.010 M NaOH (c) 0.010 M $\mathrm{Ba(OH)_{2}}$.
@@ -2043,7 +2043,7 @@ So: **a strong acid leaves a base too weak to matter. A weak acid leaves a base 
 > $\mathrm{Cl^{-}}$ comes from HCl, a strong acid, so it does ______ . $\mathrm{F^{-}}$ comes from HF, a weak acid, so it takes $\mathrm{H^{+}}$ from water and leaves ______ .
 
 > [!answer]- Check
-> **nothing** · **$\mathrm{OH^{-}}$**: the solution is basic
+> **nothing**; **$\mathrm{OH^{-}}$**: the solution is basic
 
 **Example 1 (worked).** Is each solution acidic, basic or neutral?
 
@@ -2143,7 +2143,7 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
 > Strong acid + strong base: ______ . Weak acid + strong base: ______ . Weak base + strong acid: ______ .
 
 > [!answer]- Check
-> **$7$** (nothing left that reacts with water) · **above 7** ($\mathrm{A^{-}}$ is left) · **below 7** (the weak base's partner acid is left)
+> **$7$** (nothing left that reacts with water); **above 7** ($\mathrm{A^{-}}$ is left); **below 7** (the weak base's partner acid is left)
 
 > [!question] Example 1
 > Find the pH in that titration after 10.0 mL of base.
@@ -2352,7 +2352,7 @@ At the zinc side, atoms leave two electrons behind and swim off as $\mathrm{Zn^{
 > Oxidation happens at the ______ , reduction at the ______ . (Vowels together, consonants together.)
 
 > [!answer]- Check
-> **anode** · **cathode**
+> **anode**; **cathode**
 
 > [!key] Voltage
 > $E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$, both as *reduction* potentials from the table

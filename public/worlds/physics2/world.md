@@ -210,7 +210,7 @@ Now change one thing. **More molecules:** more hits. **Hotter:** they hit harder
 > Gas pressure comes from molecules ______ the walls.
 
 > [!answer]- Check
-> **kinetic energy**: $K_{\text{avg}} = \frac{3}{2}k_{\text{B}} T$ · **kelvins** (°$C + 273$) · **hitting**
+> **kinetic energy**: $K_{\text{avg}} = \frac{3}{2}k_{\text{B}} T$; **kelvins** (°$C + 273$); **hitting**
 
 > [!key] Ideal gas law
 > **$PV = nRT =$ Nk_B T**, with $P$ in Pa, $V$ in $m^{3}$, $T$ in $K$, $R = 8.31$
@@ -248,7 +248,7 @@ Why does heat go from hot to cold? Where they touch, fast molecules hit slow one
 > Through touching: ______ . Carried by a moving fluid: ______ . By light or infrared: ______ .
 
 > [!answer]- Check
-> **conduction** · **convection** · **radiation**
+> **conduction**; **convection**; **radiation**
 
 > [!key] Two equations
 > Warming up: **$Q = mc\Delta T$**
@@ -280,7 +280,7 @@ A gas's inner energy is a bank account. There are only two ways to change it: **
 > $\Delta U$ depends only on the change in ______ .
 
 > [!answer]- Check
-> **negative** · **positive** · **temperature**
+> **negative**; **positive**; **temperature**
 
 ![[pv-diagram.svg|The area under the path is the work]]
 
@@ -423,7 +423,7 @@ There are two kinds of charge, and people named them + and −. Like charges pus
 > Charging by touching gives the ______ sign. By induction, without touching: the ______ sign.
 
 > [!answer]- Check
-> **made**, **destroyed** · **$1.6 \times10^{-19} C$** · **same** · **opposite**
+> **made**, **destroyed**; **$1.6 \times10^{-19} C$**; **same**; **opposite**
 
 > [!key] Force and field
 > **$F = \frac{kq_{1}q_{2}}{r^{2}}$**, with $k = 9.0 \times10^{9}$
@@ -481,7 +481,7 @@ Positive charges "roll downhill", toward lower $V$. Negative ones are odd: they 
 > $U =$ ______ . Between flat plates, $V =$ ______ . Along an equipotential line, the field does ______ work. $E$ points from ______ $V$ to ______ $V$.
 
 > [!answer]- Check
-> **$qV$** · **Ed** · **no** · **high** · **low**
+> **$qV$**; **Ed**; **no**; **high**; **low**
 
 ![[equipotentials.svg|Field lines cross the equipotentials at right angles]]
 
@@ -515,7 +515,7 @@ Extra charges all repel each other, so they get as far apart as they can: onto t
 > Inside, $E =$ ______ . Extra charge sits on the ______ . The whole piece is at ______ potential.
 
 > [!answer]- Check
-> **$0$** · **outside surface** · **one**
+> **$0$**; **outside surface**; **one**
 
 ## What a capacitor is
 
@@ -632,7 +632,7 @@ The battery makes one end of the wire "higher" (in volts) than the other, so the
 > $I =$ ______ . $V =$ ______ . $R$ of a wire $=$ ______ . $P =$ ______ .
 
 > [!answer]- Check
-> **$\frac{\Delta Q}{\Delta t}$** · **$IR$** · **$\frac{\rho L}{A}$** · **IV $= I^{2}R = \frac{V^{2}}{R}$**
+> **$\frac{\Delta Q}{\Delta t}$**; **$IR$**; **$\frac{\rho L}{A}$**; **IV $= I^{2}R = \frac{V^{2}}{R}$**
 
 | | Series | Parallel |
 |---|---|---|
@@ -693,7 +693,7 @@ That's why the time constant is $R \times C$.
 > $\tau=$ ______ . After one $\tau$, it's ______ % full. A bigger $R$ makes it ______ .
 
 > [!answer]- Check
-> **$RC$** · **$63$** · **slower**
+> **$RC$**; **$63$**; **slower**
 
 **Example 1 (worked).** A 12 V battery and 2.0 Ω feed a 4.0 Ω resistor and a capacitor, side by side. Find the battery's current at first, and at the end.
 
@@ -819,7 +819,7 @@ A push that's always sideways can't speed you up or slow you down. It only turns
 > The force is always at a right angle to the motion, so it does no ______ . It bends paths, but never changes a charge's ______ .
 
 > [!answer]- Check
-> **work** · **speed**
+> **work**; **speed**
 
 **Example 1 (worked).** A proton moves east in a field pointing north. Which way is the force?
 
@@ -890,7 +890,7 @@ What counts is the *change in flux*: how many field lines go through the loop, a
 > Lenz's law: the induced current fights the ______ .
 
 > [!answer]- Check
-> **field**, **area**, **angle** · **change** in flux
+> **field**, **area**, **angle**; **change** in flux
 
 ![[lenz.svg|The loop fights the change, not the field]]
 
@@ -1018,7 +1018,7 @@ Picture a marching band walking at an angle from a road onto mud. The marchers o
 > Light in glass is ______ than in a vacuum: $n =$ ______ .
 
 > [!answer]- Check
-> **equals** · **normal** (the line straight out of the surface) · **slower** · **$\frac{c}{v}$**
+> **equals**; **normal** (the line straight out of the surface); **slower**; **$\frac{c}{v}$**
 
 > [!key] Snell's law
 > **$n_{1} \sin\theta_{1} = n_{2} \sin\theta_{2}$**
@@ -1082,7 +1082,7 @@ A **real** image is a place where light really meets, so you can catch it on pap
 > $d_{i}$ positive: the image is ______ and upside down. Negative: ______ and upright.
 
 > [!answer]- Check
-> **+** · **−** · **real** (light really goes there) · **virtual**
+> **+**; **−**; **real** (light really goes there); **virtual**
 
 ![[lens-rays.svg|Three rays that always work. Two are enough.]]
 
@@ -1206,7 +1206,7 @@ How fast? That depends on how quickly each bit can pull its neighbor along: tigh
 > In a transverse wave, the material moves ______ to the wave. In a longitudinal wave, like sound, it moves ______ it.
 
 > [!answer]- Check
-> **at a right angle** · **along**
+> **at a right angle**; **along**
 
 **Example 1 (worked).** Sound (340 m/s) at 170 Hz: $\lambda= \frac{340}{170} =$ **2.0 m**
 
@@ -1222,7 +1222,7 @@ How fast? That depends on how quickly each bit can pull its neighbor along: tigh
 > They add up, then pass through each other. Peak on peak: ______ . Peak on trough: ______ .
 
 > [!answer]- Check
-> **constructive** (bigger) · **destructive** (smaller, or nothing)
+> **constructive** (bigger); **destructive** (smaller, or nothing)
 
 ![[standing-waves.svg|Only whole numbers of half waves fit]]
 
@@ -1410,7 +1410,7 @@ Think of a vending machine that only takes a whole dollar. Fifty pennies one at 
 > On that graph, the slope is ______ for *every* metal. The cutoff frequency is ______ .
 
 > [!answer]- Check
-> **$h$** · **$\frac{\varphi}{h}$**
+> **$h$**; **$\frac{\varphi}{h}$**
 
 **Example 1 (worked).** Light of 310 nm hits a metal with $\varphi= 2.5$ eV.
 
@@ -1475,7 +1475,7 @@ Think of a vending machine that only takes a whole dollar. Fifty pennies one at 
 > In every reaction, two numbers are kept: the total ______ number (top) and the total ______ (bottom).
 
 > [!answer]- Check
-> **mass** (protons + neutrons) · **charge**
+> **mass** (protons + neutrons); **charge**
 
 | Decay | What comes out | Mass number | Charge |
 |---|---|---|---|
