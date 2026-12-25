@@ -13,7 +13,7 @@ import { bus } from '@/game/bus';
 import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT, biomeUnlockId, unlockId } from '@/lib/wallet';
 import { loadTownBiome, setBiomeWorld } from '@/lib/biome';
 import { saveExteriorOverride } from '@/lib/exteriorStore';
-import { markUndecorated } from '@/lib/townEdits';
+import { forgetTownEdits, markUndecorated } from '@/lib/townEdits';
 import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, unitsOf, worldFile, type Preset } from '@/lib/presets/worlds';
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
@@ -262,8 +262,69 @@ async function forgetPreset(preset: Preset, root: FileSystemDirectoryHandle) {
   }
 }
 
+// Everything in a player's copy, by path, and when each was last written.
+async function filesIn(dir: FileSystemDirectoryHandle, prefix = '', out = new Map<string, number>()): Promise<Map<string, number>> {
+  for await (const [name, handle] of (dir as any).entries() as AsyncIterable<[string, FileSystemHandle]>) {
+    const path = prefix ? `${prefix}/${name}` : name;
+    if (handle.kind === 'directory') await filesIn(handle as FileSystemDirectoryHandle, path, out);
+    else out.set(path, (await (handle as FileSystemFileHandle).getFile()).lastModified);
+  }
+  return out;
+}
+
+const OLD_NOTES = 'My Earlier Notes';
+
+// Brings a copy made before the notes were rewritten up to date. A note the player never touched
+// is replaced; one they changed or added is theirs, and stays as it is. Theirs are the files written
+// after the copy was made, and those an earlier update already found (listed in its marker).
+// Returns the units that are new to them.
+async function updatePreset(preset: Preset, stored: FileSystemDirectoryHandle, files: Record<string, string>, put: (path: string, data: string | Blob) => Promise<void>, pictures: (readonly [string, Blob | null])[]): Promise<string[]> {
+  const dir = escapedDir(stored, preset.name);
+  const marker = await (await stored.getFileHandle(COPIED)).getFile();
+  const kept = new Set<string>(((await marker.text()) || '').split('\n').filter(Boolean));
+  const had = await filesIn(dir);
+  had.delete(COPIED);
+  const mine = [...had.keys()].filter((path) => baseName(path) !== HOUSE_MARKER && (kept.has(path) || had.get(path)! > marker.lastModified));
+  const next = new Map<string, string | Blob>(Object.entries(files));
+  for (const [path, blob] of pictures) if (blob) next.set(path, blob);
+  const units = unitsOf(files);
+  const before = new Set([...had.keys()].map(parentOf));
+
+  const read = async (path: string) => {
+    let at = dir;
+    for (const seg of parentOf(path).split('/').filter(Boolean)) at = await at.getDirectoryHandle(seg);
+    return (await at.getFileHandle(baseName(path))).getFile();
+  };
+  // The player's own notes in a house that's gone get a house of their own.
+  const saved = new Map<string, Blob>();
+  for (const path of mine) saved.set(units.includes(parentOf(path)) || !before.has(parentOf(path)) ? path : `${preset.name}/${OLD_NOTES}/${baseName(path)}`, new Blob([await (await read(path)).arrayBuffer()]));
+
+  // New files first and the old ones after, so stopping halfway never loses anything.
+  for (const [path, data] of saved) await put(path, data);
+  for (const [path, data] of next) if (!saved.has(path)) await put(path, data);
+  for (const id of new Set([...units, ...[...saved.keys()].map(parentOf)])) await put(`${id}/${HOUSE_MARKER}`, '');
+  const wanted = new Set([...units, ...[...saved.keys()].map(parentOf)]);
+  for (const path of had.keys()) {
+    if (wanted.has(parentOf(path)) && (next.has(path) || saved.has(path) || baseName(path) === HOUSE_MARKER)) continue;
+    let at = dir;
+    for (const seg of parentOf(path).split('/').filter(Boolean)) at = await at.getDirectoryHandle(seg);
+    await at.removeEntry(baseName(path));
+  }
+  // Folders left with nothing in them, deepest first.
+  const folders = new Set([...before].flatMap((p) => p.split('/').map((_, i, all) => all.slice(0, i + 1).join('/'))));
+  for (const folder of [...folders].sort((x, y) => y.length - x.length)) {
+    if (!folder || [...wanted].some((w) => w === folder || w.startsWith(`${folder}/`))) continue;
+    let at = dir;
+    for (const seg of parentOf(folder).split('/').filter(Boolean)) at = await at.getDirectoryHandle(seg);
+    await at.removeEntry(baseName(folder)).catch(() => {});
+  }
+  await writeFile(await stored.getFileHandle(COPIED, { create: true }), [...saved.keys()].join('\n'));
+  return [...wanted].filter((id) => !before.has(id));
+}
+
 // Opens a ready-made world: a copy kept in the browser like "Your town", so notes can be edited
-// and added, and what's built stays. `restart` throws that copy away for a new one.
+// and added, and what's built stays. `restart` throws that copy away for a new one. A copy made
+// before the notes were rewritten is brought up to date as it opens.
 export async function openPreset(preset: Preset, restart = false): Promise<VaultHandle | null> {
   await testReset;
   const storage = navigator.storage as StorageManager & { getDirectory?: () => Promise<FileSystemDirectoryHandle> };
@@ -278,8 +339,14 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
     }
   };
   const fresh = restart || !(await copied());
+  const update = !fresh && presetOutdated(preset);
   // Downloaded before the old copy goes, so losing the connection never costs the player theirs.
-  const files = fresh ? notesOf(preset, await (await fetchWorldFile(preset, 'world.md')).text()) : {};
+  const files: Record<string, string> = fresh
+    ? notesOf(preset, await (await fetchWorldFile(preset, 'world.md')).text())
+    : update
+      ? // With no connection the copy just opens as it is, and is updated another time.
+        await fetchWorldFile(preset, 'world.md').then(async (res): Promise<Record<string, string>> => notesOf(preset, await res.text()), () => ({}))
+      : {};
   const pictures = await Promise.all(
     [...picturesOf(files)].map(async ([path, name]) => [path, await fetchWorldFile(preset, name).then((r) => r.blob(), () => null)] as const),
   );
@@ -292,12 +359,22 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
   const stored = await root.getDirectoryHandle(presetDir(preset), { create: true });
   const dir = escapedDir(stored, preset.name);
   const units = unitsOf(files);
+  let furnished = units;
+  const folder = async (path: string) => {
+    let at = dir;
+    for (const seg of path.split('/')) at = await at.getDirectoryHandle(seg, { create: true });
+    return at;
+  };
+  if (update && units.length > 0) {
+    const put = async (path: string, data: string | Blob) => writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), data);
+    furnished = await updatePreset(preset, stored, files, put, pictures);
+    try {
+      localStorage.setItem(versionKey(preset), String(WORLDS_VERSION));
+    } catch {
+      // Storage unavailable: it's brought up to date again next time.
+    }
+  }
   if (fresh) {
-    const folder = async (path: string) => {
-      let at = dir;
-      for (const seg of path.split('/')) at = await at.getDirectoryHandle(seg, { create: true });
-      return at;
-    };
     // The house marker lets a house be renamed, like one built in town.
     for (const id of units) await (await folder(id)).getFileHandle(HOUSE_MARKER, { create: true });
     await Promise.all(
@@ -321,13 +398,16 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
     key: presetKey(preset),
     grant: TOWN_GRANT,
     preset: {
-      fresh,
+      fresh: fresh || (update && furnished.length > 0),
       furnish: (fingerprint) => {
         units.forEach((id, n) => {
+          if (!furnished.includes(id)) return;
           const l = looks[n];
           saveExteriorOverride(fingerprint, id, l.variant, l.material, l.wall, l.roof);
           saveLayout(fingerprint, id, themedRoom(preset.rooms[n % preset.rooms.length]));
         });
+        // New houses in an older copy: the streets are laid out again around them.
+        if (update) forgetTownEdits(fingerprint);
         markUndecorated(fingerprint);
       },
       unlocks: [
@@ -373,7 +453,7 @@ async function copyDir(src: FileSystemDirectoryHandle, dst: FileSystemDirectoryH
   }
 }
 
-const parentOf = (path: string) => path.slice(0, path.lastIndexOf('/'));
+const parentOf = (path: string) => path.slice(0, Math.max(0, path.lastIndexOf('/')));
 const baseName = (path: string) => path.slice(path.lastIndexOf('/') + 1);
 
 // The path a house is renamed to: its region, the new name, and no clash with any other

@@ -129,9 +129,9 @@ export function presetByCode(code: string): Preset | undefined {
 export const HOME_CODE = 'HOME';
 export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
-// Raised when the worlds' notes are rewritten, so a player with an older copy is told there's a
-// newer one (they choose whether to start over for it).
-export const WORLDS_VERSION = 6;
+// Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
+// (lib/vault/open.ts), keeping any the player changed or added.
+export const WORLDS_VERSION = 7;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

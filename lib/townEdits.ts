@@ -137,6 +137,14 @@ export function loadTownEdits(fingerprint: string): TownEdits {
   }
 }
 
+export function forgetTownEdits(fingerprint: string): void {
+  try {
+    localStorage.removeItem(storageKey(fingerprint));
+  } catch {
+    // Storage unavailable: nothing was kept.
+  }
+}
+
 // A ready-made world whose town still has to be laid out and decorated, which takes the drawn
 // town (game/decorate.ts): done the first time it's shown.
 const undecoratedKey = (fingerprint: string) => `undecorated:${fingerprint}`;
