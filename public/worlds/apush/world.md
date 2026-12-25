@@ -219,389 +219,664 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
-=== Unit 1 Contact 1491-1607/Before and After Columbus
+=== Unit 1 Contact 1491-1607/Notes 1, Before Columbus
+**How to use these notes.** History isn't a list of dates. It's people making choices for reasons, and those choices causing the next thing. So after each part, try to say: *this happened because..., and it led to...* Then answer the question before you open the line under it.
+
+> [!question] Warm up
+> Imagine you must live off the land where you are right now. No shops. What would your life look like, and what would decide it?
+
+> [!answer]- Check
+> Mostly **water, weather, and what grows or runs around there**. It was the same for the first Americans.
+
 ![[periods.svg|Spend your time where the points are: periods 3 to 8]]
 
-## Native societies fit their land
+## Why societies were so different
 
-Never write "Native Americans were nomadic". They were many different peoples.
+There were hundreds of peoples, with different languages, religions and governments. The best way to understand them is to ask what each place *allowed*.
 
-| Region | People | Lived by |
-|---|---|---|
-| Southwest | Pueblo | **Maize** and irrigation, towns of adobe |
-| Great Plains, Great Basin | Ute, later Lakota | Hunting bison, moving |
-| Northeast, Mississippi valley | **Iroquois**, Cahokia | Farming and hunting, villages, a powerful league |
-| Northwest coast | Chinook | Salmon, large wooden houses |
+- **The Southwest is dry**, but has rivers. If you bring the water to the fields, you can grow **maize**. Digging canals takes many people, working together, staying in one place. So the **Pueblo** lived in permanent towns of adobe.
+- **The Great Plains** have grass that's hard to plow, and millions of bison. So people followed the herds, and lived in homes that they could carry.
+- **The Northeast** has forests, rain and rivers. People farmed in summer and hunted in winter. Good farmland caused wars between villages, and to stop them the **Iroquois** formed a league with rules for keeping the peace.
+- **The Northwest coast** has so much salmon that people could settle in big wooden houses *without farming at all*.
 
-**Maize** spread north from Mexico, and with it came settled towns and more complex societies.
+> [!why] Why does maize matter so much?
+> One seed gives hundreds, and it can be dried and stored. Once a village has food for the winter, not everyone has to look for food every day. Some can become builders, priests, traders or rulers. So as maize spread north from Mexico, **towns and social ranks came with it**. Cahokia, near today's St. Louis, had perhaps 10,000 to 20,000 people around 1100, more than London at the time.
 
-## Why Europe sailed
+> [!mistake] What's wrong?
+> "Before Columbus, Native Americans were nomads."
 
-**God, gold, glory.** New nations wanted wealth, faster routes to Asia, converts, and to beat each other. New tools: the caravel, the astrolabe, joint-stock companies.
+> [!answer]- Check
+> Some were, on the Plains. Most **farmed** and lived in villages. Say *which* people, and *why* they lived that way.
+
+> [!question] Try it
+> Explain how the environment shaped one society, in two sentences. Use "because" or "so".
+
+> [!answer]- Check
+> "The Southwest gets little rain, **so** the Pueblo built irrigation canals to grow maize. **Because** canals tie you to one place and need many hands, they lived in permanent towns with organized leadership."
+=== Unit 1 Contact 1491-1607/Notes 2, Why Europe Came, and What It Did
+> [!question] Warm up
+> China had bigger ships than Europe in 1400. Why was it Europeans who crossed the Atlantic?
+
+> [!answer]- Check
+> China was rich and got what it wanted at home. Europeans **wanted something they didn't have**: Asia's spices and silk, without paying the middlemen.
+
+## Pushes and tools
+
+Goods from Asia passed through many hands, and each took a profit. Whoever found a way around them would be rich. At the same time new kings in Spain and Portugal needed money and glory to prove themselves. Spain had just finished centuries of religious war (1492!), so spreading Christianity felt like the next step. *God, gold and glory* weren't three reasons. They were one package.
+
+They also now *could*: ships that sail against the wind, better compasses, and companies where many investors share the risk.
 
 ## The Columbian Exchange
 
-| To Europe | To the Americas |
-|---|---|
-| Maize, potatoes, tomatoes, tobacco | Wheat, sugar, horses, pigs, cattle, **smallpox** |
-| *Population grew. Money moved Europe from feudalism to capitalism.* | *Up to 90% died in many places. Horses changed Plains life.* |
+For at least 10,000 years, the two halves of the world had had nothing to do with each other. Then, in a few years, everything mixed.
 
-## Spain's empire
+> [!why] Why did Europeans' diseases kill so many Native people, and not the other way round?
+> Europeans had lived for thousands of years close to cows, pigs and chickens, which is where smallpox and measles came from. The survivors passed on some resistance, and most adults had had these diseases as children. In the Americas there were few farm animals, so **nobody had ever met these germs**. In many places up to 90% died, often *before* they ever saw a European.
 
-- **Encomienda:** the king gave settlers the labor of Native people
-- **Caste system:** rank by ancestry
-- **African slavery** began, as Native workers died
-- **Pueblo Revolt, 1680:** the Pueblo drove Spain out for 12 years. Afterwards Spain was more tolerant of their religion.
+That's the key to what followed. A few hundred Spaniards didn't beat millions by being braver. They came into societies that were falling apart from disease, and they found **allies**: peoples who hated the Aztecs and joined in.
 
-**Bartolomé de las Casas** argued Native people were human beings with rights. **Sepúlveda** argued they were natural slaves.
-=== Unit 1 Contact 1491-1607/Practice and Key Terms
-## Short answer: try it
+Going the other way, **potatoes and maize** gave Europe far more calories from each field. Its population grew. Silver from American mines paid for trade all over the world. So Europe got richer while the Americas emptied.
 
-a) Briefly describe ONE way Native societies adapted to their environment before 1491.
-b) Briefly explain ONE effect of the Columbian Exchange on Europe.
-c) Briefly explain ONE way Native Americans *adapted* to Europeans.
+## Spain's system, and why it changed
 
-**Good answers**
+Spain wanted silver and sugar, and that needs workers.
 
-a) "The Pueblo of the dry Southwest built **irrigation systems** to grow maize, which allowed them to live in permanent towns."
-b) "New crops such as the **potato** gave more calories per acre, *which* led to population growth."
-c) "The Lakota adopted the **horse** brought by the Spanish, *which let them* hunt bison more widely and build power on the Plains."
+1. First came the **encomienda**: the king "gave" settlers the labor of the people living there. In practice, slavery.
+2. Those workers died of disease and overwork. The priest **Las Casas** protested that they were human beings with souls.
+3. So Spain turned to **enslaved Africans**, who had some resistance to European diseases, and who were far from home and couldn't slip away to their families.
 
-> **From the 2025 graders:** many people answered questions like (c) with what *Europeans did* to Native people, or just "disease". Dying from smallpox isn't an adaptation. Moving, trading, allying, converting or rebelling **because of it** is.
+> [!question] Try it 1
+> Horses arrived with the Spanish. Explain how that changed life on the Plains.
+
+> [!answer]- Check
+> On a horse you can follow and kill bison far more easily, so peoples like the Lakota **moved onto the Plains, grew strong and rich, and fought over hunting grounds**. It's a good example of Native people *using* something new for their own ends.
+
+> [!question] Try it 2
+> In 1680 the Pueblo rose up and drove the Spanish out for 12 years. When Spain came back, it was more tolerant of Pueblo religion. What does that show?
+
+> [!answer]- Check
+> Native people weren't just victims. **Resistance changed what the empire did.**
+=== Unit 1 Contact 1491-1607/Practice
+On the exam, each part of a short answer is worth one point: **answer** it, **name** something specific, and **explain** how it proves your answer.
+
+> [!question] 1.
+> Briefly describe ONE way Native societies adapted to their environment before 1491.
+
+> [!answer]- Check
+> "The Pueblo of the dry Southwest built **irrigation systems** to grow maize, which allowed them to live in permanent towns."
+
+> [!question] 2.
+> Briefly explain ONE effect of the Columbian Exchange on Europe.
+
+> [!answer]- Check
+> "New crops such as the **potato** gave more calories per acre, *which* led to population growth."
+
+> [!question] 3.
+> Briefly explain ONE way Native Americans *adapted* to Europeans.
+
+> [!answer]- Check
+> "The Lakota adopted the **horse**, *which let them* hunt bison more widely and build power on the Plains."
+>
+> The 2025 graders saw many answers about what *Europeans did*, or just "disease". Dying isn't adapting. Moving, trading, allying or rebelling *because of it* is.
+
+> [!question] 4.
+> Las Casas said that Native people were rational humans. Sepúlveda said that they were natural slaves. Why did this argument matter to the king?
+
+> [!answer]- Check
+> If they were human beings with souls, Spain's right to rule rested on **converting** them, not enslaving them. It led to some protective laws, though they were hard to enforce an ocean away.
 
 ## Key terms
 
 - **Columbian Exchange:** movement of plants, animals, people and disease between the hemispheres after 1492
 - **Encomienda:** Spanish system granting colonists the labor of Native people
 - **Mestizo:** a person of Spanish and Native ancestry
-- **Joint-stock company:** investors pool money and share risk to fund a colony
+- **Joint-stock company:** investors pool money and share the risk of a colony
 - **Pueblo Revolt:** 1680 uprising that pushed the Spanish out of New Mexico for 12 years
-- **Maroons:** people who escaped slavery and formed their own communities
-=== Unit 2 Colonies 1607-1754/Comparing the Colonies
-Comparison is the skill for this unit.
+=== Unit 2 Colonies 1607-1754/Notes 1, Four Kinds of Colony
+> [!question] Warm up
+> One group moves to a new land with their families, to build a perfect church. Another sends young single men, to get rich quickly. How will the two places look after 50 years?
 
-| | Why they came | Economy | Society |
-|---|---|---|---|
-| **New England** | Puritans building a religious community | Small farms, fish, ships, trade | Families, towns, schools, town meetings |
-| **Middle** (NY, PA) | Profit, Quaker tolerance | Wheat, trade | The most diverse and tolerant |
-| **Chesapeake** (VA, MD) | Profit | **Tobacco** | Men first, few towns, servants and then slaves |
-| **Lower South, West Indies** | Profit | **Rice, sugar** | Enslaved majority, harsh slave codes |
+> [!answer]- Check
+> The first: **towns, schools, churches, lots of children**. The second: **scattered farms, few families, and a fight over workers**. You've just explained New England and Virginia.
 
-## Other empires
+## Two things decide it: why they came, and what grows there
 
-- **Spain:** conquest, missions, conversion
-- **France and the Netherlands:** few settlers, **trade and alliances**, marriages with Native people
-- **England:** many families who wanted **land**, so more conflict
+**New England.** Puritans came as families, to live by their faith. The soil is stony and the winters are long, so big plantations don't pay. People had small farms near a town, fished and built ships. Since everyone should read the Bible, they wanted schools. Since the church ran on its members' decisions, so did the town meeting. The cold also kept malaria away, so people lived long, and families grew.
 
-## From servants to slavery
+**The Chesapeake (Virginia, Maryland).** A company sent men to make money. **Tobacco** paid, but it ruins the soil in a few years, so everyone wanted more land, along the rivers. So there were few towns. The swamps were deadly, and there were six men for each woman, so for decades there were few families.
 
-1. Early Virginia used **indentured servants**, mostly poor English people who worked 4 to 7 years for their passage
-2. **Bacon's Rebellion (1676):** poor frontier men, many former servants, burned Jamestown. They were angry that the governor wouldn't fight Native Americans.
-3. Elites wanted workers who could be controlled forever. Fewer English came, and more Africans were available.
-4. **Slave codes** made slavery permanent, inherited and based on race
+**The Middle colonies (New York, Pennsylvania).** Good soil for wheat, good harbors. William Penn was a Quaker, and Quakers believe there's something of God in everyone. So he welcomed all kinds of people. It became the most mixed place in the colonies.
 
-**Resistance:** working slowly, breaking tools, keeping languages and religion, running away, and open revolt such as **Stono (1739)**.
-=== Unit 2 Colonies 1607-1754/Ideas, Trade and Self-Rule
-## Atlantic trade
+**The Lower South and the West Indies.** **Rice and sugar** make fortunes, but it's terrible, killing work. Owners used enslaved people almost from the start, and they soon were the majority. Outnumbered masters are frightened masters, so the laws were the cruelest.
 
-Colonies sent raw materials, England sent goods, and West Africans were forced across the **Middle Passage**. **Mercantilism:** colonies exist to make the mother country rich. The **Navigation Acts** said they could trade only through England.
+> [!why] Why did the French and Dutch get along better with Native people?
+> They wanted **furs**, and Native hunters had them. A few traders need friends and partners. English families wanted **land**, and you can't share a field that you've fenced in. Different goals, different relations.
 
-England hardly enforced it. That's **salutary neglect**, and it's why colonists got used to running themselves.
+> [!question] Try it
+> *Compare the development of New England and the Chesapeake, 1607 to 1700.* Write a thesis with "although" and "because".
 
-## Growing self-government
+> [!answer]- Check
+> "**Although** both regions were settled by the English and lived mainly by farming, they developed very different societies **because** New England was settled by Puritan families seeking a religious community in a healthy climate, **while** the Chesapeake was settled by single men seeking profit from tobacco, which led to scattered plantations and a labor system based first on servitude and then on slavery."
+=== Unit 2 Colonies 1607-1754/Notes 2, How Slavery Took Over
+> [!question] Warm up
+> In 1650, most field workers in Virginia were white. By 1700, most were enslaved Africans. What changed?
 
-- **Virginia House of Burgesses (1619):** first elected assembly
-- **Mayflower Compact (1620)**
-- **New England town meetings**
-- Assemblies controlled **taxes**, so when Parliament began taxing in 1765, it felt like theft
+> [!answer]- Check
+> Not opinions first, but **supply, cost and fear**. Read on.
 
-## Two movements that connected the colonies
+## A story in four steps
 
-| | Enlightenment | First Great Awakening (1730s-40s) |
-|---|---|---|
-| Says | Use reason. People have natural rights. | Feel your faith. Anyone can be saved. |
-| Who | Locke, Franklin | Edwards, Whitefield |
-| Effect | Question kings | **Question authority**, new churches, a shared American experience |
+1. **Early on, servants were a better deal.** A poor English person worked 4 to 7 years to pay for the passage. Workers died so fast that paying more for someone's whole *life* made no sense.
+2. **Then people lived longer.** Servants survived, became free, and wanted land. But the good land was taken. So there was a growing crowd of poor, angry, armed young men on the frontier.
+3. **Bacon's Rebellion, 1676.** They wanted the governor to drive Native people off the land. He refused, so they marched on Jamestown and burned it, white servants and Black workers *together*. The planters never forgot that sight.
+4. **The turn.** At the same time fewer English people were coming, because wages at home had gone up, and slave ships were bringing more Africans. An enslaved worker would never become free, never ask for land, and, being Black, could be told apart at sight. So planters chose slavery, and passed **slave codes** that made it permanent, inherited from the mother, and based on *race*.
 
-## Practice: comparison
+> [!why] Why did race become so important in the law?
+> It **divided** people who might have joined together. A poor white man now had something that no Black man could have. He'd rather side with the rich planter than with the Black worker beside him. That idea outlived slavery by a century.
 
-*Compare the development of society in New England and the Chesapeake from 1607 to 1700.*
+**Resistance never stopped.** People worked slowly, broke tools, kept their songs, stories and faith, ran away, and sometimes fought, as at **Stono** in South Carolina in 1739. After each revolt, the laws got harsher.
 
-> **Thesis:** "**Although** both regions were settled by the English and relied on farming, they developed very different societies **because** New England was settled by Puritan families seeking a religious community in a healthy climate, **while** the Chesapeake was settled by single men seeking profit from tobacco, which led to scattered plantations and a labor system based on servitude and then slavery."
+> [!question] Try it
+> Explain ONE cause of the shift from servants to slaves, in the form: answer, evidence, explanation.
+
+> [!answer]- Check
+> "One cause was planters' **fear of freed servants**. In Bacon's Rebellion of 1676, former servants burned Jamestown, **so** planters turned to workers who would never be freed and could never demand land."
+=== Unit 2 Colonies 1607-1754/Notes 3, Trade, Ideas and Self-Rule
+> [!question] Warm up
+> Your parents have a strict bedtime rule, but for years they never check. One night they suddenly do. How do you feel?
+
+> [!answer]- Check
+> **Robbed of a right**, though it was only a rule that nobody enforced. Remember that feeling. It explains 1765.
+
+## Rules that nobody enforced
+
+Britain believed in **mercantilism**: there's only so much wealth in the world, so a country must sell more than it buys. Colonies are there to send cheap raw materials and buy finished goods. So the **Navigation Acts** said that colonists could trade only through England.
+
+But England was far away and busy with wars. Smuggling was easy, and the colonies were making money anyway. So officials looked the other way. That's **salutary neglect**.
+
+> [!why] Why did that matter so much later?
+> For three generations, colonists *in practice* ran themselves. Their own elected assemblies (Virginia's from 1619) set the taxes. By 1750, they didn't see that as a favor from the king, but as their **right as Englishmen**.
+
+## Two movements that taught people to question
+
+**The Enlightenment** came from books. John Locke wrote that people are born with rights, and agree to have a government so that it will protect them. If it doesn't, they may change it.
+
+**The Great Awakening** (1730s and 40s) came from preachers like George Whitefield, who drew thousands into open fields. His message: God speaks to *you*, a farmer or a servant, and you don't need a learned minister to tell you what's true.
+
+One spoke to the head, the other to the heart. But both said: **judge for yourself.** Both also crossed colony borders. For the first time, someone in Georgia and someone in Boston had heard the same sermon.
+
+> [!question] Try it
+> Explain how the Great Awakening could help prepare a *political* revolution, though it was about religion.
+
+> [!answer]- Check
+> People who had learned to **reject a minister's authority**, and to choose their own church, found it easier to reject a king's. It was also the first experience that **all the colonies shared**.
+=== Unit 2 Colonies 1607-1754/Practice
+> [!question] 1.
+> Explain ONE difference between Spanish and English relations with Native people.
+
+> [!answer]- Check
+> "The Spanish wanted **labor and converts**, so they tried to bring Native people *into* their society at the bottom. The English mostly wanted **land**, so they pushed them *out*."
+
+> [!question] 2.
+> Explain ONE way that geography shaped the economy of the Middle colonies.
+
+> [!answer]- Check
+> "Fertile soil and a moderate climate suited **wheat**, and deep harbors like Philadelphia let farmers export it, *which* made the region the 'breadbasket' of the colonies."
+
+> [!question] 3.
+> Explain ONE way that enslaved people resisted, other than revolt.
+
+> [!answer]- Check
+> "They kept **African traditions** in music, food and religion, *which* preserved an identity that owners tried to erase."
+
+> [!question] 4. Change over time
+> What changed in Chesapeake labor from 1607 to 1750, and what stayed the same?
+
+> [!answer]- Check
+> Changed: from **temporary servants** to **lifelong slaves**. The same: planters always needed **many unfree workers** for tobacco.
 
 ## Key terms
 
 - **Salutary neglect:** Britain's loose enforcement of colonial laws before 1763
 - **Mercantilism:** the idea that colonies exist to enrich the mother country
 - **Headright system:** land given for each person brought to the colony
-- **Metacom's War:** 1675-76, Native peoples against New England settlers, also called King Philip's War
-- **Halfway Covenant:** partial church membership for children of Puritans who hadn't been "saved"
-=== Unit 3 Revolution 1754-1800/The Road to Independence
+- **Metacom's War:** 1675-76, Native peoples against New England settlers
+- **Slave codes:** laws making slavery permanent, inherited and based on race
+- **Great Awakening:** religious revival that crossed the colonies and weakened old authority
+=== Unit 3 Revolution 1754-1800/Notes 1, Why the Colonies Broke Away
+> [!question] Warm up
+> In 1763 most colonists were proud to be British. Thirteen years later they were at war with Britain. What could do that?
+
+> [!answer]- Check
+> Not one tax. A **chain of action and reaction**, in which each side thought that the other had started it.
+
+## 1763: the bill arrives
+
+Britain won the **French and Indian War** and drove France out of North America. That had two results that nobody planned:
+
+- Britain was deep in **debt**. The war had been fought partly to protect the colonists, who paid very low taxes. In London it seemed only fair that they should pay a share.
+- The colonists **no longer needed protection** from the French. So they needed Britain less, just as Britain began to ask for more.
+
 ![[road.svg|Tell it as cause and effect, not as a list]]
 
-## Why 1763 is the turning point
+First the king forbade settling west of the Appalachians (**Proclamation of 1763**), to avoid paying for another war with Native nations. Colonists who'd fought for that very land were furious. Then came the **Stamp Act (1765)**: a tax on paper, voted by Parliament.
 
-Britain won the **French and Indian War** (1754-63), and a huge debt. So it ended salutary neglect:
+> [!why] Why such anger about a small tax?
+> It wasn't about the money. For 150 years only their *own assemblies* had taxed them. If Parliament could take one penny without asking them, it could take everything. "**No taxation without representation**" meant: *where does it stop?*
 
-- **Proclamation Line (1763):** no settling past the Appalachians
-- **Stamp Act (1765):** first *direct* tax. "**No taxation without representation**."
-- **Townshend Acts, Tea Act, Coercive ("Intolerable") Acts**
+Then follow the steps. Britain taxes. Colonists boycott. Britain takes the tax back, but says that it has the right. It taxes other things. Troops come to Boston, and in 1770 frightened soldiers shoot into a crowd. In 1773 colonists throw tea into the harbor. Britain closes the harbor and takes away Massachusetts's self-government (the **"Intolerable" Acts**). That was the mistake. Until then it was Boston's quarrel. Now every colony thought: *we could be next.*
 
 ![[bitter-draught.jpg|1774: Britain forces tea down America's throat. Who drew it, and what do they want you to feel?]]
 
-> **HIPP this cartoon.** **Purpose:** to make colonists furious at the Coercive Acts by showing America as a helpless woman being attacked. **So what?** It shows how Patriots used images to unite people who might have accepted a tax on tea.
+> [!question] Try it. Read the source
+> Choose one: who's it for, what's its purpose, whose view is it? Then say *why that matters*.
+
+> [!answer]- Check
+> "Its **purpose** is to make colonists furious, by showing America as a helpless woman being attacked. *That matters because* it shows how Patriots used images to unite people who might otherwise have accepted a tax on tea."
 
 ![[tea-party.jpg|This famous picture was printed in 1846. A source made 70 years later tells you about memory, not only the event.]]
 
-## Ideas
+## From rights to independence
 
-- **Common Sense** (Paine, January 1776): plain words, why should an island rule a continent?
-- **Declaration of Independence:** natural rights, consent of the governed, straight from Locke
+Even after fighting began in 1775, most wanted peace with the king. Then Thomas Paine's **Common Sense** said, in words that any farmer could read, that being ruled by a king at all was silly, and that an island shouldn't rule a continent. It sold more than 100,000 copies in months. Suddenly, people could *say* it.
+
+The **Declaration of Independence** is Locke's argument, step by step: people have rights → governments are there to protect them → this king has broken that trust (a long list) → so we may leave.
 
 ![[declaration.jpg|The committee presents its draft, painted by John Trumbull in 1819, more than 40 years later]]
 
-## Who won, and how?
+> [!why] How could farmers beat the strongest army in the world?
+> They didn't have to beat it. They had to **not lose**, until Britain got tired of paying. Washington kept his army alive. After the win at **Saratoga (1777)**, France saw a chance to hurt its old enemy and sent ships, money and men. Without that, it would probably have failed.
+=== Unit 3 Revolution 1754-1800/Notes 2, Building a Government
+> [!question] Warm up
+> You've just fought a war against a government that was too strong. What kind will you build?
 
-Strengths: home ground, Washington's leadership, **French alliance after Saratoga (1777)**. Not everyone was a Patriot: about a fifth were Loyalists. Many Native nations and enslaved people sided with Britain, which offered freedom.
-=== Unit 3 Revolution 1754-1800/Building a Government
-## Articles of Confederation (1781-89)
+> [!answer]- Check
+> One that's **too weak**. And that's just what happened.
 
-Weak **on purpose**, because they'd just fought a king.
+## First try: weak on purpose
 
-| Couldn't | Could |
-|---|---|
-| Tax | Win the war |
-| Raise an army easily | Make peace |
-| Control trade | **Northwest Ordinance (1787):** how land becomes a state, and **no slavery** there |
+Under the **Articles of Confederation**, Congress couldn't tax, couldn't regulate trade, and needed nine of the thirteen states for anything important. It could ask for money. The states often said no.
 
-**Shays' Rebellion (1786-87):** Massachusetts farmers in debt rose up, and Congress couldn't respond. It scared leaders into the Constitutional Convention.
+It did one great thing: the **Northwest Ordinance (1787)** let new lands become *equal states*, not colonies, and banned slavery there.
 
-## The Constitution's compromises
+Then came **Shays' Rebellion**. In Massachusetts, farmers who had fought in the war and never been properly paid were losing their farms over debts. They closed the courts with guns. Congress could do *nothing*: it had no money and no army. Wealthy men were terrified. Within months they met in Philadelphia.
 
-- **Great Compromise:** House by population, Senate equal
-- **Three-Fifths:** enslaved people counted as 3/5 for seats and taxes
-- **Slave trade** couldn't be banned before 1808
-- **Electoral College**
+## Second try: strong, but tied down
 
-**Federalists** (Hamilton, Madison) wanted it. **Anti-Federalists** (Henry, Mason) feared a strong center and got the **Bill of Rights**.
+The puzzle was how to make a government strong enough to act, but not strong enough to become a tyrant. The answer was to **split the power** between nation and states, and among three branches that watch each other.
 
-## The first parties
+Every hard question was settled by a trade:
 
-| | Federalists | Democratic-Republicans |
-|---|---|---|
-| Leader | **Hamilton** | **Jefferson** |
-| Want | Strong central government, bank, industry | States' rights, farmers |
-| Constitution | Loose reading | Strict reading |
-| Friend | Britain | France |
+- **Big states or small?** One house by population, one with two votes each: the **Great Compromise**.
+- **Do enslaved people count?** The South wanted them counted for seats in Congress, though it called them property. The deal: three-fifths. It gave slave states *extra* power for 70 years.
+- **The slave trade?** Not to be touched for 20 years.
 
-**Hamilton's plan:** pay all debts, a national bank, tariffs. **Whiskey Rebellion (1794):** this time Washington sent an army. Compare with Shays!
+> [!why] Why didn't they end slavery right then?
+> Some hated it, and said so. But Georgia and South Carolina would have walked out, and the others wanted a union more than they wanted justice. So the conflict was *postponed*, and it grew.
 
-- **Washington's Farewell:** avoid parties and permanent alliances
-- **Alien and Sedition Acts (1798)** → **Virginia and Kentucky Resolutions:** states can judge laws (later: nullification)
+**Federalists** wanted the new Constitution. **Anti-Federalists** asked: where are our rights written down? To win them over, the **Bill of Rights** was added.
 
-## Limits of liberty
+> [!question] Try it 1
+> Shays' Rebellion (1787) and the Whiskey Rebellion (1794) were both about angry farmers. What was different?
 
-- **Republican Motherhood:** women should be educated to raise good citizens. A reason for education, but still no vote.
-- Northern states slowly ended slavery. In the South it grew.
-=== Unit 3 Revolution 1754-1800/Two Historians and Practice
-The first short-answer question gives you **two historians who disagree**. In 2025 it was about who had power in the early republic.
+> [!answer]- Check
+> In 1787, the government **couldn't act**. In 1794 Washington led **13,000 men** out, and it was over. That shows what the Constitution had changed.
 
-> **Historian A:** The Revolution opened politics to ordinary men who'd been shut out.
->
-> **Historian B:** Wealthy leaders designed a government to keep ordinary people out.
+## Why there were parties, when everyone hated them
 
-*a) One difference. b) Evidence for A. c) Evidence for B.*
+Washington warned against parties. But his two closest men disagreed about the future.
 
-**Good answers**
+- **Hamilton** saw a nation of banks and factories, like Britain. So he wanted the government to pay everyone's debts (so that rich men would care whether it survived), start a bank and protect industry. The Constitution doesn't mention a bank, but it says "necessary and proper".
+- **Jefferson** saw a nation of free farmers. Bankers and factory workers depend on others, and a man who depends on others can't vote freely. If the Constitution doesn't say it, the government may not do it.
 
-a) "A argues that the Revolution **expanded** ordinary people's political power, **while** B argues that elites **limited** it."
-*(Both sides, one sentence, with "while".)*
-b) "Many states lowered **property requirements** for voting after 1776, *which supports A because* more common men could take part."
-c) "The Constitution had senators chosen by **state legislatures** and used an Electoral College, *which supports B because* it kept voters a step away from power."
+It isn't only about a bank. **How strong should the federal government be?** You'll meet that question in every unit from here to today.
 
-The evidence must be **from the period** and **not from the passage**. Then finish with "this supports... because...".
+> [!question] Try it 2
+> *To what extent did the Revolution change American society by 1800?* List two things that changed and two that didn't, then write a thesis.
 
-## Essay practice
+> [!answer]- Check
+> Changed: no king, northern states began ending slavery, religious freedom (Virginia, 1786). Not: slavery in the South, no votes for women, Native land taken.
+> "**While** the Revolution transformed political ideas and led northern states to begin ending slavery, it changed society only to a limited extent, **because** property, race and gender still decided who held power."
+=== Unit 3 Revolution 1754-1800/Practice
+> [!question] 1.
+> Explain ONE way the outcome of the French and Indian War led to conflict between Britain and the colonies.
 
-*Evaluate the extent to which the American Revolution changed American society from 1754 to 1800.*
+> [!answer]- Check
+> "Britain was left with a large **war debt**, *so* Parliament began to tax the colonists directly, for example with the Stamp Act, which they saw as a violation of their rights."
 
-- **Changed:** no king, new state constitutions, northern emancipation, religious freedom (Virginia Statute, 1786), Republican Motherhood
-- **Stayed:** slavery in the South, property rules, women couldn't vote, Native land taken
-- **Thesis:** "While the Revolution transformed political *ideas* and led northern states to begin ending slavery, it changed society only to a limited extent, because property, race and gender still decided who held power."
+> [!question] 2.
+> Explain ONE weakness of the Articles, with evidence.
+
+> [!answer]- Check
+> "Congress had **no power to tax**, *so* it couldn't pay soldiers or raise an army against Shays' Rebellion."
+
+> [!question] 3. Two historians
+> Historian A: "The Revolution opened politics to ordinary men." Historian B: "Wealthy leaders designed a government to keep ordinary people out." (a) Give the main difference. (b) Give evidence for A. (c) Give evidence for B.
+
+> [!answer]- Check
+> (a) "A argues that it **expanded** ordinary people's power, **while** B argues that elites **limited** it."
+> (b) "Many states lowered **property requirements** for voting after 1776, *which supports A because* more common men could take part."
+> (c) "Senators were chosen by **state legislatures**, not by the people, *which supports B because* it kept voters a step away from power."
+
+> [!question] 4.
+> Why did many enslaved people and Native nations side with Britain?
+
+> [!answer]- Check
+> Britain **offered freedom** to people enslaved by Patriots, and had tried to **stop settlers** from moving west. For them, American liberty was a threat.
 
 ## Key terms
 
 - **Republicanism:** government by elected representatives, with virtuous citizens and no king
 - **Federalism:** power shared between national and state governments
-- **Judicial review:** courts can strike down laws, from Marbury v. Madison in 1803
-- **Nullification:** the claim that a state can cancel a federal law
-- **Pinckney's Treaty:** 1795, Spain gave the US use of the Mississippi and New Orleans
-=== Unit 4 Democracy 1800-1848/Jefferson to Jackson
-## Jefferson
+- **Republican Motherhood:** the idea that women should be educated so they could raise good citizens
+- **Alien and Sedition Acts:** 1798 laws against immigrants and critics of the government
+- **Nullification:** the claim that a state can cancel a federal law, from the Kentucky Resolutions
+- **Washington's Farewell Address:** avoid parties and permanent alliances
+=== Unit 3 Revolution 1754-1800/Quiz, 9 Points
+**20 minutes. Notes closed.** Two or three sentences for each part. A point needs something *named* and a *because* or *so*.
 
-The **Election of 1800** passed power peacefully from one party to the other. He believed in small government, then bought **Louisiana (1803)**, doubling the country with no clear power to do so. *Good example of ideas meeting reality.*
+> [!question] 1.
+> (a) Describe ONE British policy after 1763. (b) Explain why colonists opposed it. (c) Explain ONE effect of their opposition.
 
-**Marshall Court:** strengthened the national government. **Marbury** (judicial review), **McCulloch v. Maryland** (states can't tax the national bank), **Gibbons v. Ogden** (Congress controls trade between states).
+> [!answer]- Solutions
+> (a) 1 point: such as the **Stamp Act**, a direct tax on printed paper. (b) 1 point: they had no representatives in Parliament, so it broke their right to be taxed only by their own assemblies. (c) 1 point: boycotts hurt British merchants, so Parliament repealed it in 1766
 
-## War of 1812 and after
+> [!question] 2.
+> (a) Describe Hamilton's financial plan. (b) Explain why Jefferson objected. (c) Explain ONE long-term effect of their disagreement.
 
-Causes: British seizing sailors, trade limits, frontier war. Effects: national pride, more factories, the Federalist party dies.
+> [!answer]- Solutions
+> (a) 1 point: the federal government pays state debts and founds a national bank. (b) 1 point: the Constitution doesn't give that power, and it favored rich northerners. (c) 1 point: the **first two parties** formed around it
 
-- **American System (Clay):** bank, tariffs, roads and canals
-- **Missouri Compromise (1820):** Missouri slave, Maine free, line at 36°30′
-- **Monroe Doctrine (1823):** Europe, stay out of the Americas
+> [!question] 3.
+> (a) Name ONE compromise in the Constitution. (b) Explain which problem it solved. (c) Explain ONE problem that it left for later.
 
-## Jackson and the "common man"
+> [!answer]- Solutions
+> (a) 1 point: such as the **Three-Fifths Compromise**. (b) 1 point: how to count enslaved people for representation. (c) 1 point: it kept slavery in place and gave the South extra power, so the conflict grew until the Civil War
 
-By 1828 nearly all **white men** could vote, whatever their property.
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** retell 1763 to 1776 aloud as a chain: "so Britain..., so the colonists...".
+=== Unit 4 Democracy 1800-1848/Notes 1, A Bigger Country, a Louder Democracy
+> [!question] Warm up
+> A leader promises small government. Then someone offers him half a continent, cheap. The Constitution says nothing about buying land. What would you do?
 
-| | Democrats | Whigs |
-|---|---|---|
-| Leader | Jackson | Clay |
-| Want | Small government, states' rights, no bank | Bank, tariffs, federal help for business |
+> [!answer]- Check
+> Jefferson **bought it**. Ideas are easier to keep in opposition than in office.
 
-- **Spoils system**
-- **Nullification crisis (1832-33):** South Carolina rejects a tariff. Jackson threatens force.
-- **Bank War:** he kills the national bank → Panic of 1837
-- **Indian Removal Act (1830):** *Worcester v. Georgia* said Georgia couldn't take Cherokee land. It happened anyway.
+## Jefferson, and ideas meeting reality
+
+In 1800, for the first time, one party handed power to its enemies without a shot. That was new in the world.
+
+Jefferson wanted a small government and strict reading of the Constitution. But Napoleon needed money, and a slave revolt in **Haiti** had ruined his plans for America. So in 1803 he offered all of **Louisiana** for $15 million. Jefferson doubled the country and swallowed his doubts.
+
+Meanwhile John **Marshall** ran the Supreme Court for 34 years, and in case after case made the *national* government stronger. *Marbury* (1803): the Court may strike down laws. *McCulloch* (1819): a state can't tax the national bank, because "the power to tax is the power to destroy".
+
+## The War of 1812, and why it felt like a victory
+
+Britain was stopping American ships and forcing their sailors into its navy, and helping Native nations in the West. The war itself was a draw. But the country came out proud, and with new **factories**, because the war had cut off British goods. The Federalists had opposed it and looked like traitors. Their party died.
+
+**The question that wouldn't go away.** In 1820 Missouri wanted to join as a slave state, which would have upset the balance in the Senate. The **Missouri Compromise**: Missouri slave, Maine free, and a line across the West. Jefferson, now old, wrote that it frightened him "like a fire bell in the night". He was right.
+
+## Why Jackson?
+
+New western states had no old elite, so they let **all white men** vote, not just owners of property. Others had to follow. Now politicians needed crowds, so there were parades, songs and slogans. By 1840, 80% of voters turned out.
+
+Andrew Jackson was made for this: an orphan, a war hero, a man who seemed to hate the same people his voters hated. He saw himself as the one person elected by *everyone*, so he used the president's power as nobody had before.
+
+- **The Bank.** He thought that it served the rich, so he destroyed it. Without it, wild lending led to the crash of 1837.
+- **Nullification.** South Carolina declared a tariff void. Jackson, though a states' rights man, threatened to send the army.
+- **Indian Removal.** Cotton had made Cherokee land precious. The Cherokee had a written constitution, farms and a newspaper, and won in the Supreme Court (*Worcester v. Georgia*). Georgia ignored it, and Jackson let it. In 1838, soldiers marched them west. About 4000 died.
 
 ![[trail-map.png|Routes of removal, 1830s. About 4,000 Cherokee died.]]
 
-> **Complexity:** "The same years that widened democracy for white men saw it closed to free Black men in several states, and Native nations driven from their homes."
-=== Unit 4 Democracy 1800-1848/Market Revolution and Reform
-## The Market Revolution
+> [!why] How could the same man stand for democracy and for this?
+> For Jackson's voters, "the people" meant *white men*. More democracy for them meant more pressure to give them land, and it was someone else's land. So the two weren't a contradiction. **One caused the other.** Explain that, and you're close to the complexity point.
 
-People stopped making things for themselves and started **buying and selling**.
+> [!question] Try it
+> The Whigs called him "King Andrew". Name what they feared, and one piece of evidence.
 
-- **Transport:** Erie Canal (1825), steamboats, railroads
-- **Technology:** cotton gin, interchangeable parts, telegraph
-- **Work:** the **Lowell system** hired young farm women in factories
+> [!answer]- Check
+> That the president was getting **too much power**. He vetoed more bills than all presidents before him together, such as the Bank's.
+=== Unit 4 Democracy 1800-1848/Notes 2, The Market Revolution
+> [!question] Warm up
+> Your grandmother made her own bread, clothes and soap. You buy them. What do you gain, and what do you depend on?
 
-**Effects by region**
+> [!answer]- Check
+> You gain time and choice. You depend on **a job, prices and strangers far away**. That change happened in America between 1815 and 1850.
 
-| North | South | West |
-|---|---|---|
-| Factories, cities, wages | Cotton and slavery grow | Sells food to the North |
+## Roads first, everything else after
 
-Irish (famine) and German immigrants arrive, and **nativists** (Know-Nothings) object. A new middle class believes in **separate spheres**: men at work, women at home (**cult of domesticity**).
+In 1815 it cost as much to move a ton of goods 30 miles over land as to ship it across the Atlantic. So a farmer in Ohio grew only what his family ate. What would be the point of more?
+
+The **Erie Canal (1825)** cut the cost by more than nine tenths. Now that farmer could sell wheat in New York, and buy cloth from there. So he grew *only* wheat, and stopped making cloth. Multiply that by a million families, and you have the **Market Revolution**.
+
+- **The North:** factories need workers who are paid by the hour. In **Lowell**, that was young farm women. For the first time they had their own money, along with a bell that told them when to wake up.
+- **The West:** sells food to the North, and is tied to it by canals and rails
+- **The South:** sells cotton to the North's and Britain's mills
+
+> [!why] Why did the South *not* build factories?
+> Cotton paid better than anything else. The gin (1793) cleaned it fifty times faster than hands, so the bottleneck was now *picking*. So planters put every dollar into **land and enslaved people**. From 1790 to 1860, slavery grew from 0.7 to nearly 4 million. An invention that saved labor made slavery *grow*.
 
 ![[slavery.svg|The gin made cotton cheap to clean, so planters wanted more land and more people to work it]]
 
-## Second Great Awakening → Reform
+So the same revolution pulled the sections apart. The North and West grew together. The South became richer and more different.
 
-Preachers like **Finney** taught that people can choose to be saved, and can perfect society. *That belief is the cause of all these:*
+**New people.** Potatoes rotted in Ireland, and over a million starving Irish came in the 1840s. They were poor and Catholic and took the lowest jobs. Those who already had those jobs blamed them: **nativism**.
 
-| Movement | People | Did |
-|---|---|---|
-| **Abolition** | Garrison (*The Liberator*), Frederick Douglass, the Grimké sisters | Demanded an end now |
-| **Women's rights** | Stanton, Mott | **Seneca Falls, 1848**: "all men *and women* are created equal" |
-| **Temperance** | | Cut drinking by half |
-| **Education** | Horace Mann | Public schools |
-| **Prisons, asylums** | Dorothea Dix | Humane treatment |
-| **Utopias** | Brook Farm, Shakers, Mormons | Built new societies |
+**New families.** When work left the home, men went out to earn, and middle-class women were told that their place was the home, as its moral heart: the **cult of domesticity**. Remember it. Women will use exactly that idea to demand a say in public morals.
 
-## Resistance to slavery
+> [!question] Try it
+> Explain ONE effect of the Market Revolution on women.
 
-**Nat Turner (1831)** → Southern states ban teaching enslaved people to read. Southerners began calling slavery a "**positive good**".
+> [!answer]- Check
+> "Young farm women could earn **wages** in mills such as Lowell, *which gave them* some independence, though with long hours and strict rules."
+=== Unit 4 Democracy 1800-1848/Notes 3, The Age of Reform
+> [!question] Warm up
+> If you believed that people are born sinful and God has already chosen who's saved, would you try to fix society? What if you believed that anyone can choose to be good?
+
+> [!answer]- Check
+> The first leaves little to do. The second means that if the world is bad, **it's our job to fix it**. That change of belief started a dozen movements.
+
+## One cause, many effects
+
+Preachers of the **Second Great Awakening**, such as Charles Finney, taught just that: you can choose to be saved, and so can society. New towns, hard work and fast change also made people look for something to hold on to. And the new printing presses and canals carried the message everywhere.
+
+| They saw | So they started |
+|---|---|
+| Drunk husbands, beaten families | **Temperance**: drinking was cut by half |
+| Children who couldn't read, in a country that votes | **Public schools** (Horace Mann) |
+| Mentally ill people chained in jails | **Asylums** (Dorothea Dix) |
+| Slavery | **Abolition** |
+| Women who couldn't speak in public about any of it | **Women's rights** |
+
+> [!why] Why did women's rights grow out of abolition?
+> Women did much of the work against slavery. Then, in 1840, Elizabeth Cady Stanton and Lucretia Mott were made to sit behind a curtain at an *antislavery* meeting. If "all men are created equal" speaks for enslaved people, what about them? In 1848 at **Seneca Falls** they rewrote it: "all men *and women* are created equal".
+
+**Abolition gets louder.** William Lloyd Garrison demanded an end *now*, without paying the owners. Frederick **Douglass**, who had escaped from slavery, was living proof that everything said about Black people was a lie.
+
+**And the South gets harder.** In 1831 **Nat Turner** led a revolt in Virginia that killed about 55 white people. The South answered with terror, and laws against teaching enslaved people to read. Before, many planters had called slavery a sad necessity. Now they called it a "**positive good**". Each side's words made the other more extreme.
+
+> [!question] Try it
+> Explain how the Second Great Awakening led to ONE reform movement.
+
+> [!answer]- Check
+> "It taught that people could free themselves and society from sin. *Because* many believers saw slavery as the worst sin of all, they joined the **abolition** movement."
 === Unit 4 Democracy 1800-1848/Practice
-## Short answers
+> [!question] 1.
+> Explain ONE reason why southerners opposed high tariffs.
 
-1. One effect of the Market Revolution on women
-2. How the Second Great Awakening led to a reform movement
-3. One reason southerners opposed the tariff
-4. A speech in 1830 calls for "Liberty *and* Union, now and forever, one and inseparable!" What was its purpose?
+> [!answer]- Check
+> "They sold cotton abroad and bought manufactured goods, so a tariff **raised their costs** and risked other countries buying less cotton."
 
-**Answers**
+> [!question] 2.
+> A speech in 1830 calls for "Liberty *and* Union, now and forever, one and inseparable!" What was its purpose?
 
-1. "Young farm women could earn **wages** in mills such as Lowell, *which gave them* some independence, though with long hours and strict rules." Or: middle-class women were expected to stay in the home.
-2. "It taught that people could perfect themselves and society, *so* believers joined movements like **temperance and abolition** to remove sin."
-3. "They bought manufactured goods and sold cotton abroad, so a tariff **raised their costs** and risked other countries buying less cotton."
-4. Daniel Webster wanted to **promote national unity against nullification**, during a fight over tariffs and land. The 2025 graders saw many say it was about southern secession in general. In 1830 only South Carolina was making threats, and over tariffs.
+> [!answer]- Check
+> Daniel Webster wanted to **defend national unity against nullification**, during a fight over tariffs and land. In 1830 this wasn't yet about the whole South leaving. Many 2025 answers said so.
 
-## Continuity and change
+> [!question] 3. Change and continuity
+> How far did politics change from 1800 to 1848?
 
-*Evaluate the extent to which politics changed from 1800 to 1848.*
+> [!answer]- Check
+> Change: property rules gone, conventions, campaigns, high turnout. Continuity: two parties arguing about **federal power**, and women and most Black men still shut out.
 
-- **Change:** property rules gone, party conventions, campaigns with songs and parades, turnout about 80% in 1840
-- **Continuity:** two parties arguing about federal power (Hamilton and Jefferson, then Whigs and Democrats); women and most Black men still shut out
+> [!question] 4.
+> Explain how the cotton gin affected slavery.
+
+> [!answer]- Check
+> "It made cleaning cotton quick, *so* growing it became very profitable, *which* made planters demand more land and more enslaved workers."
 
 ## Key terms
 
-- **Market Revolution:** shift from home production to buying and selling, by canals, railroads and factories
-- **American System:** Clay's plan of a national bank, tariffs and internal improvements
+- **Market Revolution:** shift from making things at home to buying and selling, through canals, railroads and factories
+- **American System:** Henry Clay's plan of a national bank, tariffs, and roads and canals
 - **Cult of domesticity:** the belief that a woman's place was the home, as its moral guide
-- **Corrupt Bargain:** 1824 election decided in the House, Adams wins, Jackson furious
+- **Corrupt Bargain:** the 1824 election decided in the House: Adams wins, Jackson furious
+- **Monroe Doctrine:** 1823, Europe should stay out of the Americas
 - **Transcendentalism:** Emerson and Thoreau: trust intuition, nature and the individual
-=== Unit 5 Civil War 1844-1877/Causes of the War
+=== Unit 4 Democracy 1800-1848/Quiz, 9 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1.
+> (a) Describe ONE way that voting changed by 1840. (b) Explain ONE cause. (c) Explain ONE limit of this democracy.
+
+> [!answer]- Solutions
+> (a) 1 point: nearly all white men could vote, without owning property. (b) 1 point: new western states set no property rules, so older ones followed to keep their people. (c) 1 point: free Black men *lost* the vote in several states, and women had none
+
+> [!question] 2.
+> (a) Describe ONE transport improvement. (b) Explain its effect on farmers. (c) Explain how it tied two regions together.
+
+> [!answer]- Solutions
+> (a) 1 point: the **Erie Canal**, linking the Great Lakes with New York. (b) 1 point: shipping became cheap, so they grew crops to sell. (c) 1 point: the West sold food to the Northeast and bought its goods
+
+> [!question] 3.
+> (a) Describe ONE reform movement. (b) Explain how religion encouraged it. (c) Explain ONE reaction against it.
+
+> [!answer]- Solutions
+> (a) 1 point: such as **abolition**. (b) 1 point: people believed they could rid society of sin. (c) 1 point: southerners defended slavery as a "positive good", and Congress refused to discuss petitions (the gag rule)
+
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** draw two arrows from the Market Revolution, one to the North and one to the South, and explain where each leads.
+=== Unit 5 Civil War 1844-1877/Notes 1, Why the War Came
+> [!question] Warm up
+> Two people share a house and disagree about something important. For years they avoid it. Then a new room is built. What happens?
+
+> [!answer]- Check
+> They have to decide **whose rules apply in the new room**. That's what every new piece of western land did to North and South.
+
+## One question, asked again and again
+
+Most northerners in 1845 weren't trying to end slavery in Georgia. But they didn't want it to *spread*. Why?
+
+- **Free labor:** a poor white man hoped to go west and have a farm. He couldn't compete with a planter who paid no wages.
+- **Power:** each new slave state meant two more senators for the South
+
+And southerners couldn't let it be stopped. If all new states were free, they'd be outvoted one day, and then slavery itself would be next. Also, cotton wore out the soil, so they needed new land.
+
+Now add the land. **Manifest Destiny**, the belief that the nation should reach the Pacific, brought in Texas, Oregon, and, after a war with **Mexico**, a third of that country. *Slave or free?*
+
 ![[civil-war-steps.svg|One question, six answers, each worse]]
 
-**Manifest Destiny:** the belief that the US was meant to spread to the Pacific. Texas (1845), Oregon (1846), the **war with Mexico (1846-48)**. Every new acre raised the question: *slave or free?*
+- **Compromise of 1850.** California comes in free. In return, a harsh **Fugitive Slave Act** forces *northerners* to help catch people who escaped. Now slavery was on their own doorstep. *Uncle Tom's Cabin* made them feel it.
+- **Kansas-Nebraska Act, 1854.** Senator Douglas wants a railroad through the plains, and needs southern votes. So he lets settlers *vote* on slavery, in land where it had been banned for 34 years. Both sides rush in with guns: "Bleeding Kansas". The Whig party breaks apart, and a new one is born, against the spread of slavery: the **Republicans**.
+- **Dred Scott, 1857.** The Supreme Court says that Black people can never be citizens, and Congress can't ban slavery in *any* territory. So the Republicans' whole program is illegal. The North stops trusting the Court.
+- **John Brown, 1859.** He tries to start a slave revolt. The North's churches ring bells when he's hanged. The South sees that and thinks: *they want us dead.*
+- **Lincoln, 1860.** He wins without a single electoral vote from the Deep South. So southerners see that they can be outvoted **forever**. Seven states leave before he even takes office.
 
-| Event | Why it matters |
-|---|---|
-| **Wilmot Proviso (1846)** | Ban slavery in land won from Mexico. Failed, but split parties by region. |
-| **Compromise of 1850** | California free; stronger **Fugitive Slave Act**, which made northerners take part |
-| **Uncle Tom's Cabin (1852)** | Northern readers *feel* slavery's cruelty |
-| **Kansas-Nebraska Act (1854)** | **Popular sovereignty**: settlers vote. Cancels the Missouri line. "Bleeding Kansas." The Whigs die, and the **Republican Party** is born. |
-| **Dred Scott (1857)** | Black people aren't citizens, and Congress can't ban slavery in territories |
-| **John Brown (1859)** | Terrifies the South |
-| **Lincoln elected (1860)** | Without one southern electoral vote. South Carolina leaves. |
+> [!why] Was it "really" about states' rights?
+> Read what they wrote. Mississippi's declaration: "Our position is thoroughly identified with the institution of slavery." And the South had been happy to use *federal* power when it helped slavery, as with the Fugitive Slave Act. States' rights was the tool. Slavery was the reason.
 
-> **Was slavery the cause?** Yes. The seceding states said so in their own declarations. "States' rights" was about the right to *hold slaves*, and the same states demanded that the federal government enforce the Fugitive Slave Act in the North.
+> [!question] Try it
+> Explain how the Kansas-Nebraska Act led to the Republican Party.
 
-**Republicans in 1860 were "free soil":** stop slavery's **spread**. Most weren't abolitionists.
-=== Unit 5 Civil War 1844-1877/War and Reconstruction
+> [!answer]- Check
+> "It opened land to slavery that the Missouri Compromise had closed, *so* angry northern Whigs, Democrats and Free Soilers joined in a new party **against slavery's spread**."
+=== Unit 5 Civil War 1844-1877/Notes 2, The War
+> [!question] Warm up
+> The North had more than twice the people and nearly all the factories. Why did it take four years?
+
+> [!answer]- Check
+> The North had to **conquer** a land as big as western Europe. The South only had to hold out until the North gave up.
+
 ## Why the Union won
 
-| Union | Confederacy |
-|---|---|
-| 22 million people, factories, railroads, navy | Better generals early, home ground, needed only to survive |
+The South had fine generals, and was fighting at home. So a *short* war was its best chance. In a long one, everything counted against it: shoes, rails, ships, men. The North's plan was to squeeze: block the ports, take the Mississippi, and wear them out.
 
-- **Anaconda Plan:** blockade, take the Mississippi, capture Richmond
-- **Antietam (1862)** → **Emancipation Proclamation:** freed people in *rebel* states, made the war about slavery, kept Britain out, brought in 180,000 Black soldiers
-- **Gettysburg and Vicksburg (July 1863):** the turning point
-- **Sherman's March:** total war
+And the South had a weakness of its own. Its workers were enslaved, and wherever the Union army came near, **they left**. Hundreds of thousands walked away, taking their labor with them.
 
-## Reconstruction, 1865-1877
+## Why emancipation, and why then?
 
-| Amendment | Did |
-|---|---|
-| **13th** | Ended slavery |
-| **14th** | Citizenship, **equal protection**, due process |
-| **15th** | Vote can't be denied by **race** (women were left out, and the women's movement split) |
+Lincoln said at first that he was fighting only to save the Union. He couldn't afford to lose slave states like Kentucky, which had stayed. But the war was going badly. By 1862, he saw that slavery was *feeding* the Confederate army. After the battle of **Antietam** gave him something like a win, he announced it: on January 1, 1863, enslaved people in the *rebel* states would be free.
 
-- **Presidential plan** (Lincoln, Johnson): easy on the South → **Black Codes**
-- **Radical Republicans:** army in the South, protect rights, impeach Johnson
-- **Freedmen's Bureau:** schools, food, help with contracts
+> [!why] Why did it free nobody where Lincoln was in charge?
+> He used his power as **commander in war**: he could take the enemy's resources, but not the property of loyal citizens. So it looked narrow. But it changed everything. Every mile the army moved, people became free. **180,000 Black soldiers** joined. And Britain, which hated slavery, could no longer help the South.
+
+**July 1863** was the turning point: Lee's invasion was stopped at **Gettysburg**, and the next day **Vicksburg** fell, so the Mississippi was the Union's. In 1864 Sherman burned his way through Georgia, to destroy the South's *ability and will* to go on.
+
+> [!question] Try it
+> Explain ONE way in which the purpose of the war changed between 1861 and 1863.
+
+> [!answer]- Check
+> "It began as a war **to save the Union**. After the Emancipation Proclamation it was also a war **to end slavery**, *because* Lincoln saw that slave labor kept the Confederacy going."
+=== Unit 5 Civil War 1844-1877/Notes 3, Reconstruction and Its End
+> [!question] Warm up
+> You're free. You own nothing: no land, no money, no tools. You can't read, because it was forbidden. What do you need most?
+
+> [!answer]- Check
+> Freed people said it clearly: **land, schools, their families, and the vote**. They got some of the last three, and almost none of the first.
+
+## Two plans
+
+**Johnson's**, who became president after Lincoln was shot: forgive the South quickly. So the same men came back to power, and at once passed **Black Codes**. If you had no job, you were arrested and hired out. It was slavery with another name.
+
+That enraged Congress, so the **Radical Republicans** took over. They sent the army and changed the Constitution:
+
+- **13th:** slavery ends
+- **14th:** everyone born here is a citizen, with **equal protection** of the laws
+- **15th:** the vote can't be denied because of *race*
+
+> [!why] Why three amendments, and not just laws?
+> A law can be repealed by the next Congress. An amendment stays. They were ignored for 80 years, but they were still *there* when lawyers for the civil rights movement needed them.
 
 ![[freedmen-voting.jpg|Freedmen voting in New Orleans, in an 1867 engraving. About 2,000 Black men held office in these years.]]
 
-## Why it ended
+For ten years it worked, in part. Black men voted, sat in Congress and built schools and churches.
 
-- **KKK** terror, northern tiredness, the Panic of 1873
-- **Compromise of 1877:** Hayes becomes president, and troops leave the South
+## Why it failed
 
-**Then:** **sharecropping** and debt, poll taxes, literacy tests, Jim Crow, and *Plessy v. Ferguson* (1896), "separate but equal".
+1. **No land.** "Forty acres" was promised, then taken back. So freed people had to work for their old masters, for a share of the crop: **sharecropping**. They bought seed on credit at the owner's store, and the debt was never paid off.
+2. **Terror.** The **Ku Klux Klan** murdered voters and teachers.
+3. **The North got tired.** A crash in 1873 gave people other worries, and many had never believed in equality.
+4. **A deal.** The election of 1876 was too close to call. In the **Compromise of 1877**, the Republicans got the president, and the South got the last soldiers sent home.
+
+Then came poll taxes, literacy tests and Jim Crow laws. In 1896 the Supreme Court approved: "separate but equal" (***Plessy v. Ferguson***).
+
+> [!question] Try it
+> *To what extent did Reconstruction change the lives of African Americans, 1865 to 1900?* Write a thesis.
+
+> [!answer]- Check
+> "Reconstruction changed African Americans' **legal** status completely, through emancipation, citizenship and the vote, **but** changed daily life only partly, **because** sharecropping kept them tied to white landowners **and** violence and new voting laws took back political gains after 1877."
 === Unit 5 Civil War 1844-1877/Practice
-## Short answers
+> [!question] 1.
+> Explain ONE political development during Reconstruction.
 
-1. One **political** development during Reconstruction
-2. One effect of Reconstruction ending
-3. How one group responded to it ending
+> [!answer]- Check
+> "The **15th Amendment** banned denying the vote by race, *so* Black men voted and won office, such as Senator Hiram Revels." Name something! "It helped African Americans" earned nothing in 2025.
 
-**Answers**
+> [!question] 2.
+> Explain ONE effect of its end.
 
-1. "The **15th Amendment** banned denying the vote by race, *so* Black men voted and won office across the South, such as Senator Hiram Revels." The graders wanted something *named*. "It helped African Americans" earned nothing.
-2. "With federal troops gone, southern states passed **poll taxes and literacy tests**, *which* removed nearly all Black voters."
-3. "Black southerners such as **Ida B. Wells** campaigned against lynching", or "Some, called **Exodusters**, moved to Kansas."
+> [!answer]- Check
+> "With federal troops gone, southern states passed **poll taxes and literacy tests**, *which* removed nearly all Black voters."
 
-## Essay
+> [!question] 3.
+> Explain how ONE group responded.
 
-*Evaluate the extent to which Reconstruction changed the lives of African Americans from 1865 to 1900.*
+> [!answer]- Check
+> "**Ida B. Wells** campaigned against lynching", or "Some, called **Exodusters**, moved to Kansas for land of their own."
 
-> **Thesis:** "Reconstruction changed African Americans' legal status completely, through emancipation, citizenship and the vote, **but** changed daily life only partly, **because** sharecropping kept them tied to white landowners, **and** violence and voting laws took back political gains after 1877."
->
-> **Complexity:** the 14th and 15th Amendments stayed in the Constitution, and became the legal basis of the civil rights movement 80 years later.
+> [!question] 4.
+> Why were most Republicans in 1860 *not* abolitionists?
+
+> [!answer]- Check
+> They were **free soil**: they wanted to stop slavery from *spreading*, often to keep the West for white farmers. Most accepted it where it already was.
 
 ## Key terms
 
@@ -609,158 +884,331 @@ Preachers like **Finney** taught that people can choose to be saved, and can per
 - **Free Soil:** keep slavery out of new territories
 - **Sharecropping:** farming someone's land for a share of the crop, often with endless debt
 - **Black Codes:** laws after 1865 limiting freed people's work and movement
-- **Radical Republicans:** wanted full rights for freed people and punishment for the South
+- **Radical Republicans:** wanted full rights for freed people
 - **Compromise of 1877:** disputed election settled, federal troops leave the South
-=== Unit 6 Gilded Age 1865-1898/Industry, Labor and Politics
-"Gilded": gold on the outside, something cheaper underneath.
+- **Freedmen's Bureau:** federal agency for schools, food and work contracts
+=== Unit 5 Civil War 1844-1877/Quiz, 9 Points
+**20 minutes. Notes closed.**
 
-## Big business
+> [!question] 1.
+> (a) Describe ONE result of the war with Mexico. (b) Explain how it increased tension over slavery. (c) Explain ONE attempt to settle it.
 
-Why so fast? Railroads, steel, oil, electricity, cheap labor, government help, no rules.
+> [!answer]- Solutions
+> (a) 1 point: the US gained California and the Southwest. (b) 1 point: Congress had to decide if slavery could spread there, and with it the balance in the Senate. (c) 1 point: the **Compromise of 1850** made California free and gave the South a stronger Fugitive Slave Act
 
-- **Carnegie** (steel): **vertical** integration, owns every step
-- **Rockefeller** (oil): **horizontal**, buys the competitors → **trust**
-- **Social Darwinism:** the rich deserve it. **Gospel of Wealth:** the rich should give it away.
-- **Laissez-faire:** the government shouldn't interfere (but did help railroads and break strikes)
+> [!question] 2.
+> (a) Describe ONE advantage of the Union. (b) Explain how the Emancipation Proclamation helped it to win. (c) Explain ONE limit of the Proclamation.
 
-## Workers fight back
+> [!answer]- Solutions
+> (a) 1 point: factories, railroads, more people. (b) 1 point: it brought in Black soldiers and took workers from the South. (c) 1 point: it didn't apply to loyal slave states
 
-| Union | Who | Aim |
-|---|---|---|
-| **Knights of Labor** | Everyone | Broad reform. Fell after Haymarket (1886). |
-| **AFL** (Gompers) | Skilled workers | "Bread and butter": pay, hours, safety |
+> [!question] 3.
+> (a) Describe ONE Reconstruction amendment. (b) Explain how southern states got around it. (c) Explain how it mattered later.
 
-Strikes: Railroad (1877), Homestead (1892), Pullman (1894). Usually the government sided with owners.
+> [!answer]- Solutions
+> (a) 1 point: such as the **14th**, equal protection. (b) 1 point: segregation laws, called "separate but equal". (c) 1 point: it was the basis for *Brown v. Board* in 1954
 
-## Immigrants and cities
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** explain the six steps to war to someone, starting each with "so".
+=== Unit 6 Gilded Age 1865-1898/Notes 1, Big Business and Its Workers
+> [!question] Warm up
+> "Gilded" means covered with a thin layer of gold. Why would Mark Twain choose that word for his own time?
+
+> [!answer]- Check
+> It **shone on the outside** (fortunes, inventions, great cities), with poverty and corruption underneath.
+
+## Why industry exploded
+
+Everything fed everything else. **Railroads** needed steel, coal and timber, so those industries grew. The rails then carried goods anywhere, so a factory could sell to a whole continent. That made it worth building *huge* factories. Immigrants supplied cheap labor. The government gave railroads land and kept foreign goods out with tariffs, and made almost no rules.
+
+> [!why] Why did companies get so big?
+> A steel mill costs a fortune before it makes its first beam. The more it makes, the less each beam costs. So the biggest could sell the cheapest, and swallow the rest.
+> **Carnegie** bought every *step*: mines, ships, mills (**vertical**). **Rockefeller** bought every *rival* at one step, refining oil (**horizontal**), until he had 90%.
+
+**How did they explain it?** *Social Darwinism*: the fittest rise, so the rich deserve it, and helping the poor only gets in nature's way. Carnegie added a duty, the *Gospel of Wealth*: a rich man should give his money away while he lives. He built 2500 libraries. He also cut his workers' pay.
+
+## Workers push back
+
+Machines meant that anyone could be replaced in a day. Alone, a worker had no power. So they tried together.
+
+- **Knights of Labor:** everyone in one big union, to change the whole system. Then a bomb went off at a rally in Chicago's **Haymarket (1886)**, and people linked unions with violence. It collapsed.
+- **AFL** (Samuel Gompers): only *skilled* workers, because they're hard to replace. And only simple goals: pay, hours, safety. It lasted.
+
+> [!why] Why did most strikes fail?
+> Owners could hire immigrants or Black southerners who badly needed work. That also turned workers against *each other*. And when it got serious, the government sent troops, as at **Pullman (1894)**, to keep the trains running. So "laissez-faire" meant leaving *business* alone, not staying out.
+
+> [!question] Try it
+> Explain how the government helped big business, despite laissez-faire.
+
+> [!answer]- Check
+> "It gave **railroads** millions of acres and kept **tariffs** high, *which* protected owners from risk and from competition, while strikers faced soldiers."
+=== Unit 6 Gilded Age 1865-1898/Notes 2, Cities and Farms
+> [!question] Warm up
+> You've just arrived in New York and speak no English. A man finds you a room and a job. In November he asks for your vote. Is he corrupt, or kind?
+
+> [!answer]- Check
+> **Both.** That's a political machine, and why it's hard to judge.
+
+## Why the cities filled
 
 ![[immigration.svg|Follow the laws as well as the ships]]
 
-"**New**" immigrants from southern and eastern Europe, and Asia. **Chinese Exclusion Act (1882)**: the first to ban a nationality. **Political machines** (Tammany Hall, Boss Tweed) gave jobs and help, and took votes and bribes. **Settlement houses:** Jane Addams, Hull House (1889).
+Cheap American wheat ruined farmers in southern and eastern Europe. Jews in Russia were attacked in pogroms. Steamships were cheap. So millions came, and a job in a factory needs no English.
 
-## Farmers: the Populists
+They lived close to people from home, in crowded tenements. There was no government help of any kind. **Political machines** such as Tammany Hall filled the gap: coal in winter, a job, a word with the judge. They wanted votes, and stole millions through city contracts. Later, women such as **Jane Addams** opened settlement houses, offering English lessons and child care without the price.
 
-Falling crop prices, high railroad fees, debt → Grange → Farmers' Alliances → **Populist Party (1892)**: free silver, an income tax, government-run railroads, direct election of senators. William Jennings Bryan lost in 1896.
+> [!why] Why were Chinese workers singled out?
+> They'd built the western railroads. When jobs got scarce in the 1870s, white workers blamed them, and race made it easy. The **Chinese Exclusion Act (1882)** was the first law to ban a people by nationality. It showed where the later quotas would lead.
 
-> **Don't mix them up:** **Populists** = farmers, 1890s, rural. **Progressives** = middle class, 1900-1920, cities. This was one of the most frequent errors in 2025.
-=== Unit 6 Gilded Age 1865-1898/The West, the New South, Practice
+## Why farmers revolted
+
+Farmers were producing more than ever and getting *poorer*. Why? Because every farmer in the world was doing the same, so prices fell. But debts didn't. If you borrowed $1000 when wheat was at $1, you owed 1000 bushels. At 50 cents, you owed 2000. And there was only one railroad to the city, so it charged whatever it liked.
+
+First they shared equipment (the Grange), then they went into politics. The **Populist Party (1892)** wanted free silver, an income tax, government-run railroads and senators elected by the people.
+
+> [!why] Why were they so excited about *silver*?
+> More money in circulation makes prices rise. Higher prices would mean fewer bushels to pay off the debt. Bankers wanted gold only, since it kept their loans valuable. So a fight about metal was really a fight between those who **owed** money and those who **lent** it.
+
+William Jennings Bryan lost in 1896, because city workers feared that higher prices meant dearer bread. The party died, but most of its ideas became law within 20 years.
+
+> [!mistake] The mix-up graders see every year
+> "The Populists fought for safe food and clean cities."
+
+> [!answer]- Check
+> Those are the **Progressives**: middle class, cities, 1900 to 1920. **Populists** were farmers, in the 1890s.
+=== Unit 6 Gilded Age 1865-1898/Notes 3, The West and the New South
+> [!question] Warm up
+> Films show the West as lonely cowboys making their own way. Who really paid for it?
+
+> [!answer]- Check
+> Largely the **federal government**: free land, railroad grants, and the army.
+
 ## The West
 
-- **Transcontinental Railroad (1869)**, Homestead Act (160 acres free), mining, cattle
-- Bison nearly wiped out on purpose
-- **Little Bighorn (1876)**, then **Dawes Act (1887):** broke up tribal land into family plots to force assimilation. **Boarding schools.**
-- **Wounded Knee (1890):** end of armed resistance
-- **Turner's Frontier Thesis (1893):** the frontier made Americans democratic, and now it's gone. *Who does that story leave out?*
+Congress gave 160 acres to anyone who'd farm them (**Homestead Act**), and land to railroads for each mile of track. The first line across was finished in 1869, built mostly by Chinese and Irish workers.
 
-## The "New South"
+For that, the people already there had to go. The Plains nations lived from the bison, so hunters, with the army's blessing, killed almost all of them: from tens of millions to a few hundred. That did what battles couldn't.
 
-Promised industry, mostly stayed farms with **sharecropping**. **Jim Crow**, *Plessy* (1896), lynching.
+- **1876, Little Bighorn:** the Lakota and Cheyenne destroy Custer's force. The answer is a much bigger army.
+- **1887, Dawes Act:** reservations are cut into family farms. *Reformers* thought that they were helping: own land, become "American". But it broke up the tribe, and two thirds of the land ended up with whites.
+- **Boarding schools** took children away and forbade their languages
+- **1890, Wounded Knee:** soldiers kill about 250 Lakota, many of them women and children
 
-- **Booker T. Washington:** learn trades first, equality later
-- **W.E.B. Du Bois:** full rights now, lead with education
+> [!why] Why did people who meant well do so much harm?
+> They believed in one path upward, *their own*. So they thought that saving Native people meant ending their way of life. Good intentions with no listening is a pattern you'll meet again.
 
-## Practice
+## The "New" South
 
-1. Give one reason workers formed unions, and one reason most failed before 1900
-2. How did the federal government help big business despite "laissez-faire"?
-3. Compare Washington's and Du Bois's plans
+After the war, boosters promised a South of factories. There were some mills. But most people, Black and white, were sharecroppers, stuck in debt. And a new wall went up: segregation by law, and murder by mob. More than 3000 people were lynched between 1882 and 1920.
 
-**Answers**
+What should Black Americans do? Two answers:
 
-1. "Long hours and dangerous work, **but** owners used strikebreakers, and presidents sent **troops**, as at Pullman in 1894."
-2. "It gave **railroads** millions of acres and kept **tariffs** high."
-3. "Washington urged Black Americans to gain **economic** skills before demanding equality, **while** Du Bois demanded **political and civil rights** immediately."
+- **Booker T. Washington:** learn trades, earn money, become needed. Equality will follow. He spoke in Alabama, where demanding rights could get you killed.
+- **W.E.B. Du Bois:** without political rights, whatever you earn can be taken. Demand them *now*. He spoke from the North, with a doctorate from Harvard.
+
+> [!question] Try it
+> Compare them in one sentence, with a reason.
+
+> [!answer]- Check
+> "Washington urged Black Americans to gain **economic** skills before demanding equality, **while** Du Bois demanded **political and civil rights** at once, **because** he believed that wealth without rights could never be safe."
+=== Unit 6 Gilded Age 1865-1898/Practice
+> [!question] 1.
+> Give ONE reason why workers formed unions, and ONE reason why most failed before 1900.
+
+> [!answer]- Check
+> "Long hours and dangerous work, **but** owners used strikebreakers, and presidents sent **troops**, as at Pullman in 1894."
+
+> [!question] 2.
+> Explain ONE cause of farmers' anger.
+
+> [!answer]- Check
+> "Crop prices **fell** while debts stayed the same, *so* they had to sell twice as much to pay back the same loan."
+
+> [!question] 3.
+> Frederick Jackson Turner wrote in 1893 that the frontier had made Americans democratic, and was now gone. Whom does this leave out?
+
+> [!answer]- Check
+> **Native Americans**, for whom it wasn't empty; and women, Mexicans, Chinese and Black westerners. Also the **federal government's** role.
+
+> [!question] 4.
+> How was "new" immigration different from that of the 1840s?
+
+> [!answer]- Check
+> It came from **southern and eastern Europe** (and Asia), more often Catholic, Orthodox or Jewish, and went mostly to factory cities. The nativist reaction was the same.
 
 ## Key terms
 
 - **Vertical integration:** owning every step, from raw material to sale
 - **Horizontal integration:** buying out competitors to control one step
 - **Political machine:** a party group trading jobs and help for votes
-- **Social Gospel:** Christians should fix poverty and injustice
+- **Social Gospel:** the belief that Christians should fix poverty and injustice
 - **Dawes Act:** 1887, split reservations into private plots to force assimilation
 - **Interstate Commerce Act:** 1887, first federal regulation of railroads
-=== Unit 7 1890-1945/Empire and Progressives
-## Why become an empire?
+- **Populists:** 1890s farmers' party for free silver and government-run railroads
+=== Unit 6 Gilded Age 1865-1898/Quiz, 9 Points
+**20 minutes. Notes closed.**
 
-Markets, naval bases (**Mahan**), racism ("civilize"), the closed frontier, and yellow journalism.
+> [!question] 1.
+> (a) Describe ONE method used to build a large corporation. (b) Explain ONE cause of industrial growth. (c) Explain ONE criticism of big business.
 
-**Spanish-American War (1898):** Cuba's revolt, the *Maine* explodes. The US wins Puerto Rico, Guam and the **Philippines**, then fights Filipinos who want independence. The **Anti-Imperialist League** objects.
+> [!answer]- Solutions
+> (a) 1 point: Rockefeller's horizontal integration, buying up rival refineries. (b) 1 point: railroads created a national market, so bigger factories paid off. (c) 1 point: monopolies could raise prices and lower wages, because there was no competition
 
-| President | Policy |
+> [!question] 2.
+> (a) Describe ONE federal policy toward Native Americans. (b) Explain its purpose. (c) Explain ONE effect.
+
+> [!answer]- Solutions
+> (a) 1 point: the **Dawes Act** divided reservations into family plots. (b) 1 point: to make them live as individual farmers and give up tribal life. (c) 1 point: they lost about two thirds of their land
+
+> [!question] 3.
+> (a) Describe ONE Populist demand. (b) Explain why farmers wanted it. (c) Explain why it mattered later.
+
+> [!answer]- Solutions
+> (a) 1 point: government control of railroads. (b) 1 point: one railroad served each area and charged high rates. (c) 1 point: Progressives later regulated railroads and brought in the income tax
+
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** take railroads, and list everything they caused: cities, farms, unions, laws, the end of the bison.
+=== Unit 7 1890-1945/Notes 1, An Empire, and Reform at Home
+> [!question] Warm up
+> The US was born in a war against an empire. By 1900 it had one. How did people explain that to themselves?
+
+> [!answer]- Check
+> "We're not ruling them, we're **helping** them." Others answered: "Then why won't you let them vote on it?"
+
+## Why go overseas?
+
+By 1890 factories made more than Americans could buy, and a terrible depression in 1893 made it urgent: *find customers abroad*. To protect trade you need a navy, and steamships need places to load coal: islands (**Mahan**). European powers were carving up the world, and nobody wanted to be left out. Add the belief that white nations had a duty to "civilize" others.
+
+So when Cuba rebelled against Spain, and the *Maine* blew up in Havana (probably by accident), newspapers screamed for war. It took four months. The US took Puerto Rico, Guam and the **Philippines**. Filipinos had been fighting for independence, not for a new master. That war lasted longer and killed far more people than the one with Spain.
+
+| President | How he used power abroad |
 |---|---|
-| **T. Roosevelt** | **Big Stick**, Panama Canal, Roosevelt Corollary |
-| **Taft** | Dollar Diplomacy |
-| **Wilson** | Moral Diplomacy |
+| **T. Roosevelt** | **Big Stick:** the navy. Built the Panama Canal, and acted as policeman of Latin America |
+| **Taft** | **Dollar Diplomacy:** loans and investments |
+| **Wilson** | **Moral Diplomacy:** support only governments he approved of |
 
-> Big Stick came **after** the Spanish-American War. Saying it *caused* the war was a common 2025 mistake.
+## Progressives: fixing what industry broke
 
-## Progressives, 1900-1920
+> [!why] Why did reform come *now*, and not in 1880?
+> The middle class had grown: teachers, doctors, journalists. They bought magazines, and the magazines sent **muckrakers** to find out what was going on. Upton Sinclair wrote about workers' misery in meatpacking. Readers cared more about the rats in their sausages. "I aimed at the public's heart," he said, "and by accident I hit it in the stomach." Months later there was a food law.
 
-Fix the problems of industry and cities, using **experts and government**.
+Their belief was that problems can be *studied* and solved by experts, with the government's help. So: trusts were broken up, meat was inspected, forests protected. And four amendments: income tax, senators elected by the people, Prohibition, and **votes for women (1920)**.
 
-- **Muckrakers:** Sinclair's *The Jungle* → Pure Food and Drug Act (1906); Riis photographed slums; Tarbell exposed Standard Oil
-- **Trust-busting**, national parks
-- **Amendments 16 to 19:** income tax, direct election of senators, Prohibition, **women's vote (1920)**
-- Limits: largely ignored Jim Crow. **NAACP** founded 1909.
+> [!why] How did women finally win, after 72 years?
+> They'd already won state after state in the West. They picketed the White House, and went on hunger strikes in jail. In World War I they did men's jobs while Wilson spoke of "making the world safe for democracy". The contradiction became impossible to defend.
 
-## World War I
+**The blind spot.** Most Progressives ignored Jim Crow, and some supported it. So Black reformers built their own movement: the **NAACP (1909)**.
 
-Neutral until unrestricted **submarine warfare** and the **Zimmermann Telegram** (1917). At home: propaganda, **Espionage and Sedition Acts**, *Schenck* ("clear and present danger"), and the start of the **Great Migration** north.
+> [!question] Try it
+> Explain ONE similarity and ONE difference between Populists and Progressives.
 
-**Fourteen Points** and the **League of Nations**: the Senate says no.
-=== Unit 7 1890-1945/Twenties, Depression and New Deal
-## The 1920s: modern against traditional
+> [!answer]- Check
+> "Both wanted the **government to control** big business, such as railroads. But Populists were poor **farmers** in the 1890s, **while** Progressives were mostly middle-class **city** people after 1900."
+=== Unit 7 1890-1945/Notes 2, World War I and the Twenties
+> [!question] Warm up
+> Most Americans in 1914 wanted nothing to do with Europe's war. What could change their minds?
 
-| Modern | Traditional |
+> [!answer]- Check
+> **American lives and American money.** German submarines sank ships with Americans on board, and US banks had lent Britain and France huge sums.
+
+## Into the war, and out of the peace
+
+Wilson won in 1916 with "He kept us out of war". But in early 1917 Germany decided to sink every ship near Britain, betting that it would win before America could arrive. Then a secret telegram came out in which Germany promised **Mexico** Texas if it joined in. In April, the US declared war.
+
+At home, the government sold the war like a product, and jailed people who spoke against it (**Espionage and Sedition Acts**). The Supreme Court agreed: words that create a "clear and present danger" aren't protected.
+
+With immigration cut off, northern factories needed workers. Half a million Black southerners took the train north: the **Great Migration**. They left lynching and debt behind. They found wages, a vote, and white mobs too.
+
+> [!why] Why did the Senate refuse Wilson's own League of Nations?
+> Its members promised to defend each other. Many senators asked: *so another country could take us into a war without Congress?* Wilson wouldn't change a word. So the US stayed out of the club it had invented.
+
+## The Twenties: one country, two futures
+
+More people now lived in cities than in the country. A young woman in Chicago with a job, short hair and a radio lived in another world than her grandparents on the farm. To many, that felt like the end of everything decent. So for every new thing there was a reaction.
+
+| New | And the answer |
 |---|---|
-| Cars, radio, movies, credit | Prohibition |
-| Flappers | KKK returns |
-| **Harlem Renaissance:** Hughes, Hurston, jazz | **Immigration Act of 1924** |
-| Science | **Scopes Trial** (1925) |
+| Millions of immigrants | **1924 quotas**, shutting out most southern and eastern Europeans and all Asians |
+| Science, Darwin in school | The **Scopes Trial** (1925) |
+| Drinking, jazz, short skirts | **Prohibition** |
+| Black Americans moving north | A new **KKK**, millions strong, also against Catholics and Jews |
 
-**First Red Scare (1919-20):** Palmer Raids.
+**Harlem.** The Great Migration brought writers, musicians and artists together in a few New York streets. Langston Hughes and Zora Neale Hurston wrote about Black life *for its own sake*, not to ask white people for approval: the **Harlem Renaissance**.
 
-## The Great Depression
+> [!question] Try it
+> Explain how the 1924 Immigration Act reflects the tension of the decade.
 
-**Causes:** too many goods, wages too low to buy them, stocks bought with borrowed money, banks failing, tariffs. The **1929 crash** set it off, but wasn't the only cause.
+> [!answer]- Check
+> "Rural, native-born Protestants feared that Catholic and Jewish newcomers in the cities were **changing the country**, *so* Congress set quotas based on the population of 1890, before most of them had come."
+=== Unit 7 1890-1945/Notes 3, Depression, New Deal, World War II
+> [!question] Warm up
+> A factory lays off workers because people aren't buying. What do those workers stop doing?
+
+> [!answer]- Check
+> **Buying.** So the next factory lays people off. That circle is a depression.
+
+## Why it was so deep
+
+In the 1920s, factories made more and more, but wages hardly rose. People bought on credit until they couldn't. Farmers had been poor all decade. Others bought *stocks* with borrowed money, which works as long as prices rise. In October 1929 they fell, and everyone had to sell at once.
+
+The crash was the spark. The fire was the **banks**. They'd lent out people's savings. When people ran to take them out, the money wasn't there, so the bank closed. 9000 banks failed, and with them the savings of families who had never owned a stock.
 
 ![[dust-storm.jpg|A dust storm reaches Stratford, Texas, 1935. "Okies" fled to California.]]
+
+Hoover believed that government checks would make people weak, so he asked businesses and charities to help. It was far too little.
 
 ![[migrant-mother.jpg|Dorothea Lange, 1936, taken for the government. Purpose: win support for helping farm workers.]]
 
 ## The New Deal
 
-| R | Means | Examples |
-|---|---|---|
-| **Relief** | Help now | CCC, WPA jobs |
-| **Recovery** | Restart | AAA, NRA |
-| **Reform** | Never again | **Social Security**, FDIC, SEC, Wagner Act |
+Franklin Roosevelt tried things. If one failed, he tried another.
+
+- **Relief** (now): jobs building roads, schools, parks (WPA, CCC). *People with wages buy things.*
+- **Recovery:** pay farmers to grow less, so that prices rise (AAA)
+- **Reform** (never again): the government insures your bank account (**FDIC**), so nobody needs to run to the bank. It watches the stock market (**SEC**). **Social Security** for the old. The **Wagner Act** gives workers the right to a union.
 
 ![[unemployment.svg|Better, then worse in 1937 when spending was cut, then war]]
 
-**Critics:** too much (business, Supreme Court) and too little (Huey Long). Benefits often left out farm and domestic workers, so many Black Americans.
+> [!why] Did it work?
+> Unemployment fell from 25% to 14%, then jumped when Roosevelt cut spending in 1937. Only war production ended it. But it changed what Americans *expect*. Before, hard times were your own problem. After, they were partly the government's. That's its real importance.
 
-**Why it matters:** Americans now expect the federal government to **manage the economy and protect people**. Black voters move to the Democratic Party.
-=== Unit 7 1890-1945/World War II and Practice
-- **1930s:** Neutrality Acts. **Lend-Lease (1941)**. **Pearl Harbor**, December 7, 1941.
-- **Home front:** war production ends unemployment, **women** in factories (Rosie the Riveter), rationing, bonds
-- **Second Great Migration**, and Executive Order 8802 bans discrimination in war factories
-- **Double V:** victory over fascism abroad *and* racism at home
-- **Japanese American internment:** 120,000 people, most of them citizens. *Korematsu* (1944) allowed it.
-- **Atomic bombs, August 1945:** ended the war quickly? A signal to the USSR? Historians still argue.
-- **Result:** the US is a superpower. Bretton Woods, United Nations.
+**Who was left out?** Social Security excluded farm and house workers. Those were the jobs most Black southerners had. Southern Democrats had insisted, and Roosevelt needed their votes.
 
-## Practice
+## World War II
 
-*Evaluate the extent to which US foreign policy changed in response to world events from 1890 to 1945.*
+Disappointed by the last war, Congress passed Neutrality Acts. But when Britain stood alone, Roosevelt lent it weapons (**Lend-Lease**). On December 7, 1941, Japan, cut off from American oil, bombed **Pearl Harbor**.
 
-> **Context:** For most of the 1800s the US followed Washington's advice to avoid alliances, and spread across its own continent.
->
-> **Thesis:** "World events changed US policy greatly, moving it from avoiding Europe's quarrels to leading the world, **as** competition for markets drew it into the Spanish-American War, **and** attacks on American lives in 1917 and 1941 drew it into both world wars, **although** it returned to isolation between them."
->
-> **Evidence:** the *Maine*, Panama, Zimmermann, League rejected, Neutrality Acts, Lend-Lease, Pearl Harbor
+At home, everyone was needed. Women built planes. Black Americans went north and west again. When A. Philip Randolph threatened a march on Washington, Roosevelt banned discrimination in war factories. They called it the **Double V**: victory over fascism abroad *and* racism at home.
 
-Graders' note: explain **how policy responded**. Many essays only retold what happened in the world, or drifted into domestic policy.
+And 120,000 Japanese Americans, most of them citizens, were put in camps, though not one was found to be a spy. The Supreme Court allowed it (*Korematsu*).
+
+> [!question] Try it
+> *To what extent did world events change US foreign policy, 1890 to 1945?* Write a thesis.
+
+> [!answer]- Check
+> "World events changed US policy greatly, from avoiding Europe's quarrels to leading the world, **as** competition for markets drew it into the Spanish-American War **and** attacks in 1917 and 1941 drew it into both world wars, **although** it turned back to isolation between them."
+=== Unit 7 1890-1945/Practice
+> [!question] 1.
+> Explain ONE cause of American imperialism.
+
+> [!answer]- Check
+> "After the depression of 1893, businesses wanted **new markets** for goods that Americans couldn't buy, *so* they supported taking islands on the way to Asia."
+
+> [!question] 2.
+> Explain ONE way that the New Deal changed the role of government.
+
+> [!answer]- Check
+> "**Social Security** made the federal government responsible for supporting the elderly, *which* before had been left to families and charity."
+
+> [!question] 3.
+> Explain ONE criticism of the New Deal from the left, and ONE from the right.
+
+> [!answer]- Check
+> Left: Huey Long said that it **did too little** and wanted to share the wealth. Right: business leaders said that it **took too much power** and wasted money.
+
+> [!question] 4.
+> Did Big Stick diplomacy cause the Spanish-American War?
+
+> [!answer]- Check
+> **No.** Roosevelt became president in 1901, *after* it. Many mixed this up in 2025. Check your order!
 
 ## Key terms
 
@@ -768,85 +1216,181 @@ Graders' note: explain **how policy responded**. Many essays only retold what ha
 - **Muckraker:** a journalist exposing corruption
 - **Great Migration:** Black southerners moving to northern cities from about 1916
 - **Harlem Renaissance:** 1920s flowering of Black art, music and writing
-- **Bank holiday:** FDR closed banks in 1933 to stop panic
+- **Bank holiday:** Roosevelt closed the banks in 1933 to stop the panic
 - **Lend-Lease:** 1941, sending arms to allies without joining the war
-=== Unit 8 Cold War 1945-1980/Cold War
-**Containment:** stop communism from spreading.
+- **Double V:** victory over fascism abroad and racism at home
+=== Unit 7 1890-1945/Quiz, 9 Points
+**20 minutes. Notes closed.**
 
-| | When | What |
-|---|---|---|
-| **Truman Doctrine** | 1947 | Aid to Greece and Turkey |
-| **Marshall Plan** | 1948 | Rebuild western Europe so it won't turn communist |
-| **NATO** | 1949 | Alliance |
-| **Korean War** | 1950-53 | Ends where it began, at the 38th parallel |
-| **Cuban Missile Crisis** | 1962 | Closest to nuclear war |
-| **Vietnam** | to 1973 | |
-| **Détente** | 1970s | Nixon goes to China, arms treaties |
+> [!question] 1.
+> (a) Describe ONE Progressive reform. (b) Explain what caused it. (c) Explain ONE limit of the movement.
 
-**At home:** the Second Red Scare, HUAC, **McCarthyism**, the Rosenbergs. Sputnik (1957) → money for science education.
+> [!answer]- Solutions
+> (a) 1 point: such as the **Pure Food and Drug Act (1906)**. (b) 1 point: Sinclair's *The Jungle* shocked the public. (c) 1 point: most Progressives ignored or supported segregation
+
+> [!question] 2.
+> (a) Describe ONE conflict of the 1920s. (b) Explain its cause. (c) Compare it with an earlier one.
+
+> [!answer]- Solutions
+> (a) 1 point: such as nativism and the 1924 quotas. (b) 1 point: fear that newcomers were changing American culture. (c) 1 point: like the Know-Nothings of the 1850s against the Irish, or the Chinese Exclusion Act
+
+> [!question] 3.
+> (a) Describe ONE cause of the Great Depression. (b) Explain ONE New Deal response to it. (c) Explain why it didn't fully end the Depression.
+
+> [!answer]- Solutions
+> (a) 1 point: bank failures wiped out savings. (b) 1 point: the FDIC insured deposits, so people trusted banks again. (c) 1 point: spending stayed too small and was cut in 1937. War production brought full employment
+
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** for the New Deal, match each program with the problem it was meant to solve.
+=== Unit 8 Cold War 1945-1980/Notes 1, The Cold War
+> [!question] Warm up
+> Two countries win a war together. Within three years they're enemies. What could each be afraid of?
+
+> [!answer]- Check
+> The Soviets had been invaded twice in 30 years and wanted a **wall of friendly countries**. The Americans saw that wall and thought: **who's next?** Each side's defense looked like the other's attack.
+
+## One idea: containment
+
+A diplomat, George Kennan, argued that the USSR would push wherever it met no resistance, like water. You needn't fight it, only *hold the line*, and in time it would fall apart from within. That idea explains nearly everything the US did for 40 years.
+
+- **1947, Truman Doctrine:** money for Greece and Turkey
+- **1948, Marshall Plan:** billions to rebuild western Europe. *Why be so generous?* Hungry people vote for communists, and a rich Europe buys American goods.
+- **1949, NATO:** an attack on one is an attack on all
+- **1950 to 1953, Korea:** North invades South, the US comes in, then China. It ends where it began.
+- **1962, Cuba:** Soviet missiles 90 miles from Florida. For 13 days, the world was close to nuclear war. Both leaders gave up something to get out.
+
+> [!why] Why didn't they just fight?
+> By 1949 both had the bomb. A real war would destroy both. So they fought *around* each other: in other people's countries, with spies, and with rockets to the Moon.
+
+## Fear at home
+
+If communism was spreading, there must be traitors. So said Senator **McCarthy**, waving lists that he never proved. People lost jobs for a meeting they'd been to in 1935. Why did it work on so many? China had just turned communist, the Soviets suddenly had the bomb, and there *were* a few real spies. A little truth makes a big lie easy to believe.
 
 ## Vietnam
 
-**Gulf of Tonkin Resolution (1964)** gives Johnson a blank check. **Tet Offensive (1968):** a military loss for North Vietnam, but Americans stop believing they're winning. Protests, Kent State, **War Powers Act (1973)**, and a loss of trust in government, made worse by **Watergate**.
+By the **domino theory**, if one country fell, its neighbors would follow. So each president sent a bit more help to South Vietnam, because none wanted to be the one who "lost" it. In 1964 Congress gave Johnson a free hand after an unclear incident at sea. Soon there were half a million soldiers.
 
-## The affluent society
+> [!why] Why couldn't the richest country win?
+> It could win any battle. But the enemy lived among the people, and saw the war as one for *independence*, first from France, then from America. They were ready to go on for ever. The Americans weren't.
 
-**GI Bill**, baby boom, **suburbs** (Levittown), interstate highways, TV. But: **redlining** kept Black families out of new suburbs, and the money that comes with owning a home. **Sun Belt** grows.
+In 1968, the **Tet Offensive** hit every city at once. The attackers were beaten. But Americans had been told that the enemy was nearly finished. If that was a lie, what else was? With **Watergate** a few years later, trust in the government never came back to what it had been. That's an *effect* you can use in Unit 9.
 
-Rebels: Beats, rock and roll.
-=== Unit 8 Cold War 1945-1980/Civil Rights and the Great Society
+> [!question] Try it
+> Explain ONE way that the Cold War changed life inside the US.
+
+> [!answer]- Check
+> "Fear of communism led to **HUAC** hearings and blacklists, *which* cost people their jobs for their beliefs." Or: Sputnik led to federal money for science education.
+=== Unit 8 Cold War 1945-1980/Notes 2, The Rich Fifties, and Who Was Left Out
+> [!question] Warm up
+> Two soldiers come home in 1945. Both have the right to a cheap home loan. One is white, and one is Black. Whose family is richer today?
+
+> [!answer]- Check
+> On average, by a lot, **the white one's**. The reasons are below.
+
+## Why there was a boom
+
+Europe and Japan lay in ruins, so America made half of the world's goods. Families had saved money during the war with nothing to buy. The **GI Bill** paid for college and cheap loans. The government built highways. So millions moved to new houses in the **suburbs**, had babies, and bought cars and televisions.
+
+> [!why] Why did the suburbs stay white?
+> It was policy. The government's own maps drew **red lines** around Black neighborhoods: no loans there. Builders like Levitt refused to sell to Black families. And a house is how most families build wealth. So a rule about *mortgages* in 1950 still shows in bank accounts today.
+
+**The unhappy ones.** Everyone on TV looked the same: father at work, mother smiling in the kitchen. Some writers (the **Beats**) and teenagers (rock and roll) wanted out. And many of those mothers, with a college degree and a new washing machine, asked themselves: "Is this all?" That line is from Betty Friedan's *The Feminine Mystique* (1963).
+
+The **Sun Belt** grew: warm, cheap, few unions, and full of defense factories. Watch it. That's where the conservative movement will grow.
+
+> [!question] Try it
+> Explain ONE cause of the growth of suburbs.
+
+> [!answer]- Check
+> "The **GI Bill** gave veterans cheap home loans, and new highways let them drive to work in the city, *so* families could afford to live farther out."
+=== Unit 8 Cold War 1945-1980/Notes 3, The Civil Rights Movement
+> [!question] Warm up
+> Segregation had been law for 60 years. Why did it break *then*, between 1954 and 1965?
+
+> [!answer]- Check
+> Many things came together: Black soldiers back from fighting Hitler's racism, voters in northern cities after the Great Migration, television, and a Cold War in which Jim Crow **embarrassed** America before the world.
+
+## Three ways to push
+
+**1. Through the courts.** For decades the NAACP's lawyers chipped away at *Plessy*. In ***Brown v. Board* (1954)**, the Court agreed at last: separate schools are never equal, because separating children tells them that they're worth less. But a ruling doesn't open a door. In Little Rock, it took soldiers.
+
+**2. Through money.** In Montgomery, Rosa Parks refused to give up her seat, as planned by people who'd been organizing for years. For 381 days, Black people **walked**. The bus company lost most of its income, and the rule fell.
+
+**3. Through the eyes of the nation.** Dr. King chose nonviolence for two reasons. It was right, and it *worked*. In Birmingham in 1963, the police set dogs and fire hoses on children, in front of the cameras. People who'd never thought about it were sick at their dinner tables.
+
 ![[march-washington.jpg|August 28, 1963: about 250,000 people]]
 
-| Year | Event | Strategy |
-|---|---|---|
-| 1948 | Truman desegregates the military | President |
-| 1954 | ***Brown v. Board*** | Courts |
-| 1955-56 | Montgomery bus boycott | Economic pressure |
-| 1957 | Little Rock | Federal troops |
-| 1960 | Sit-ins, **SNCC** | Direct action |
-| 1963 | Birmingham, March on Washington | National attention |
-| **1964** | **Civil Rights Act** | Bans segregation in public places, job discrimination |
-| **1965** | Selma → **Voting Rights Act** | Bans literacy tests |
+That pressure, and Johnson's skill, brought the **Civil Rights Act (1964)**: no segregation in public places, no discrimination at work. The next year, marchers were beaten on a bridge in Selma, and Congress passed the **Voting Rights Act (1965)**. In Mississippi, Black registration went from 7% to 60% in three years.
 
-**After 1965:** Malcolm X, **Black Power**, Black Panthers. Unequal jobs and housing in the North remain. King killed in 1968.
+> [!why] Why did the movement change after 1965?
+> The laws ended *legal* segregation. But in Chicago or Los Angeles there had been no such laws, and still people were poor, crowded and beaten by police. You can't sit in against a bad school or a missing job. So younger people asked for **power**, not only for a place at the table. **Malcolm X** and the **Black Panthers** spoke of self-defense and pride.
 
-> Long before 1954, people had been organizing: the NAACP, Ida B. Wells, Double V. Historians call it the **long civil rights movement**. Great for complexity.
+> [!question] Try it 1
+> Compare the goals of SNCC in 1960 and the Black Panthers in 1966.
+
+> [!answer]- Check
+> "SNCC at first sought **integration** through nonviolence, **while** the Panthers stressed **self-defense** and control of their own communities, **because** legal equality hadn't changed poverty or police violence."
+
+> [!question] Try it 2
+> When did the movement really begin? Give evidence for an earlier date.
+
+> [!answer]- Check
+> Historians speak of a **long civil rights movement**: Ida B. Wells in the 1890s, the NAACP in 1909, the Double V in the 1940s. Good for the complexity point.
+=== Unit 8 Cold War 1945-1980/Notes 4, The Sixties Spread, and the Backlash
+> [!question] Warm up
+> One group shows that protest can change the law. What do others do?
+
+> [!answer]- Check
+> **Learn from it.** They borrowed the tactics, and even the words.
 
 ## Others follow
 
-- **Women:** *The Feminine Mystique* (1963), NOW, Title IX, *Roe*, the ERA fails
-- **Latinos:** César Chávez and Dolores Huerta, the UFW grape boycott
-- **Native Americans:** AIM, Alcatraz
-- **LGBTQ Americans:** Stonewall (1969)
-- **Environment:** *Silent Spring*, EPA, Earth Day
+- **Women:** laws against job discrimination, Title IX, *Roe v. Wade* (1973). The Equal Rights Amendment failed when Phyllis Schlafly convinced many women that it would take away protections they valued.
+- **Farm workers:** César Chávez and Dolores Huerta asked the whole country to stop buying grapes. It worked for the same reason as the bus boycott.
+- **Native Americans** occupied Alcatraz, and **gay** men and women fought back against a police raid at Stonewall (both 1969)
+- **The environment:** Rachel Carson's *Silent Spring* showed that pesticides were killing birds. Then came the EPA and Earth Day.
 
-## The Great Society (Johnson)
+## The Great Society
 
-**Medicare, Medicaid**, Head Start, the **Immigration Act of 1965** (ends national quotas). The high point of **liberalism**: the government should fix inequality.
+Johnson had grown up poor. With the economy booming, he believed that government could end poverty: **Medicare** for the old, **Medicaid** for the poor, Head Start for small children. The **Immigration Act of 1965** ended the quotas of 1924. It was the high point of **liberalism**: the idea that the government should fix inequality.
 
-*Medicare was Johnson's, 1965. Several 2025 essays gave it to Kennedy.*
+> [!why] Why did it stop there?
+> Vietnam ate the money. And riots in the cities made many white voters feel that they'd given a lot and got fire in return.
 
-## Conservatives answer
+## The other side organizes
 
-Goldwater (1964), then Nixon's "silent majority" and law and order.
+- **Barry Goldwater (1964)** lost badly, but his volunteers built a movement
+- **Nixon (1968)** spoke to the "silent majority": those not protesting, not rioting, and tired of those who did
+- In the 1970s came **stagflation**: prices *and* unemployment rising together. By the liberals' own theory that couldn't happen. If their tools didn't work, why trust them?
+
+> [!question] Try it. Read the source
+> Goldwater says that conservatives won't forget the needy, but that charity helps better than government. A student writes "He supports welfare." What's wrong?
+
+> [!answer]- Check
+> He wants to **calm voters** who fear that he'd end Social Security. He still wants a *limited* government. Always ask: who's speaking, to whom, and what do they want?
 === Unit 8 Cold War 1945-1980/Practice
-## Reading documents: the 2025 DBQ
+> [!question] 1.
+> Explain ONE goal of the Marshall Plan.
 
-It asked about conservative and liberal ideas on government's role. One document was **Barry Goldwater**, saying conservatives wouldn't overlook the needy.
+> [!answer]- Check
+> "It rebuilt western Europe's economy, *because* the US believed that poverty would push people toward communism."
 
-Many read "the needy" and used him as a **liberal**. Better:
+> [!question] 2.
+> Explain ONE effect of the Vietnam War on American politics.
 
-> "Goldwater's **purpose** was to reassure voters who feared he'd end programs like Social Security. He believed free markets and private charity helped the poor better than government, so the document shows conservative views of a **limited** government, *not* support for welfare."
+> [!answer]- Check
+> "Americans lost trust in their leaders, *so* Congress passed the **War Powers Act (1973)** to limit a president's power to fight without its approval."
 
-**Lesson:** before using a document, ask *who is this, and what did they want?*
+> [!question] 3.
+> Explain ONE reason why television mattered to the civil rights movement.
 
-## Short answers
+> [!answer]- Check
+> "Pictures of police attacking peaceful marchers in Birmingham and Selma shocked viewers, *which* pushed Congress to pass laws in 1964 and 1965."
 
-1. One way the Cold War affected life in the US
-2. Compare the goals of SNCC in 1960 and the Black Panthers in 1966
-3. One reason for the growth of suburbs
+> [!question] 4. Careful with names
+> Which president: Medicare? The Peace Corps? China? The Fair Deal?
 
-**Answers:** 1. "Fear of communism led to **HUAC** hearings and blacklists, *which* cost people their jobs for their beliefs." 2. "SNCC at first sought **integration** through nonviolence, **while** the Panthers stressed **self-defense** and control of their own communities." 3. "The **GI Bill** gave veterans cheap home loans, and highways made commuting possible."
+> [!answer]- Check
+> **Johnson, Kennedy, Nixon, Truman.** Several 2025 essays gave Medicare to Kennedy.
 
 ## Key terms
 
@@ -856,70 +1400,154 @@ Many read "the needy" and used him as a **liberal**. Better:
 - **Détente:** easing of Cold War tension in the 1970s
 - **Redlining:** refusing home loans in Black neighborhoods
 - **Stagflation:** 1970s, rising prices and high unemployment together
-=== Unit 9 1980 to Now/Conservatism and a Global Age
-## Why conservatism rose
+- **Great Society:** Johnson's programs against poverty and inequality
+=== Unit 8 Cold War 1945-1980/Quiz, 9 Points
+**20 minutes. Notes closed.**
 
-- Stagflation, Iran hostage crisis, distrust after Vietnam and Watergate
-- **Religious right** (Moral Majority), upset at social change
-- Sun Belt growth
+> [!question] 1.
+> (a) Describe ONE example of containment. (b) Explain why the US feared Soviet expansion. (c) Explain ONE effect of the Cold War at home.
 
-**Reagan (1981-89):** tax cuts, fewer regulations, more defense spending, smaller social programs ("Reaganomics"). But Social Security and Medicare survived, and the debt grew. *Change and continuity in one president.*
+> [!answer]- Solutions
+> (a) 1 point: the Truman Doctrine's aid to Greece and Turkey. (b) 1 point: the Soviets had set up communist governments across eastern Europe. (c) 1 point: the Red Scare cost people their jobs and reputations
 
-## End of the Cold War
+> [!question] 2.
+> (a) Describe ONE strategy of the civil rights movement. (b) Explain why it worked. (c) Explain ONE limit of what was won by 1965.
 
-Reagan's arms buildup, Gorbachev's reforms, and unrest in eastern Europe. **Berlin Wall falls 1989**, USSR ends 1991.
+> [!answer]- Solutions
+> (a) 1 point: the Montgomery bus boycott. (b) 1 point: it cost the bus company most of its riders. (c) 1 point: laws didn't end poverty and housing segregation in northern cities
 
-## Since then
+> [!question] 3.
+> (a) Describe ONE Great Society program. (b) Compare it with a New Deal one. (c) Explain ONE reason why support fell.
 
-- **Globalization**, NAFTA (1994), fewer factory jobs, more service and technology jobs
-- Internet
-- Immigration from **Latin America and Asia**, thanks to 1965
-- **September 11, 2001** → wars in Afghanistan and Iraq, Patriot Act: safety against liberty
-- 2008 financial crisis. Barack Obama elected.
+> [!answer]- Solutions
+> (a) 1 point: Medicare, health care for older people. (b) 1 point: like Social Security, it made the federal government protect the elderly. (c) 1 point: spending on Vietnam, or anger at riots and taxes
 
-## Practice
+**8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** explain containment first, then use it to explain five events.
+=== Unit 9 1980 to Now/Notes 1, The Conservative Turn
+> [!question] Warm up
+> In 1964 a candidate who attacked big government lost 44 states. In 1980, one with the same message won 44. What happened in between?
 
-1. One continuity between the New Deal and the 1980s
-2. One cause of deindustrialization
-3. Connect: how is the Patriot Act like the Sedition Act of 1918?
+> [!answer]- Check
+> **Vietnam, Watergate, stagflation, and hostages in Iran.** People hadn't just changed their minds. They'd stopped trusting the government to fix things.
 
-**Answers:** 1. "**Social Security** remained, even under Reagan." 2. "**Global competition**, as companies moved production to lower-wage countries." 3. "Both limited civil liberties in the name of national security."
+## Who came together
+
+Reagan's victory joined groups that hadn't belonged together:
+
+- **Business** wanted lower taxes and fewer rules
+- **Religious conservatives** (the *Moral Majority*) were upset about *Roe*, school prayer and changing families
+- **The Sun Belt** disliked faraway Washington
+- **"Reagan Democrats":** white factory workers who felt that their old party now cared about others
+
+His message was simple: "Government is not the solution to our problem; government is the problem."
+
+**What he did.** He cut taxes, most of all for the rich. The idea (*supply-side*) was that they'd invest, and everyone would gain. He cut rules, fired striking air traffic controllers, and spent much more on weapons. The economy grew. So did the gap between rich and poor, and the national debt tripled.
+
+> [!why] Why did Social Security survive a president who disliked big government?
+> Too many people depended on it, including his own voters. Once a program helps *everybody*, no party can end it. The New Deal had changed what people expect, for good. That's **continuity**, and it makes a great complexity point.
+
+## How the Cold War ended
+
+The Soviet economy was failing. Its people stood in line for bread while the state built missiles. **Gorbachev** tried to save the system by loosening it a little. But once people could speak, they asked for everything. In 1989 he didn't send tanks, and eastern Europe walked out. The Wall fell, and in 1991 the USSR was gone.
+
+> [!question] Try it
+> Did Reagan win the Cold War? Give one argument for, and one against.
+
+> [!answer]- Check
+> For: the arms race was a cost that the Soviets **couldn't afford**. Against: the system was failing from **within**, and it was Gorbachev and the people of eastern Europe who acted. A good essay uses both.
+=== Unit 9 1980 to Now/Notes 2, A Connected World
+> [!question] Warm up
+> Look at the label in your shirt. In 1960 it probably said "Made in USA". What happened to the people who made it?
+
+> [!answer]- Check
+> Many **lost their jobs**. You got a cheaper shirt. Both are globalization.
+
+## Why the factories left
+
+Container ships made transport almost free. Computers let a company in Ohio run a factory in Asia. With trade agreements such as **NAFTA (1994)**, goods crossed borders without tax. So work went where wages were low, and machines took much of the rest. People with a college degree did well in the new economy. Towns built around one factory didn't. That split explains a lot of politics since.
+
+**New Americans.** The 1965 law let people bring their families, and opened the door to every continent. Most newcomers now came from **Latin America and Asia**. As in 1850 and 1900, they came for work, and met fear.
+
+## After September 11
+
+On September 11, 2001, terrorists killed nearly 3000 people. The US went to war in Afghanistan, and then in Iraq, over weapons that turned out not to exist. At home, the **Patriot Act** let the government watch people far more closely.
+
+> [!question] Try it 1
+> How is the Patriot Act like the Sedition Act of 1918, and Japanese internment?
+
+> [!answer]- Check
+> In each, **fear in wartime led to less liberty**, first of all for groups that looked like the enemy.
+
+**2008.** Banks had lent money for houses to people who couldn't pay it back, and sold those loans on as safe. When it fell apart, it was the worst crisis since 1929. This time, the government stepped in at once, *because it remembered 1929*. The same year, Barack Obama was elected.
+
+## Threads through the whole course
+
+The long essay covers about half of American history. So know a few stories from beginning to end.
+
+| Thread | Then | Then | Then | Now |
+|---|---|---|---|---|
+| **Federal power** | Hamilton's bank | Civil War amendments | New Deal | Reagan: shrink it |
+| **Who may vote** | Property owners | White men, 1820s | 15th, 19th | 1965, and new fights |
+| **Role in the world** | "Avoid alliances" | 1898: an empire | 1945: superpower | 2001: war on terror |
+| **Immigration** | Irish, 1840s | Exclusion, 1882; quotas, 1924 | 1965 | Border debates |
+| **Reform** | Abolition | Progressives | Civil rights | Marriage equality, 2015 |
+
+> [!question] Try it 2
+> Pick one row, and turn it into two sentences that connect the first box with the last.
+
+> [!answer]- Check
+> For example: "Reagan called government 'the problem', yet he left Social Security in place, just as Jefferson attacked Hamilton's bank and then let it stand. In both cases, a program that people had come to rely on outlived the ideas against it."
+=== Unit 9 1980 to Now/Practice
+> [!question] 1.
+> Explain ONE reason why conservatives gained support by 1980.
+
+> [!answer]- Check
+> "**Stagflation** made many voters doubt that government spending could fix the economy, *so* Reagan's promise of lower taxes and fewer rules appealed to them."
+
+> [!question] 2.
+> Explain ONE way that the end of the Cold War changed US foreign policy.
+
+> [!answer]- Check
+> "With no Soviet rival, the US led large coalitions, as in the **Gulf War of 1991**, *because* there was little risk of war with another superpower."
+
+> [!question] 3.
+> Compare immigration around 1900 with immigration since 1965.
+
+> [!answer]- Check
+> "**Both** groups came for work and met nativism. **But** most in 1900 came from southern and eastern Europe, **while** since 1965 most have come from **Latin America and Asia**, because the 1965 act ended the national quotas."
+
+> [!question] 4.
+> Explain ONE effect of digital technology on the economy.
+
+> [!answer]- Check
+> "It raised productivity and created new jobs, **but** helped companies move factory work overseas, *which* widened the gap between workers with and without degrees."
 
 ## Key terms
 
 - **Supply-side economics:** cutting taxes on business and the wealthy to encourage growth
 - **Deregulation:** removing government rules on business
 - **NAFTA:** 1994 trade agreement with Canada and Mexico
-- **Moral Majority:** 1979 religious conservative group active in politics
-=== Unit 9 1980 to Now/Practice and Big Threads
-## Short answers
+- **Moral Majority:** religious conservative group active in politics from 1979
+- **Patriot Act:** 2001 law that widened government surveillance
+=== Unit 9 1980 to Now/Quiz, 9 Points
+**20 minutes. Notes closed.**
 
-1. One reason conservatives gained support by 1980, explained
-2. One way the end of the Cold War changed US foreign policy
-3. Compare immigration around 1900 with immigration since 1965
-4. One effect of digital technology on the economy
+> [!question] 1.
+> (a) Describe ONE group that supported Reagan. (b) Explain why. (c) Explain ONE way that his presidency continued earlier policies.
 
-**Good answers**
+> [!answer]- Solutions
+> (a) 1 point: religious conservatives. (b) 1 point: they opposed *Roe* and the social changes of the 1960s. (c) 1 point: Social Security and Medicare stayed
 
-1. "**Stagflation** in the 1970s made many voters doubt that government spending could fix the economy, *so* Reagan's promise of lower taxes and less regulation appealed to them."
-2. "With no Soviet rival, the US led international coalitions, as in the **Gulf War of 1991**, *because* there was little risk of starting a war with another superpower."
-3. "**Both** groups came for work and faced nativism. **But** most in 1900 came from southern and eastern Europe, **while** since 1965 most have come from **Latin America and Asia**, partly because the 1965 act ended national quotas."
-4. "It raised productivity and created software jobs, **but** helped companies move factory work overseas, *which* widened the gap between workers with and without college degrees."
+> [!question] 2.
+> (a) Describe ONE change in the economy since 1980. (b) Explain its cause. (c) Explain ONE political effect.
 
-## Threads across the whole course
+> [!answer]- Solutions
+> (a) 1 point: fewer factory jobs, more services. (b) 1 point: companies moved production to countries with lower wages. (c) 1 point: anger in former factory towns, with votes for candidates against free trade
 
-The long essay covers about half the course, so know a few stories from beginning to end.
+> [!question] 3.
+> (a) Describe ONE government response to September 11. (b) Explain ONE argument for it and ONE against. (c) Compare it with another wartime law.
 
-| Thread | Then | Then | Then | Now |
-|---|---|---|---|---|
-| **Federal power** | Hamilton's bank | Civil War amendments | New Deal | Reagan: shrink it |
-| **Who may vote** | Property owners | White men, 1820s | 15th, 19th | 1965, and new fights over rules |
-| **Role in the world** | "Avoid alliances" | 1898: an empire | 1945: superpower | 2001: war on terror |
-| **Immigration** | Irish, 1840s | Exclusion, 1882; quotas, 1924 | 1965 | Border debates |
-| **Reform movements** | Abolition | Progressives | Civil rights | Marriage equality, 2015 |
+> [!answer]- Solutions
+> (a) 1 point: the Patriot Act. (b) 1 point: it could prevent attacks, but it reduced privacy. (c) 1 point: the Espionage and Sedition Acts also limited liberty for security
 
-## Complexity from a thread
-
-> "Reagan called government 'the problem', yet he left Social Security in place, just as Jefferson had attacked Hamilton's bank and then let it stand. In both cases, a program that people had come to rely on outlived the ideas against it."
-
-Connect **two periods**, say *how* they're alike, and carry it through your argument. That's one honest way to the complexity point.
+**8 or 9:** you've finished the course. Take the mixed test in the exam house. **6 or 7:** rewrite what you missed. **Under 6:** learn the five threads. They tie the whole course together.
