@@ -40,7 +40,7 @@ Straight from the College Board's report on the 2025 exam.
 | $q =$ (0.1 g)$(4.18)(\Delta T)$ | Use the mass of the **whole solution** |
 | $K = \frac{1}{K_{b}}$ | $K_{a} =$ **$K_{w}$**/$K_{b}$ |
 | pKa read at the equivalence point | Read it at **half-way** |
-| "sp³" for C in $\mathrm{H_{2}CO}$ | Count **groups**, not pairs: sp² |
+| "$sp^3$" for C in $\mathrm{H_{2}CO}$ | Count **groups**, not pairs: $sp^2$ |
 | T in °C, or $R = 8.314$ with atm | Kelvin, and 0.08206 for gases |
 | $\mathrm{Al\,(s) \to Al^{3+}\,(aq)}$ | Show the electrons: **+ $\mathrm{3e^{-}}$** |
 | Two answers, "tetrahedral pyramidal" | Give **one** |
@@ -124,7 +124,7 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) $\mathrm{Na^{+} + F^{-} \to NaF}$
    d) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
 
-7. For $\mathrm{A \to}$ products, a plot of $\ln[A]$ against time is a straight line. After three half-lives, the fraction left is
+7. For $\mathrm{A \to}$ products, a plot of $\ln[\mathrm{A}]$ against time is a straight line. After three half-lives, the fraction left is
    a) $\frac{1}{8}$
    b) 0
    c) $\frac{1}{3}$
@@ -174,6 +174,33 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
 10. **$c$.** Acetate comes from a weak acid and takes $\mathrm{H^{+}}$ from water.
 11. **$d$.** $-T\Delta S$ must outweigh ΔH.
 12. **$d$.** $0.80 - (-0.44) = 1.24$. Fe is the anode and loses mass, and electrons go from Fe to Ag.
+=== The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards. If you can say *why* each one is true, you'll never mix them up.
+
+- **Coulomb's law in words:** more charge or less distance means a stronger pull
+- **Why atoms shrink across a row:** more protons pull on the same shell
+- **Why atoms grow down a group:** the outer electrons are in a new shell, farther out
+- **Molar mass from a gas:** (mass)$\frac{RT}{PV}$
+- **Dilution:** $M_{1}V_{1} = M_{2}V_{2}$
+- **Beer's law:** $A = \varepsilon bc$
+- **Photon energy:** $E = h\nu = \frac{hc}{\lambda}$
+- **Half-life, first order:** $\frac{0.693}{k}$
+- **Order when $\ln[\mathrm{A}]$ is a straight line:** first
+- **Order when $\frac{1}{[\mathrm{A}]}$ is a straight line:** second
+- **Heat to warm something:** $q = mc\Delta T$
+- **ΔH from bonds:** broken − made
+- **ΔH from formation:** $\Sigma$ products − $\Sigma$ reactants
+- **Q smaller than K:** goes forward
+- **The only thing that changes K:** temperature
+- **pH of a buffer:** pKa $+\log$([$\mathrm{A^{-}}$]/[HA])
+- **pH at half-way in a titration:** pKa
+- **$K_{a}$ and $K_{b}$ of a pair:** $K_{a} \times K_{b} = K_{w}$
+- **Free energy:** $\Delta G = \Delta H - T\Delta S$
+- **Free energy and K:** $\Delta G^\circ = -RT\ln K$
+- **Free energy and voltage:** $\Delta G^\circ = -nFE^\circ$
+- **Cell voltage:** $E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$
+- **Where oxidation happens:** the anode
+- **What catalysts change:** the activation energy, not ΔH or K
 === The Exam/Picture Credits
 The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
 
@@ -184,837 +211,2256 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
-=== Unit 1 Atoms/Moles and Isotopes
-## The mole map
+=== Unit 1 Atoms/Notes 1, Moles and Composition
+**How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. Keep a periodic table beside you, as you will on the exam.
 
-**grams ⇄ moles ⇄ particles.** Everything goes through moles.
+> [!question] Warm up
+> A dozen eggs and a dozen bricks: the same number, or the same mass?
 
-- grams $\to$ moles: **divide** by molar mass
-- moles $\to$ particles: **times** $6.022 \times10^{23}$
+> [!answer]- Check
+> The same **number**. A mole is like a dozen, just much bigger: $6.022 \times10^{23}$.
 
-> How many oxygen atoms are in 9.0 g of water?
-> $\frac{9.0}{18.0} = 0.50$ mol $\mathrm{H_{2}O \to}$ 0.50 mol $\mathrm{O \to}$ **$3.0 \times10^{23}$ atoms**
+## Why chemists count in moles
 
-## Isotopes and mass spectra
+Atoms react by **number**, not by mass. When hydrogen burns, two $\mathrm{H_{2}}$ molecules always meet one $\mathrm{O_{2}}$ molecule, whatever they weigh. But atoms are far too small to count, and all you can do in a lab is weigh things.
 
-Isotopes have the same number of protons and **different neutrons**. A mass spectrum shows each one.
+So you need a bridge from *mass* to *number*. That bridge is the mole. One atom of carbon-12 has a mass of 12 amu, and someone worked out how many of them make exactly 12 **grams**: $6.022 \times10^{23}$. Because every other atom's mass is measured against carbon's, the same number works for all of them. One atom of oxygen is 16.0 amu, so a mole of oxygen atoms is 16.0 g.
+
+That's why the number on the periodic table has two meanings at once: the mass of *one atom* in amu, and the mass of *one mole* in grams.
+
+> [!why] Why "divide" and not "multiply"?
+> Molar mass is grams *per* mole. If one mole is 18 g and you have 9 g, you have half of one. You're asking "how many $18s$ fit in 9?", and that's division. Units agree: $g \div$ ($g$/mol) $=$ mol.
+
+> [!question] Fill in the gaps
+> To go from grams to moles, ______ by the molar mass. From moles to particles, ______ by $6.022 \times10^{23}$.
+
+> [!answer]- Check
+> **divide** · **multiply**. Moles are always the middle step.
+
+**Example 1 (worked).** How many molecules are in 9.0 g of water?
+
+- $\frac{9.0}{18.0} = 0.50$ mol
+- $0.50 \times6.022 \times10^{23} =$ **$3.0 \times10^{23}$ molecules**
+
+> [!question] Example 2
+> How many oxygen atoms are in 8.8 g of $\mathrm{CO_{2}}$?
+
+> [!answer]- Check
+> $\frac{8.8}{44.0} = 0.20$ mol of $\mathrm{CO_{2}}$, so 0.40 mol of O: **$2.4 \times10^{23}$ atoms**
+
+## Formulas from data
+
+A formula like $\mathrm{CO_{2}}$ is a statement about **counting**: one carbon for every two oxygens. Percents by mass can't be read as a formula directly, because an oxygen atom weighs more than a carbon atom. So you turn each mass into moles first. After that the numbers really are counts, and you only need their simplest ratio.
+
+**Example 3 (worked).** A compound is 40.0% C, 6.7% H and 53.3% O by mass. Find its empirical formula.
+
+1. Pretend you have 100 g: 40.0 g, 6.7 g and 53.3 g
+2. To moles: $\frac{40.0}{12.0} = 3.33$, $\frac{6.7}{1.01} = 6.6$, $\frac{53.3}{16.0} = 3.33$
+3. Divide by the smallest: 1 : 2 : 1
+4. **$\mathrm{CH_{2}O}$**
+
+> [!question] Example 4
+> That compound's molar mass is 180 g/mol. Find its real formula.
+
+> [!answer]- Check
+> $\mathrm{CH_{2}O}$ is 30 g/mol, and $\frac{180}{30} = 6$: **$\mathrm{C_{6}H_{12}O_{6}}$**
+
+> [!question] Example 5. A mixture
+> A 10.0 g mix of NaCl and sand is stirred in water and filtered. The dry sand is 3.8 g. Find the percent of NaCl. If the sand was still *wet* when weighed, is your answer too high or too low?
+
+> [!answer]- Check
+> $\frac{6.2}{10.0} =$ **62%**. Wet sand looks heavier, so the NaCl looks lighter: **too low**.
+
+## Isotopes
+
+> [!question] Fill in the gaps
+> Isotopes have the same number of ______ and a different number of ______ .
+
+> [!answer]- Check
+> **protons** · **neutrons**
+
+> [!why] Why are isotopes chemically the same?
+> Neutrons have no charge, so they don't pull on electrons. Chlorine-35 and chlorine-37 have the same 17 protons, so the same electrons in the same shells, so the same chemistry. Only the mass differs.
+
+A mass spectrometer uses exactly that difference: it bends a beam of ions, and the lighter ones bend more. The average on the periodic table leans toward the common isotope, because it's a *weighted* average, like a grade where some tests count more.
 
 ![[mass-spec.svg|Position is mass, height is how common]]
 
-> Mg-25 has 12 protons and $25 - 12 =$ **13 neutrons**, not 25. In 2025, many students wrote the mass number as the neutron count.
+> [!question] Example 6
+> An element is 20% mass 10 and 80% mass 11. Find its average atomic mass. Which element is it?
 
-## Formulas from percents
+> [!answer]- Check
+> $0.20(10) + 0.80(11) =$ **$10.8$**, boron
+=== Unit 1 Atoms/Notes 2, Electrons and PES
+> [!question] Warm up
+> Why don't an atom's electrons all sit as close to the nucleus as they can?
 
-1. Pretend you have 100 g
-2. Grams $\to$ moles for each
-3. Divide by the smallest
-4. Multiply up if you get .5 or .33
+> [!answer]- Check
+> Each orbital holds only **two**. The rest have to go farther out, at higher energy.
 
-> 40.0% C, 6.7% H, 53.3% $\mathrm{O \to}$ 3.33, 6.7, 3.33 mol $\to1$ : 2 : $1 \to$ **$\mathrm{CH_{2}O}$**.
-> If the molar mass is 180: $\frac{180}{30} = 6 \to$ **$\mathrm{C_{6}H_{12}O_{6}}$**
+## Why charge and distance decide everything
 
-## Combustion analysis
+A nucleus is positive and electrons are negative, so they attract. How strongly? Two things decide it:
 
-All the carbon goes to $\mathrm{CO_{2}}$ and all the hydrogen to $\mathrm{H_{2}O}$. **Each $\mathrm{H_{2}O}$ holds 2 H**, so double it.
+- **How much charge.** Every proton pulls. Put 12 protons in the middle instead of 11, and each electron feels a bigger total pull.
+- **How far apart.** The pull spreads out in all directions, like light from a bulb. Go twice as far away and the same pull is spread over a sphere with *four* times the area. So you feel only a quarter of it. Three times as far, a ninth.
 
-> 0.1600 mol $\mathrm{H_{2}O}$ means 0.3200 mol H. Forgetting to double cost many people a point in 2025.
+Read that the other way round and you get the idea you'll use all year: **bring two opposite charges closer together, and the force between them grows fast.** Halve the distance, and it's four times as strong.
 
-## Mixtures
+A stronger pull means more energy is needed to drag the electron away. So "attracted more strongly" and "harder to remove" are the same statement.
 
-A pure substance always has the same percentages. If a sample's percent of an element is *between* two compounds', it's probably a **mixture** of them.
-=== Unit 1 Atoms/Electrons and PES
-## Configurations
+> [!key] Coulomb's law runs this whole course
+> $F \propto\frac{q_{1}q_{2}}{r^{2}}$. Attraction is stronger with **more charge** and **less distance**.
 
-Fill $1s$, $2s$, $2p$, $3s$, $3p$, **$4s$, $3d$**, $4p$.
+## How the shells fill, one electron at a time
 
-- Fe: [Ar] $4s^{2} 3d^{6}$
-- **$\mathrm{Fe^{2+}}$: [Ar] $3d^{6}$.** Transition metals lose their **$s$** electrons *first*.
-- Cr is $4s^{1}3d^{5}$ and Cu is $4s^{1}3d^{10}$
+Build the elements in order, adding one proton and one electron each time. Each new electron goes to the **lowest energy place that's free**, which means as close to the nucleus as it's allowed.
 
-## Coulomb's law: the reason for almost everything
+- **Hydrogen (1).** Its electron goes in the first shell, right by the nucleus. That's $1s^{1}$.
+- **Helium (2).** The second electron joins it. An orbital can hold two electrons if they spin opposite ways. That's $1s^{2}$.
+- **Lithium (3).** The third electron would love to be there too, but the first shell has only *one* orbital, and it's full. So the electron has to start a **second shell**, farther out. $1s^{2}2s^{1}$.
+- **Beryllium to neon (4 to 10).** The second shell has four orbitals: one $2s$ and three $2p$. Four orbitals with two electrons each is **eight** places. At neon, they're all taken.
+- **Sodium (11).** Full again, so electron 11 starts a **third** shell. $1s^{2}2s^{2}2p^{6}3s^{1}$.
 
-**$F \propto\frac{q_{1}q_{2}}{r^{2}}$**
+That's where the shape of the periodic table comes from. A new row starts each time a new shell does. The first row has 2 elements because the first shell has 2 places, and the second has 8 because the second shell has 8.
 
-- Bigger **charges**: stronger pull
-- Smaller **distance**: stronger pull
+![[shell-filling.svg|Each circle fills before the next one starts]]
 
-Use both words, *charge* and *distance*, in explanations. The **$r$** is the distance between the two **centers**, not simply an atom's radius.
+> [!why] Why does lithium give its electron away so easily?
+> Its outer electron is in the second shell, so it's **farther** from the nucleus. The two inner electrons also sit between it and the 3 protons and push it outward. It feels a pull of only about $3 - 2 = 1$ proton, from far away. A weak hold means it's easily lost, so lithium becomes $\mathrm{Li^{+}}$.
 
-## Photoelectron spectroscopy (PES)
+> [!why] Why do elements in one column act alike?
+> Li, Na and K all have **one electron alone in a new shell**. Chemistry happens at the outside of an atom, so atoms whose outsides match behave the same.
 
-Light knocks electrons out, and we measure how tightly each was held.
+**In $2p$, electrons spread out first.** Carbon's two $2p$ electrons go in *different* orbitals. Electrons repel each other, so they only pair up in one orbital when there's no empty one left. That's Hund's rule, and it's the same reason people on a bus take an empty seat before sitting next to a stranger.
+
+**Example 1 (worked).** Write the configurations of sulfur and of $\mathrm{Fe^{2+}}$.
+
+- S (16 electrons): **$1s^{2}2s^{2}2p^{6}3s^{2}3p^{4}$**
+- Fe is [Ar]$4s^{2}3d^{6}$. Metals lose their **$4s$ electrons first**: $\mathrm{Fe^{2+}}$ is **[Ar]$3d^{6}$**
+
+> [!why] Why do the $4s$ electrons leave first?
+> $4s$ is in the **4th shell**, so its electrons spend most of their time farther from the nucleus than the $3d$ ones. Farther out means a weaker pull, so they go first, even though $4s$ was filled before $3d$.
+
+> [!question] Example 2
+> Write the configurations of $\mathrm{Cl^{-}}$ and $\mathrm{Zn^{2+}}$.
+
+> [!answer]- Check
+> $\mathrm{Cl^{-}}$: **$1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}$**, the same as argon. $\mathrm{Zn^{2+}}$: **[Ar]$3d^{10}$**
+
+## Photoelectron spectroscopy
+
+How do we know shells are real? You can measure them.
+
+Hit atoms with high-energy light and measure how tightly each electron was held.
+
+Every bit of light carries the same known energy. Part of it is used up pulling an electron out, and the rest becomes the electron's speed. Measure the speed, subtract, and you know how tightly that electron was held. Electrons near the nucleus are held tightly, so they show up at high energy. If electrons could have *any* energy, you'd see a smear. Instead there are separate peaks: proof that they sit in separate shells and subshells.
 
 ![[pes.svg|Each peak is a subshell. Its height is the number of electrons.]]
 
-- **Left** $=$ high energy $=$ close to the nucleus $(1s)$
-- **Peak height** $=$ number of electrons in that subshell
-- Add up the heights to find the element
+> [!question] Fill in the gaps
+> A peak's position tells you the ______ . Its height tells you ______ . The peak held most tightly is always ______ .
 
-> Same $1s$ peak in Na and Mg? Mg's is farther left, because it has **one more proton** pulling at the same distance.
+> [!answer]- Check
+> **binding energy** (how hard it is to remove) · **how many electrons** · **$1s$**
 
-## Light and energy
+> [!question] Example 3
+> A spectrum has peaks with heights 2, 2, 6, 2, 1, from the tightest to the loosest. Which element is it?
 
-$E = h\nu$ and $c = \lambda\nu$. Short wavelength $=$ high energy.
+> [!answer]- Check
+> 13 electrons, $1s^{2}2s^{2}2p^{6}3s^{2}3p^{1}$: **aluminum**
 
-| Region | Makes molecules |
-|---|---|
-| Microwave | Rotate |
-| Infrared | **Vibrate** (tells you which bonds) |
-| UV and visible | Move **electrons** |
+> [!question] Example 4
+> The $1s$ peak of oxygen is at a higher energy than the $1s$ peak of nitrogen. Explain.
+
+> [!answer]- Check
+> Oxygen has **8 protons** and nitrogen 7. The $1s$ electrons are at about the same distance, with nothing in between, so the bigger charge **attracts them more strongly**.
 
 ![[flames.jpg|Each metal gives its own color as electrons fall back down]]
-=== Unit 1 Atoms/Periodic Trends
-| | Across $\to$ | Down ↓ | Why |
+
+> [!mistake] What's wrong?
+> "Potassium's outer electron is easier to remove than sodium's because it has more electrons."
+
+> [!answer]- Check
+> Give the *reason*: it's in the **4th shell, farther from the nucleus**, and shielded by more inner electrons. So the attraction is weaker.
+=== Unit 1 Atoms/Notes 3, Periodic Trends
+> [!question] Warm up
+> Going across a row, atoms gain protons *and* electrons. Do they get bigger or smaller?
+
+> [!answer]- Check
+> **Smaller.** The new electrons go in the same shell, so they hardly shield each other, while the nucleus pulls harder.
+
+## Two effects explain every trend
+
+**Going across a row, the nucleus gets stronger.** From sodium to chlorine, each step adds a proton. It also adds an electron, but that electron goes in the *same* shell as the others. Electrons in the same shell are side by side, so they hardly block the nucleus from each other. What does block it is the *inner* shells, and those stay the same: 10 electrons all the way across. So sodium's outer electron feels about $11 - 10 = +1$, and chlorine's about $17 - 10 = +7$.
+
+A stronger pull on electrons in the same shell drags them **closer**, and closer makes the pull stronger still. So across a row atoms shrink, and their electrons get harder to remove.
+
+**Going down a group, the shell changes.** Potassium has 8 more protons than sodium, which sounds like it should hold tighter. But it also has one more full shell, and those 8 extra electrons sit between the nucleus and the outer electron, cancelling the extra protons. The outer electron still feels about $+1$, only now from the **4th shell instead of the 3rd**. The same pull from farther away is weaker. So down a group atoms are bigger, and their electrons come off more easily.
+
+![[trend-reasons.svg|Same shell with more protons, or same pull from farther away]]
+
+> [!question] Fill in the gaps
+> Across a row, the ______ charge goes up. Down a group, there are more ______ .
+
+> [!answer]- Check
+> **effective nuclear** (what the outer electrons really feel) · **shells**
+
+Try saying both in one breath before going on: *"Across: same shell, more protons, pulled in tighter. Down: new shell, farther out, held more loosely."* Then the table needs no memorizing.
+
+| | Across a row $\to$ | Down a group ↓ |
+|---|---|---|
+| Radius | smaller | bigger |
+| Ionization energy | up | down |
+| Electronegativity | up | down |
+
+**Electronegativity** is the same idea applied to a *shared* pair: how hard does this nucleus pull on electrons it shares with another atom? A small atom with a strong nucleus gets closer to the pair and pulls harder. That's why fluorine, at the top right, is the strongest of all.
+
+> [!key] How to explain any trend
+> 1. Say **which electrons** you mean
+> 2. Compare the **nuclear charge**, or the **shell** (distance)
+> 3. Finish with the **strength of the attraction**
+> "It's further to the right" describes the trend. It doesn't explain it.
+
+**Example 1 (worked).** Why is chlorine's first ionization energy higher than sulfur's?
+
+"Both lose an electron from the 3rd shell. Cl has 17 protons and S has 16, with the same shielding, so Cl's outer electrons are **attracted more strongly** and take more energy to remove."
+
+> [!question] Example 2
+> Why is $\mathrm{Na^{+}}$ smaller than Na? Why is $\mathrm{Cl^{-}}$ bigger than Cl?
+
+> [!answer]- Check
+> $\mathrm{Na^{+}}$ lost its **only 3rd-shell electron**. $\mathrm{Cl^{-}}$ has one more electron for the same 17 protons, so the electrons **push each other** farther out.
+
+> [!question] Example 3
+> Rank by size: $\mathrm{O^{2-}}$, $\mathrm{F^{-}}$, $\mathrm{Na^{+}}$, $\mathrm{Mg^{2+}}$.
+
+> [!hint]- Count the electrons
+> They all have 10.
+
+> [!answer]- Check
+> **$\mathrm{O^{2-}}$ $>$ $\mathrm{F^{-}}$ $>$ $\mathrm{Na^{+}}$ $>$ $\mathrm{Mg^{2+}}$**. The same electrons, with more and more protons pulling them in.
+
+> [!question] Example 4. Ionization energies in a row
+> An element's first four are 578, 1817, 2745 and 11,577 kJ/mol. Which group is it in?
+
+> [!answer]- Check
+> The big jump comes after the **third**, when the next one has to come from an inner shell: **group 13** (aluminum)
+
+> [!why] Why is there a sudden jump?
+> Aluminum has 3 electrons in its third shell. Taking each one gets a little harder, because the same nucleus has fewer electrons to hold. The fourth, though, must come from the **second shell**: much closer to the nucleus, with only 2 electrons shielding it instead of 10. That's a huge change in pull, so it takes about four times as much energy. The jump tells you exactly where the outer shell ends.
+
+> [!question] Example 5. An exception
+> Oxygen's first ionization energy is a little *lower* than nitrogen's. Why?
+
+> [!answer]- Check
+> In oxygen, one $2p$ orbital holds **two electrons, which repel each other**. That makes one easier to remove.
+=== Unit 1 Atoms/Practice
+> [!question] 1.
+> How many grams are 0.25 mol of $\mathrm{Ca(NO_{3})_{2}}$?
+
+> [!answer]- Check
+> 164.1 g/mol $\times0.25 =$ **41 g**
+
+> [!question] 2.
+> A 5.00 g sample of a hydrate loses 1.80 g of water when heated. The salt left is 0.0200 mol. How many waters for each formula?
+
+> [!answer]- Check
+> $\frac{1.80}{18.0} = 0.100$ mol. $\frac{0.100}{0.0200} =$ **$5$**
+
+> [!question] 3.
+> A compound has 2.4 g of carbon and 0.80 g of hydrogen. Find its empirical formula.
+
+> [!answer]- Check
+> 0.20 mol and 0.79 mol: **$\mathrm{CH_{4}}$**
+
+> [!question] 4.
+> Which has the higher second ionization energy, Na or Mg? Why?
+
+> [!answer]- Check
+> **Na.** Its second electron comes from the 2nd shell, closer in. Mg's second still comes from the 3rd.
+
+> [!question] 5.
+> Draw what the photoelectron spectrum of carbon looks like: how many peaks, and how tall?
+
+> [!answer]- Check
+> Three peaks, $1s$, $2s$ and $2p$, **all the same height** (2 electrons each)
+
+> [!question] 6.
+> Which atom has the greater electronegativity, F or Br? Explain.
+
+> [!answer]- Check
+> **F.** A shared pair is much closer to its nucleus (2nd shell, not 4th), so it's attracted more strongly.
+
+> [!question] 7. Explain
+> Calcium reacts with water faster than magnesium. Why?
+
+> [!answer]- Check
+> Calcium's outer electrons are in the **4th shell, farther away**, so less strongly attracted. They're **lost more easily**.
+=== Unit 1 Atoms/Quiz, 12 Points
+**15 minutes. Periodic table allowed, notes closed.** Only count points for what's on your paper.
+
+> [!question] 1. (4 points)
+> 1.50 g of a compound of nitrogen and oxygen has 0.457 g of nitrogen.
+> (a) Find the empirical formula. (b) Its molar mass is 92.0 g/mol. Find the molecular formula.
+
+> [!answer]- Solutions
+> (a) 1 point: 0.0326 mol of N. 1 point: 1.043 g is 0.0652 mol of O. 1 point: **$\mathrm{NO_{2}}$**
+> (b) 1 point: $\frac{92}{46} = 2$: **$\mathrm{N_{2}O_{4}}$**
+
+> [!question] 2. (4 points)
+> (a) Write the configuration of $\mathrm{Mn^{2+}}$. (b) Its highest-energy peak in PES is which subshell? (c) How would the $1s$ peak of Fe compare with that of Mn?
+
+> [!answer]- Solutions
+> (a) 1 point: **[Ar]$3d^{5}$**. (b) 1 point: the highest binding energy is **$1s$**
+> (c) 1 point: **higher**. 1 point: Fe has one more proton, so $1s$ is attracted more strongly
+
+> [!question] 3. (4 points)
+> Explain, with Coulomb's law, why (a) K is bigger than Na (b) $\mathrm{Mg^{2+}}$ is smaller than $\mathrm{Na^{+}}$.
+
+> [!answer]- Solutions
+> (a) 1 point: K's outer electron is in the 4th shell. 1 point: farther away and more shielded, so less attraction
+> (b) 1 point: both have 10 electrons. 1 point: Mg has 12 protons and Na 11, so it pulls them in more
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** write out Notes 3's three-step explanation for five different pairs.
+=== Unit 2 Bonding and Shape/Notes 1, Bonds and Solids
+> [!question] Warm up
+> Salt shatters when you hit it. Copper bends. What does that say about how their atoms are held?
+
+> [!answer]- Check
+> In salt, a shift puts **like charges next to each other**, and they push apart. In copper, the electrons are shared by *all* the atoms, so layers can slide.
+
+## Why atoms bond at all
+
+A bond forms because it **lowers the energy**. When two hydrogen atoms come close, each electron starts to feel *two* nuclei instead of one. Being attracted to two positive charges is a better deal than one, so the pair of atoms has less energy together than apart. To separate them again, you have to pay that energy back. That's all a "strong bond" means.
+
+What kind of bond you get depends on how evenly matched the two atoms are:
+
+- **Very uneven (metal + nonmetal).** Sodium holds its one outer electron weakly. Chlorine, with an effective pull of $+7$, holds electrons tightly and has one empty place. The electron ends up entirely with chlorine. Now you have $\mathrm{Na^{+}}$ and $\mathrm{Cl^{-}}$, and opposite charges pull together: an **ionic** bond.
+- **Evenly matched (two nonmetals).** Both want electrons and neither will let go, so they **share**. The shared pair sits between the two nuclei and attracts both: a **covalent** bond.
+- **Both weak (metals).** Nobody holds the outer electrons tightly, so they drift through the whole piece. The positive ions sit in that sea of electrons and are attracted to it.
+
+> [!why] Why eight?
+> The outer shell has one $s$ and three $p$ orbitals: $4 \times2 = 8$ places. Fill them and there's no low-energy place left, so another electron would have to start a new shell far out. And taking one away means fighting a strong pull. So with 8, neither gaining nor losing helps. That's why neon and argon do almost nothing.
+
+> [!question] Fill in the gaps
+> Metal + nonmetal: ______ . Two nonmetals: ______ . Metals: ions in a ______ of electrons.
+
+> [!answer]- Check
+> **ionic** (electrons transferred) · **covalent** (shared) · **sea**
+
+**Why isn't the bond length zero?** Opposite charges pull harder the closer they get, so why don't the atoms crash into each other? Because the two *nuclei* are both positive, and so are pushed apart, harder and harder as they get close. At one distance the pull and the push balance. That's the bond length.
+
+> [!key] The energy graph of a bond
+> Two atoms come together until attraction and repulsion balance. The bottom of the dip gives two numbers:
+> across, the **bond length**; down, the **bond energy**.
+> More shared pairs: **shorter and stronger**.
+
+![[bond-energy.svg|The lowest point is the bond]]
+
+> [!why] Why is a double bond shorter and stronger?
+> Two shared pairs put **four** electrons between the nuclei instead of two. More negative charge in the middle pulls both nuclei in harder, so they settle closer together, and it takes more energy to separate them.
+
+An ionic solid is a huge stack of + and − ions, each surrounded by its opposites. To melt it, you must loosen them from each other. So the melting point tells you how strong the attraction is, and Coulomb's law tells you that: **bigger charges** or **closer ions** mean a stronger pull. Check the charges first. They multiply, so $+2$ with $-2$ is about four times as strong as $+1$ with $-1$.
+
+**Example 1 (worked).** Which has the higher melting point, NaF or MgO?
+
+"MgO has ions of **$+2$ and $-2$**, NaF of $+1$ and $-1$. The ions are of similar size. By Coulomb's law, the attraction in MgO is much stronger, so it takes **more energy to separate**."
+
+> [!question] Example 2
+> Which has the higher melting point, NaCl or NaI?
+
+> [!answer]- Check
+> **NaCl.** The same charges, but $\mathrm{Cl^{-}}$ is smaller than $\mathrm{I^{-}}$, so the ions are **closer** and attract more strongly.
+
+## Four kinds of solid
+
+To predict any solid, ask one question: **what has to be pulled apart to melt it?** In salt, it's ions from ions, which is hard. In diamond, it's real covalent bonds in every direction, which is harder still. In ice, the molecules themselves stay whole, and only the weak attractions *between* them give way. That's why ice melts at 0 °C and diamond at over 3500 °C. For conducting, ask instead: **is there a charge that's free to move?**
+
+| Kind | Made of | Melts | Conducts |
 |---|---|---|---|
-| **Radius** | Smaller | Bigger | More protons pull in; more shells push out |
-| **Ionization energy** | Up | Down | |
-| **Electronegativity** | Up | Down | F is highest |
+| Ionic: NaCl | ions | high | only when **melted or dissolved** |
+| Metallic: Cu | ions in a sea of electrons | usually high | yes |
+| Network: diamond, $\mathrm{SiO_{2}}$ | atoms, all covalently bonded | very high | no |
+| Molecular: ice, sugar | separate molecules | **low** | no |
 
-## How to explain one for full credit
+> [!question] Example 3
+> Why doesn't solid salt conduct electricity, though it's full of charges?
 
-**Never** say "because it's further right" or "it wants a full shell". Those are descriptions, not reasons.
+> [!answer]- Check
+> Its ions are **locked in place**. Melted or dissolved, they can move.
 
-> *Why is Cl smaller than Na?*
-> "Both have valence electrons in the **third shell** with about the same shielding. Cl has **17 protons** and Na has 11, so Cl's **effective nuclear charge is greater** and it pulls the electrons closer."
+> [!question] Example 4
+> Steel is iron with a little carbon. Brass is copper with zinc. Which atoms fit in the gaps, and which take other atoms' places?
 
-> *Why does K have a lower first ionization energy than Na?*
-> "K's valence electron is in the **4th shell**, Na's is in the 3rd. It's **farther from the nucleus** and more shielded, so by Coulomb's law it's held less tightly."
+> [!answer]- Check
+> Carbon is tiny and fits **in the gaps** (interstitial). Zinc is about copper's size and **replaces** it (substitutional). Either way the layers slide less easily, so the metal's harder.
+=== Unit 2 Bonding and Shape/Notes 2, Lewis Structures and Shape
+> [!question] Warm up
+> $\mathrm{CO_{2}}$ has two polar bonds, but the molecule isn't polar. Water has two and is. Why?
 
-**Always compare both.** Talking about only one atom earns nothing.
+> [!answer]- Check
+> $\mathrm{CO_{2}}$ is **straight**, so its pulls cancel. Water is **bent**, so they don't.
 
-## Big jumps
+A Lewis structure is a map of where the outer electrons are. Everything else, such as shape, polarity, boiling point and reactions, follows from that map. The rules aren't random. They're all ways of giving every atom a full outer shell using only the electrons you really have.
 
-> Ionization energies: 578, 1817, 2745, **11,577**. The jump comes after the third, so there are **3 valence electrons**: aluminum.
+> [!key] Drawing one
+> 1. Count all the valence electrons (add for −, subtract for +)
+> 2. Put the least electronegative atom in the middle (never H)
+> 3. Single bonds, then fill the outside atoms
+> 4. Leftovers go in the middle
+> 5. The middle atom is short of 8? Make double or triple bonds.
 
-## Two exceptions they like
+**Example 1 (worked).** $\mathrm{SO_{2}}$: $6 + 12 = 18$ electrons. One double bond, one single, and a **lone pair on S**. The double bond could be on either side: that's **resonance**, and both real bonds are the same, between a single and a double.
 
-- **$B <$ Be:** boron's electron is in $2p$, higher in energy than $2s$
-- **O < N:** oxygen has two electrons sharing one $p$ orbital, and they repel
+> [!why] Why can P and S have more than 8?
+> The third shell and beyond have more room, and these atoms are bigger, so five or six neighbors fit around them. In the second row $(C,\, N,\, O,\, F)$ atoms are tiny, with only four orbitals. They can **never** go over 8.
 
-## Ions
+> [!question] Example 2
+> Draw $\mathrm{NH_{4}^{+}}$, $\mathrm{CO_{3}^{2-}}$ and $\mathrm{PCl_{5}}$. How many electrons does each have?
 
-- Cations are smaller than their atoms, anions bigger
-- **Same number of electrons?** More protons is smaller: $\mathrm{Al^{3+}}$ $<$ $\mathrm{Mg^{2+}}$ $<$ $\mathrm{Na^{+}}$ $<$ $\mathrm{F^{-}}$ $<$ $\mathrm{O^{2-}}$
+> [!answer]- Check
+> $\mathrm{NH_{4}^{+}}$: **$8$**, four single bonds. $\mathrm{CO_{3}^{2-}}$: **$24$**, one double and two single, with three resonance forms. $\mathrm{PCl_{5}}$: **$40$**, with 10 around P (allowed from the 3rd row down).
 
-## Practice
+> [!key] Formal charge
+> valence electrons − dots − lines. The best structure has them closest to **$0$**, with any − on the most electronegative atom.
 
-1. Electron configuration of $\mathrm{Zn^{2+}}$
-2. How many moles are in 22.0 g of $\mathrm{CO_{2}}$?
-3. A PES has peaks of heights 2, 2, 6, 2, 3. Which element?
-4. Which is bigger, $\mathrm{S^{2-}}$ or $\mathrm{Ca^{2+}}$? Explain.
+> [!why] What does a formal charge tell you?
+> Pretend each shared pair is split evenly, and count what each atom ended up with. If oxygen has 7 when it brought 6, it's $-1$. Separated charges cost energy, because opposites want to be together. So the arrangement with the smallest charges is usually the one nature uses. If a − has to sit somewhere, it's most comfortable on the atom that pulls electrons hardest.
 
-**Answers:** 1. [Ar] $3d^{10}$. 2. **0.500 mol**. 3. 15 electrons, **P**. 4. **$\mathrm{S^{2-}}$**. Both have 18 electrons, but Ca has 20 protons and S only 16.
-=== Unit 2 Bonding and Shape/Bonds and Solids
-| Bond | Between | Melts at | Conducts? |
-|---|---|---|---|
-| **Ionic** | Metal and nonmetal | High | Only melted or dissolved, when ions can **move** |
-| **Metallic** | Metals | Varies | Yes: a **sea of electrons** |
-| **Covalent (molecules)** | Nonmetals | Low | No |
-| **Covalent network** | C, Si, $\mathrm{SiO_{2}}$ | Very high | Usually no (graphite does) |
+> [!question] Example 3
+> For $\mathrm{OCN^{-}}$, is the best structure $\mathrm{O{=}C{=}N}$ or $\mathrm{O{-}C{\equiv}N}$?
 
-## Bond energy curve
+> [!answer]- Check
+> $\mathrm{O{=}C{=}N}$ gives O 0, $N - 1$. $\mathrm{O{-}C{\equiv}N}$ gives **$O - 1$, N 0**. Better: the − sits on **oxygen**, the more electronegative one.
 
-Two atoms approach. Energy falls as they attract, reaches a **lowest point**, then shoots up as they repel. The bottom's position is the **bond length**, its depth is the **bond energy**.
+## Shape
 
-- Triple bonds are **shorter and stronger** than doubles, and doubles than singles
-- Smaller atoms make shorter bonds
+## Why molecules have shapes
 
-## Lattice energy
+Electrons are all negative, so groups of electrons **repel**. Around a central atom, they swing as far from each other as they can, like balloons tied together at the knot. Two groups: opposite sides, 180°. Three: a flat triangle, 120°. Four don't stay flat (that would be 90°). They use the third dimension and reach 109.5°.
 
-Bigger charges and smaller ions hold together more strongly.
+Lone pairs count too. They're groups of electrons just as real as bonds, only there's no atom at the end. So you *count* them when working out the angles, but you leave them out when *naming* the shape, because a shape is named by where the atoms are.
 
-> MgO melts far above NaCl: $+2$ and $-2$ instead of $+1$ and $-1$, *and* smaller ions. **Compare charge first**, then size.
+> [!question] Fill in the gap
+> Groups of electrons around the center push each other as far apart as they can. A double bond counts as ______ group.
 
-## Alloys
-
-- **Substitutional:** similar-sized atoms swap in (brass)
-- **Interstitial:** small atoms fill the gaps (carbon in steel). Layers can't slide, so it's harder.
-
-## Drawing particles
-
-- Ionic solid: alternating + and −, right ratio, touching, cations and anions different sizes
-- Metal: positive cores in a grid with loose electrons between
-- Always check your drawing has the right **ratio** and a **key**
-=== Unit 2 Bonding and Shape/Lewis and VSEPR
-## Drawing Lewis structures
-
-1. Add up valence electrons (add for −, subtract for +)
-2. Least electronegative in the middle (never H)
-3. Single bonds, then fill the outside atoms
-4. Leftovers go on the **center**
-5. Center short of 8? Make double bonds
-
-> **$\mathrm{CO_{2}}$:** $4 + 12 = 16$ electrons. $O = C = O$, two lone pairs on each O.
-
-**Lone pairs matter.** Leaving them off lost a point on the 2025 exam.
-
-**Exceptions:** B is happy with 6. P, S, Cl, Xe and others in row 3 or below can have more than 8.
-
-## Formal charge
-
-valence − (lone electrons $+\frac{1}{2}$ bonding electrons). The best structure has charges **closest to 0**, with any negative on the most electronegative atom.
-
-## Resonance
-
-The real thing is the *average*. In $\mathrm{NO_{3}^{-}}$ all three bonds are the same length, between a single and a double. It doesn't flip back and forth.
-
-## Shapes
+> [!answer]- Check
+> **one**
 
 ![[shapes.svg|Red: center. Dots: lone pairs.]]
 
-Lone pairs push harder than bonds, so angles shrink: 109.5° $\to107$° $\mathrm{(NH_{3}) \to}$ 104.5° $\mathrm{(H_{2}O)}$.
+| Groups | Hybrid | Angle | With lone pairs |
+|---|---|---|---|
+| 2 | sp | 180° | |
+| 3 | $sp^2$ | 120° | 1: bent |
+| 4 | $sp^3$ | 109.5° | 1: trigonal pyramidal, 2: bent |
+| 5 | | 90° and 120° | seesaw, T-shaped, linear |
+| 6 | | 90° | square pyramidal, square planar |
 
-## Hybridization
+> [!question] Example 4
+> Give the shape, angle and hybridization of the center in $\mathrm{H_{2}CO}$, $\mathrm{NF_{3}}$ and $\mathrm{BeCl_{2}}$.
 
-Count the **groups** around the atom (a double or triple bond is **one** group; a lone pair is one).
+> [!answer]- Check
+> $\mathrm{H_{2}CO}$: **trigonal planar, 120°, $sp^2$**. $\mathrm{NF_{3}}$: **trigonal pyramidal, under 109.5°, $sp^3$**. $\mathrm{BeCl_{2}}$: **linear, 180°, sp**.
 
-| Groups | Hybrid |
-|---|---|
-| 2 | sp |
-| 3 | sp² |
-| 4 | sp³ |
+> [!question] Example 5
+> Why is water's angle (104.5°) smaller than methane's (109.5°)?
 
-> The C in $\mathrm{H_{2}CO}$ has 3 groups, so **sp²**. Counting four *pairs* and writing sp³ was a very common 2025 mistake.
+> [!answer]- Check
+> Water has **two lone pairs**. They push harder than bonding pairs, and squeeze the bonds together.
 
-**Sigma and pi:** single $= 1$σ. Double $= 1$σ $+1\pi$. Triple $= 1$σ $+2\pi$.
+> [!why] Why do lone pairs push harder?
+> A bonding pair is stretched between two nuclei. A lone pair is held by only one, so it sits closer to the center and spreads out wider. More negative charge close in means a bigger push on its neighbors.
 
-## Is the molecule polar?
+**From shape to polarity.** Each bond between different atoms has a pull toward the more electronegative one. Think of a tug of war with several ropes. If the ropes are arranged evenly ($\mathrm{CO_{2}}$, $\mathrm{CCl_{4}}$), nobody wins and the molecule is nonpolar. If not (water, $\mathrm{NH_{3}}$), one side ends up slightly negative. So you can't answer "is it polar?" without the **shape**.
 
-Polar bonds **and** a lopsided shape. $\mathrm{CO_{2}}$ has polar bonds but is straight, so they cancel: nonpolar. Water's bent: polar.
-=== Unit 2 Bonding and Shape/Practice and Answers
-1. Draw $\mathrm{NH_{3}}$. Give its shape and angle.
-2. Shape and hybridization of the S in $\mathrm{SO_{2}}$
-3. Which has the higher melting point, NaF or CaO? Why?
-4. How many σ and $\pi$ bonds in $\mathrm{C_{2}H_{4}}$?
-5. Is $\mathrm{CCl_{4}}$ polar?
-6. For $\mathrm{SCN^{-}}$, which structure is better: $[S = C = N]^{-}$ with charges 0, 0, $-1$, or [S≡$C - N$]⁻ with $+1$, 0, $-2$?
-7. Solid NaCl doesn't conduct, but NaCl solution does. Explain.
+> [!question] Example 6
+> How many sigma and pi bonds are in $\mathrm{H_2C{=}CH_2}$?
 
-## Answers
+> [!answer]- Check
+> A double bond is one sigma and one pi: **5 sigma, 1 pi**. The pi bond is why it can't twist.
+=== Unit 2 Bonding and Shape/Practice
+> [!question] 1.
+> Put $C - C$, $\mathrm{C{=}C}$ and $\mathrm{C{\equiv}C}$ in order of length and of strength.
 
-1. N in the middle, three H, **one lone pair**. Trigonal pyramidal, about 107°.
-2. Three groups (two bonds, one pair): **bent, sp²**, a bit less than 120°
-3. **CaO.** Charges $+2$ and $-2$ pull much harder than $+1$ and $-1$.
-4. **5σ and $1\pi$**
-5. No. Bonds are polar, but the tetrahedron is symmetrical, so they cancel.
-6. The first: charges are closest to zero, and the $-1$ is on N, the most electronegative.
-7. Both have ions, but in the solid they're **fixed in place**. In solution they're free to move and carry charge.
+> [!answer]- Check
+> Length: single $>$ double $>$ triple. Strength: **the other way round**.
 
-## Words for your flashcards
+> [!question] 2.
+> Which is polar: $\mathrm{CCl_{4}}$, $\mathrm{CHCl_{3}}$, $\mathrm{BF_{3}}$ or $\mathrm{SF_{6}}$?
 
-- **Electronegativity:** how strongly an atom pulls shared electrons
-- **Effective nuclear charge:** the pull an electron feels after shielding by inner electrons
-- **Bond length:** the distance where potential energy is lowest
-- **Sigma bond:** orbitals overlapping end to end
-- **Pi bond:** orbitals overlapping side by side
-- **Alloy:** a metal mixed with another element
-=== Unit 3 Matter Between Molecules/Intermolecular Forces
-Forces **between** molecules decide boiling point, vapor pressure, and what dissolves what.
+> [!answer]- Check
+> Only **$\mathrm{CHCl_{3}}$**. In the others, identical pulls cancel by symmetry.
+
+> [!question] 3.
+> Give the shape of $\mathrm{SF_{4}}$ and of $\mathrm{XeF_{4}}$.
+
+> [!answer]- Check
+> $\mathrm{SF_{4}}$: 5 groups, 1 lone pair: **seesaw**. $\mathrm{XeF_{4}}$: 6 groups, 2 lone pairs: **square planar**.
+
+> [!question] 4.
+> A white solid melts at 800 °C, and conducts only when melted. Which kind is it?
+
+> [!answer]- Check
+> **Ionic**
+
+> [!question] 5.
+> In $\mathrm{NO_{3}^{-}}$, all three $N - O$ bonds are the same length. Explain.
+
+> [!answer]- Check
+> Resonance: the extra pair is **spread over all three**. Each bond is a bit more than a single one, not one double and two singles.
+
+> [!question] 6.
+> Silicon with a little phosphorus conducts better than pure silicon. Why?
+
+> [!answer]- Check
+> Phosphorus has **one more valence electron**, which is free to move: an $n$-type semiconductor.
+
+> [!question] 7. Explain
+> CaO melts at 2600 °C, and KF at 860 °C. Use Coulomb's law.
+
+> [!answer]- Check
+> $\mathrm{Ca^{2+}}$ and $\mathrm{O^{2-}}$ have **twice the charge** of $\mathrm{K^{+}}$ and $\mathrm{F^{-}}$, and they're smaller, so closer. The attraction is several times stronger, so it takes **more energy to pull them apart**.
+=== Unit 2 Bonding and Shape/Quiz, 12 Points
+**15 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> For $\mathrm{PF_{3}}$: (a) draw the Lewis structure (b) give its shape (c) say whether it's polar, and why.
+
+> [!answer]- Solutions
+> (a) 1 point: 26 electrons, three single bonds. 1 point: a lone pair on P
+> (b) 1 point: **trigonal pyramidal**
+> (c) 1 point: **polar**. 1 point: the $P - F$ pulls don't cancel, because the shape isn't symmetrical
+
+> [!question] 2. (4 points)
+> Two structures for $\mathrm{N_{2}O}$ are $\mathrm{N{=}N{=}O}$ and $\mathrm{N{\equiv}N{-}O}$. (a) Find the formal charges in each. (b) Which is better?
+
+> [!answer]- Solutions
+> (a) 1 point: $-1$, $+1$, 0. 1 point: 0, $+1$, $-1$
+> (b) 1 point: **the second**. 1 point: the − is on oxygen, which is more electronegative
+
+> [!question] 3. (3 points)
+> Diamond is very hard and doesn't conduct. Copper conducts and bends. Explain both, using their bonding.
+
+> [!answer]- Solutions
+> 1 point: in diamond each atom has four strong covalent bonds, in a network. 1 point: none of its electrons are free to move. 1 point: copper's shared electrons move freely, and let the layers slide
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** draw fifteen Lewis structures, counting the electrons before and after.
+=== Unit 3 Matter Between Molecules/Notes 1, Intermolecular Forces
+> [!question] Warm up
+> When water boils, what breaks: the $O - H$ bonds, or something else?
+
+> [!answer]- Check
+> **Something else**: the attractions *between* molecules. The steam is still $\mathrm{H_{2}O}$. Mixing these up is the most common mistake in the course.
+
+## Where these attractions come from
+
+All of them are the same thing you met in Unit 1: **+ attracts −, and more strongly when the charges are bigger or closer.** What changes is where the charges come from.
+
+**London dispersion.** Take argon, which has no charge at all. Its 18 electrons are always moving. At some instant, there happen to be more on the left than on the right. For that moment the left is slightly negative. Next door, another atom's electrons are pushed away by it, so *that* atom becomes lopsided too, with its + side facing the first one's − side. They attract. An instant later it's all different, but the attraction keeps reappearing.
+
+The more electrons there are, and the farther they are from their nucleus, the easier the cloud is to push out of shape. That's what **polarizable** means. So big molecules have stronger dispersion forces, and long thin molecules, which can lie side by side, have stronger ones than round ones.
+
+**Dipole-dipole.** In a polar molecule the lopsidedness is permanent. The + end of one always attracts the − end of the next.
+
+**Hydrogen bonding.** Hydrogen has just one electron and no inner shell. Bond it to N, O or F, which pull that electron hard, and you're left with almost a **bare proton** on the outside. It's tiny, so a lone pair on the next molecule can get very *close*, and close means strong.
 
 ![[imf.svg|Everything has the first kind. The others are added on top.]]
 
-## Full-credit answers
+> [!question] Fill in the gaps
+> London dispersion: found in ______ molecules, stronger with more ______ .
+> Dipole-dipole: only in ______ molecules.
+> Hydrogen bonding: when H is bonded to ______ , ______ or ______ .
 
-> *Why does $\mathrm{Br_{2}}$ boil higher than $\mathrm{Cl_{2}}$?*
-> "Both have only London dispersion forces. $\mathrm{Br_{2}}$ has **more electrons**, so its electron cloud is **more polarizable**, so its dispersion forces are **stronger** and need more energy to overcome."
+> [!answer]- Check
+> **all**, **electrons** (a bigger cloud is more *polarizable*) · **polar** · **N**, **O**, **F**
 
-"It's heavier" doesn't earn the point. **Mass isn't the reason; electrons are.**
+> [!why] What does boiling have to do with it?
+> In a liquid, molecules jostle but can't leave, because their neighbors hold them. Heating makes them move faster. When enough of them move fast enough to break free of their neighbors, it boils. Stronger attractions need faster molecules, so a **higher temperature**.
 
-> *Why does ethanol boil higher than propane, when they're about the same size?*
-> "Dispersion forces are similar, but ethanol has an **O–H**, so it can form **hydrogen bonds**, which are stronger."
+> [!key] The answer that earns the points
+> 1. Name the forces in **both** substances
+> 2. Say which is stronger, **and why**
+> 3. "...so it takes **more energy to separate the molecules**, and the boiling point is higher."
 
-## Boiling doesn't break bonds
+**Example 1 (worked).** Why does $\mathrm{Br_{2}}$ boil higher than $\mathrm{Cl_{2}}$?
 
-When water boils you get $\mathrm{H_{2}O}$ gas, not hydrogen and oxygen. You overcame forces **between** molecules. Saying "it breaks the covalent bonds" is wrong every time.
+"Both have only London dispersion forces. $\mathrm{Br_{2}}$ has more electrons, so its cloud is **more polarizable** and its dispersion forces are stronger. They take more energy to overcome."
 
-## Hydrogen bonds
+> [!question] Example 2
+> $\mathrm{CH_{3}CH_{2}OH}$ boils at 78 °C and $\mathrm{CH_{3}OCH_{3}}$ at $-24$ °C. They have the same formula. Explain.
 
-Need an H **attached to N, O or F** on one molecule, and a lone pair on N, O or F on the other. The H's in $\mathrm{H_{2}CO}$ are attached to **carbon**, so they can't do it (but its O can receive one from another molecule).
+> [!answer]- Check
+> Both have similar dispersion and dipole-dipole forces. Only **ethanol has H bonded to O**, so its molecules can **hydrogen bond** to each other. Those attractions are stronger and take more energy to overcome.
 
-## Follow the forces
+> [!question] Example 3
+> Rank by boiling point: $\mathrm{CH_{4}}$, $\mathrm{NH_{3}}$, $\mathrm{C_{8}H_{18}}$.
 
-**Stronger forces $\to$** higher boiling point, higher melting point, higher viscosity, **lower vapor pressure**.
+> [!answer]- Check
+> **$\mathrm{CH_{4}}$ $<$ $\mathrm{NH_{3}}$ $<$ $\mathrm{C_{8}H_{18}}$**. Octane isn't polar, but it has so many electrons that its dispersion forces win.
 
-## Like dissolves like
+> [!why] And vapor pressure?
+> Even below boiling, the fastest few molecules at the surface escape. If the attractions are weak, more of them can. So **weak forces mean a high vapor pressure and a low boiling point**. The two always go opposite ways.
 
-Say *which* forces form. "Methanol dissolves in water because both can hydrogen bond with each other." "Hexane doesn't: it can offer only weak dispersion forces, not enough to replace water's hydrogen bonds."
-=== Unit 3 Matter Between Molecules/Gases
-**$PV = nRT$**, with $R = 0.08206$ L·atm/(mol·K). **T in kelvin.**
+> [!question] Example 4
+> Which has the higher *vapor pressure* at 25 °C, water or acetone $\mathrm{(CH_{3}COCH_{3})}$?
 
-> 2.00 g of $\mathrm{H_{2}}$ in 10.0 L at 25°C: $n = 0.992$, $P = \frac{(0.992)(0.08206)(298)}{10.0} =$ **2.43 atm**
+> [!answer]- Check
+> **Acetone.** Its attractions are weaker (no hydrogen bonds between its own molecules), so more molecules escape.
 
-Two R's are on the sheet. **0.08206 for gases in atm. 8.314 for energy in joules.** Swapping them, or leaving T in °C, are the usual errors.
+> [!mistake] What's wrong?
+> "HF has stronger intermolecular forces because the $H - F$ bond is strong."
 
-## Partial pressures
+> [!answer]- Check
+> That bond is *inside* the molecule. It's the attraction **between** one HF's H and the next one's F that counts.
+=== Unit 3 Matter Between Molecules/Notes 2, Gases
+> [!question] Warm up
+> A sealed bag of chips puffs up on an airplane. Why?
 
-P(total) $=$ $\mathrm{P_{1} + P_{2}}$ $+\dots$ and **$\mathrm{P_{1}}$ $=$ $\mathrm{X_{1}}$$\cdot P$(total)**, where X is the mole fraction.
+> [!answer]- Check
+> The pressure outside drops, so the gas inside **expands** until the pressures match.
 
-Gas collected over water: subtract water's vapor pressure first.
+## Where the gas law comes from
 
-## Molar mass from density
+Picture a box full of tiny balls flying around and bouncing off the walls. Each hit gives the wall a small push. **Pressure is all those pushes added up.** Now change one thing at a time:
 
-$M =$ dRT/P
+- **More gas (n):** more balls, so more hits. P goes up.
+- **Hotter (T):** the balls move faster. They hit harder *and* more often. P goes up.
+- **Bigger box (V):** each ball has farther to go between walls, so there are fewer hits each second. P goes down.
 
-## Kinetic molecular theory
+That's all $PV = nRT$ says. R is only the number that makes the units agree.
 
-- Temperature measures **average kinetic energy**. Same $T =$ same average energy, for any gas.
-- At the same T, **lighter molecules are faster** (KE $= \frac{1}{2}$mv²)
-- Pressure $=$ collisions with the walls
+> [!why] Why kelvins?
+> Temperature measures how much the molecules are moving. At 0 K, they'd have no movement left to give up. So 200 K really is *twice* as much motion as 100 K. But 20 °C isn't twice 10 °C, because 0 °C is just where water freezes. Ratios only work on a scale that starts at zero.
 
-> *Heat a sealed rigid container. Why does the pressure rise?* "Molecules move **faster**, so they hit the walls **more often and harder**."
+> [!key] Ideal gas law
+> **$PV = nRT$**, with T in **kelvins**. $R = 0.08206$ L·atm/(mol·K).
+> Rearranged: molar mass $=$ (mass)$\frac{RT}{PV}$
 
-## When gases misbehave
+**Example 1 (worked).** Find the pressure of 0.500 mol of gas in 10.0 L at 25 °C.
 
-| Condition | Why |
-|---|---|
-| **High pressure** | Molecules' own **volume** isn't negligible |
-| **Low temperature** | Slow enough for **attractions** to matter, so P is lower than ideal |
+$P = \frac{(0.500)(0.08206)(298)}{10.0} =$ **1.22 atm**
 
-The most ideal: small, nonpolar, hot, low pressure. Helium.
-=== Unit 3 Matter Between Molecules/Solutions, Light and Practice
-## Molarity
+> [!question] Example 2
+> 1.25 g of a gas fills 0.750 L at 1.00 atm and 300 K. Find its molar mass.
 
-$M =$ moles/liters. Dilution: $M_{1}V_{1} = M_{2}V_{2}$.
+> [!answer]- Check
+> $n = \frac{(1.00)(0.750)}{0.08206 \times300} = 0.0305$ mol $\to$ **41.0 g/mol**
 
-> Make 250. mL of 0.10 M from 2.0 M stock: $V = (0.10)$(250.)/$2.0 =$ **12.5 mL**.
-> **Procedure:** measure 12.5 mL with a pipet, put it in a **250 mL volumetric flask**, add water *to the line*, mix.
+> [!key] Mixtures
+> $P_{\text{total}} = P_1 + P_2 + \dots$ and $P_1 = X_1 P_{\text{total}}$, where $X_1$ is its share of the moles
 
-## Drawing dissolved ions
+In an ideal gas the molecules ignore each other. So each gas pushes on the walls as if the others weren't there, and the total is just the sum. If 40% of the molecules are nitrogen, 40% of the hits are by nitrogen.
 
-Water's **oxygen** (slightly negative) points at **cations**. Its **hydrogens** point at **anions**. Smaller, more highly charged ions hold water more tightly.
+> [!question] Example 3
+> 2.0 mol of $\mathrm{N_{2}}$ and 3.0 mol of $\mathrm{O_{2}}$ are at 5.0 atm in all. Find each partial pressure.
 
-## Chromatography
+> [!answer]- Check
+> **2.0 atm** and **3.0 atm**
 
-Like travels with like. In polar solvent, polar dyes go farther. **Rf $=$ distance of spot $\div$ distance of solvent.** *Distillation* separates by boiling point.
+> [!question] Example 4. Gas over water
+> $\mathrm{H_{2}}$ is collected over water at 25 °C, at a total of 750 torr. Water's vapor pressure is 24 torr. What's the pressure of the $\mathrm{H_{2}}$?
 
-## Beer's law: $A =$ εbc
+> [!answer]- Check
+> $750 - 24 =$ **726 torr**. Forgetting the water vapor makes $n$ too big.
 
-Absorbance is proportional to concentration. Make a **calibration line** from known solutions, then read off the unknown.
+## Molecules in motion
 
-- Choose the wavelength where it absorbs **most**
-- Fingerprints or a scratched cuvette: A reads **too high**
-- Cuvette wet with water: solution diluted, A **too low**
+> [!question] Fill in the gaps
+> At the same temperature, all gases have the same average ______ . The lighter ones are ______ .
+> A real gas acts least ideal at ______ temperature and ______ pressure.
 
-## Practice
+> [!answer]- Check
+> **kinetic energy** · **faster** · **low** · **high**
 
-1. Rank by boiling point: $\mathrm{CH_{4}}$, $\mathrm{CH_{3}OH}$, $\mathrm{CH_{3}Cl}$
-2. A 5.0 L tank has 0.20 mol $\mathrm{N_{2}}$ and 0.30 mol $\mathrm{O_{2}}$ at 300 K. Partial pressure of $\mathrm{O_{2}}$?
-3. He and Ar at the same temperature. Which has more kinetic energy? Which is faster?
-4. Why does $\mathrm{I_{2}}$ dissolve in hexane but not in water?
-5. $A = 0.45$ for a sample. The calibration line is $A = 1.5 \cdot c$. Find $c$.
+## When "ideal" stops working
 
-**Answers:** 1. $\mathrm{CH_{4}}$ (dispersion) $<$ $\mathrm{CH_{3}Cl}$ (dipole) $<$ $\mathrm{CH_{3}OH}$ (hydrogen bonds). 2. $\frac{0.30(0.08206)(300)}{5.0} =$ **1.5 atm**. 3. **Same** energy. **He** is faster. 4. Both nonpolar, dispersion with each other. $\mathrm{I_{2}}$ can't make up for the hydrogen bonds water would have to break. 5. **0.30 M**.
-=== Unit 4 Reactions/Net Ionic Equations and Stoichiometry
-## Net ionic: what really happens
+The ideal gas law pretends two things: that molecules take up **no space**, and that they **don't attract each other**. Both are nearly true when the gas is hot and spread out. The molecules are far apart, and they fly past each other too fast for an attraction to matter.
 
-1. Balance the molecular equation
-2. Split everything **strong and dissolved** into ions
-3. Cancel whatever's the same on both sides (**spectators**)
-4. Check that atoms **and charge** balance
+Squeeze the gas, and the molecules themselves fill a real part of the box. Cool it, and they move slowly enough for attractions to grab them. Go far enough and they stick together completely: that's a liquid, and no ideal gas ever does that.
 
-> $\mathrm{AgNO_{3} + NaCl \to AgCl\,(s) + NaNO_{3}}$
-> Net: **$\mathrm{Ag^{+}\,(aq) + Cl^{-}\,(aq) \to AgCl\,(s)}$**
+![[gas-speeds.svg|Same temperature, different masses]]
 
-**Keep together:** solids, liquids, gases, and **weak acids** such as HF and $\mathrm{CH_{3}COOH}$.
+> [!why] Why are light molecules faster at the same temperature?
+> The same temperature means the same average *kinetic energy*, $\frac{1}{2}mv^2$. If m is smaller, $v$ has to be bigger to give the same energy. Hydrogen is 16 times lighter than oxygen, so on average it moves $\sqrt{16} = 4$ times faster.
 
-> Acetic acid + NaOH: $\mathrm{CH_{3}COOH + OH^{-} \to CH_{3}COO^{-} + H_{2}O}$. Not $\mathrm{H^{+} + OH^{-}}$!
+> [!question] Example 5
+> Why does a real gas often have a *lower* pressure than the ideal gas law says?
 
-## Always soluble
+> [!answer]- Check
+> The molecules **attract each other**, so they hit the walls a little less hard. (At very high pressure, their own *volume* starts to matter, and pushes it the other way.)
 
-**$\mathrm{Na^{+}}$, $\mathrm{K^{+}}$, $\mathrm{NH_{4}^{+}}$, $\mathrm{NO_{3}^{-}}$.** That's all the AP expects you to memorize.
+> [!question] Example 6
+> Which is least ideal at the same conditions: He, $\mathrm{N_{2}}$ or $\mathrm{NH_{3}}$?
 
-## Strong acids
+> [!answer]- Check
+> **$\mathrm{NH_{3}}$**: hydrogen bonds make its attractions the strongest.
+=== Unit 3 Matter Between Molecules/Notes 3, Solutions and Separating
+> [!question] Warm up
+> Oil and water don't mix. Salt and water do. What's the rule?
 
-HCl, HBr, HI, $\mathrm{HNO_{3}}$, $\mathrm{H_{2}SO_{4}}$, $\mathrm{HClO_{4}}$. All others are weak.
+> [!answer]- Check
+> **Like dissolves like.** The new attractions have to make up for the ones you break.
 
-## Stoichiometry
+## What really happens when something dissolves
 
-grams $\mathrm{A \to}$ mol $\mathrm{A \to}$ **mole ratio** $\to$ mol $\mathrm{B \to}$ grams B
+Drop salt in water. Water's negative ends crowd around each $\mathrm{Na^{+}}$, and its positive ends around each $\mathrm{Cl^{-}}$. One water molecule pulls weakly, but six or more together can pull an ion loose from the crystal. Once it's out, the water shell keeps it from going back.
 
-**Limiting reactant:** find how much product *each* could make. The smaller wins.
+So dissolving is a trade. You pay to separate the ions, and to push water molecules apart. You're paid back when the water surrounds the ions. If what you get back is about as much as you paid, it dissolves.
 
-> 10.0 g Al $+50.0$ g $\mathrm{Cl_{2} \to AlCl_{3}}$ (2 Al $+3$ $\mathrm{Cl_{2} \to}$ 2 $\mathrm{AlCl_{3}}$)
-> Al: 0.371 mol $\to0.371$ mol $\mathrm{AlCl_{3}}$
-> $\mathrm{Cl_{2}}$: 0.705 mol $\to0.470$ mol $\mathrm{AlCl_{3}}$
-> **Al is limiting.** $0.371 \times133.3 =$ **49.4 g**
+**Oil fails the trade.** Water molecules are held together by hydrogen bonds. To make room for oil you'd have to break some, and oil can only offer weak dispersion forces in return. It isn't that oil and water repel each other. It's that water is more strongly attracted **to itself**.
 
-Percent yield $=$ actual/theoretical $\times100$.
+> [!key] Molarity
+> **$M =$ moles/liters of solution**. Diluting: **$M_{1}V_{1} = M_{2}V_{2}$**
 
-## Physical or chemical?
+> [!why] Why does $M_{1}V_{1} = M_{2}V_{2}$ work?
+> Molarity times volume is **moles**. Adding water doesn't add or remove any of the dissolved substance, so the moles before and after are the same. That's all the equation says.
 
-Physical changes only affect forces *between* particles. Chemical changes break and make bonds. Dissolving salt is on the border, and either is accepted *if you explain it*.
-=== Unit 4 Reactions/Titration and Redox
-![[titration.jpg|A burette of known solution drips into the unknown until the indicator changes]]
+**Example 1 (worked).** How do you make 250. mL of 0.10 M NaCl?
+
+- Moles: $0.250 \times0.10 = 0.025$ mol $\to1.46$ g
+- Put it in a **250 mL volumetric flask**, dissolve it in *some* water, then fill **to the line**
+
+> [!question] Example 2
+> How much 6.0 M HCl do you need for 500. mL of 0.30 M?
+
+> [!answer]- Check
+> $\frac{0.30(500)}{6.0} =$ **25 mL**. (Add the acid to the water.)
+
+> [!question] Example 3
+> Draw $\mathrm{Mg^{2+}}$ and $\mathrm{Cl^{-}}$ in water. Which end of the water molecules points at each?
+
+> [!answer]- Check
+> **Oxygen** (partly −) points at $\mathrm{Mg^{2+}}$. **Hydrogens** (partly +) point at $\mathrm{Cl^{-}}$. Draw *two* $\mathrm{Cl^{-}}$ for each $\mathrm{Mg^{2+}}$, and keep them apart.
+
+> [!question] Example 4
+> Which dissolves better in water: $\mathrm{CH_{3}OH}$ or $\mathrm{C_{6}H_{14}}$? Explain.
+
+> [!answer]- Check
+> **$\mathrm{CH_{3}OH}$.** Its $O - H$ can **hydrogen bond with water**. $\mathrm{C_{6}H_{14}}$ has only dispersion forces, which can't replace the hydrogen bonds between water molecules.
+
+## Separating mixtures
+
+Every method of separating uses a **difference** between the substances. In chromatography the liquid carries everything upward while the paper tries to hold on. A molecule spends some of its time stuck to the paper and some riding along. The more it's attracted to the liquid, the more time it rides, and the farther it gets.
+
+![[chromatography.svg|What likes the liquid more travels farther]]
+
+> [!question] Fill in the gaps
+> Filtering separates a ______ from a liquid. Distilling uses different ______ . Chromatography uses different ______ .
+
+> [!answer]- Check
+> **solid** · **boiling points** · **attractions** (to the paper and to the liquid)
+
+> [!question] Example 5
+> On polar paper, with a nonpolar liquid climbing it, which travels farther: a polar dye or a nonpolar one? Find $R_f$ if a spot moves 3.0 cm and the liquid 5.0 cm.
+
+> [!answer]- Check
+> The **nonpolar** one: it's drawn to the liquid, not the paper. $R_f$ $= \frac{3.0}{5.0} =$ **$0.60$**
+=== Unit 3 Matter Between Molecules/Notes 4, Light and Color
+> [!question] Warm up
+> A solution looks blue. Which color does it absorb?
+
+> [!answer]- Check
+> **Orange**, the opposite. You see what's left.
+
+## Why color says something about electrons
+
+Remember that electrons can only sit at certain energies. To jump to a higher one, an electron must take in **exactly** the difference: not a little more, not a little less. Light comes in packets (photons), and each color's packets have their own size. So a substance absorbs only the colors whose packets match one of its gaps, and lets the others through. Your eye sees what's left.
+
+> [!key] Light and molecules
+> $E = h\nu$ and $c = \lambda\nu$. Shorter waves carry more energy.
+> Microwave: molecules **rotate**. Infrared: bonds **vibrate**. Visible and UV: **electrons** jump.
+
+**Example 1 (worked).** Find the energy of one photon of 500. nm light.
+
+$E = \frac{hc}{\lambda} = \frac{(6.626\times10^{-34})(3.00\times10^{8})}{5.00\times10^{-7}} =$ **$3.98 \times10^{-19} J$**
+
+> [!question] Example 2
+> A bond takes 348 kJ/mol to break. Find the energy for *one* bond.
+
+> [!answer]- Check
+> $\frac{348{,}000}{6.022 \times10^{23}} =$ **$5.78 \times10^{-19} J$**
+
+## Measuring concentration with light
+
+Shine light through a colored solution. Each dissolved particle in its path has a chance to catch a photon. **Twice as many particles, or twice as long a path, means twice as many chances.** That's why absorbance goes up in a straight line with both concentration (c) and path length (b). The $\varepsilon$ says how good that particular substance is at catching that color.
+
+> [!key] Beer's law
+> $A = \varepsilon bc$: absorbance is proportional to concentration
+> Plot A against $c$: a straight line through zero, with slope $\varepsilon b$
+
+![[beers-law.svg|Read an unknown off the line]]
+
+> [!question] Example 3
+> A 0.10 M solution has $A = 0.40$. An unknown of the same substance has $A = 0.26$. Find its concentration.
+
+> [!answer]- Check
+> $0.10 \times\frac{0.26}{0.40} =$ **0.065 M**
+
+> [!question] Example 4. Lab errors
+> What happens to the concentration you find if (a) there's a fingerprint on the cuvette (b) the cuvette was rinsed with water and is still wet inside?
+
+> [!answer]- Check
+> (a) Less light gets through, so A is too big: **too high**. (b) The solution is diluted: **too low**.
+
+> [!question] Example 5
+> Which wavelength should you choose for the measurements?
+
+> [!answer]- Check
+> The one the substance **absorbs most**. Small changes in $c$ then make the biggest changes in A.
+=== Unit 3 Matter Between Molecules/Practice
+> [!question] 1.
+> Name all the forces between molecules of (a) $\mathrm{CO_{2}}$ (b) $\mathrm{CH_{3}Cl}$ (c) HF.
+
+> [!answer]- Check
+> (a) dispersion (b) dispersion and dipole-dipole (c) dispersion, dipole-dipole and hydrogen bonding
+
+> [!question] 2.
+> A 2.00 L tank at 300 K and 3.00 atm is heated to 450 K. Find the new pressure.
+
+> [!answer]- Check
+> $3.00 \times\frac{450}{300} =$ **4.50 atm**
+
+> [!question] 3.
+> Equal *masses* of $\mathrm{H_{2}}$ and $\mathrm{O_{2}}$ share a tank. Which has the higher partial pressure?
+
+> [!answer]- Check
+> **$\mathrm{H_{2}}$**: 16 times as many moles
+
+> [!question] 4.
+> What volume does 11.0 g of $\mathrm{CO_{2}}$ fill at 0 °C and 1.00 atm?
+
+> [!answer]- Check
+> 0.250 mol $\times22.4 =$ **5.60 L**
+
+> [!question] 5.
+> 50.0 mL of 0.20 M $\mathrm{Na_{2}SO_{4}}$ is diluted to 200. mL. Find the concentration of $\mathrm{Na^{+}}$.
+
+> [!answer]- Check
+> 0.050 M $\mathrm{Na_{2}SO_{4}}$, so **0.10 M $\mathrm{Na^{+}}$**
+
+> [!question] 6.
+> Which gas's molecules move faster at 25 °C, $\mathrm{CH_{4}}$ or $\mathrm{SO_{2}}$? How much faster?
+
+> [!answer]- Check
+> **$\mathrm{CH_{4}}$**, by $\sqrt{\frac{64}{16}} =$ **2 times**
+
+> [!question] 7. Explain
+> $\mathrm{I_{2}}$ is a solid at room temperature, and $\mathrm{F_{2}}$ is a gas. Neither is polar. Why?
+
+> [!answer]- Check
+> $\mathrm{I_{2}}$ has 106 electrons and $\mathrm{F_{2}}$ has 18. $\mathrm{I_{2}}$'s cloud is **much more polarizable**, so its dispersion forces are strong enough to hold it as a solid.
+=== Unit 3 Matter Between Molecules/Quiz, 14 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (4 points)
+> $\mathrm{CH_{3}CH_{2}CH_{3}}$ boils at $-42$ °C, and $\mathrm{CH_{3}CHO}$ at 20 °C. They have nearly the same number of electrons. Explain the difference.
+
+> [!answer]- Solutions
+> 1 point: both have dispersion forces of similar strength. 1 point: $\mathrm{CH_{3}CHO}$ is polar and also has **dipole-dipole** forces. 1 point: so its total attraction is stronger. 1 point: more energy is needed to separate its molecules
+
+> [!question] 2. (5 points)
+> 0.480 g of Mg reacts with extra HCl: $\mathrm{Mg + 2HCl \to MgCl_{2} + H_{2}}$. The gas is collected over water at 298 K and 765 torr. (Water: 24 torr; 760 torr $= 1$ atm)
+> (a) Find the moles of $\mathrm{H_{2}}$. (b) Find the volume of gas.
+
+> [!answer]- Solutions
+> (a) 1 point: $\frac{0.480}{24.3}$. 1 point: **0.0198 mol**
+> (b) 1 point: $765 - 24 = 741$ torr. 1 point: 0.975 atm. 1 point: $V = \frac{(0.0198)(0.08206)(298)}{0.975} =$ **0.496 L**
+
+> [!question] 3. (3 points)
+> A 5.00 mL sample of dye is diluted to 50.0 mL. The diluted solution has $A = 0.350$, and $\varepsilon b = 14.0\ \mathrm{M^{-1}}$. Find the original concentration.
+
+> [!answer]- Solutions
+> 1 point: $c = \frac{0.350}{14.0}$. 1 point: 0.0250 M. 1 point: $\times10 =$ **0.250 M**
+
+> [!question] 4. (2 points)
+> Under which conditions is $\mathrm{N_{2}}$ most like an ideal gas? Why?
+
+> [!answer]- Solutions
+> 1 point: **high temperature, low pressure**. 1 point: the molecules move fast and are far apart, so attractions and their own volume hardly matter
+
+**13 or 14:** go on. **10 to 12:** redo what you missed tomorrow. **Under 10:** this unit is about a fifth of the exam. Write one full "which boils higher, and why" answer every day this week.
+=== Unit 4 Reactions/Notes 1, Net Ionic Equations
+> [!question] Warm up
+> Silver nitrate and sodium chloride solutions are mixed, and it goes cloudy. Which ions did nothing?
+
+> [!answer]- Check
+> **$\mathrm{Na^{+}}$ and $\mathrm{NO_{3}^{-}}$.** They were dissolved before, and still are. They're **spectators**.
+
+## Why ions are written separately
+
+When $\mathrm{AgNO_{3}}$ dissolves there's no "$\mathrm{AgNO_{3}}$" left in the water. There are $\mathrm{Ag^{+}}$ ions and $\mathrm{NO_{3}^{-}}$ ions, each wrapped in water and wandering alone. The same goes for NaCl. So mixing the two really means mixing **four kinds of ion**, all bumping into each other.
+
+Most of those meetings lead nowhere. But when $\mathrm{Ag^{+}}$ meets $\mathrm{Cl^{-}}$, they attract each other more strongly than water attracts them, and they lock into a solid. That's the only thing that *happened*. A net ionic equation shows just that and leaves out the bystanders.
+
+> [!key] Three steps
+> 1. Split up everything that's *really* ions in water: strong acids, strong bases, soluble salts
+> 2. Leave whole: **solids, liquids, gases, weak acids and weak bases**
+> 3. Cross out the spectators. Check atoms *and* charge.
+
+> [!why] Why are weak acids left whole?
+> Because the equation should show what's mostly **in the beaker**. In vinegar, out of 100 acetic acid molecules, about 99 are still whole. In hydrochloric acid, none are. Writing $\mathrm{CH_{3}COOH}$ as separate ions would describe a solution that doesn't exist.
+
+> [!question] Fill in the gaps
+> Always soluble: salts of ______ , ______ and ______ .
+> Strong acids to know: HCl, HBr, HI, ______ , ______ and $\mathrm{HClO_{4}}$.
+
+> [!answer]- Check
+> **$\mathrm{Na^{+}}$, $\mathrm{K^{+}}$** (group 1), **$\mathrm{NH_{4}^{+}}$** and **$\mathrm{NO_{3}^{-}}$** · **$\mathrm{HNO_{3}}$**, **$\mathrm{H_{2}SO_{4}}$**
+
+**Example 1 (worked).** $\mathrm{Pb(NO_{3})_{2}}$ and KI solutions are mixed.
+
+The solid must be $\mathrm{PbI_{2}}$: **$\mathrm{Pb^{2+} + 2I^{-} \to PbI_{2}\,(s)}$**
+
+> [!question] Example 2
+> Write the net ionic equation for (a) HCl with NaOH (b) $\mathrm{CH_{3}COOH}$ with NaOH (c) solid $\mathrm{CaCO_{3}}$ with HCl.
+
+> [!answer]- Check
+> (a) **$\mathrm{H^{+} + OH^{-} \to H_{2}O}$**
+> (b) $\mathrm{CH_{3}COOH}$ is weak, so it stays whole: **$\mathrm{CH_{3}COOH + OH^{-} \to CH_{3}COO^{-} + H_{2}O}$**
+> (c) **$\mathrm{CaCO_{3}\,(s) + 2H^{+} \to Ca^{2+} + H_{2}O + CO_{2}\,(g)}$**
+
+> [!question] Example 3. Draw it
+> Draw what's in the beaker after equal moles of $\mathrm{AgNO_{3}}$ and NaCl are mixed.
+
+> [!answer]- Check
+> **AgCl in a clump** at the bottom. $\mathrm{Na^{+}}$ and $\mathrm{NO_{3}^{-}}$ apart, spread through the water, in equal numbers.
+
+> [!question] Example 4. Physical or chemical?
+> Dissolving sugar, boiling water, rusting iron. Which make new substances? What breaks in each?
+
+> [!answer]- Check
+> Only **rusting** does: chemical bonds change. In the others, attractions *between* molecules do. Dissolving salt is in between: ionic bonds are broken, but no new substance forms.
+=== Unit 4 Reactions/Notes 2, Stoichiometry and Titration
+> [!question] Warm up
+> A recipe needs 2 slices of bread and 1 slice of cheese. You have 10 slices of bread and 4 of cheese. How many sandwiches?
+
+> [!answer]- Check
+> **4.** The cheese runs out: it's the **limiting** ingredient.
+
+## Why you can't skip the moles
+
+$\mathrm{2Al + 3Cl_{2} \to 2AlCl_{3}}$ says **2 atoms meet 3 molecules**. It says nothing about grams. "2 g of aluminum needs 3 g of chlorine" is simply false, since a chlorine molecule is more than twice as heavy as an aluminum atom. So you change grams into moles (counting), use the ratio (counting), and change back into grams at the end.
+
+> [!key] Always the same road
+> grams $\mathrm{A \to}$ moles $\mathrm{A \to}$ **mole ratio** $\to$ moles $\mathrm{B \to}$ grams B
+
+**Example 1 (worked).** 5.40 g of Al reacts with 21.3 g of $\mathrm{Cl_{2}}$: $\mathrm{2Al + 3Cl_{2} \to 2AlCl_{3}}$. Find the mass of $\mathrm{AlCl_{3}}$.
+
+- Al: $\frac{5.40}{27.0} = 0.200$ mol. $\mathrm{Cl_{2}}$: $\frac{21.3}{71.0} = 0.300$ mol.
+- 0.200 mol of Al needs 0.300 mol of $\mathrm{Cl_{2}}$: exactly enough
+- 0.200 mol $\times133.5 =$ **26.7 g**
+
+> [!why] How do you find the limiting reactant without guessing?
+> Pick one reactant and ask: "to use *all* of this, how much of the other do I need?" If you have less than that, the other one runs out first. The one with the smaller mass, or even fewer moles, isn't automatically the limiting one. The recipe matters.
+
+> [!question] Example 2
+> 10.0 g of $\mathrm{H_{2}}$ and 64.0 g of $\mathrm{O_{2}}$ make water. Which limits? How much is left over?
+
+> [!answer]- Check
+> 5.0 mol of $\mathrm{H_{2}}$ and 2.00 mol of $\mathrm{O_{2}}$. 2.00 mol of $\mathrm{O_{2}}$ needs 4.00 of $\mathrm{H_{2}}$: **$\mathrm{O_{2}}$ limits**, and **1.0 mol (2.0 g) of $\mathrm{H_{2}}$** is left.
+
+> [!question] Example 3
+> How much water did that make? The lab got 65.0 g. Find the percent yield.
+
+> [!answer]- Check
+> 4.00 mol $=$ **72.0 g**. $\frac{65.0}{72.0} =$ **90.3%**
 
 ## Titration
 
-At the **equivalence point**, moles match by the equation's ratio.
+![[titration.jpg|A burette of known solution drips into the unknown until the indicator changes]]
 
-> 25.0 mL of $\mathrm{H_{2}SO_{4}}$ needs 30.0 mL of 0.100 M NaOH.
-> mol $\mathrm{OH^{-}}$ $= 0.00300$. **Ratio 1:2**, so mol acid $= 0.00150$. $\frac{0.00150}{0.0250} =$ **0.0600 M**
+A titration is counting by using something you can measure. You can't count the acid's $\mathrm{H^{+}}$ ions, but you know exactly how many $\mathrm{OH^{-}}$ ions are in each milliliter of your base. Each $\mathrm{OH^{-}}$ uses up one $\mathrm{H^{+}}$. So you add base until the acid is *just* gone, read how much you used, and you've counted the acid.
 
-$M_{1}V_{1} = M_{2}V_{2}$ only works for a 1:1 ratio. Use moles.
+> [!question] Fill in the gap
+> At the ______ point, the moles added exactly match the moles that were there. The indicator changes at the *end point*, which should be as close to it as you can get.
+
+> [!answer]- Check
+> **equivalence**
+
+> [!question] Example 4
+> 25.0 mL of $\mathrm{H_{2}SO_{4}}$ takes 30.0 mL of 0.100 M NaOH. Find the acid's concentration.
+
+> [!hint]- Not one to one
+> $\mathrm{H_{2}SO_{4}}$ gives two $\mathrm{H^{+}}$.
+
+> [!answer]- Check
+> 0.00300 mol of $\mathrm{OH^{-} \to}$ 0.00150 mol of $\mathrm{H_{2}SO_{4} \to}$ $\frac{0.00150}{0.0250} =$ **0.0600 M**
 
 ![[pink.jpg|Phenolphthalein: stop at the first faint pink that stays]]
 
-**Errors:** burette rinsed with water, not base $\to$ base diluted $\to$ more volume used $\to$ acid seems **too strong**. Went past the end point $\to$ same. Extra water in the *flask* $\to$ no effect, since moles of acid haven't changed.
+> [!question] Example 5. Too high or too low?
+> What happens to the acid's concentration you find if (a) the burette was rinsed with water, not base (b) you went past the end point (c) there was extra water in the flask?
 
-## Oxidation numbers
+> [!answer]- Check
+> (a) The base is weaker than you think, so you use more: **too high**. (b) **Too high**. (c) **No change**: the moles of acid are the same.
+=== Unit 4 Reactions/Notes 3, Redox and Acid-Base
+> [!question] Warm up
+> A copper wire in silver nitrate grows silver crystals, and the solution turns blue. What moved from what to what?
 
-- Elements alone: 0. Simple ions: their charge.
-- O is $-2$ ($-1$ in peroxides). H is $+1$. F is $-1$.
-- They add up to the total charge
+> [!answer]- Check
+> **Electrons, from copper to silver ions.** Cu became $\mathrm{Cu^{2+}}$ (blue), and $\mathrm{Ag^{+}}$ became Ag.
 
-> Mn in $\mathrm{MnO_{4}^{-}}$: $x - 8 = -1 \to$ **$+7$**
+## Why some reactions move electrons
 
-**OIL RIG:** oxidation is losing electrons, reduction is gaining.
+Different atoms hold their electrons with different strength. Copper's hold is weaker than silver's. So when a silver ion touches copper metal, electrons go **to where they're held more tightly**. Copper atoms lose two and drift off as $\mathrm{Cu^{2+}}$. Silver ions gain one each and settle as solid metal.
 
-## Balancing with half-reactions
+Losing and gaining always happen together, because electrons can't just float around in water. If something is oxidized, something else must be reduced.
 
-> $\mathrm{Fe^{2+} + MnO_{4}^{-} \to Fe^{3+} + Mn^{2+}}$, in acid
-> $\mathrm{Fe^{2+} \to Fe^{3+} + e^{-}}$ $(\times5)$
+> [!why] What is an oxidation number, really?
+> A bookkeeping trick: pretend that in every bond, the more electronegative atom takes *all* the shared electrons, then see what charge each atom would have. Oxygen would gain two, so it's $-2$. If an atom's number **goes up** during a reaction, electrons moved away from it.
+
+> [!question] Fill in the gaps
+> OIL RIG: oxidation is ______ electrons, reduction is ______ them. The oxidation number of an element by itself is ______ .
+
+> [!answer]- Check
+> **losing** · **gaining** · **$0$**
+
+> [!key] Oxidation numbers
+> O is usually $-2$, H is $+1$ with nonmetals, a simple ion is its charge, and they add up to the total charge.
+
+**Example 1 (worked).** Mn in $\mathrm{MnO_{4}^{-}}$: $x + 4(-2) = -1$, so $x =$ **$+7$**
+
+> [!question] Example 2
+> Find the oxidation number of Cr in $\mathrm{Cr_{2}O_{7}^{2-}}$, S in $\mathrm{SO_{3}^{2-}}$ and N in $\mathrm{NH_{3}}$.
+
+> [!answer]- Check
+> **$+6$**, **$+4$**, **$-3$**
+
+> [!question] Example 3
+> Which of these are redox? (a) $\mathrm{Zn + 2HCl \to ZnCl_{2} + H_{2}}$ (b) $\mathrm{AgNO_{3} + NaCl \to AgCl + NaNO_{3}}$ (c) $\mathrm{CH_{4} + 2O_{2} \to CO_{2} + 2H_{2}O}$
+
+> [!answer]- Check
+> **(a) and (c).** In (b), no oxidation number changes. A quick sign: an element *by itself* on either side.
+
+> [!key] Balancing in acid
+> 1. Split into two halves
+> 2. Balance everything but O and H
+> 3. O with $\mathrm{H_{2}O}$, then H with $\mathrm{H^{+}}$
+> 4. Charge with $\mathrm{e^{-}}$
+> 5. Multiply so the electrons match, and add
+
+> [!question] Example 4
+> Balance $\mathrm{Fe^{2+} + MnO_{4}^{-} \to Fe^{3+} + Mn^{2+}}$ in acid.
+
+> [!answer]- Check
+> $\mathrm{Fe^{2+} \to Fe^{3+} + e^{-}}$, times 5
 > $\mathrm{MnO_{4}^{-} + 8H^{+} + 5e^{-} \to Mn^{2+} + 4H_{2}O}$
-> **$\mathrm{5Fe^{2+} + MnO_{4}^{-} + 8H^{+} \to 5Fe^{3+} + Mn^{2+} + 4H_{2}O}$**
-> Charge: $+17$ each side ✓
+> **$\mathrm{5Fe^{2+} + MnO_{4}^{-} + 8H^{+} \to 5Fe^{3+} + Mn^{2+} + 4H_{2}O}$**. Charge: $+17$ each side ✓
 
-## Practice
+## Acids and bases
 
-1. Net ionic for $\mathrm{Pb(NO_{3})_{2} + KI}$
-2. Is $\mathrm{2Na + Cl_{2} \to 2NaCl}$ redox? What's reduced?
-3. 20.0 mL of 0.15 M HCl is titrated with 0.10 M NaOH. Volume?
-4. 5.00 g of $\mathrm{CaCO_{3}}$ is decomposed and 1.80 g of $\mathrm{CO_{2}}$ collected. Percent yield?
+An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $\mathrm{H^{+}}$ has no electrons at all, so it goes to an atom with a *lone pair* to spare. That's why bases like $\mathrm{NH_{3}}$ and $\mathrm{OH^{-}}$ all have lone pairs.
 
-**Answers:** 1. $\mathrm{Pb^{2+} + 2I^{-} \to PbI_{2}\,(s)}$. 2. Yes. Cl goes $0 \to-1$, reduced. 3. **30. mL**. 4. Theoretical $0.0500 \times44.0 = 2.20$ g: **81.8%**.
-=== Unit 5 Kinetics/Rate Laws
-**Rate $= k[A]^{m}[B]^{n}$.** The orders come from **experiments**, never from the balanced equation.
+> [!question] Example 5
+> In $\mathrm{NH_{3} + H_{2}O \rightleftharpoons NH_{4}^{+} + OH^{-}}$, name the acid, the base, and each one's partner.
 
-## Method of initial rates
+> [!answer]- Check
+> An acid *gives* $\mathrm{H^{+}}$: **$\mathrm{H_{2}O}$**, with partner $\mathrm{OH^{-}}$. A base *takes* it: **$\mathrm{NH_{3}}$**, with partner $\mathrm{NH_{4}^{+}}$. A pair differs by exactly one $\mathrm{H^{+}}$.
+=== Unit 4 Reactions/Practice
+> [!question] 1.
+> Write the net ionic equation for $\mathrm{BaCl_{2}}$ and $\mathrm{Na_{2}SO_{4}}$ solutions.
 
-> | Trial | [A] | [B] | Rate (M/s) |
+> [!answer]- Check
+> **$\mathrm{Ba^{2+} + SO_{4}^{2-} \to BaSO_{4}\,(s)}$**
+
+> [!question] 2.
+> And for $\mathrm{NH_{3}}$ solution with HCl?
+
+> [!answer]- Check
+> **$\mathrm{NH_{3} + H^{+} \to NH_{4}^{+}}$**
+
+> [!question] 3.
+> 0.150 L of 0.200 M $\mathrm{Pb(NO_{3})_{2}}$ is mixed with 0.200 L of 0.200 M KCl. Find the mass of $\mathrm{PbCl_{2}}$ (278.1 g/mol).
+
+> [!answer]- Check
+> 0.0300 mol of $\mathrm{Pb^{2+}}$ and 0.0400 mol of $\mathrm{Cl^{-}}$. $\mathrm{Cl^{-}}$ limits: 0.0200 mol $\to$ **5.56 g**
+
+> [!question] 4.
+> In question 3, what's the concentration of the $\mathrm{Pb^{2+}}$ left over?
+
+> [!answer]- Check
+> $0.0300 - 0.0200 = 0.0100$ mol in 0.350 L: **0.0286 M**
+
+> [!question] 5.
+> A 0.500 g tablet needs 22.0 mL of 0.100 M NaOH to neutralize its aspirin (180.2 g/mol, one $\mathrm{H^{+}}$). Find the percent of aspirin.
+
+> [!answer]- Check
+> 0.00220 mol $\to0.396$ g $\to$ **79.3%**
+
+> [!question] 6.
+> In $\mathrm{2Mg + O_{2} \to 2MgO}$, what's oxidized, and what's the oxidizing agent?
+
+> [!answer]- Check
+> **Mg** is oxidized. **$\mathrm{O_{2}}$** is the oxidizing agent: it takes the electrons.
+
+> [!question] 7. Explain
+> Why do you write $\mathrm{CH_{3}COOH}$ whole but HCl as ions?
+
+> [!answer]- Check
+> HCl is strong: **all** of its molecules split up. In $\mathrm{CH_{3}COOH}$, about 1 in 100 does. The equation shows what's **mostly there**.
+=== Unit 4 Reactions/Quiz, 13 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> 50.0 mL of 0.120 M $\mathrm{Ca(NO_{3})_{2}}$ is mixed with 50.0 mL of 0.200 M $\mathrm{Na_{2}CO_{3}}$.
+> (a) Write the net ionic equation. (b) Find the mass of solid (100.1 g/mol). (c) Which ions are left in the solution?
+
+> [!answer]- Solutions
+> (a) 1 point: **$\mathrm{Ca^{2+} + CO_{3}^{2-} \to CaCO_{3}\,(s)}$**
+> (b) 1 point: $\mathrm{Ca^{2+}}$ limits, 0.00600 mol. 1 point: **0.601 g**
+> (c) 1 point: $\mathrm{Na^{+}}$ and $\mathrm{NO_{3}^{-}}$. 1 point: and the extra $\mathrm{CO_{3}^{2-}}$
+
+> [!question] 2. (4 points)
+> 20.0 mL of a $\mathrm{Fe^{2+}}$ solution takes 16.0 mL of 0.0250 M $\mathrm{MnO_{4}^{-}}$. Find the concentration of $\mathrm{Fe^{2+}}$.
+
+> [!answer]- Solutions
+> 1 point: $4.00 \times10^{-4}$ mol of $\mathrm{MnO_{4}^{-}}$. 1 point: the 5 : 1 ratio. 1 point: 0.00200 mol. 1 point: **0.100 M**
+
+> [!question] 3. (4 points)
+> A student dries and weighs the solid from question 1, but it isn't completely dry.
+> (a) Is the percent yield too high or too low? (b) How could the student check that it's dry?
+
+> [!answer]- Solutions
+> (a) 1 point: **too high**. 1 point: the water's mass is counted as $\mathrm{CaCO_{3}}$
+> (b) 1 point: heat and weigh it again. 1 point: repeat until **the mass stops changing**
+
+**12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** write twenty net ionic equations. They turn up in every unit after this.
+=== Unit 5 Kinetics/Notes 1, Rate Laws
+> [!question] Warm up
+> A $\log$ burns slowly. The same wood as sawdust can explode. Why?
+
+> [!answer]- Check
+> Only wood **touching the air** can burn. Sawdust has far more surface, so many more meetings between wood and oxygen happen each second.
+
+## What makes a reaction fast or slow
+
+For two particles to react, they have to **meet**. So a reaction's speed is really a question about how often the right particles bump into each other, and how many of those bumps work.
+
+If you double the concentration of a reactant, there are twice as many of its particles in the same space. A given partner then runs into one twice as often. So the rate *often* doubles. But not always. Many reactions happen in several steps, and if a reactant isn't part of the slow one, adding more of it doesn't help at all, like adding more cooks when the only oven is full.
+
+That's why you can't read a rate law off the balanced equation. You have to **measure** it.
+
+> [!key] Rate law
+> **rate $= k[A]^{m}[B]^{n}$**
+> m and $n$ are the *orders*. They come from experiments. $k$ depends only on the temperature.
+
+> [!question] Fill in the gaps
+> [A] doubles and the rate stays the same: order ______ . The rate doubles: order ______ . It goes up 4 times: order ______ .
+
+> [!answer]- Check
+> **$0$** · **$1$** · **$2$**. You're solving $2^m$ $=$ the change in rate.
+
+**Example 1 (worked).** Find the rate law for $\mathrm{A + B \to C}$.
+
+| Try | [A] | [B] | Rate (M/s) |
+|---|---|---|---|
+| 1 | 0.10 | 0.10 | 0.0020 |
+| 2 | 0.20 | 0.10 | 0.0080 |
+| 3 | 0.10 | 0.20 | 0.0040 |
+
+- To see what A does, compare tries where **only A changes**: 1 and 2. A doubles, and the rate goes up 4 times. So order 2.
+- For B, compare 1 and 3. B doubles, and the rate doubles. Order 1.
+- rate $= k[A]^{2}[B]$. From try 1: $k = \frac{0.0020}{0.10^{2} \times0.10} =$ **2.0 M⁻²s⁻¹**
+
+> [!why] Why does $k$ have such strange units?
+> The rate must come out in M/s. Here you multiplied M three times, so $k$ has to cancel two of them. For any reaction, the units of $k$ are whatever makes that work. So they also tell you the total order.
+
+> [!question] Example 2
+> For the same reaction, find the rate when $[A] = 0.30$ and $[B] = 0.20$.
+
+> [!answer]- Check
+> $2.0(0.30)^{2}(0.20) =$ **0.036 M/$s$**
+
+> [!question] Example 3
+> In $\mathrm{A + 3B \to 2C}$, B disappears at 0.060 M/$s$. How fast is C made?
+
+> [!answer]- Check
+> 2 C for every 3 B: **0.040 M/$s$**
+=== Unit 5 Kinetics/Notes 2, Concentration Over Time
+> [!question] Warm up
+> A cup of hot coffee cools quickly at first, then slowly. Why not at a steady rate?
+
+> [!answer]- Check
+> Its cooling depends on how hot it *still is*. As it cools, there's less to drive it.
+
+## Why the curves bend
+
+Most reactions slow down as they go, because their own reactants are being used up. With fewer particles left, there are fewer meetings each second.
+
+- **Zero order:** the rate doesn't care how much is left. Same amount lost every second. That gives a **straight line down**.
+- **First order:** the rate is proportional to what's left. Half as much left means half the speed. That gives a curve with a **constant half-life**.
+- **Second order:** the rate depends on the *square*. It slows down even more, so each half-life is **longer** than the last.
+
+![[orders.svg|Try all three plots. The straight one tells you the order.]]
+
+> [!key] Which plot is straight?
+> | Order | Straight when you plot | Slope | Half-life |
 > |---|---|---|---|
-> | 1 | 0.10 | 0.10 | 0.0020 |
-> | 2 | 0.20 | 0.10 | 0.0080 |
-> | 3 | 0.10 | 0.20 | 0.0040 |
->
-> $1 \to2$: $[A] \times2$, rate $\times4 = 2^{2}$. **Order 2 in A.**
-> $1 \to3$: $[B] \times2$, rate $\times2$. **Order 1 in B.**
-> Rate $= k[A]^{2}[B]$. $k = \frac{0.0020}{0.10^{2} \cdot0.10} =$ **2.0 M⁻²s⁻¹**
+> | 0 | [A] | $-k$ | gets shorter |
+> | 1 | $\ln[\mathrm{A}]$ | $-k$ | **constant**: $\frac{0.693}{k}$ |
+> | 2 | $\frac{1}{[\mathrm{A}]}$ | $+k$ | gets longer |
 
-Say which trials you compared, and that the other concentration was **constant**.
+> [!why] Why does taking $\ln$ make a line?
+> In a first-order reaction, equal times *multiply* the amount by the same number: 100, 50, 25, 12.5. Logarithms turn multiplying into adding, so the logs go down in equal steps. Equal steps are a straight line.
 
-## Units of $k$
+**Example 1 (worked).** A first-order reaction has $k = 0.0231$ min⁻¹. Find its half-life, and how much of 0.80 M is left after 90 min.
 
-| Overall order | Units |
-|---|---|
-| 0 | M/s |
-| 1 | 1/s |
-| 2 | 1/(M·s) |
-| 3 | 1/(M²·s) |
+- $\frac{0.693}{0.0231} =$ **30 min**
+- 90 min is 3 half-lives: $0.80 \to0.40 \to0.20 \to$ **0.10 M**
 
-## From a graph: which one is straight?
+> [!question] Example 2
+> [A] goes 0.80, 0.40, 0.20 at 0, 10 and 30 minutes. What's the order?
 
-| Straight plot | Order | Slope |
-|---|---|---|
-| [A] vs. $t$ | 0 | $-k$ |
-| **$\ln[A]$ vs. $t$** | **$1$** | $-k$ |
-| $\frac{1}{[A]}$ vs. $t$ | 2 | $+k$ |
+> [!answer]- Check
+> The half-lives are 10 min, then 20 min. Getting **longer**: **second order**.
 
-## First order
+> [!question] Example 3
+> How long does the reaction in Example 1 take to use up 90%?
 
-$\ln[A]_{t} = -kt + \ln[A]_{0}$, and **$t_{1/2} = \frac{0.693}{k}$**, the same every time. All radioactive decay is first order.
+> [!answer]- Check
+> $\ln(0.10) = -kt \to t = \frac{2.303}{0.0231} =$ **100 min**
 
-> $t_{1/2} = 20$. min. After an hour, 3 half-lives: $\frac{1}{8} =$ **12.5% left**
+> [!question] Example 4. In words
+> A plot of $\ln[\mathrm{A}]$ against time is a straight line, but the plot of [A] is curved. What do you know, and how do you get $k$?
 
-**A half-life that stays the same $=$ first order.** That's an accepted justification.
-=== Unit 5 Kinetics/Collisions, Mechanisms and Catalysts
-## Why reactions speed up
+> [!answer]- Check
+> It's **first order in A**, because only then does $\ln[\mathrm{A}]$ fall in equal steps. $k$ is the slope, without its minus sign.
+=== Unit 5 Kinetics/Notes 3, Collisions and Mechanisms
+> [!question] Warm up
+> Gasoline and air can sit together for years and not react. One spark and they explode. What did the spark do?
 
-A reaction needs collisions with **enough energy** and the **right orientation**.
+> [!answer]- Check
+> It gave a few molecules enough **energy to get over the barrier**. The heat they released pushed their neighbors over it, and so on.
 
-| Change | Because |
-|---|---|
-| More concentration | More frequent collisions |
-| More surface area | More particles exposed |
-| **Higher temperature** | More frequent *and* a **greater fraction have energy above $Ea$** |
-| Catalyst | A new path with a lower $Ea$ |
+## Why most collisions fail
+
+In a gas, each molecule hits another billions of times a second. If every hit worked, every reaction would be over instantly. So most hits must fail, and there are two reasons.
+
+**Not enough energy.** Before new bonds form, old ones have to stretch and start to break. That costs energy. A gentle bump just bounces off. The least energy that works is the **activation energy**, Eₐ. Think of pushing a ball over a hill into a deeper valley: it ends up lower, but first it has to get over the top.
+
+**The wrong angle.** The atoms that will bond must actually touch each other.
 
 ![[boltzmann.svg|A little hotter, a lot more past the line]]
 
-## Mechanisms
+> [!why] Why does a small rise in temperature do so much?
+> Going from 300 K to 310 K makes molecules only about 2% faster, so there are only a few more collisions. But look at the graph. The molecules with enough energy are out in the **thin tail**, and heating stretches that tail. The number past the line can *double*. The main reason isn't more collisions. It's that **more of them have enough energy**.
+
+> [!question] Fill in the gaps
+> A higher temperature: more collisions have energy above ______ . A higher concentration: collisions are more ______ . A catalyst: gives another path with a ______ Eₐ.
+
+> [!answer]- Check
+> **Eₐ** · **frequent** · **lower**
+
+## Reactions happen in steps
+
+Three or four molecules almost never meet at the same instant. So a reaction like $\mathrm{2NO_{2} + F_{2} \to 2NO_{2}F}$ really goes by simple steps, usually with two particles each:
+
+1. $\mathrm{NO_{2} + F_{2} \to NO_{2}F + F}$ (slow)
+2. $\mathrm{F + NO_{2} \to NO_{2}F}$ (fast)
+
+Add them up, cancel what's on both sides, and you get the overall equation.
+
+> [!why] Why does the slow step set the rate?
+> Imagine a line where one worker takes a minute and the next takes a second. Products come out once a minute, however fast the second worker is. So the rate law comes from the **slow step**: here, rate $= k$[$\mathrm{NO_{2}}$]$\mathrm{[F_{2}]}$. For a *single step*, the numbers in the equation really are the orders, because they say which particles have to meet.
 
 ![[energy-profile.svg|The tallest climb is the slow step]]
 
-The steps must **add up** to the overall equation. The **slow step** decides the rate law, using *its* reactants and coefficients.
+> [!question] Example 1
+> In that mechanism, what's F? How do you tell it from a catalyst?
 
-> Step 1: $\mathrm{NO_{2} + NO_{2} \to NO_{3} + NO}$ (slow)
-> Step 2: $\mathrm{NO_{3} + CO \to NO_{2} + CO_{2}}$ (fast)
-> Overall: $\mathrm{NO_{2} + CO \to NO + CO_{2}}$. **Rate $= k$[$\mathrm{NO_{2}}$]²**. CO isn't in it.
+> [!answer]- Check
+> An **intermediate**: *made* first, then used up. A catalyst is *used* first, then made again.
 
-- **Intermediate:** *made* then *used up* $\mathrm{(NO_{3})}$
-- **Catalyst:** *used* then *made again*
+> [!question] Example 2
+> Step 1: $\mathrm{H_{2}O_{2} + I^{-} \to H_{2}O + IO^{-}}$ (slow). Step 2: $\mathrm{H_{2}O_{2} + IO^{-} \to H_{2}O + O_{2} + I^{-}}$ (fast). Find the overall reaction, the rate law and the catalyst.
 
-> *Why is $\mathrm{H_{3}O^{+}}$ a catalyst here?* "It's **consumed in step 1 and produced again in step 3**." Saying only "it lowers the activation energy" didn't earn the point in 2025, because the question asked about the *mechanism*.
+> [!answer]- Check
+> $\mathrm{2H_{2}O_{2} \to 2H_{2}O + O_{2}}$. **rate $= k$[$\mathrm{H_{2}O_{2}}$][$\mathrm{I^{-}}$]**. **$\mathrm{I^{-}}$** goes in at the start and comes back out: the catalyst.
 
-**Fast first step?** Its forward and reverse rates are equal, so use that to replace the intermediate.
+> [!question] Example 3. A fast first step
+> Step 1: $\mathrm{2NO \rightleftharpoons N_{2}O_{2}}$ (fast). Step 2: $\mathrm{N_{2}O_{2} + O_{2} \to 2NO_{2}}$ (slow). Write the rate law without the intermediate.
 
-## Practice
+> [!answer]- Check
+> The slow step gives $k$[$\mathrm{N_{2}O_{2}}$]$\mathrm{[O_{2}]}$. Step 1 is balanced, so $\mathrm{[N_{2}O_{2}]}$ is proportional to [NO]². So **rate $= k$[NO]²$\mathrm{[O_{2}]}$**.
 
-1. [A] triples, rate goes $\times9$. Order?
-2. $k = 0.0231$ /min. Half-life?
-3. $\ln[A]$ vs. $t$ is straight with slope $-0.05$. Rate law?
-4. Slow: $\mathrm{2A \to B}$. Fast: $\mathrm{B + C \to}$ D. Rate law? Which is the intermediate?
-5. Food spoils slower in a fridge. Explain with molecules.
+> [!mistake] What's wrong?
+> "A catalyst makes the reaction faster by giving the molecules more energy."
 
-**Answers:** 1. **$2$**. 2. **30.0 min**. 3. rate $= 0.05[A]$. 4. $k[A]^{2}$, **B**. 5. Lower T, so a smaller fraction of collisions have at least the activation energy, and there are fewer collisions.
-=== Unit 6 Heat/Energy and Calorimetry
-- **Exothermic:** ΔH negative, heat goes **out**, surroundings warm up
-- **Endothermic:** ΔH positive, heat goes **in**, surroundings cool
+> [!answer]- Check
+> The molecules have the same energy as before. It **lowers the hill**, so more of them can get over it. It doesn't change ΔH either, since the start and end are the same.
+=== Unit 5 Kinetics/Practice
+> [!question] 1.
+> [X] is tripled and the rate goes up 9 times. What's the order in X?
 
-## $q = mc\Delta T$
+> [!answer]- Check
+> $3^{m} = 9$: **$2$**
 
-> 50.0 g of water warms from 22.0 to 28.5°C.
-> $q = 50.0 \times4.18 \times6.5 =$ **1360 J**
+> [!question] 2.
+> rate $= k[A][B]^{2}$. What happens to the rate if both are doubled?
 
-**For a reaction in solution, use the mass of the whole solution**, water *plus* what you added. Then:
+> [!answer]- Check
+> $2 \times4 =$ **8 times**
 
-1. q(solution) $= mc\Delta T$
-2. **q(reaction) $= -q$(solution)**. Temperature went up? Then ΔH is negative.
-3. Divide by moles: kJ/mol
+> [!question] 3.
+> A first-order reaction is 75% done after 40 min. Find its half-life.
 
-> 0.0250 mol dissolves in water, the 101 g solution warms 4.00°C.
-> $q = 101 \times4.18 \times4.00 = 1690$ J $\to\Delta H = -\frac{1.69}{0.0250} =$ **$-67.6$ kJ/mol**
+> [!answer]- Check
+> 25% left is 2 half-lives: **20 min**
 
-Forgetting the minus sign is the most common error here.
+> [!question] 4.
+> A reaction's volume is cut in half by squeezing the gas. rate $= k[A]^{2}$. What happens to the rate, and why?
 
-## Changing state
+> [!answer]- Check
+> The same particles in half the space: [A] doubles, so the rate goes up **4 times**.
+
+> [!question] 5.
+> A reaction has $\Delta H = -50$ kJ and Eₐ $= 80$ kJ. Find Eₐ for the reverse reaction.
+
+> [!answer]- Check
+> From the products, the climb is $80 + 50 =$ **130 kJ**
+
+> [!question] 6.
+> A mechanism's slow step is $\mathrm{A + A \to B}$. Which overall rate law fits?
+
+> [!answer]- Check
+> **rate $= k[A]^{2}$**
+
+> [!question] 7. Explain
+> Food keeps longer in a refrigerator. Explain it with particles.
+
+> [!answer]- Check
+> At a lower temperature, **far fewer collisions have at least the activation energy** of the reactions that spoil food. So those reactions are much slower.
+=== Unit 5 Kinetics/Quiz, 12 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> $\mathrm{2NO + Cl_{2} \to 2NOCl}$
+>
+> | Try | [NO] | $\mathrm{[Cl_{2}]}$ | Rate (M/s) |
+> |---|---|---|---|
+> | 1 | 0.10 | 0.10 | 0.18 |
+> | 2 | 0.10 | 0.20 | 0.36 |
+> | 3 | 0.20 | 0.20 | 1.44 |
+>
+> (a) Find the rate law. (b) Find $k$, with units.
+
+> [!answer]- Solutions
+> (a) 1 point: $\mathrm{Cl_{2}}$ doubles, rate doubles: order 1. 1 point: NO doubles, rate $\times4$: order 2. 1 point: **rate $= k$[NO]²$\mathrm{[Cl_{2}]}$**
+> (b) 1 point: $\frac{0.18}{0.10^{2} \times0.10} =$ **$180$**. 1 point: **M⁻²s⁻¹**
+
+> [!question] 2. (4 points)
+> Someone suggests one single step for that reaction. (a) Does it fit the rate law? (b) Why is it still unlikely?
+
+> [!answer]- Solutions
+> (a) 1 point: yes. 1 point: a single step with 2 NO and 1 $\mathrm{Cl_{2}}$ gives $k$[NO]²$\mathrm{[Cl_{2}]}$
+> (b) 1 point: three molecules would have to meet at once. 1 point: at the right angle and with enough energy, which is very rare
+
+> [!question] 3. (3 points)
+> Explain why raising the temperature speeds up *both* the forward and the reverse reaction.
+
+> [!answer]- Solutions
+> 1 point: both have an activation energy. 1 point: at a higher T, more molecules have more than that. 1 point: so a larger share of the collisions works, in both directions
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice reading three rate tables, always comparing two tries where only one thing changes.
+=== Unit 6 Heat/Notes 1, Heat and Temperature
+> [!question] Warm up
+> A spark from a sparkler is over 1000 °C, but it doesn't burn you badly. A cup of 80 °C water does. Why?
+
+> [!answer]- Check
+> The spark is tiny. It's hot, but holds **very little energy**. Temperature isn't the same as heat.
+
+## Two words people mix up
+
+**Temperature** says how fast the particles are moving *on average*. **Heat** is energy that flows from something hotter to something colder. A bathtub of warm water has less temperature than a spark, but far more energy, because it has so many particles.
+
+Why does heat always flow from hot to cold? Fast particles bump into slow ones and, on average, pass some of their energy on, just as a fast pool ball speeds up a slow one. It continues until both have the same average energy. That's **thermal equilibrium**.
+
+> [!key] Heating without melting or boiling
+> **$q = mc\Delta T$**, where $c$ is how many joules it takes to warm 1 g by 1 °C
+
+> [!why] Why does water have such a high $c$?
+> Its molecules are held to each other by hydrogen bonds. Some of the energy you add goes into loosening those, instead of making the molecules faster. So the temperature rises slowly. Iron has nothing like that, so it heats up nine times as easily.
+
+**Example 1 (worked).** 50.0 g of metal at 100.0 °C goes into 100.0 g of water at 20.0 °C. They end at 23.4 °C. Find the metal's $c$.
+
+- Water gained: $(100.0)(4.18)(3.4) = 1420$ J
+- The metal lost the same: $1420 = (50.0)(c)(76.6)$
+- $c =$ **0.371 J/($g$·°C)**
+
+> [!question] Example 2
+> Which warms up more from the same amount of heat: 10 g of water, or 10 g of that metal?
+
+> [!answer]- Check
+> **The metal.** A smaller $c$ means a bigger ΔT, for the same q and m.
+
+## Melting and boiling
 
 ![[heating.svg|During the flat parts, energy separates molecules and the temperature doesn't move]]
 
-Slopes: $q = mc\Delta T$. Flats: $q = n \cdot\Delta H$.
+> [!why] Why does the temperature stop while it melts?
+> You're still adding energy, so where does it go? Into **pulling molecules away from each other**, not into making them faster. Temperature measures only the speed. Until the last bit of ice has melted, all the energy is spent on freeing molecules.
 
-> Ice at 0°C to water at 25°C, 18.0 g: $(1.00)(6.01) + \frac{(18.0)(4.18)(25)}{1000} = 6.01 + 1.88 =$ **7.89 kJ**
+> [!why] Why does boiling take so much more than melting?
+> Melting only loosens the molecules, so they can slide past each other. They're still touching. Boiling separates them **completely**, so *all* the attractions have to be overcome. For water: 6.01 kJ/mol to melt, 40.7 to boil.
 
-## Hot metal in cold water
+> [!question] Example 3
+> How much energy turns 36.0 g of ice at 0 °C into water at 25 °C?
 
-q lost $= q$ gained. **Same final temperature.** Low specific heat means it changes temperature easily.
+> [!answer]- Check
+> Melt: 2.00 mol $\times6.01 = 12.0$ kJ. Warm: $36.0(4.18)(25) = 3760$ J. Together **15.8 kJ**.
+=== Unit 6 Heat/Notes 2, Where Reaction Heat Comes From
+> [!question] Warm up
+> Does breaking a bond release energy or take it in?
 
-## Ways to make errors small
+> [!answer]- Check
+> It **takes it in**, always. Atoms are bonded because that's lower in energy, so pulling them apart costs something. Energy comes out when bonds *form*.
 
-Lid and insulation. If heat escapes, ΔT is too small, so $|\Delta H|$ comes out **too small**.
-=== Unit 6 Heat/Finding Enthalpy
-## 1. Bond energies
+## The bank account of a reaction
 
-**$\Delta H = \sum$ bonds broken $-\sum$ bonds formed**
+Every reaction breaks some bonds and makes others. Breaking is a payment. Making is income.
 
-> $\mathrm{H_{2} + Cl_{2} \to 2HCl}$: $(436 + 243) - 2(431) =$ **$-183$ kJ**
+- If the new bonds are **stronger** than the old ones, you get back more than you paid. The extra leaves as heat, and the surroundings warm up: **exothermic**, $\Delta H < 0$.
+- If they're **weaker**, you're short, and the energy is taken from the surroundings, which cool down: **endothermic**, $\Delta H > 0$.
 
-**Breaking takes energy. Making releases it.** Food and fuel don't "release energy when bonds break". They release it because *stronger* bonds form.
+When methane burns, $C - H$ and $O = O$ bonds are replaced by very strong $C = O$ and $O - H$ bonds. The difference is the flame.
 
-## 2. Heats of formation
+> [!mistake] What's wrong?
+> "ATP and gasoline store energy in their bonds, and it's released when the bonds break."
 
-**ΔH° $= \sum n \cdot\Delta$Hf°(products) $-\sum n \cdot\Delta$Hf°(reactants)**
+> [!answer]- Check
+> Breaking bonds always *costs* energy. It's released because the **new** bonds, in the products, are stronger than the ones that broke.
 
-Elements in their normal form have ΔHf° $= 0$.
+> [!key] Three ways to find ΔH
+> 1. **Bonds:** $\Delta H =$ bonds broken − bonds made
+> 2. **Formation:** $\Delta H =$ $\Sigma$ products − $\Sigma$ reactants, using $\Delta H^\circ_f$
+> 3. **Hess's law:** add up reactions whose ΔH you know
 
-> $\mathrm{CH_{4} + 2O_{2} \to CO_{2} + 2H_{2}O\,(l)}$
-> $[-393.5 + 2(-285.8)] - [-74.8 + 0] =$ **$-890.3$ kJ**
+**Example 1 (worked).** $\mathrm{H_{2} + Cl_{2} \to 2HCl}$. ($H - H 436$, Cl−Cl 243, H−Cl 431 kJ/mol)
 
-## 3. Hess's law
+Broken: $436 + 243 = 679$. Made: $2(431) = 862$. $\Delta H = 679 - 862 =$ **$-183$ kJ**
 
-Add up steps. **Reverse** a step: change the sign. **Multiply** a step: multiply ΔH.
+> [!question] Example 2
+> Find ΔH for $\mathrm{CH_{4} + 2O_{2} \to CO_{2} + 2H_{2}O\,(l)}$. ($\Delta H^\circ_f$: $\mathrm{CH_{4}}$ $-75$, $\mathrm{CO_{2}}$ $-394$, $\mathrm{H_{2}O}$ $-286$ kJ/mol)
 
-> Want: $C + \frac{1}{2}$$\mathrm{O_{2} \to CO}$
-> $\mathrm{C + O_{2} \to CO_{2}}$, $-393.5$
-> CO $+\frac{1}{2}$$\mathrm{O_{2} \to CO_{2}}$, $-283.0$, **reversed: $+283.0$**
-> Sum: **$-110.5$ kJ**
+> [!answer]- Check
+> $[-394 + 2(-286)] - [-75 + 0] =$ **$-891$ kJ**
 
-## Practice
+> [!why] Why is $\Delta H^\circ_f$ of $\mathrm{O_{2}}$ zero?
+> Heights need a "sea level". Chemists chose the elements in their normal form as zero, and measure every compound from there. $\mathrm{O_{2}}$ already *is* the element in its normal form.
 
-1. A cold pack drops the water's temperature. Sign of ΔH?
-2. 100. $g$ of metal at 95.0°C goes into 100. $g$ of water at 20.0°C. Final: 24.0°C. Find $c$ of the metal.
-3. How much heat is released by burning 8.0 g of $\mathrm{CH_{4}}$? ($\Delta H = -890$ kJ/mol)
-4. $\mathrm{2A \to B}$ is $-100$ kJ. What's $\mathrm{B \to 2A}$? $\mathrm{4A \to 2B}$?
-5. Why's a steam burn worse than one from boiling water?
+## Why Hess's law works
 
-**Answers:** 1. **Positive**. 2. $100(4.18)(4.0) = 100 \cdot c \cdot71.0 \to c =$ **0.24 J/$g$°C**. 3. 0.50 mol: **445 kJ**. 4. **$+100$**, **$-200$**. 5. Steam first **condenses**, releasing a lot of extra heat, then cools like the water.
-=== Unit 7 Equilibrium/K and Q
-At equilibrium, forward and reverse **rates are equal**. The *amounts* stay constant, but usually aren't equal, and both reactions keep going.
+Climb a mountain by the steep path or the winding one, and you end up at the same height. Energy is like height: ΔH depends only on where you start and where you finish. So you may go from reactants to products by *any* route, even one that never really happens, and add up the steps.
 
-## Writing K
+> [!question] Example 3
+> $\mathrm{C + O_{2} \to CO_{2}}$, $\Delta H = -394$. $\mathrm{CO + \tfrac{1}{2}O_2 \to CO_2}$, $\Delta H = -283$. Find ΔH for $\mathrm{C + \tfrac{1}{2}O_2 \to CO}$.
 
-**$K =$ products/reactants**, each raised to its coefficient. **Leave out solids and pure liquids.**
+> [!hint]- Which one must be turned around?
+> You want CO as a *product*.
 
-> $\mathrm{N_{2} + 3H_{2}}$ ⇄ $\mathrm{2NH_{3}}$: $K =$ $\mathrm{[NH_{3}]}$²/($\mathrm{[N_{2}][H_{2}]}$³)
+> [!answer]- Check
+> Reverse the second, which changes its sign: $-394 + 283 =$ **$-111$ kJ**
 
-- **K big $(> 1)$:** mostly products. **K small:** mostly reactants.
-- K changes **only with temperature**
+## Measuring it: a coffee cup
 
-## Changing the equation
+> [!question] Example 4
+> 50.0 mL of 1.0 M HCl and 50.0 mL of 1.0 M NaOH are mixed in a foam cup. The temperature rises 6.7 °C. Find ΔH per mole. (100.0 g, $c = 4.18$)
 
-| Do | K becomes |
-|---|---|
-| Reverse | 1/K |
-| Double | K² |
-| Halve | $\sqrt{K}$ |
-| Add two reactions | $\mathrm{K_{1}}$ × $\mathrm{K_{2}}$ |
+> [!answer]- Check
+> $q = 100.0(4.18)(6.7) = 2800$ J gained by the water, so the reaction *lost* 2.80 kJ. Moles: 0.050. **$-56$ kJ/mol**
 
-## Q: are we there yet?
+> [!question] Example 5
+> Some heat leaked out of the cup. Is your answer too big or too small?
 
-Same formula with the amounts you have *now*.
+> [!answer]- Check
+> The measured rise is smaller than it should be, so q is too small: ΔH comes out **not negative enough**.
+=== Unit 6 Heat/Practice
+> [!question] 1.
+> How much heat cools 200. $g$ of water from 80.0 °C to 30.0 °C?
+
+> [!answer]- Check
+> $200(4.18)(50) =$ **41.8 kJ** given off
+
+> [!question] 2.
+> 2.00 g of a salt dissolves in 100. $g$ of water, and the temperature *drops* 3.0 °C. Is dissolving it endothermic? Find q.
+
+> [!answer]- Check
+> **Yes**: it took heat from the water. $q = 102(4.18)(3.0) =$ **$+1.28$ kJ**
+
+> [!question] 3.
+> $\mathrm{N_{2} + 3H_{2} \to 2NH_{3}}$. (N≡N 945, $H - H 436$, $N - H 391$.) Find ΔH.
+
+> [!answer]- Check
+> $945 + 1308 - 6(391) =$ **$-93$ kJ**
+
+> [!question] 4.
+> For that reaction, how much heat comes out when 34.0 g of $\mathrm{NH_{3}}$ is made?
+
+> [!answer]- Check
+> 2.00 mol, which is the reaction once: **93 kJ**
+
+> [!question] 5.
+> Is freezing exothermic or endothermic? Explain with attractions.
+
+> [!answer]- Check
+> **Exothermic.** Molecules settle into places where they attract each other more. Getting closer to something that attracts you lowers your energy, and the difference is given off.
+
+> [!question] 6.
+> A reaction in a beaker feels cold. Which is stronger in total, the bonds broken or the bonds made?
+
+> [!answer]- Check
+> The bonds **broken**. It cost more than it gave back.
+
+> [!question] 7. Explain
+> Why does a burn from steam at 100 °C hurt more than one from water at 100 °C?
+
+> [!answer]- Check
+> Steam first **condenses** on your skin, and gives off about 2260 J for each gram as its molecules come together. Only then does it cool like the water.
+=== Unit 6 Heat/Quiz, 12 Points
+**15 minutes. Notes closed.**
+
+> [!question] 1. (5 points)
+> 1.00 g of $\mathrm{NH_{4}NO_{3}}$ (80.0 g/mol) dissolves in 50.0 g of water, which cools from 25.0 to 23.5 °C.
+> (a) Find q for the solution. (b) Find ΔH of dissolving, per mole. (c) What does its sign say about the attractions?
+
+> [!answer]- Solutions
+> (a) 1 point: $51.0(4.18)(-1.5)$. 1 point: **$-320$ J**
+> (b) 1 point: 0.0125 mol. 1 point: **$+26$ kJ/mol**
+> (c) 1 point: separating the ions costs more than water gives back by surrounding them
+
+> [!question] 2. (4 points)
+> $\mathrm{2C_{2}H_{2} + 5O_{2} \to 4CO_{2} + 2H_{2}O\,(l)}$, $\Delta H = -2600$ kJ. $\Delta H^\circ_f$ is $-394$ for $\mathrm{CO_{2}}$ and $-286$ for $\mathrm{H_{2}O}$.
+> Find $\Delta H^\circ_f$ of $\mathrm{C_{2}H_{2}}$.
+
+> [!answer]- Solutions
+> 1 point: products: $4(-394) + 2(-286) = -2148$. 1 point: $-2600 = -2148 - 2x$. 1 point: $2x = 452$. 1 point: **$+226$ kJ/mol**
+
+> [!question] 3. (3 points)
+> While ice melts in your drink, the drink stays at 0 °C. Explain where the energy goes.
+
+> [!answer]- Solutions
+> 1 point: heat flows from the room into the drink. 1 point: it's used to overcome attractions between molecules in the ice. 1 point: so the average kinetic energy, and the temperature, doesn't change
+
+**11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** say aloud ten times: "breaking costs, making pays". Then redo Notes 2.
+=== Unit 7 Equilibrium/Notes 1, What Equilibrium Is
+> [!question] Warm up
+> A store has 50 people in it all afternoon. Does that mean nobody goes in or out?
+
+> [!answer]- Check
+> **No.** As many leave as come in, so the number stays steady. Equilibrium is like that.
+
+## How a reaction gets there
+
+Put $\mathrm{N_{2}O_{4}}$ in an empty flask. At first, only $\mathrm{N_{2}O_{4} \to 2NO_{2}}$ can happen, because there's no $\mathrm{NO_{2}}$ yet. As $\mathrm{N_{2}O_{4}}$ is used up, the forward reaction **slows down**: fewer particles, fewer chances. As $\mathrm{NO_{2}}$ builds up, its molecules start to meet, and the reverse reaction **speeds up**.
+
+One is getting slower, the other faster. Sooner or later they're **equally fast**. From then on, every molecule that reacts is replaced by one going the other way. Both reactions are still going, but the amounts don't change any more.
+
+![[reach-equilibrium.svg|The rates become equal. The amounts don't have to.]]
+
+> [!mistake] What's wrong?
+> "At equilibrium there's the same amount of reactants and products."
+
+> [!answer]- Check
+> The **rates** are equal, not the amounts. There could be a thousand times more of one than the other.
+
+> [!key] The equilibrium constant
+> For aA + bB ⇌ cC $+dD$: **$K = \frac{[C]^{c}[D]^{d}}{[A]^{a}[B]^{b}}$**
+> Leave out solids and pure liquids. For gases you can use pressures: $K_{p}$.
+
+> [!why] Where does that formula come from?
+> For a simple one-step reaction, the forward rate is $k_{1}[A][B]$ and the reverse is $k_{2}[C][D]$. At equilibrium they're equal: $k_{1}[A][B] = k_{2}[C][D]$. Rearrange, and $\frac{[C][D]}{[A][B]} = \frac{k_{1}}{k_{2}}$. Both k's are fixed at a given temperature, so this ratio is **a constant**: K. That's why only the temperature can change it.
+
+> [!why] Why are solids left out?
+> A solid's "concentration" is how tightly packed it is, and that's the same for a crumb or a brick. It never changes, so it's already counted inside K.
+
+> [!question] Fill in the gaps
+> K much bigger than 1: mostly ______ at equilibrium. K much smaller than 1: mostly ______ .
+
+> [!answer]- Check
+> **products** · **reactants**. K doesn't say how *fast* it happens.
+
+> [!question] Example 1
+> Write K for (a) $\mathrm{N_{2}\,(g) + 3H_{2}\,(g) \rightleftharpoons 2NH_{3}\,(g)}$ (b) $\mathrm{CaCO_{3}\,(s) \rightleftharpoons CaO\,(s) + CO_{2}\,(g)}$.
+
+> [!answer]- Check
+> (a) **$\mathrm{[NH_{3}]}$²/($\mathrm{[N_{2}][H_{2}]}$³)** (b) **$\mathrm{[CO_{2}]}$**
+
+> [!key] Changing the equation changes K
+> Turn it around: **1/K**. Double it: **K²**. Add two reactions: **multiply** their K's.
+
+> [!question] Example 2
+> $K = 4.0$ for $\mathrm{A \rightleftharpoons 2B}$. Find K for (a) $\mathrm{2B \rightleftharpoons A}$ (b) $\mathrm{\tfrac{1}{2}A \rightleftharpoons B}$.
+
+> [!answer]- Check
+> (a) **$0.25$**
+> (b) $\sqrt{4.0} =$ **$2.0$**
+=== Unit 7 Equilibrium/Notes 2, Finding the Amounts
+> [!question] Warm up
+> You know how far a car started from home and how fast it's going. What tells you which *way* it must go to reach the store?
+
+> [!answer]- Check
+> Compare where it is with where the store is. For a reaction, **Q** is where you are and **K** is where you're going.
 
 ![[q-k.svg|It always moves toward K]]
 
-## ICE tables
+> [!key] Q against K
+> Q has the same formula as K, with the amounts you have *right now*.
+> **Q < K:** too few products, so it goes forward. **Q > K:** too many, so it goes back.
 
-> $\mathrm{H_{2} + I_{2}}$ ⇄ 2HI, $K = 50$. Start with 1.0 M of each reactant.
->
-> | | $\mathrm{H_{2}}$ | $\mathrm{I_{2}}$ | HI |
-> |---|---|---|---|
-> | Initial | 1.0 | 1.0 | 0 |
-> | Change | $-x$ | $-x$ | $+2x$ |
-> | Equilibrium | $1.0 - x$ | $1.0 - x$ | $2x$ |
->
-> $\frac{(2x)^{2}}{(1.0 - x)^{2}} = 50 \to\frac{2x}{1.0 - x} = 7.07 \to x =$ **$0.78$**
-> [HI] $=$ **1.56 M**
+> [!why] Why must it move toward K?
+> Suppose there's too little product. Then the reverse reaction is slow, because it has few particles to work with. The forward one is faster, so product builds up until the two match. Nothing is "trying" to reach K. The faster direction simply wins until it isn't faster any more.
 
-**Tiny K?** Assume $1.0 - x \approx1.0$, and say so. Check it's under 5%.
-=== Unit 7 Equilibrium/Le Chatelier and Ksp
-## When you disturb it
+**Example 1 (worked).** $\mathrm{H_{2} + I_{2} \rightleftharpoons 2HI}$ has $K = 50$. A flask has 0.10 M of each of the three. Which way does it go?
 
-It shifts to undo *part* of the change.
+$Q = \frac{0.10^{2}}{0.10 \times0.10} = 1.0$, less than 50: **forward, making HI**
 
-| You | Shifts | K? |
+## The ICE table
+
+You usually know the start and K, and want the end. Keep three lines: **I**nitial, **C**hange, **E**quilibrium. The changes always follow the equation's numbers, because that's how the particles react.
+
+**Example 2 (worked).** 1.00 M of $\mathrm{H_{2}}$ and 1.00 M of $\mathrm{I_{2}}$ react, $K = 50.0$. Find the amounts at the end.
+
+| | $\mathrm{H_{2}}$ | $\mathrm{I_{2}}$ | 2HI |
+|---|---|---|---|
+| I | 1.00 | 1.00 | 0 |
+| C | $-x$ | $-x$ | $+2x$ |
+| E | $1.00 - x$ | $1.00 - x$ | $2x$ |
+
+- $50.0 = \frac{(2x)^{2}}{(1.00 - x)^{2}}$. Both sides are squares, so take the root: $7.07 = \frac{2x}{1.00 - x}$
+- $x = \frac{7.07}{9.07} = 0.780$
+- **$\mathrm{[H_{2}]}$ $=$ $\mathrm{[I_{2}]}$ $= 0.22$ M, [HI] $= 1.56$ M**
+- Check: $\frac{1.56^{2}}{0.22^{2}} = 50$ ✓
+
+> [!question] Example 3. When K is tiny
+> $\mathrm{A \rightleftharpoons B + C}$ has $K = 1.0 \times10^{-6}$, starting with 0.10 M of A. Find [B].
+
+> [!hint]- Is there a shortcut?
+> So little reacts that $0.10 - x$ is practically 0.10.
+
+> [!answer]- Check
+> $\frac{x^{2}}{0.10} = 1.0 \times10^{-6} \to x =$ **$3.2 \times10^{-4} M$**. That's 0.3% of 0.10, so the shortcut was fine. (Under 5% is the usual limit.)
+
+> [!question] Example 4
+> 0.40 mol of $\mathrm{NO_{2}}$ is put in a 1.0 L flask: $\mathrm{2NO_{2} \rightleftharpoons N_{2}O_{4}}$. At equilibrium there's 0.10 M $\mathrm{N_{2}O_{4}}$. Find K.
+
+> [!answer]- Check
+> $\mathrm{NO_{2}}$ left: $0.40 - 2(0.10) = 0.20$. $K = \frac{0.10}{0.20^{2}} =$ **$2.5$**
+=== Unit 7 Equilibrium/Notes 3, Le Chatelier and Solubility
+> [!question] Warm up
+> The store from before suddenly gets 20 more people. What happens over the next hour?
+
+> [!answer]- Check
+> More people inside means more leave each minute. The number **drifts back down**, though perhaps not all the way.
+
+## Why an equilibrium pushes back
+
+Disturb it, and the two rates stop being equal. The faster one then wins for a while, and it always happens to be the one that **partly undoes what you did**. That's Le Chatelier's principle. But on the exam, naming it isn't enough. You have to say *why*, with Q and K or with rates.
+
+| You do this | What happens | Why |
 |---|---|---|
-| Add a reactant | $\to$ products | Same |
-| Remove a product | $\to$ products | Same |
-| Shrink the container | Toward **fewer gas moles** | Same |
-| Raise T, endothermic | $\to$ products | **Bigger** |
-| Raise T, exothermic | $\to$ reactants | **Smaller** |
-| Add a catalyst | No shift, just faster | Same |
-| Add an inert gas, same volume | No shift | Same |
+| Add a reactant | Goes forward | More collisions forward. Q drops below K |
+| Take away a product | Goes forward | The reverse slows. Q drops below K |
+| Squeeze a gas | Toward **fewer** gas molecules | All the pressures go up, but the side with more molecules is multiplied more often in Q |
+| Add a gas that doesn't react (same volume) | Nothing | The partial pressures don't change |
+| Add a catalyst | Nothing | It speeds up both ways equally |
+| Heat it | Toward the **endothermic** side | **K itself changes** |
 
-**Explain with Q, not just "to relieve stress":**
+> [!why] Why is temperature different?
+> The other changes move Q, and the reaction goes back to the same K. Heating speeds up both directions, but the one with the higher barrier **more**. That's the endothermic one, since it has to climb higher. So the two rates balance at a new place: a new K. For an exothermic reaction, heating makes K *smaller*.
 
-> "Adding $\mathrm{N_{2}}$ makes the bottom of Q bigger, so **Q < K**. The forward reaction is faster until $Q = K$ again."
+> [!question] Example 1
+> $\mathrm{N_{2} + 3H_{2} \rightleftharpoons 2NH_{3}}$, $\Delta H = -92$ kJ. What raises the amount of $\mathrm{NH_{3}}$: higher pressure or lower? Hotter or colder?
 
-## Solubility: Ksp
+> [!answer]- Check
+> **Higher pressure** (4 gas molecules become 2) and **colder** (exothermic, so K is bigger). Factories still heat it, because in the cold it would take forever: *kinetics* against *equilibrium*.
 
-> $\mathrm{PbCl_{2}\,(s)}$ ⇄ $\mathrm{Pb^{2+} + 2Cl^{-}}$. $K_{\text{sp}} =$ [$\mathrm{Pb^{2+}}$][$\mathrm{Cl^{-}}$]² $= (s)(2s)^{2} =$ **$4s^{3}$**
-> $K_{\text{sp}} = 1.7 \times10^{-5} \to s =$ ∛$\left(1.7 \times\frac{10^{-5}}{4}\right) =$ **0.016 M**
+> [!question] Example 2
+> The volume of that flask is doubled. Show with Q which way it goes.
 
-**Common ion:** if $\mathrm{Cl^{-}}$ is already there, *less* dissolves.
+> [!answer]- Check
+> All the concentrations halve. $Q =$ $\mathrm{[NH_{3}]}$²/($\mathrm{[N_{2}][H_{2}]}$³): the top is divided by 4, the bottom by 16. Q becomes **4 times** bigger than K, so it goes **back**, toward more molecules.
 
-> $\mathrm{PbCl_{2}}$ in 0.10 M NaCl: $1.7 \times10^{-5} = s(0.10)^{2} \to s =$ **0.0017 M**, ten times less
+## Solubility is an equilibrium too
 
-**Will it form a solid?** $Q > K_{\text{sp}}$: yes. (Remember to dilute both when mixing.)
+Salt sits at the bottom of a full solution. Ions are still leaving the crystal all the time, and others are landing on it, equally fast. K for that is called **Ksp**. The solid is left out, as always.
 
-**pH:** solids with basic anions ($\mathrm{OH^{-}}$, $\mathrm{CO_{3}^{2-}}$, $\mathrm{F^{-}}$) dissolve better in acid, because $\mathrm{H^{+}}$ removes the anion.
+> [!question] Example 3
+> Ksp of AgCl is $1.8 \times10^{-10}$. How many moles dissolve in a liter?
 
-## Practice
+> [!answer]- Check
+> $s \times s = 1.8 \times10^{-10} \to$ **$1.3 \times10^{-5} M$**
 
-1. $K = 4.0$ for A ⇄ B. What's K for $2B$ ⇄ $2A$?
-2. $\mathrm{2SO_{2} + O_{2}}$ ⇄ $\mathrm{2SO_{3}}$, $\Delta H < 0$. Name three ways to get more $\mathrm{SO_{3}}$.
-3. A flask has $[A] = 0.50$ and $[B] = 0.50$ for question 1. Which way does it go?
-4. Ksp of AgCl is $1.8 \times10^{-10}$. Find its solubility.
+> [!question] Example 4
+> Ksp of $\mathrm{CaF_{2}}$ is $3.9 \times10^{-11}$. Find its solubility.
 
-**Answers:** 1. $\left(\frac{1}{4}\right)^{2} =$ **$0.063$**. 2. Add $\mathrm{O_{2}}$, take out $\mathrm{SO_{3}}$, lower T, shrink the container (any 3). 3. $Q = 1 < 4$: **toward B**. 4. √ $=$ **$1.3 \times10^{-5} M$**.
-=== Unit 8 Acids and Bases/pH, Strong and Weak
-**pH $= -\log$[$\mathrm{H_{3}O^{+}}$]**, pOH $= -\log$[$\mathrm{OH^{-}}$], **pH + pOH $= 14$** (at 25°C)
+> [!answer]- Check
+> For each $\mathrm{Ca^{2+}}$ there are two $\mathrm{F^{-}}$: $s(2s)^{2} = 4s^{3} \to s =$ **$2.1 \times10^{-4} M$**
 
-| | Strong | Weak |
-|---|---|---|
-| Ionizes | Completely | A little |
-| 0.10 M acid has pH | 1.0 | about 3 |
-| Method | [$\mathrm{H^{+}}$] $=$ [acid] | ICE with $K_{a}$ |
+> [!question] Example 5. The common ion
+> How much AgCl dissolves in 0.10 M NaCl?
 
-**Strong isn't the same as concentrated.** Strong $=$ how much *splits*. Concentrated $=$ how much there *is*.
+> [!answer]- Check
+> The $\mathrm{Cl^{-}}$ is already 0.10: $s = 1.8 \times\frac{10^{-10}}{0.10} =$ **$1.8 \times10^{-9} M$**. Much less, because with so much $\mathrm{Cl^{-}}$ around, each $\mathrm{Ag^{+}}$ that leaves is quickly caught again.
 
-## Weak acid
+> [!question] Example 6. Will it form a solid?
+> Equal volumes of 0.0020 M $\mathrm{AgNO_{3}}$ and 0.0020 M NaCl are mixed.
 
-> 0.10 M acetic acid, $K_{a} = 1.8 \times10^{-5}$
-> $\frac{x^{2}}{0.10} = 1.8 \times10^{-5} \to x = 0.00134 \to$ pH $=$ **$2.87$**
+> [!answer]- Check
+> Mixing halves both: 0.0010 each. $Q = 1.0 \times10^{-6}$, far more than Ksp: **yes**
+=== Unit 7 Equilibrium/Practice
+> [!question] 1.
+> Write K for $\mathrm{2SO_{2}\,(g) + O_{2}\,(g) \rightleftharpoons 2SO_{3}\,(g)}$. At equilibrium the concentrations are 0.10, 0.20 and 0.40. Find K.
 
-**Shortcut: [$\mathrm{H^{+}}$] $= \sqrt{K_{a} \cdot C}$**
+> [!answer]- Check
+> $\frac{0.40^{2}}{0.10^{2} \times0.20} =$ **$80$**
 
-## Weak base
+> [!question] 2.
+> What's K for the same reaction written backward?
 
-Same, but $x$ is **[$\mathrm{OH^{-}}$]**. Find pOH first, then pH. Forgetting that step is common.
+> [!answer]- Check
+> $\frac{1}{80} =$ **$0.013$**
 
-> 0.10 M $\mathrm{NH_{3}}$, $K_{b} = 1.8 \times10^{-5}$: [$\mathrm{OH^{-}}$] $= 0.00134$, pOH $= 2.87$, **pH $= 11.13$**
+> [!question] 3.
+> $K = 0.50$, and right now $Q = 2.0$. Which way does it go? Which direction is faster at this moment?
 
-## Conjugates
+> [!answer]- Check
+> **Back.** The **reverse** reaction is faster, until Q has dropped to K.
 
-**$K_{a} \times K_{b} = K_{w} = 1.0 \times10^{-14}$.** The stronger the acid, the weaker its partner base. (Divide: $K_{b} = \frac{K_{w}}{K_{a}}$. Not $\frac{1}{K_{a}}$, not $K_{w} - K_{a}$.)
+> [!question] 4.
+> $\mathrm{CaCO_{3}\,(s) \rightleftharpoons CaO\,(s) + CO_{2}\,(g)}$. You add more $\mathrm{CaCO_{3}}$. What happens to the pressure of $\mathrm{CO_{2}}$?
 
-## Salts
+> [!answer]- Check
+> **Nothing.** K is just the pressure of $\mathrm{CO_{2}}$. More solid gives off $\mathrm{CO_{2}}$ faster, but also has more surface to catch it.
 
-| Salt from | Solution | Example |
-|---|---|---|
-| Strong acid + strong base | Neutral | NaCl |
-| **Weak acid** + strong base | **Basic** | NaF, because $\mathrm{F^{-}}$ takes $\mathrm{H^{+}}$ from water |
-| Strong acid + **weak base** | **Acidic** | $\mathrm{NH_{4}Cl}$ |
+> [!question] 5.
+> A tube of brown $\mathrm{NO_{2}}$ and colorless $\mathrm{N_{2}O_{4}}$ gets darker in hot water. Is $\mathrm{2NO_{2} \to N_{2}O_{4}}$ exothermic?
 
-## Why's one acid stronger?
+> [!answer]- Check
+> Heating made more $\mathrm{NO_{2}}$, so the *reverse* is endothermic. The forward one is **exothermic**. It fits: it makes a bond.
 
-- **More O atoms**, or electronegative ones nearby, pull electrons and weaken the O–H bond: $\mathrm{HClO_{4}}$ $>$ HClO
-- **Down a group**, bonds are longer and weaker: HI $>$ HBr $>$ HCl ≫ HF
-=== Unit 8 Acids and Bases/Buffers
-A **weak acid and its conjugate base together**, in similar amounts. It resists pH change.
+> [!question] 6.
+> Which is more soluble in pure water: AgCl $(K_{\text{sp}} 1.8 \times10^{-10})$ or $\mathrm{Ag_{2}CrO_{4}}$ $(K_{\text{sp}} 1.1 \times10^{-12})$?
 
-## How it works
+> [!answer]- Check
+> AgCl: $1.3 \times10^{-5}$. $\mathrm{Ag_{2}CrO_{4}}$: $4s^{3} \to6.5 \times10^{-5}$. **$\mathrm{Ag_{2}CrO_{4}}$**, though its Ksp is smaller. You can only compare Ksp's directly when they split into the same number of ions.
 
-> $\mathrm{CH_{3}COOH + CH_{3}COO^{-}}$
-> Add **$\mathrm{OH^{-}}$**: $\mathrm{CH_{3}COOH + OH^{-} \to CH_{3}COO^{-} + H_{2}O}$. The acid uses it up.
-> Add **$\mathrm{H^{+}}$**: $\mathrm{CH_{3}COO^{-} + H^{+} \to CH_{3}COOH}$. The base uses it up.
+> [!question] 7. Explain
+> Why does $\mathrm{Mg(OH)_{2}}$ dissolve much better in acid?
 
-When they ask *why* pH barely changes, **write that equation**.
+> [!answer]- Check
+> $\mathrm{H^{+}}$ reacts with the $\mathrm{OH^{-}}$ and **takes it away**. With less $\mathrm{OH^{-}}$, Q is below Ksp, so more solid dissolves.
+=== Unit 7 Equilibrium/Quiz, 13 Points
+**20 minutes. Notes closed.**
 
-## Henderson-Hasselbalch
+> [!question] 1. (6 points)
+> $\mathrm{PCl_{5}\,(g) \rightleftharpoons PCl_{3}\,(g) + Cl_{2}\,(g)}$. 0.50 M of $\mathrm{PCl_{5}}$ is put in a flask. At equilibrium, there's 0.10 M of $\mathrm{Cl_{2}}$.
+> (a) Find K. (b) The volume is halved. Which way does it go? Use Q. (c) When heated, there's more $\mathrm{Cl_{2}}$. Is the forward reaction endothermic?
 
-**pH $=$ pKa $+\log$([$\mathrm{A^{-}}$]/[HA])**
+> [!answer]- Solutions
+> (a) 1 point: $\mathrm{PCl_{3}}$ is 0.10, $\mathrm{PCl_{5}}$ is 0.40. 1 point: $\frac{0.10^{2}}{0.40} =$ **$0.025$**
+> (b) 1 point: all concentrations double, so $Q = \frac{0.20^{2}}{0.80} = 0.050$. 1 point: Q > K, so it goes **back**
+> (c) 1 point: **yes**. 1 point: K grew when heated, which only happens for an endothermic reaction
 
-- Equal amounts: pH $=$ pKa
-- More base: pH above pKa
+> [!question] 2. (4 points)
+> Ksp of $\mathrm{PbI_{2}}$ is $9.8 \times10^{-9}$. (a) Find its solubility in water. (b) Is it more or less soluble in KI solution? Why?
 
-> 0.20 M HA, 0.30 M $\mathrm{A^{-}}$, pKa 4.74: $4.74 + \log(1.5) =$ **$4.92$**
+> [!answer]- Solutions
+> (a) 1 point: $4s^{3} = 9.8 \times10^{-9}$. 1 point: **$1.3 \times10^{-3} M$**
+> (b) 1 point: **less**. 1 point: the extra $\mathrm{I^{-}}$ makes Q bigger than Ksp, so more solid forms
 
-## Adding strong acid or base: two steps
+> [!question] 3. (3 points)
+> Describe what the *molecules* are doing in a flask at equilibrium.
 
-> 1.0 L of that buffer, add 0.05 mol NaOH.
-> 1. **Reaction first, in moles:** HA $0.20 - 0.05 = 0.15$. $\mathrm{A^{-}}$ $0.30 + 0.05 = 0.35$.
-> 2. pH $= 4.74 + \log\left(\frac{0.35}{0.15}\right) =$ **$5.11$**
+> [!answer]- Solutions
+> 1 point: both reactions are still going. 1 point: at the same rate. 1 point: so the amounts stay constant
 
-## Choosing and making one
+**12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** for every change you see, write Q, compare it with K, then decide. Don't guess by "shifting".
+=== Unit 8 Acids and Bases/Notes 1, pH and Strength
+> [!question] Warm up
+> Vinegar and stomach acid can have the same concentration. Why is only one of them dangerous?
 
-- Pick an acid with **pKa near the pH you want** (within 1)
-- **Capacity:** more moles of both $=$ handles more
+> [!answer]- Check
+> In stomach acid (HCl), **every** molecule has let go of its $\mathrm{H^{+}}$. In vinegar, about 1 in 100 has.
 
-**Three ways to make one:** mix the acid and its salt; weak acid plus *half* as much strong base; weak base plus half as much strong acid.
+## What acidity really is
 
-> Is 0.10 mol HCl $+0.10$ mol NaCl a buffer? **No.** HCl is strong, so $\mathrm{Cl^{-}}$ won't take $\mathrm{H^{+}}$ back.
-=== Unit 8 Acids and Bases/Titration Curves
+An acid gives away $\mathrm{H^{+}}$, a bare proton. In water it doesn't float free. It attaches to a water molecule and makes **$\mathrm{H_{3}O^{+}}$**. How acidic something is depends on how much $\mathrm{H_{3}O^{+}}$ there is.
+
+Water does this to itself a little: $\mathrm{H_{2}O + H_{2}O \rightleftharpoons H_{3}O^{+} + OH^{-}}$. At 25 °C, [$\mathrm{H^{+}}$][$\mathrm{OH^{-}}$] $= 1.0 \times10^{-14}$. That's **$K_{w}$**. So the two are on a seesaw: more of one means less of the other.
+
+> [!why] Why use a logarithm?
+> [$\mathrm{H^{+}}$] can be 1 or 0.00000000000001. pH $= -\log$[$\mathrm{H^{+}}$] squeezes that into 0 to 14 by counting the zeros. **Each step is ten times.** And because of the minus sign, *more* acid is a *lower* number.
+
+> [!key] pH tools
+> **pH $= -\log$[$\mathrm{H^{+}}$]** · $[\mathrm{H^+}] = 10^{-\mathrm{pH}}$ · **pH + pOH $= 14$** · **$K_{a} \times K_{b} = K_{w}$** (for a pair)
+
+> [!question] Example 1
+> Find the pH of (a) 0.010 M HCl (b) 0.010 M NaOH (c) 0.010 M $\mathrm{Ba(OH)_{2}}$.
+
+> [!answer]- Check
+> (a) **$2.00$** (b) pOH 2.00, so **$12.00$** (c) two $\mathrm{OH^{-}}$ each: $0.020 \to$ pOH $1.70 \to$ **$12.30$**
+
+## Why some acids are weak
+
+An acid HA has to let go of its $\mathrm{H^{+}}$. That depends on two things:
+
+- **How strong the $H - A$ bond is.** HF is weak because $H - F$ is a very strong bond. HI is strong because I is so big that the bond is long and weak.
+- **How happy $\mathrm{A^{-}}$ is afterward.** If the − charge is spread over several atoms, or pulled in by electronegative ones, $\mathrm{A^{-}}$ is stable and won't grab the $\mathrm{H^{+}}$ back. $\mathrm{HNO_{3}}$ has three oxygens to share the charge. That's why it's strong.
+
+> [!question] Example 2
+> Which is the stronger acid, HClO or $\mathrm{HClO_{2}}$? $\mathrm{CH_{3}COOH}$ or $\mathrm{CF_{3}COOH}$?
+
+> [!answer]- Check
+> **$\mathrm{HClO_{2}}$**: one more oxygen to spread the charge. **$\mathrm{CF_{3}COOH}$**: the three F's pull electrons away from the $O - H$, and steady the negative ion.
+
+**Example 3 (worked).** Find the pH of 0.10 M acetic acid, $K_{a} = 1.8 \times10^{-5}$.
+
+- $\mathrm{HA \rightleftharpoons H^{+} + A^{-}}$: only a little splits, so $\frac{x^{2}}{0.10} = 1.8 \times10^{-5}$
+- $x = 1.3 \times10^{-3} \to$ pH $=$ **$2.87$**
+- 1.3% split up, so the shortcut is fine
+
+> [!question] Example 4
+> Dilute that acid to 0.0010 M. Does the *percent* that splits go up or down?
+
+> [!answer]- Check
+> **Up**, to about 12%. With water added, $\mathrm{H^{+}}$ and $\mathrm{A^{-}}$ are farther apart and meet less often to join back up. The total [$\mathrm{H^{+}}$] still goes down.
+=== Unit 8 Acids and Bases/Notes 2, Bases and Salts
+> [!question] Warm up
+> Salt water is neutral. Baking soda water is basic. Both are salts. Why the difference?
+
+> [!answer]- Check
+> One of baking soda's ions **reacts with water**. Neither of table salt's does.
+
+## The seesaw between partners
+
+When HA gives up its $\mathrm{H^{+}}$, what's left is $\mathrm{A^{-}}$, its **conjugate base**. The two are linked: if HA lets go *easily*, $\mathrm{A^{-}}$ has little interest in getting $\mathrm{H^{+}}$ back. If HA holds on tightly, $\mathrm{A^{-}}$ wants it back.
+
+So: **a strong acid leaves a base too weak to matter. A weak acid leaves a base that does something.** In numbers, $K_{a} \times K_{b} = K_{w}$.
+
+> [!question] Fill in the gaps
+> $\mathrm{Cl^{-}}$ comes from HCl, a strong acid, so it does ______ . $\mathrm{F^{-}}$ comes from HF, a weak acid, so it takes $\mathrm{H^{+}}$ from water and leaves ______ .
+
+> [!answer]- Check
+> **nothing** · **$\mathrm{OH^{-}}$**: the solution is basic
+
+**Example 1 (worked).** Is each solution acidic, basic or neutral?
+
+- **NaF:** $\mathrm{Na^{+}}$ does nothing. $\mathrm{F^{-} + H_{2}O \rightleftharpoons HF + OH^{-}}$: **basic**
+- **$\mathrm{NH_{4}Cl}$:** $\mathrm{Cl^{-}}$ does nothing. $\mathrm{NH_{4}^{+} \rightleftharpoons NH_{3} + H^{+}}$: **acidic**
+- **$\mathrm{KNO_{3}}$:** neither does anything: **neutral**
+
+> [!question] Example 2
+> And $\mathrm{CH_{3}COOK}$? $\mathrm{AlCl_{3}}$?
+
+> [!answer]- Check
+> $\mathrm{CH_{3}COOK}$: **basic**. $\mathrm{AlCl_{3}}$: **acidic**. $\mathrm{Al^{3+}}$ is so small and highly charged that it pulls electrons from the water around it, and that loosens their $\mathrm{H^{+}}$.
+
+> [!question] Example 3
+> Find the pH of 0.10 M $\mathrm{NaCH_{3}COO}$. ($K_{a}$ of acetic acid: $1.8 \times10^{-5}$)
+
+> [!answer]- Check
+> $K_{b} = 1.0 \times\frac{10^{-14}}{1.8} \times10^{-5} = 5.6 \times10^{-10}$
+> $x^{2} = 0.10(5.6 \times10^{-10}) \to$ [$\mathrm{OH^{-}}$] $= 7.5 \times10^{-6} \to$ pOH $5.13 \to$ **pH 8.87**
+
+> [!question] Example 4
+> Find the pH of 0.20 M $\mathrm{NH_{3}}$, $K_{b} = 1.8 \times10^{-5}$.
+
+> [!answer]- Check
+> $x^{2} = 0.20(1.8 \times10^{-5}) \to$ [$\mathrm{OH^{-}}$] $= 1.9 \times10^{-3} \to$ pOH $2.72 \to$ **$11.28$**
+=== Unit 8 Acids and Bases/Notes 3, Buffers
+> [!question] Warm up
+> Add a drop of strong acid to water and its pH crashes. Add it to your blood and hardly anything happens. What does blood have?
+
+> [!answer]- Check
+> A **buffer**: something that eats up extra $\mathrm{H^{+}}$, and something that eats up extra $\mathrm{OH^{-}}$.
+
+## How a buffer defends itself
+
+Mix a weak acid HA with its own partner $\mathrm{A^{-}}$, plenty of both. Now watch what happens to an attacker:
+
+- **$\mathrm{H^{+}}$ comes in.** $\mathrm{A^{-}}$ grabs it: $\mathrm{H^{+} + A^{-} \to HA}$. The strong acid has been swapped for a *weak* one, which hardly lets go of its $\mathrm{H^{+}}$.
+- **$\mathrm{OH^{-}}$ comes in.** HA gives it an $\mathrm{H^{+}}$: $\mathrm{OH^{-} + HA \to A^{-} + H_{2}O}$. The strong base is gone.
+
+So the pH only moves because the *ratio* of $\mathrm{A^{-}}$ to HA changed a little. And if you started with a lot of both, a little doesn't matter much.
+
+![[buffer.svg|Each partner takes care of one attacker]]
+
+> [!key] Henderson-Hasselbalch
+> **pH $=$ pKa $+\log$([$\mathrm{A^{-}}$]/[HA])**
+> Equal amounts: $\log1 = 0$, so **pH $=$ pKa**
+
+> [!why] Where does it come from?
+> It's just the $K_{a}$ formula, turned around. $K_{a} =$ [$\mathrm{H^{+}}$][$\mathrm{A^{-}}$]/$\mathrm{[HA] \to}$ [$\mathrm{H^{+}}$] $= K_{a}$[HA]/[$\mathrm{A^{-}}$]. Take $-\log$ of both sides. The bigger the share of $\mathrm{A^{-}}$, the higher the pH.
+
+**Example 1 (worked).** A liter holds 0.30 mol of $\mathrm{CH_{3}COOH}$ and 0.20 mol of $\mathrm{CH_{3}COO^{-}}$. pKa $= 4.74$. Find the pH. Then 0.05 mol of HCl is added.
+
+- $4.74 + \log\left(\frac{0.20}{0.30}\right) =$ **$4.56$**
+- $\mathrm{H^{+}}$ turns $\mathrm{A^{-}}$ into HA: $\mathrm{A^{-}}$ becomes 0.15, HA becomes 0.35
+- $4.74 + \log\left(\frac{0.15}{0.35}\right) =$ **$4.37$**. In plain water, it would have fallen to $1.3!$
+
+> [!question] Example 2
+> Which of these pairs make a buffer? (a) HCl + NaCl (b) $\mathrm{NH_{3} + NH_{4}Cl}$ (c) 1 mol of $\mathrm{CH_{3}COOH}$ $+0.5$ mol of NaOH
+
+> [!answer]- Check
+> **(b) and (c).** In (a), $\mathrm{Cl^{-}}$ is too weak to grab $\mathrm{H^{+}}$. In (c), the NaOH turns half of the acid into $\mathrm{A^{-}}$, so you get both.
+
+> [!question] Example 3
+> You need a buffer at pH 7.2. Which acid: pKa 4.7, 7.2 or 9.3?
+
+> [!answer]- Check
+> **7.2.** Then you have equal amounts of both partners, so it can take on acid and base equally well.
+
+> [!question] Example 4
+> Two buffers have the same pH. One has 1.0 M of each partner, the other 0.010 M. Which is better at resisting change?
+
+> [!answer]- Check
+> **The 1.0 M one.** It has more of both to use up: a larger *capacity*.
+=== Unit 8 Acids and Bases/Notes 4, Titration Curves
+> [!question] Warm up
+> You drip base into an acid, a drop at a time. Will the pH rise steadily?
+
+> [!answer]- Check
+> **No.** It hardly moves, then jumps, then hardly moves again. The curve is the story of what's in the flask.
+
 ![[titration-curve.svg|Four regions, four methods]]
 
-| Region | What's there | Method |
+## Follow what's in the flask
+
+Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **what's there now?**
+
+1. **Start:** only the weak acid. Use the $K_{a}$ table. pH 2.87.
+2. **On the way:** each $\mathrm{OH^{-}}$ turns one HA into $\mathrm{A^{-}}$. Both are present: *it's a buffer*, so the curve is nearly flat. Use Henderson-Hasselbalch.
+3. **Half-way (12.5 mL):** half the HA is now $\mathrm{A^{-}}$. They're equal, so **pH $=$ pKa**. That's how you read a pKa from a graph.
+4. **Equivalence (25.0 mL):** all the HA is gone. What's left is $\mathrm{A^{-}}$, a weak base. So the pH is **above 7**.
+5. **After:** extra strong base. Only that matters.
+
+> [!why] Why does it jump at equivalence?
+> Up to there, HA was mopping up the $\mathrm{OH^{-}}$. When the last HA is gone, nothing stops the next drop. One drop of strong base in nearly neutral water changes [$\mathrm{OH^{-}}$] a hundredfold, and pH counts *factors of ten*.
+
+> [!question] Fill in the table: the pH at equivalence
+> Strong acid + strong base: ______ . Weak acid + strong base: ______ . Weak base + strong acid: ______ .
+
+> [!answer]- Check
+> **$7$** (nothing left that reacts with water) · **above 7** ($\mathrm{A^{-}}$ is left) · **below 7** (the weak base's partner acid is left)
+
+> [!question] Example 1
+> Find the pH in that titration after 10.0 mL of base.
+
+> [!answer]- Check
+> 2.50 mmol of HA $-1.00$ mmol $= 1.50$ left, 1.00 of $\mathrm{A^{-}}$. $4.74 + \log\left(\frac{1.00}{1.50}\right) =$ **$4.56$**
+
+> [!question] Example 2
+> Find it at the equivalence point.
+
+> [!answer]- Check
+> 2.50 mmol of $\mathrm{A^{-}}$ in 50.0 mL: 0.0500 M. $K_{b} = 5.6 \times10^{-10} \to$ [$\mathrm{OH^{-}}$] $= 5.3 \times10^{-6} \to$ **$8.72$**
+
+> [!question] Example 3
+> Which indicator would you use: one that changes at pH 4, 7 or 9?
+
+> [!answer]- Check
+> **9.** It should change color where the curve is steep, near 8.7. (It's phenolphthalein.)
+
+> [!question] Example 4
+> The curve of another acid has two jumps. What does that tell you?
+
+> [!answer]- Check
+> It has **two $\mathrm{H^{+}}$** to give, like $\mathrm{H_{2}CO_{3}}$. The second comes off harder, because it's leaving something that's already negative.
+=== Unit 8 Acids and Bases/Practice
+> [!question] 1.
+> A solution has pH 3.50. Find [$\mathrm{H^{+}}$] and [$\mathrm{OH^{-}}$].
+
+> [!answer]- Check
+> **$3.2 \times10^{-4} M$** and **$3.2 \times10^{-11} M$**
+
+> [!question] 2.
+> A 0.20 M weak acid has pH 2.70. Find its $K_{a}$.
+
+> [!answer]- Check
+> $x = 2.0 \times10^{-3}$. $\frac{x^{2}}{0.198} =$ **$2.0 \times10^{-5}$**
+
+> [!question] 3.
+> Rank from the lowest pH: 0.1 M solutions of HCl, NaCl, $\mathrm{NH_{3}}$, NaOH, HF.
+
+> [!answer]- Check
+> **HCl $<$ HF $<$ NaCl $<$ $\mathrm{NH_{3}}$ $<$ NaOH**
+
+> [!question] 4.
+> How many moles of NaF should you add to 1.0 L of 0.50 M HF (pKa 3.17) for a pH of 3.47?
+
+> [!answer]- Check
+> $\log$ ratio $= 0.30$, so the ratio is 2.0: **1.0 mol**
+
+> [!question] 5.
+> At 60 °C, pure water has pH 6.5. Is it acidic?
+
+> [!answer]- Check
+> **No.** [$\mathrm{H^{+}}$] still equals [$\mathrm{OH^{-}}$]. Splitting water is endothermic, so when hot, $K_{w}$ is bigger, and there's more of *both*.
+
+> [!question] 6.
+> 20 mL of 0.10 M HCl and 20 mL of 0.10 M $\mathrm{CH_{3}COOH}$: which needs more base to reach equivalence?
+
+> [!answer]- Check
+> **The same.** The base keeps pulling $\mathrm{H^{+}}$ off the weak acid until it's all gone. Moles count, not strength.
+
+> [!question] 7. Explain
+> At pH 9, is most of an acid with pKa 5 in the form HA or $\mathrm{A^{-}}$?
+
+> [!answer]- Check
+> **$\mathrm{A^{-}}$**, by $10^{4}$ to 1. There's so little $\mathrm{H^{+}}$ around that $\mathrm{A^{-}}$ rarely finds one.
+=== Unit 8 Acids and Bases/Quiz, 15 Points
+**25 minutes. Notes closed.** This unit counts for 11 to 15% of the exam.
+
+> [!question] 1. (7 points)
+> 40.0 mL of 0.150 M $\mathrm{HNO_{2}}$ $(K_{a} = 4.5 \times10^{-4})$ is titrated with 0.200 M NaOH. Find
+> (a) the volume of base at equivalence (b) the pH at half-way (c) the pH after 10.0 mL (d) whether the pH at equivalence is above or below 7, and why.
+
+> [!answer]- Solutions
+> (a) 1 point: 6.00 mmol/$0.200 =$ **30.0 mL**
+> (b) 1 point: pH $=$ pKa $=$ **$3.35$**
+> (c) 1 point: 2.00 mmol of $\mathrm{NO_{2}^{-}}$. 1 point: 4.00 mmol of $\mathrm{HNO_{2}}$ left. 1 point: $3.35 + \log(0.50) =$ **$3.05$**
+> (d) 1 point: **above**. 1 point: $\mathrm{NO_{2}^{-}}$ is a weak base: $\mathrm{NO_{2}^{-} + H_{2}O \rightleftharpoons HNO_{2} + OH^{-}}$
+
+> [!question] 2. (5 points)
+> A buffer has 0.40 mol of $\mathrm{NH_{3}}$ and 0.40 mol of $\mathrm{NH_{4}^{+}}$ in 1.0 L. $(K_{b} = 1.8 \times10^{-5})$ (a) Find its pH. (b) Write the reaction when HCl is added. (c) Find the pH after adding 0.10 mol of HCl.
+
+> [!answer]- Solutions
+> (a) 1 point: $K_{a} = 5.6 \times10^{-10}$, pKa 9.26. 1 point: **$9.26$**
+> (b) 1 point: **$\mathrm{NH_{3} + H^{+} \to NH_{4}^{+}}$**
+> (c) 1 point: 0.30 and 0.50. 1 point: $9.26 + \log\left(\frac{0.30}{0.50}\right) =$ **$9.04$**
+
+> [!question] 3. (3 points)
+> Explain why $\mathrm{HBrO_{2}}$ is a stronger acid than HBrO.
+
+> [!answer]- Solutions
+> 1 point: it has one more oxygen, which is very electronegative. 1 point: it pulls electrons away from $O - H$, and the − charge of the ion is spread over more atoms. 1 point: so $\mathrm{H^{+}}$ leaves more easily, and the ion is more stable
+
+**14 or 15:** go on. **10 to 13:** redo what you missed tomorrow. **Under 10:** draw one titration curve a day, and write what's in the flask at five points.
+=== Unit 9 Thermodynamics and Cells/Notes 1, Entropy and Free Energy
+> [!question] Warm up
+> Ice melts on its own at room temperature, though that *takes in* energy. So "things go to lower energy" can't be the whole story. What else is there?
+
+> [!answer]- Check
+> The energy and the particles **spread out**. Spreading out is far more likely than gathering together.
+
+## Why spreading out wins
+
+Put 10 molecules on the left side of a box and take out the wall. Each one wanders at random. The chance that all 10 are on the left again at any moment is $\frac{1}{2}$ ten times over: 1 in 1024. With $10^{23}$ molecules, it will never happen in the life of the universe. No force pushes them apart. There are simply **vastly more ways to be spread out**.
+
+**Entropy (S)** measures how many ways the particles and their energy can be arranged. More freedom to move, more ways, more entropy.
+
+> [!question] Is ΔS positive or negative?
+> (a) water boils (b) $\mathrm{2H_{2} + O_{2} \to 2H_{2}O\,(l)}$ (c) salt dissolves (d) $\mathrm{N_{2}O_{4}\,(g) \to 2NO_{2}\,(g)}$
+
+> [!answer]- Check
+> (a) **+** (b) **−**: 3 molecules of gas become a liquid (c) **+** (d) **+**. Count the gas molecules first: they have by far the most freedom.
+
+> [!key] Free energy decides
+> **$\Delta G = \Delta H - T\Delta S$**. If $\Delta G < 0$, the reaction can go by itself: *thermodynamically favored*.
+
+> [!why] Where do the two terms come from?
+> A reaction affects the entropy of two places: its own particles $(\Delta S)$, and the surroundings, which get the heat it gives off ($-\frac{\Delta H}{T}$). The total has to go up. Put both together, multiply by $-T$, and you get ΔG. So $\Delta G < 0$ is just another way to say **the total entropy of the universe goes up**.
+
+| ΔH | ΔS | Favored |
 |---|---|---|
-| **Start** | Weak acid only | $\sqrt{K_{a} \cdot C}$ |
-| **Before equivalence** | HA and $\mathrm{A^{-}}$: **buffer** | Henderson-Hasselbalch |
-| **Half-way** | Equal | **pH $=$ pKa** |
-| **Equivalence** | Only $\mathrm{A^{-}}$, a weak base | $K_{b}$, so pH $> 7$ |
-| **After** | Extra $\mathrm{OH^{-}}$ | Leftover strong base |
+| − | + | always |
+| + | − | never |
+| − | − | at **low** T, where heat matters more |
+| + | + | at **high** T, where entropy matters more |
 
-Reading **pKa at half the equivalence volume** is asked constantly. If equivalence is at 16 mL, look at **8 mL**. Don't read the pH at the equivalence point.
+> [!question] Example 1
+> Melting ice has $\Delta H = +6.01$ kJ/mol and $\Delta S = +22.0$ J/(mol·K). From which temperature is it favored?
 
-## Strong or weak, from the shape
+> [!hint]- Units
+> One is in kJ, the other in J.
 
-| | Strong acid | Weak acid |
+> [!answer]- Check
+> $\Delta G = 0$ when $T = \frac{6010}{22.0} =$ **273 K**. That's 0 °C, of course!
+
+> [!mistake] What's wrong?
+> "ΔG is $-500$ kJ, so it must happen quickly."
+
+> [!answer]- Check
+> ΔG says **whether**, not **how fast**. Diamond turning into graphite has $\Delta G < 0$, and your ring is safe: the activation energy is enormous. It's under *kinetic control*.
+=== Unit 9 Thermodynamics and Cells/Notes 2, Free Energy and K
+> [!question] Warm up
+> If ΔG says a reaction "goes", why does it ever stop before everything has reacted?
+
+> [!answer]- Check
+> As products build up, going forward gives **less and less** free energy. It stops at the bottom of the valley, where neither direction helps.
+
+## Two numbers for the same thing
+
+$\Delta G^\circ$ (with everything at 1 M or 1 atm) and K both say which side wins. So they have to be linked:
+
+> [!key]
+> $\Delta G^\circ = -RT\ln K$, with $R = 8.314$ J/(mol·K)
+
+| $\Delta G^\circ$ | K | At equilibrium |
 |---|---|---|
-| Starts at | Low, about 1 | Higher, about 3 |
-| Early on | Flat | Quick small rise, then a buffer zone |
-| Equivalence | pH **$7$** | **Above 7** |
+| negative | bigger than 1 | mostly products |
+| 0 | 1 | |
+| positive | smaller than 1 | mostly reactants |
 
-Two steep jumps $=$ an acid with two H's.
+> [!why] Why can a reaction with ΔG° $> 0$ still happen a little?
+> $\Delta G^\circ$ is for the special case where everything is at 1 M. With *no* product at all, there's nothing for the reverse reaction to work with. So some product always forms, until $Q = K$. For a positive $\Delta G^\circ$, that's just very early.
 
-## Indicators
+**Example 1 (worked).** ΔG° $= -17.1$ kJ at 298 K. Find K.
 
-Choose one that changes color **near the pH at the equivalence point**. For weak acid with strong base, phenolphthalein (8 to 10).
+$\ln K = \frac{17{,}100}{8.314 \times298} = 6.90 \to K =$ **$990$**
 
-## Which form is there?
+> [!question] Example 2
+> Find $\Delta G^\circ$ for dissolving AgCl at 298 K, $K_{\text{sp}} = 1.8 \times10^{-10}$.
 
-- pH $<$ pKa: mostly **HA**
-- pH $>$ pKa: mostly **$\mathrm{A^{-}}$**
+> [!answer]- Check
+> $-8.314(298)(-22.4) =$ **$+55.6$ kJ/mol**. Positive: hardly any dissolves.
 
-> pKa 4.0, at pH 6: $\mathrm{A^{-}}$/HA $= 10^{2} =$ **100 to 1**
+> [!question] Example 3
+> At a certain temperature Q < K. What's the sign of ΔG at this moment?
 
-## Practice
+> [!answer]- Check
+> **Negative**: forward is downhill. At equilibrium, $Q = K$ and ΔG (not $\Delta G^\circ$!) is **$0$**.
 
-1. pH of 0.020 M $\mathrm{HNO_{3}}$
-2. pH of 0.025 M $\mathrm{Ba(OH)_{2}}$
-3. 0.50 M HA has pH 2.50. Find $K_{a}$.
-4. Is a solution of $\mathrm{KNO_{2}}$ acidic, basic or neutral?
-5. 50. mL of 0.10 M weak acid needs how much 0.20 M NaOH for equivalence? At what volume does pH $=$ pKa?
+## Pushing an unfavorable reaction
 
-**Answers:** 1. **$1.70$**. 2. [$\mathrm{OH^{-}}$] $= 0.050$, pOH 1.30, **$12.70$**. 3. $\frac{(0.00316)^{2}}{0.50} =$ **$2.0 \times10^{-5}$**. 4. **Basic**: $\mathrm{NO_{2}^{-}}$ is from the weak acid $\mathrm{HNO_{2}}$. 5. **25 mL**, and **12.5 mL**.
-=== Unit 9 Thermodynamics and Cells/Entropy and Free Energy
-**Entropy (S)** measures how spread out matter and energy are.
+> [!question] Example 4
+> Reaction 1 has ΔG° $= +30$ kJ. Your body couples it with ATP $\to$ ADP, ΔG° $= -31$ kJ. What happens?
 
-- gas ≫ liquid $>$ solid
-- **More moles of gas $\to\Delta S$ positive**
-- Dissolving usually positive, warmer always positive
+> [!answer]- Check
+> The total is **$-1$ kJ**: favored. It works because the two share an *intermediate*, so one can't happen without the other. It's how your cells build almost everything.
+=== Unit 9 Thermodynamics and Cells/Notes 3, Batteries
+> [!question] Warm up
+> Zinc in copper solution gets hot and coated in copper. The same reaction can run a clock instead. What's the trick?
 
-> *Why is ΔS negative for $\mathrm{4P\,(s) + 5O_{2}\,(g) \to P_{4}O_{10}\,(s)}$?* "**Five moles of gas** become **solid**. Gas particles are far more spread out and free to move, so entropy falls." Just "less disorder" doesn't earn it. Talk about particles and **states**.
+> [!answer]- Check
+> **Keep them apart**, so the electrons have to travel through a wire to get from zinc to copper. On the way, they can do work.
 
-## Will it happen? $\Delta G = \Delta H - T\Delta S$
+## How a cell works
 
-**ΔG negative: thermodynamically favorable.**
+Zinc holds its electrons more loosely than copper. Given a path, electrons go from zinc to copper. In a cell the only path is a wire.
 
-| ΔH | ΔS | Favorable |
-|---|---|---|
-| − | + | Always |
-| + | − | Never |
-| − | − | At **low** T |
-| + | + | At **high** T |
+At the zinc side, atoms leave two electrons behind and swim off as $\mathrm{Zn^{2+}}$. The metal strip gets **thinner**. At the copper side, $\mathrm{Cu^{2+}}$ from the solution picks up two electrons and settles. That strip gets **thicker**.
 
-**Switch temperature: $T = \frac{\Delta H}{\Delta S}$.** Watch units: ΔH in **kJ**, ΔS in **J**. Convert first!
-
-> $\Delta H = +178$ kJ, $\Delta S = +161$ J/K: $T = \frac{178{,}000}{161} =$ **1110 K**. Favorable above that.
-
-## Favorable but nothing happens?
-
-Diamond should turn to graphite, but doesn't noticeably. "The reaction has a **high activation energy**, so it's under **kinetic control**." ΔG says *whether*, never *how fast*.
-
-## Link to K
-
-**ΔG° $= -RT \ln K$**, with $R =$ **$8.314$** J.
-
-- ΔG° $< 0$ ⇔ $K > 1$
-
-> ΔG° $= -20.0$ kJ at 298 K: $\ln K = \frac{20{,}000}{8.314 \times298} = 8.07$, $K =$ **$3.2 \times10^{3}$**
-
-## Coupling
-
-Join an unfavorable reaction to a favorable one that shares a substance. Add the ΔG's. Cells do this with ATP.
-=== Unit 9 Thermodynamics and Cells/Electrochemistry
 ![[galvanic.svg|Electrons run from anode to cathode, through the wire]]
 
-**An Ox, Red Cat:** **an**ode **ox**idation, **red**uction **cat**hode.
+> [!why] What's the salt bridge for?
+> Without it, the zinc side would fill up with positive $\mathrm{Zn^{2+}}$, and the copper side would be left with extra negative ions. The + side would then pull the electrons back, and in an instant the flow would stop. The bridge lets ions in to keep both sides neutral: **anions to the anode, cations to the cathode**.
 
-## Voltage
+> [!question] Fill in the gaps
+> Oxidation happens at the ______ , reduction at the ______ . (Vowels together, consonants together.)
 
-**E°cell $= E$°(cathode) $-E$°(anode)**, both as listed (reduction). The **more positive** one is the cathode.
+> [!answer]- Check
+> **anode** · **cathode**
 
-> $\mathrm{Zn^{2+}}$/Zn $-0.76$, $\mathrm{Cu^{2+}}$/Cu $+0.34$: $0.34 - (-0.76) =$ **$+1.10$ V**
+> [!key] Voltage
+> $E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$, both as *reduction* potentials from the table
+> The one with the higher $E^\circ$ gets reduced.
 
-**Never multiply E° by coefficients.**
+> [!why] Why don't you multiply $E^\circ$ when you double the equation?
+> Voltage is energy **per charge**. Twice as many electrons give twice the energy, but each one still falls the same distance. Like water over a dam: more water, same height.
 
-## Free energy
+**Example 1 (worked).** $\mathrm{Zn^{2+}}$/Zn is $-0.76$ V and $\mathrm{Ag^{+}}$/Ag is $+0.80$ V.
 
-**ΔG° $=$ −nFE°**, $F = 96{,}485$ C/mol. Positive E means it runs.
+- Silver is higher, so it's reduced: the cathode
+- $0.80 - (-0.76) =$ **1.56 V**
+- $\mathrm{Zn + 2Ag^{+} \to Zn^{2+} + 2Ag}$
 
-> Zn-Cu: $-2(96{,}485)(1.10) = -212{,}000$ J $=$ **$-212$ kJ/mol**
+> [!key] Voltage and free energy
+> $\Delta G^\circ = -nFE^\circ$, with $F = 96{,}485$ C/mol. A positive voltage means a negative $\Delta G^\circ$: it goes by itself.
 
-## The parts
+> [!question] Example 2
+> Find $\Delta G^\circ$ for that cell.
 
-- **Salt bridge:** ions flow to keep each side neutral. **Anions to the anode, cations to the cathode.** Without it, the voltage is 0.
-- **Anode loses mass, cathode gains**
+> [!answer]- Check
+> $-2(96{,}485)(1.56) =$ **$-301$ kJ**
 
-> *Which electrode's mass changes more: Al anode or Zn cathode?* $\mathrm{2Al + 3Zn^{2+} \to 2Al^{3+} + 3Zn}$. Use the ratio **and the molar masses**: $3(65.4) = 196$ g of Zn for $2(27.0) = 54$ g of Al. **Zn.** Only comparing moles isn't enough.
+> [!question] Example 3
+> What happens to its voltage if you (a) add more $\mathrm{Ag^{+}}$ (b) let it run for a while?
 
-## If concentrations change
+> [!answer]- Check
+> (a) Q gets smaller, farther from K: the voltage goes **up**. (b) $\mathrm{Ag^{+}}$ is used up and $\mathrm{Zn^{2+}}$ builds up, so Q gets closer to K: it goes **down**. At equilibrium it's 0. The battery is dead.
 
-E depends on **Q**. As the cell runs, Q rises toward K and E falls to **$0$**: a dead battery. More reactant ions $\to Q < 1 \to$ higher voltage.
+## Running it backward
 
-## Electrolysis
+Push electrons the "wrong" way with a power supply, and you force an unfavorable reaction. That's **electrolysis**: it charges your phone, plates jewelry and makes aluminum.
 
-Uses electricity to force an unfavorable reaction. **$q =$ It**, then divide by F for moles of electrons.
+> [!key] Counting electrons
+> charge $=$ current × time (**$q =$ It**) $\to\div96{,}485 \to$ moles of $\mathrm{e^{-} \to}$ moles of metal
 
-> 2.00 A for 1.00 h through $\mathrm{Cu^{2+}}$: 7200 $\mathrm{C \to}$ 0.0746 mol $\mathrm{e^{-} \to}$ 0.0373 mol $\mathrm{Cu \to}$ **2.37 g**
+> [!question] Example 4
+> 2.00 A runs through $\mathrm{Cu^{2+}}$ solution for 30.0 min. How much copper settles?
 
-## Practice
+> [!answer]- Check
+> $2.00 \times1800 = 3600$ $\mathrm{C \to}$ 0.0373 mol $\mathrm{e^{-} \to}$ 0.0187 mol of $\mathrm{Cu \to}$ **1.19 g**
+=== Unit 9 Thermodynamics and Cells/Practice
+> [!question] 1.
+> Which has the greatest entropy at 25 °C: $\mathrm{Br_{2}\,(l)}$, $\mathrm{Br_{2}\,(g)}$ or $\mathrm{I_{2}\,(s)}$?
 
-1. $\mathrm{Ag^{+}}$/Ag $+0.80$, $\mathrm{Ni^{2+}}$/Ni $-0.26$. E°cell? Which is the anode?
-2. $\Delta H = -50$ kJ, $\Delta S = -100$ J/K. Favorable at 298 K? At 600 K?
-3. Sign of ΔS: $\mathrm{CaCO_{3}\,(s) \to CaO\,(s) + CO_{2}\,(g)}$
-4. $K = 1$. What's ΔG°?
+> [!answer]- Check
+> **$\mathrm{Br_{2}\,(g)}$**
 
-**Answers:** 1. **1.06 V**, nickel. 2. $-50 + 29.8 =$ **$-20.2$, yes**; $-50 + 60 =$ **$+10$, no**. 3. **Positive**. 4. **$0$**.
+> [!question] 2.
+> $\Delta H = -120$ kJ and $\Delta S = -150$ J/K. Is the reaction favored at 298 K? Up to which temperature?
+
+> [!answer]- Check
+> $\Delta G = -120 + 44.7 = -75$ kJ: **yes**. Up to $\frac{120{,}000}{150} =$ **800 K**.
+
+> [!question] 3.
+> $E^\circ$ for $\mathrm{Cu^{2+}}$/Cu is $+0.34$ V, and for $\mathrm{Fe^{2+}}$/Fe $-0.44$ V. Will iron react with $\mathrm{Cu^{2+}}$? What's the voltage?
+
+> [!answer]- Check
+> **Yes**: copper is higher, so $\mathrm{Cu^{2+}}$ is reduced. $0.34 + 0.44 =$ **0.78 V**
+
+> [!question] 4.
+> In that cell, which electrode gets heavier? Which way do electrons flow?
+
+> [!answer]- Check
+> **Copper.** From **iron to copper**.
+
+> [!question] 5.
+> $K = 1.0 \times10^{5}$ at 298 K. Find $\Delta G^\circ$.
+
+> [!answer]- Check
+> $-8.314(298)(11.5) =$ **$-28.5$ kJ**
+
+> [!question] 6.
+> How long must 5.00 A run to give 10.8 g of silver from $\mathrm{Ag^{+}}$?
+
+> [!answer]- Check
+> 0.100 mol $\to9650$ $\mathrm{C \to}$ **1930 s**, about 32 min
+
+> [!question] 7. Explain
+> $\mathrm{NH_{4}NO_{3}}$ dissolves by itself, though the water gets cold. How can that be favored?
+
+> [!answer]- Check
+> $\Delta H > 0$, which works against it. But the ions leave an ordered crystal and spread through the water, so **ΔS is positive** and TΔS is bigger than ΔH: $\Delta G < 0$.
+=== Unit 9 Thermodynamics and Cells/Quiz, 14 Points
+**20 minutes. Notes closed.**
+
+> [!question] 1. (6 points)
+> $\mathrm{CaCO_{3}\,(s) \to CaO\,(s) + CO_{2}\,(g)}$, ΔH° $= +178$ kJ, ΔS° $= +161$ J/K.
+> (a) Explain the sign of $\Delta S^\circ$. (b) Find $\Delta G^\circ$ at 298 K. (c) From which temperature is it favored? (d) Is K at 298 K bigger or smaller than 1?
+
+> [!answer]- Solutions
+> (a) 1 point: a gas is made from a solid. 1 point: its particles have many more ways to be arranged
+> (b) 1 point: $178 - 298(0.161)$. 1 point: **$+130$ kJ**
+> (c) 1 point: $\frac{178{,}000}{161} =$ **1110 K**
+> (d) 1 point: **smaller**, since ΔG° $> 0$
+
+> [!question] 2. (5 points)
+> A cell uses $\mathrm{Mg^{2+}}$/Mg ($-2.37$ V) and $\mathrm{Ni^{2+}}$/Ni ($-0.25$ V). (a) Write the overall reaction. (b) Find $E^\circ$. (c) Find $\Delta G^\circ$.
+
+> [!answer]- Solutions
+> (a) 1 point: $\mathrm{Ni^{2+}}$ is reduced. 1 point: **$\mathrm{Mg + Ni^{2+} \to Mg^{2+} + Ni}$**
+> (b) 1 point: $-0.25 + 2.37 =$ **2.12 V**
+> (c) 1 point: $n = 2$. 1 point: **$-409$ kJ**
+
+> [!question] 3. (3 points)
+> The salt bridge is taken out of a running cell. What happens, and why?
+
+> [!answer]- Solutions
+> 1 point: the voltage falls to 0. 1 point: positive charge builds up at the anode and negative at the cathode. 1 point: that stops the electrons from flowing
+
+**13 or 14:** you've finished the course. Take the mixed test in the exam house. **10 to 12:** redo what you missed tomorrow. **Under 10:** for every reaction in this unit, say three things: does it go, how far, how fast? They're three different questions.
