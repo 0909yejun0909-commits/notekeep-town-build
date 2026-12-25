@@ -186,6 +186,17 @@ Ten questions, 20 minutes. Do each on paper, then open it.
 > [!answer]- Check
 > The balloon pushes the wall's electrons slightly away. The nearer side is left with the opposite charge, and closer means stronger, so it pulls. That's **polarization**.
 
+## What charge does
+
+There are two kinds of charge, and people named them + and −. Like charges push apart, and opposite ones pull together. How strongly depends on two things.
+
+**How much charge.** Double one of them, and it's as if there were two of them, each pulling as before: double the force. So the force goes with $q_{1}$ *times* $q_{2}$.
+
+**How far apart.** The influence of a charge spreads out in every direction. At distance $r$, it's spread over a sphere of area $4\pi r^{2}$. Go twice as far, and it's spread over four times the area, so there's a quarter as much at each point. Bring them **closer**, and it grows fast: half the distance, four times the force.
+
+> [!why] Why talk about a "field" at all?
+> How does a charge "know" that another is there, across empty space? The best answer is that every charge changes the space around itself. That change is the **field**. A second charge feels the field *where it is*. If you wiggle the first one, the news travels outward at the speed of light. So the field is real, not just a trick for calculating.
+
 > [!key] Coulomb's law
 > $F = \frac{kq_{1}q_{2}}{r^{2}}$, with $k = \frac{1}{4\pi\varepsilon_{0}} = 9.0 \times10^{9}$. Like charges push apart, unlike pull together.
 
@@ -223,6 +234,10 @@ $\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x 
 
 ## Fields of solid shapes
 
+Coulomb's law is only about *points*. A rod or a ring isn't a point. But a tiny piece of it is as good as one. So cut it into tiny pieces, write the field of one, and add them all up. Adding up infinitely many tiny pieces is an integral.
+
+Before you integrate, look for **symmetry**. If each piece has a partner whose sideways push cancels its own, you never need to work out the sideways part at all.
+
 > [!key] The method
 > 1. Cut the shape into tiny charges $dq$
 > 2. Write $dE = k\,\frac{dq}{r^{2}}$
@@ -259,6 +274,14 @@ $\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x 
 > [!answer]- Check
 > **$EA \cos\theta$** · **straight out of (normal)**
 
+## Why Gauss's law is true
+
+Think of field lines as water spraying out of a sprinkler. Put a bag around the sprinkler, of any shape. All the water has to pass through the bag, whether it's big or small, round or lumpy. So **the total flow out tells you how much is being made inside**, and nothing else.
+
+For a point charge, check it on a sphere: the field is $\frac{kq}{r^{2}}$, and the area is $4\pi r^{2}$. Multiply, and the $r^{2}$ cancels: $4\pi kq$, for *any* radius. That's where the $\frac{1}{r^{2}}$ matters. If the force fell off in any other way, Gauss's law would be false.
+
+Charges outside the bag send lines *through* it: in one side, out the other. Total: zero.
+
 > [!key] Gauss's law
 > **$\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$**
 > The total flux out of any *closed* surface depends only on the charge **inside**.
@@ -275,10 +298,13 @@ $\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x 
 > Choose a surface where $E$ is the **same size** all over and **straight through** (or runs along it, giving no flux).
 > Ball: a sphere. Long wire: a cylinder. Big sheet: a box or pillbox.
 
+> [!why] Why do you need symmetry, if the law is always true?
+> The law gives you the *total* flow. To get $E$ at one point, the flow must be spread **evenly** over your surface, so that total is $E$ times the area. Pick a surface where that's true: a sphere around a ball, a can around a wire, a box through a flat sheet.
+
 **Example 1 (worked).** A long wire with charge $\lambda$ on each meter
 
 - Surface: a cylinder of radius $r$ and length $L$. No flux through the ends.
-- $E$($2\pi$rL) $= \frac{\lambda L}{\varepsilon_{0}}$
+- $E(2\pi rL) = \frac{\lambda L}{\varepsilon_0}$
 - **$E = \frac{\lambda}{2\pi\varepsilon_{0}r}$**
 
 > [!question] Example 2
@@ -304,6 +330,9 @@ $\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x 
 > At $r = R$ both give $\frac{kQ}{R^{2}}$ ✓
 
 ![[gauss-sphere.svg|Inside, E grows with r. Outside, it falls off like a point charge.]]
+
+> [!why] Why does the field *grow* with $r$ inside?
+> Go farther out inside the ball, and your sphere's area grows as $r^{2}$, but the charge inside it grows as $r^{3}$. The charge wins, so $E$ grows like $\frac{r^{3}}{r^{2}} = r$. Outside, no more charge is added, only area. So it falls.
 
 > [!question] Example 4. When the charge isn't even
 > A ball of radius $R$ has $\rho(r) = br$. Find $E$ inside.
@@ -397,6 +426,15 @@ $\frac{4}{x^{2}} = \frac{1}{(3 - x)^{2}} \to\frac{2}{x} = \frac{1}{3 - x} \to x 
 > [!answer]- Check
 > Into **potential energy**. Let go, and it turns into kinetic energy. It's like lifting a stone.
 
+## Voltage is electrical height
+
+A ball on a hill has energy because gravity could pull it down. A charge near another has energy because the field could push it away. Potential $V$ is like *height*: it belongs to the **place**, not to what you put there. Put a charge $q$ there, and its energy is $qV$, just as a mass $m$ at height $h$ has $mgh$.
+
+Positive charges "roll downhill", toward lower $V$. Negative ones are odd: they roll *up*.
+
+> [!why] Why is a 10,000 V shock from a carpet harmless, but 120 V from the wall can kill?
+> Voltage is energy for **each coulomb**. The carpet gives you a few billionths of a coulomb, so the total is tiny. The wall keeps delivering, coulomb after coulomb. A high cliff isn't dangerous if only a grain of sand falls off it.
+
 > [!question] Fill in the gaps
 > Potential is the potential energy of each ______ : $V =$ ______ . It's measured in ______ . It has ______ direction.
 
@@ -437,6 +475,8 @@ $V = 9 \times\frac{10^{9}(2 \times10^{-6})}{3} - 9 \times\frac{10^{9}(2 \times10
 
 > [!answer]- Check
 > It's **steep** there. In the same way, equal-potential lines close together mean a **strong field**.
+
+$E$ is how *steep* the potential is, and it points downhill. Walk along $E$, and $V$ drops. Walk at a right angle to it, and $V$ doesn't change, as when you walk along the side of a hill at one height. That's why the lines of equal $V$ always cross the field at right angles, and why they crowd together where the field is strong.
 
 > [!key] The bridge
 > **$\Delta V = -\int E\,dr$** and **$E = -\frac{dV}{dx}$**
@@ -559,6 +599,15 @@ $E = -\frac{dV}{dx} =$ **$12 - 6x$**, zero at **$x = 2$ m**
 > [!answer]- Check
 > The charge stays on the **outside** of the metal, and the field inside is zero.
 
+## Why the field inside metal is zero
+
+Metals have electrons that are free to wander. Suppose there *were* a field inside. It would push those electrons, and they'd move. They'd pile up on one side and leave the other side positive. That builds a field of its own, pointing the **other way**. They keep moving until the two cancel completely, which takes less than a billionth of a second. Then there's no reason left to move.
+
+Extra charges all repel each other, so they get as far apart as they can: onto the **outside surface**.
+
+> [!why] Why does lightning choose sharp points?
+> The whole piece of metal is at one potential. A sharp tip acts like a tiny ball, and a tiny ball needs far less charge to reach the same $V = \frac{kq}{r}$. But its field is $\frac{kq}{r^{2}} =$ **$\frac{V}{r}$**, and with a tiny $r$ that's huge. It can tear electrons off the air.
+
 > [!question] Fill in the gaps, for a conductor with charges at rest
 > 1. Inside the metal, $E =$ ______ .
 > 2. Any extra charge sits on the ______ .
@@ -596,6 +645,14 @@ $E = -\frac{dV}{dx} =$ **$12 - 6x$**, zero at **$x = 2$ m**
 > [!answer]- Check
 > A **capacitor**: it fills slowly and empties at once.
 
+## What a capacitor is
+
+Two metal plates, close but not touching. A battery pulls electrons off one and pushes them onto the other. They'd love to jump back, but there's a gap. So the charge waits: energy stored in the field between the plates.
+
+- **Bigger plates:** more room for the charges to spread out, so they repel each other less. More charge fits for the same voltage.
+- **Closer plates:** each + is nearer to a −, and that pull helps to hold it in place. More fits.
+- **Something in between (a dielectric):** its molecules turn to face the plates and cancel part of the field. More fits.
+
 > [!key] Capacitance
 > **$C = \frac{Q}{V}$**. It depends on the *shape*, not on the charge or the voltage.
 > Flat plates: **$C = \frac{\kappa\varepsilon_{0}A}{d}$**
@@ -629,6 +686,8 @@ $E = -\frac{dV}{dx} =$ **$12 - 6x$**, zero at **$x = 2$ m**
 > $C = 2.0$ μF, so $Q =$ **24 μC** on each. $V = \frac{24}{3} =$ **8.0 V** and $\frac{24}{6} =$ **4.0 V**.
 
 ## Energy
+
+**Where the $\frac{1}{2}$ comes from.** The first bit of charge is easy to move, because the plates are still empty. The last bit has to be pushed against the full voltage $V$. On average each bit was pushed against **half** of $V$, so the total is $Q \times\frac{1}{2}V$.
 
 > [!key] Stored energy
 > **$U = \frac{1}{2}QV = \frac{1}{2}CV^{2} = \frac{Q^{2}}{2C}$**. In each cubic meter of field: $u = \frac{1}{2}\varepsilon_{0}E^{2}$
@@ -717,6 +776,21 @@ $E = -\frac{dV}{dx} =$ **$12 - 6x$**, zero at **$x = 2$ m**
 > [!answer]- Check
 > **No, it's the same.** Charge isn't used up. *Energy* is.
 
+## What moves in a wire
+
+A wire is already full of electrons, like a pipe already full of water. Turn on the tap, and water comes out at once, not because it rushed from the reservoir, but because everything in the pipe moves together.
+
+The battery makes one end of the wire "higher" (in volts) than the other, so there's a field along the wire, and all the electrons start to drift. They keep bumping into the metal's atoms, and that's **resistance**. Each bump hands over some energy, so the wire warms up.
+
+- A **longer** wire has more to bump into: more resistance
+- A **thicker** wire is like more lanes on a highway: less resistance
+
+> [!why] Why do parallel resistors have *less* resistance together?
+> You've opened another way through. Even a bad road beside a good one lets a few more cars pass. So the total is always less than the smallest one.
+
+> [!why] Why is the current the same all along one loop?
+> If more charge went into a bulb than came out, it would pile up there. The pile would push back at once, until in and out were equal. What gets used is not the charge but its **energy**.
+
 > [!question] Fill in the gaps
 > $I =$ ______ . Ohm's law: ______ . A wire's resistance: $R =$ ______ . Power: $P =$ ______ $=$ ______ $=$ ______ .
 
@@ -775,6 +849,15 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 > [!answer]- Check
 > At first the capacitor acts like a **plain wire**: $I = \frac{\mathcal{E}}{R}$. In the end it's full and acts like a **break**: $I = 0$.
 
+## Why it slows down as it fills
+
+At first the plates are empty and nothing pushes back, so the current is only limited by $R$. But every charge that lands on the plate repels the next one. As it fills, the capacitor's own voltage grows and works *against* the battery. Less voltage is left to push current, so it fills more and more slowly. It never quite finishes.
+
+- **Bigger $R$:** a thinner pipe, so filling takes longer
+- **Bigger $C$:** a bigger tank, so it takes longer too
+
+That's why the time constant is $R \times C$.
+
 ![[rc-curves.svg|Quick at first, then slower and slower]]
 
 **Example 1 (worked).** Charging. Find $Q(t)$.
@@ -794,6 +877,9 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 
 > [!key] The time constant
 > **$\tau= RC$.** After one $\tau$, charging is 63% done, and discharging has 37% left. After 5τ it's as good as finished.
+
+> [!why] Why is it always an exponential?
+> The current depends on how much room is *left*, and the room left shrinks because of the current. Whenever something changes at a rate proportional to what's still there, you get $e^{-t/\tau}$. It's the same math as radioactive decay, cooling coffee, and a ball falling through air.
 
 > [!question] Example 3
 > $R = 2.0 M$Ω and $C = 3.0$ μF. How long until the capacitor is half full?
@@ -891,6 +977,15 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 > [!answer]- Check
 > **None.** Magnetic fields only push on *moving* charges.
 
+## What's special about magnetism
+
+An electric field pushes on every charge, moving or not, along the field. A magnetic field is stranger. It ignores a charge at rest, and it pushes a moving one **sideways**, at a right angle both to its motion and to the field.
+
+A push that's always sideways can't speed you up or slow you down. It only turns you. If it stays equally strong, you turn by the same amount every moment, and that's a **circle**.
+
+> [!why] Where does magnetism come from?
+> From **moving charge**. A current in a wire is charge moving. In a bar magnet, each electron acts like a tiny loop of current. In most materials these point every way and cancel out. In iron, whole regions line up, and you get a magnet. That's also why you can't cut out a single pole: every loop has two faces.
+
 > [!key] Magnetic force
 > On a charge: **$F = qvB \sin\theta$**. On a wire: **$F = ILB \sin\theta$**.
 > It's always at a right angle to *both* $v$ and $B$.
@@ -932,6 +1027,8 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 > [!answer]- Check
 > The needle turned. **Currents make magnetic fields**, in circles around the wire.
 
+A current makes a field that goes in circles around it. Walk once around the wire along such a circle and add up $B$ times each step. At twice the distance the field is half as strong, but your walk is twice as long. So you always get the same total, and it depends only on **how much current you walked around**. That's Ampere's law. As with Gauss, it's always true, but it only gives you $B$ when the field is equally strong all along your path.
+
 > [!key] Ampere's law
 > **$\oint B \cdot dl = \mu_{0}I_{\text{enc}}$**, with $\mu_{0} = 4\pi\times10^{-7}$
 > Like Gauss's law, it needs symmetry. Choose a loop where $B$ is the same all along it.
@@ -957,6 +1054,8 @@ $I = 8t - 3t^{2}$. $\frac{dI}{dt} = 8 - 6t = 0 \to$ **$t = \frac{4}{3}$ s**
 > BL $= \mu_{0}$(nL)I $\to$ **$B = \mu_{0}$nI**, the same everywhere inside
 
 ## Biot-Savart
+
+When there's no such symmetry, go back to tiny pieces. Each little bit of wire makes a little field that weakens with $r^{2}$, like everything that spreads out from a point. Add them all up.
 
 When there's no symmetry, add up the pieces: $dB = \left(\frac{\mu_{0}}{4\pi}\right) \cdot I\,dl \frac{\sin\theta}{r^{2}}$
 
@@ -1050,6 +1149,17 @@ When there's no symmetry, add up the pieces: $dB = \left(\frac{\mu_{0}}{4\pi}\ri
 > [!answer]- Check
 > **Nothing.** Only a *changing* flux makes a current.
 
+## Why a changing field makes a current
+
+Move a wire through a magnetic field. The charges in it are moving, so the field pushes them sideways: *along the wire*. That's a current, with no battery.
+
+Now keep the wire still and move the magnet instead. It must come out the same, because it's only a matter of who you say is moving. But now the charges are at rest, so what pushes them? The answer changed physics: **a changing magnetic field creates an electric field**.
+
+What counts is the *change in flux*: how many field lines go through the loop, and how fast that number changes. A strong field that just sits there does nothing.
+
+> [!why] Why must the induced current fight the change?
+> Suppose it *helped*. You'd nudge a magnet toward a loop, the current would pull it in faster, which would make more current, and so on: free energy forever. Nature doesn't do that. So the current pushes **back**, and the work you do against that push is where the electrical energy comes from.
+
 > [!key] Faraday's law
 > **$\mathcal{E} = -N\left(\frac{d\Phi}{dt}\right)$**, with $\Phi= BA \cos\theta$
 > There are three ways to change the flux: change **$B$**, change **A**, or change the **angle**.
@@ -1105,6 +1215,12 @@ $\mathcal{E} = 100(0.020)(t) = 2t = 4.0$ V $\to I =$ **1.0 A**
 > [!answer]- Check
 > **Yes, its own.** So it makes an emf that fights the change in its own current.
 
+## Current with inertia
+
+A current makes a magnetic field. If the current changes, so does the field, and a changing field makes an emf. In the coil itself, that emf fights the change. So a coil doesn't mind a *steady* current at all. It only resists **change**, just as a mass doesn't resist moving, only being sped up or slowed down.
+
+That's why the current can't jump. A sudden jump would be an infinitely fast change, which would need an infinite voltage. (Try to stop it suddenly by opening a switch, and the coil makes a voltage big enough to jump the gap: a spark.)
+
 > [!key] Inductance
 > **$\mathcal{E} = -L\left(\frac{dI}{dt}\right)$**, and **$U = \frac{1}{2}LI^{2}$**
 > For a solenoid, $L = \frac{\mu_{0}N^{2}A}{l}$
@@ -1134,6 +1250,8 @@ $\mathcal{E} = 100(0.020)(t) = 2t = 4.0$ V $\to I =$ **1.0 A**
 > First: only the 5.0 Ω path, **2.0 A**. Later: $2.0 + 5.0 =$ **7.0 A**
 
 ## $LC$ circuits
+
+A charged capacitor pushes current through the coil. The coil gets the current going slowly. When the capacitor is empty, you'd expect it to stop, but now the coil keeps the current **going**, and it charges the capacitor the other way round. Then it all runs backward. It's a mass on a spring: the capacitor is the spring, and the coil is the mass that overshoots.
 
 > [!question] Example 4
 > A charged capacitor is joined to an inductor, with no resistance. Show that $Q$ swings like a spring.

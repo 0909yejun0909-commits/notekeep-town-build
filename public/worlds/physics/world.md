@@ -249,6 +249,15 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 > [!answer]- Check
 > **position** · **velocity** · **acceleration**. Think of a ball at the very top of its path.
 
+## Three questions about any motion
+
+**Where is it?** That's position. **How fast is that changing?** That's velocity: how many meters its position changes each second. **How fast is the *velocity* changing?** That's acceleration: how many meters per second it gains or loses each second.
+
+They're really different things. At the top of a throw, a ball's velocity is 0, but gravity hasn't stopped pulling. A moment before, it was going up. A moment after, it goes down. So its velocity is *changing*, and its acceleration is still 10 m/s², downward.
+
+> [!why] Can something slow down with a positive acceleration?
+> **Yes.** The sign only shows the *direction*. If it's moving to the left $(-)$ and accelerating to the right $(+)$, it slows down. Same signs: speeding up. Opposite signs: slowing down.
+
 ## Reading graphs
 
 ![[motion-graphs.svg|The same trip, drawn three ways]]
@@ -258,6 +267,9 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 | Position | velocity | |
 | Velocity | acceleration | displacement |
 | Acceleration | | change in velocity |
+
+> [!why] Why is the area under a velocity graph the distance?
+> At a steady 5 m/s for 4 s you go 20 m. On the graph that's a rectangle, 5 tall and 4 wide: its **area**. If the speed changes, cut the graph into thin slices, each nearly steady. Every slice is a thin rectangle, and together they make the whole area.
 
 **Example 1 (worked).** A velocity graph is a straight line from 6 m/s at $t = 0$ to $-6$ m/s at $t = 4$ s.
 
@@ -288,6 +300,17 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 
 > [!answer]- Check
 > **4 m/s²** and **10 m/s** (halfway between 0 and 20, because it's steady).
+
+## Where the equations come from
+
+They're nothing but the velocity graph. With a steady acceleration, that's a straight line from $v_{0}$ to $v$.
+
+- Each second adds $a$ to the velocity. After $t$ seconds: **$v = v_0 + at$**.
+- The distance is the area under the line: a rectangle $(v_{0}t)$ with a triangle on top ($\frac{1}{2}\times t\times at$). That's **$x = v_{0}t + \frac{1}{2}at^{2}$**.
+- Get rid of $t$ between those two, and you have **$v^{2} = v_{0}^{2} + 2ax$**.
+
+> [!why] Why does a falling ball go 5 m in the first second, but 15 m in the next?
+> It's already moving at 10 m/s when the second one starts. Its *average* speed is 5 m/s in the first second, 15 in the next, then 25. After 1, 2, 3 seconds it has fallen 5, 20, 45 m. That's $t^{2}$ at work.
 
 > [!key] Only when the acceleration is constant
 > $v = v_{0}$ + at
@@ -331,6 +354,12 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 
 > [!answer]- Check
 > **Together**, with no air. Moving sideways doesn't change the fall.
+
+## Why the two directions ignore each other
+
+Gravity pulls straight **down**. A downward force can change only how fast you move up or down. Nothing pushes the ball sideways, so its sideways speed has no reason to change.
+
+So really you have two separate problems happening at the same time: a car driving at a steady speed (sideways), and a dropped ball (up and down). What connects them is the clock. The flight ends when the *falling* problem says so, and until then the sideways motion simply carries on.
 
 ![[projectile.svg|Same sideways speed the whole way, changing speed up and down]]
 
@@ -440,6 +469,17 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 > [!answer]- Check
 > It keeps going, straight and at the same speed, **forever**. Forces *change* motion. They don't keep it going.
 
+## What Newton noticed
+
+Push a book across a table and let go: it stops. So it seems that moving things need a push. But what stopped the book was another push, **friction**. On ice it slides much farther. Take away *all* the friction, and it would never stop.
+
+- **First law.** Left alone, a thing keeps the velocity it has. Moving in a straight line needs no explanation. *Changing* does.
+- **Second law.** What changes a velocity is a force. A bigger force changes it faster. A bigger mass resists more, so it changes more slowly: $a = \frac{F_{\text{net}}}{m}$.
+- **Third law.** A push is always between *two* things. Push a wall, and your hand gets squashed, because the wall pushes you just as hard.
+
+> [!why] If the pushes are equal, why does anything move?
+> Because the two pushes act on **different objects**. A horse pulls a cart, and the cart pulls the horse back equally. But to find what the *cart* does, add up only the forces *on the cart*: the horse's pull, minus friction. The other force of the pair acts on the horse, and matters only for the horse.
+
 > [!question] Fill in the gaps
 > 1. No net force: the velocity ______ .
 > 2. Net force: $a =$ ______ , pointing the same way as the ______ .
@@ -460,6 +500,9 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 
 - Up: $N$. Down: $mg = 600$ N.
 - $N - 600 = 60(2.0) \to N =$ **720 N**
+
+> [!why] Why does the scale read more?
+> To speed you *up*, the floor has to push harder than gravity pulls. What you feel as your "weight" is that push. At a steady speed, even a fast one, the two are equal again, and you feel normal.
 
 > [!question] Example 2
 > What does it read (a) going up at a steady speed (b) going down and speeding up at 2.0 m/s²?
@@ -485,10 +528,23 @@ Photographs were made smaller to fit the page. If you copy one into your own wor
 > [!answer]- Check
 > **100 N**, exactly what you push with. Static friction adjusts, up to a limit.
 
+## Where friction comes from
+
+Even polished surfaces are rough up close, like two mountain ranges, one upside down on the other. They touch only at the tips, and there the atoms stick together a little. To slide, you have to keep tearing those contacts loose.
+
+- **Press harder**, and the tips flatten, so more atoms touch. That's why friction grows with $N$.
+- **A bigger area** doesn't matter. There are more tips, but each carries less weight. The real contact stays the same.
+- **Standing still** gives the contacts time to settle in. That's why it takes more to *start* sliding than to keep sliding: $\mu_{s}$ is bigger than $\mu_{k}$.
+
 > [!key] Friction
 > Not sliding: **$f \le\mu_{s}N$**. Sliding: **$f = \mu_{k}N$**. It doesn't depend on the area or the speed.
 
 ## Ramps
+
+Gravity still points straight down, but on a ramp the block can't move straight down. So split gravity into two parts: one **along** the ramp, which makes it slide, and one **into** the ramp, which only presses it on.
+
+> [!why] How do you remember which part has the sine?
+> Try a flat ramp, $\theta= 0$. Nothing pulls it along, and $\sin0 = 0$. So "along" has the **sine**. All of gravity presses it down, and $\cos0 = 1$. Checking an easy case beats memorizing.
 
 ![[ramp.svg|Tilt your axes along the ramp]]
 
@@ -510,6 +566,8 @@ $mg \sin\theta- \mu_{k}mg \cos\theta= ma \to a = 10(0.6 - 0.25(0.8)) =$ **4.0 m/
 > **The same.** Gravity pulls twice as hard, friction is twice as big, and there's twice as much mass to move. It all cancels.
 
 ## Connected objects
+
+Two blocks joined by a string that doesn't stretch **move together**: same speed, same acceleration. So you may treat them as one object. The only thing pulling that whole train is the hanging weight, and it has to get *both* masses moving.
 
 **Example 3 (worked).** A 3.0 kg block on a smooth table is tied over a pulley to a hanging 2.0 kg block.
 
@@ -534,6 +592,17 @@ $mg \sin\theta- \mu_{k}mg \cos\theta= ma \to a = 10(0.6 - 0.25(0.8)) =$ **4.0 m/
 
 > [!answer]- Check
 > **Straight ahead, along the tangent.** Not outward. Nothing was ever pushing it outward.
+
+## Why turning needs a force
+
+Velocity is speed *and direction*. A car going around a curve at a steady 50 km/h has a changing velocity, because the direction keeps changing. Changing velocity is acceleration, and that needs a force.
+
+Which way? Without a force the car would go straight on. To bend its path toward the middle of the curve, something must keep pulling it **toward the middle**, all the time.
+
+How big? Going twice as fast, you turn through twice as big a change of velocity, *and* you do it in half the time. Two times two: that's why it's $v^{2}$. And a tighter circle (smaller $r$) turns you around sooner. Together: $\frac{v^{2}}{r}$.
+
+> [!why] Then what throws you outward in a turning car?
+> **Nothing.** Your body is going straight, as the first law says. The *car* turns, and its door comes toward you and pushes you inward. From inside the car, it feels as if you were thrown at the door.
 
 > [!key] Moving in a circle
 > $a = \frac{v^{2}}{r}$, toward the **center**. So the forces must add up to **$\frac{mv^{2}}{r}$** toward the center.
@@ -562,6 +631,16 @@ $\mu_{s}mg = \frac{mv^{2}}{r} \to v = \sqrt{0.8(10)(50)} =$ **20 m/s**
 > Gravity alone does the turning: $mg = \frac{mv^{2}}{r} \to v = \sqrt{9} =$ **3.0 m/s**
 
 ## Gravity
+
+## Why gravity weakens with $r^{2}$
+
+Imagine the pull spreading out evenly in all directions, like light from a bulb. At distance $r$ it's spread over a sphere of area $4\pi r^{2}$. Go twice as far, and the same total is spread over four times the area. So it's a quarter as strong. Three times as far, a ninth.
+
+> [!why] Why do heavy and light things fall equally fast?
+> The Earth pulls a 10 kg ball ten times as hard as a 1 kg ball. But the 10 kg ball is also ten times as hard to get moving. The two effects cancel *exactly*: $a = \frac{mg}{m} = g$.
+
+> [!why] Why do astronauts float?
+> Not because there's no gravity. At the space station it's still about 90% as strong as here. They're **falling**, together with the station, all the time. They also move sideways so fast (7.7 km/$s$) that the Earth curves away under them as quickly as they fall. That's what an orbit is.
 
 > [!key] Everything pulls on everything
 > $F = \frac{Gm_{1}m_{2}}{r^{2}}$, and **$g = \frac{GM}{r^{2}}$**. $r$ is measured from the *center*.
@@ -657,6 +736,15 @@ $\mu_{s}mg = \frac{mv^{2}}{r} \to v = \sqrt{0.8(10)(50)} =$ **20 m/s**
 > [!answer]- Check
 > **None.** Your force is up, and the box moves sideways.
 
+## Why "force times distance"
+
+Hold a heavy bag still, and you get tired, but the bag gains nothing. Lift it, and it gains the ability to fall and do damage. So what counts is a force that acts *while something moves*. Lift it twice as high, and you've given it twice as much. Lift something twice as heavy, twice as much again. That's $Fd$.
+
+**Where $\frac{1}{2}mv^{2}$ comes from.** Push a mass $m$ from rest with a steady force. From $v^2 = 2ad$ you get $d = \frac{v^{2}}{2a}$. The work is $Fd = (ma) \times\frac{v^{2}}{2a} =$ **$\frac{1}{2}mv^{2}$**. So kinetic energy is simply *the work it took to get it going*, and also the work you'll have to do to stop it.
+
+> [!why] Why does twice the speed need four times the stopping distance?
+> The brakes can push only so hard. Twice the speed means four times the energy to get rid of, and with the same force that takes **four times the distance**. In that extra distance, you're also going faster.
+
 > [!key] Work
 > **$W = Fd \cos\theta$**. On a force-position graph, it's the **area**.
 > **$W_{\text{net}} = \Delta K$**, with $K = \frac{1}{2}mv^{2}$
@@ -688,6 +776,15 @@ $-F(40) = 0 - \frac{1}{2}(1000)(400) \to F =$ **5000 N**
 
 > [!answer]- Check
 > **No.** It would need more energy than it started with.
+
+## Why energy is worth tracking
+
+Drop a ball, and gravity does work on it: $mgh$. It gains exactly that much kinetic energy. Throw it up, and gravity takes the same amount back. So it's useful to say that energy was never lost, only **stored**: high up, it's *potential* energy, and when falling, kinetic.
+
+That gives you a shortcut. With forces, you'd have to follow the motion through every bump of a roller coaster. With energy, you compare only the **start and the end**. What happened between doesn't matter, as long as friction didn't take a share.
+
+> [!why] Where does energy go when there's friction?
+> Into the atoms. The surfaces rub, and their atoms shake faster: they get warm. The energy still exists, but it's spread over billions of billions of atoms, all shaking in different directions. You can't get them to agree to push the same way again. That's why nobody calls it *stored*.
 
 > [!key] Three kinds to know
 > $K = \frac{1}{2}mv^{2}$
@@ -728,6 +825,8 @@ $mgh = \frac{1}{2}mv^{2} \to v = \sqrt{2(10)(5)} =$ **10 m/s**, whatever their m
 > Energy goes with $(\Delta x)^{2}$: **4 times** as high
 
 ## Power
+
+Climb the stairs slowly or run up: you gain the same $mgh$. But running leaves you out of breath, because you delivered the energy *faster*. How fast energy is delivered is **power**.
 
 > [!question] Fill in the gaps
 > Power is energy per ______ : $P =$ ______ , or $P =$ ______ at a steady speed. 1 watt $= 1$ ______ .
@@ -819,6 +918,10 @@ $mgh = \frac{1}{2}mv^{2} \to v = \sqrt{2(10)(5)} =$ **10 m/s**, whatever their m
 > [!answer]- Check
 > Moving back. The egg must lose the same momentum either way, but over a **longer time**, so the force is smaller.
 
+## Two ways to ask "how hard is it to stop?"
+
+A slow truck and a fast ball can both be hard to stop. If you ask **how long** you must push on it, the answer is momentum, $mv$. If you ask **over what distance**, the answer is kinetic energy, $\frac{1}{2}mv^{2}$. Same force, different questions. So: force × *time* changes momentum, and force × *distance* changes energy.
+
 > [!key] Momentum and impulse
 > **$p = mv$** (it has a direction)
 > **$J = F\Delta t = \Delta p$**
@@ -853,6 +956,20 @@ $mgh = \frac{1}{2}mv^{2} \to v = \sqrt{2(10)(5)} =$ **10 m/s**, whatever their m
 > [!answer]- Check
 > The total momentum stays 0, so the **lighter one is twice as fast**, the other way.
 
+## Why momentum is kept
+
+Take Newton's second law and look at it over a short time: $F\Delta t = m\Delta v$. So a push for a while changes the quantity **$mv$**. Call it momentum.
+
+Now two skaters push off each other. By the third law, the forces are equal and opposite. And they last **equally long**, since one can't touch the other without being touched. So one's momentum changes by $+F\Delta t$ and the other's by $-F\Delta t$. Add them, and the total hasn't changed.
+
+That works for *any* collision, however messy. You needn't know the forces at all. It only fails if something *outside* the two is pushing too.
+
+> [!why] Why does an airbag save you, if your momentum change is the same?
+> You have to lose all your momentum either way: $F\Delta t$ is fixed. The airbag makes $\Delta t$ about **twenty times longer**, so $F$ is twenty times smaller. Bending your knees when you land does the same.
+
+> [!why] Why isn't kinetic energy kept too?
+> Kinetic energy can hide. When cars crumple, it becomes heat, sound and bent metal. Momentum can't: it has a **direction**, and shaking atoms point every way at once, so they add up to nothing.
+
 > [!key] Conservation of momentum
 > With no outside push, **total $p$ before $=$ total $p$ after**. Always. In every kind of collision.
 
@@ -881,6 +998,8 @@ $20{,}000 = 2500v \to v =$ **8.0 m/s**
 > $6 - 3 = -2 + v \to$ **5.0 m/s to the right**. $K$ before: $9 + 4.5 = 13.5$ J. After: $1 + 12.5 = 13.5$ J. **Elastic.**
 
 ## Center of mass
+
+The center of mass is the average position, with heavier parts counting more. Forces *inside* a group come in equal and opposite pairs, so they can't move it. A firework bursts into a hundred pieces, and the middle of them all follows the same curve as if nothing had happened.
 
 > [!question] Fill in the gap
 > $x_{\text{cm}} = \frac{m_{1}x_{1} + m_{2}x_{2}}{m_{1} + m_{2}}$. With no outside force, its velocity ______ , whatever happens inside.
@@ -975,6 +1094,8 @@ $20{,}000 = 2500v \to v =$ **8.0 m/s**
 > [!answer]- Check
 > They go around **equally** often, the same $\omega$. The one at the **edge** moves faster.
 
+On a turning wheel, every point goes through the same **angle** in the same time, but the points farther out travel a longer *way*. So describe the turning by its angle, and you get one number for the whole wheel. Everything you learned about straight motion works again, with angles in place of distances.
+
 > [!key] Each straight-line idea has a twin
 
 | Straight | Turning | Link |
@@ -1003,6 +1124,18 @@ So the same equations work: $\omega= \omega_{0} + \alpha t$, $\theta= \omega_{0}
 
 ## Rotational inertia
 
+## Why it matters *where* the mass is
+
+When something turns, its parts don't all move equally fast. A bit of mass at the rim goes around a big circle, one near the axis a tiny one. The bit twice as far out moves **twice as fast**, so it has **four times** the kinetic energy. Add up $\frac{1}{2}mv^{2}$ for all the bits, with $v = r\omega$, and you get $\frac{1}{2}\left(\sum mr^{2}\right)\omega^{2}$. The part in the bracket is the **rotational inertia**, I.
+
+So I asks: how much mass, and how *far out*? That's why the distance is squared.
+
+> [!question] Feel it
+> Hold a broom in the middle and twist it back and forth. Then hold it near one end and do it again.
+
+> [!answer]- Check
+> The second is much harder, though it's the same broom. More of its mass is **far from your hand**.
+
 > [!question] Fill in the gap
 > I tells you how hard it is to change an object's spin. It depends on the mass and on how far the mass is from the ______ . $I = \sum mr^{2}$.
 
@@ -1027,6 +1160,12 @@ So the same equations work: $\omega= \omega_{0} + \alpha t$, $\theta= \omega_{0}
 > [!answer]- Check
 > The same push acts farther from the bolt, so it makes a bigger **torque**.
 
+## Why a long wrench is easier
+
+Push a door near the hinge, and it hardly moves. Push at the handle, and it swings easily. The work tells you why. To turn the door by the same angle, your hand at the handle travels farther. The same work with more distance needs **less force**. So the farther out you push, the more turning you get from each newton.
+
+And only the part of your push that points *along the circle* does anything. Push straight toward the hinge, and you'd only bend the door. That's the $\sin\theta$.
+
 ![[torque.svg|Only the part of the force at a right angle to the arm turns it]]
 
 > [!question] Fill in the gaps
@@ -1038,6 +1177,9 @@ So the same equations work: $\omega= \omega_{0} + \alpha t$, $\theta= \omega_{0}
 > [!key] Balance
 > $\sum\tau= 0$ around **any** point you like, and $\sum F = 0$
 > Choose the point where a force you *don't* know acts. It drops out.
+
+> [!why] Why may you choose any point as the pivot?
+> If something isn't turning, it isn't turning around *any* point. So the torques add up to zero wherever you measure from. Pick a point where an unknown force acts: its arm is 0, so it drops out of the equation.
 
 **Example 1 (worked).** A 30 kg child sits 2.0 m from a seesaw's middle. Where should a 40 kg child sit?
 
@@ -1145,6 +1287,12 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 > [!key] Rolling without slipping
 > **$v = R\omega$**, and $K = \frac{1}{2}mv^{2} + \frac{1}{2}I\omega^{2}$
 
+## Why the ball beats the hoop
+
+At the top, both have the same energy: $mgh$. At the bottom it has been split in two: moving forward, and spinning. A hoop has all its mass at the rim, so spinning costs it a lot, and less is left for moving forward. A solid ball has much of its mass near the middle, so spinning is cheap.
+
+Notice that size and mass don't come into it. A marble and a bowling ball tie.
+
 ![[rolling.svg|Same height, same mass: the shape decides who wins]]
 
 > [!question] Fill in the gap
@@ -1177,6 +1325,12 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 > You spin **faster**.
 
 ![[skater.jpg|Arms in: smaller I, bigger ω]]
+
+## Why the skater speeds up
+
+Pulling in your arms, you don't touch anything outside. So there's no torque, and $L = I\omega$ can't change. I gets smaller, because your arms' mass is now closer to the axis. So $\omega$ must grow.
+
+If that feels like a trick, look at one hand. It's moving around at some speed, and you pull it *inward*. A pull toward the middle, on something that's spiraling in, points partly **along its motion**, so it speeds the hand up. That's work done by your muscles. It's why $K$ goes up while $L$ stays the same.
 
 > [!key] Angular momentum
 > A spinning object: **$L = I\omega$**. A moving object: **$L = mvr$** ($r$ is the closest distance to the axis).
@@ -1281,6 +1435,19 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 > [!answer]- Check
 > **No** (for small swings). It goes farther, but faster.
 
+## Why springs give a wave
+
+Pull a mass to the side and let go. The spring pulls it back, hardest when it's farthest out. It speeds up toward the middle. In the middle the spring pulls with nothing at all, but by now the mass is moving fast, so it **overshoots**. On the other side the spring slows it down, stops it and sends it back.
+
+- **Bigger $k$:** a stronger pull at each point, so everything happens sooner. The period gets *shorter*.
+- **Bigger m:** harder to turn around. The period gets *longer*.
+
+> [!why] Why doesn't the period depend on how far you pull it?
+> Pull twice as far, and it has twice as far to go. But the spring also pulls **twice as hard**, so it's twice as fast at every point. Twice the way at twice the speed takes the same time. That's what made pendulum clocks possible.
+
+> [!why] Why doesn't a pendulum's mass matter?
+> A heavier bob is pulled harder by gravity, and is also harder to move, by the same factor. It's the same cancelling as in free fall. A spring isn't like that: its pull doesn't grow with the mass, so there the mass matters.
+
 > [!key] Simple harmonic motion
 > It happens when the force pulls back toward the middle, **in proportion to the distance**: $F = -kx$
 > Spring: **$T = 2\pi\sqrt{\frac{m}{k}}$**
@@ -1334,6 +1501,9 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 
 > [!answer]- Check
 > The **period**, $T$.
+
+> [!why] Why does a cosine describe a spring?
+> Watch a point going around a circle from the *side*, and you see it move back and forth: fast in the middle, slow at the ends. That's exactly how a mass on a spring moves. Cosine is the sideways position of a point on a circle, so it fits both.
 
 > [!key] The equation
 > **$x = A \cos(2\pi ft)$**, if it starts at the far end. (Use sine if it starts in the middle.) $f = \frac{1}{T}$
@@ -1435,6 +1605,16 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 > [!answer]- Check
 > The same force on a smaller area makes a bigger **pressure**.
 
+## Why pressure grows with depth
+
+At any depth, the water there has to hold up **all the water above it**. Go twice as deep, and twice as much water is resting on you. That's the $\rho gh$. On top of it comes the air, which presses down on the surface: $P_{0}$.
+
+> [!why] Why doesn't the shape of the container matter?
+> A wide lake and a thin pipe of the same depth press equally at the bottom. In the lake there's more water, but also more floor to carry it. For each square meter, it's the same.
+
+> [!why] Why does pressure push sideways and up too?
+> Molecules in a fluid fly in every direction and hit whatever is there. A diver's mask is pressed on from all sides.
+
 > [!key] Pressure
 > **$P = \frac{F}{A}$**, in pascals
 > In a still fluid: **$P = P_{0} + \rho gh$**
@@ -1450,6 +1630,10 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 $100{,}000 + 1000(10)(10) =$ **200,000 Pa**, twice the air's
 
 ![[buoyancy.svg|The push is bigger at the bottom than at the top]]
+
+**Where the upward push comes from.** The bottom of an object is deeper than its top, so the water pushes up on the bottom *harder* than it pushes down on the top. The difference is the buoyant force.
+
+How big is it? Imagine the object isn't there, and its place is filled with water. That water just stays where it is, so the push on it must exactly equal **its own weight**. The water around doesn't know what's in that place. So it pushes any object of that shape just as hard.
 
 > [!key] Archimedes' principle
 > The upward push $=$ the weight of the fluid pushed aside: **$F_{\text{b}} = \rho_{\text{fluid}} \cdot V_{\text{submerged}} \cdot g$**
@@ -1486,6 +1670,8 @@ $100{,}000 + 1000(10)(10) =$ **200,000 Pa**, twice the air's
 > [!answer]- Check
 > The same amount must get through a **smaller opening** each second.
 
+Water can't be squeezed, so what goes into a pipe must come out. Where the pipe is narrow, the same amount has to get through a smaller opening each second. So it has to go **faster**. Cover half the end of a garden hose with your thumb, and you've seen it.
+
 > [!key] Two laws
 > Continuity (mass is kept): **$A_{1}v_{1} = A_{2}v_{2}$**
 > Bernoulli (energy is kept): **$P_{1} + \frac{1}{2}\rho v_{1}^{2} + \rho gy_{1} = P_{2} + \frac{1}{2}\rho v_{2}^{2} + \rho gy_{2}$**
@@ -1503,6 +1689,8 @@ $100{,}000 + 1000(10)(10) =$ **200,000 Pa**, twice the air's
 
 > [!answer]- Check
 > It speeds up, so there's a net force *forward*: the pressure behind it must be **bigger** than the pressure ahead.
+
+Think of a small bit of water entering the narrow part. It *speeds up*. So something pushed it from behind harder than from ahead: the pressure behind (the wide part) must be **higher** than in front (the narrow part). Bernoulli's equation says just that. It's conservation of energy for each cubic meter: pressure, motion and height share a fixed total.
 
 **Example 1 (worked).** Water moves at 2.0 m/s in a pipe that narrows to half its *radius*. How fast is it there?
 

@@ -193,6 +193,18 @@ Ten questions, 20 minutes. Do each on paper, then open it.
 > [!answer]- Check
 > It **shrinks**. The air's molecules move slower and hit the walls less hard and less often.
 
+## Gas is a crowd of bouncing balls
+
+Picture billions of tiny balls flying around in a box. Two ideas explain nearly everything:
+
+- **Temperature** is how much kinetic energy they have *on average*. Hotter means faster.
+- **Pressure** is their hits on the walls, added up. Each hit is a tiny push, but there are so many that it feels steady.
+
+Now change one thing. **More molecules:** more hits. **Hotter:** they hit harder *and* more often. **A bigger box:** longer flights between walls, so fewer hits. Put that together and you have $PV = nRT$, without memorizing anything.
+
+> [!why] Why must you use kelvins?
+> 0 K is where the molecules have no more energy to give. So 400 K is truly twice as much motion as 200 K. But 0 °C is just where water happens to freeze, so "twice as many degrees Celsius" means nothing.
+
 > [!question] Fill in the gaps
 > Temperature measures the average ______ of the molecules. Always use ______ , never °$C$, in gas laws.
 > Gas pressure comes from molecules ______ the walls.
@@ -225,7 +237,12 @@ $V$ and $n$ don't change, so $P$ goes with $T$: $\frac{400}{300} =$ **$\frac{4}{
 > [!answer]- Check
 > They move at the same speeds, but have **less distance to cross**, so they hit each part of the wall **more often**.
 
+> [!why] Why are light molecules faster at the same temperature?
+> The same temperature means the same average $\frac{1}{2}mv^{2}$. Smaller $m$, so $v$ must be bigger.
+
 ## Heat on the move
+
+Why does heat go from hot to cold? Where they touch, fast molecules hit slow ones. In a collision, the fast one usually loses energy and the slow one gains it. That goes on until both sides have the same average, and then as much passes one way as the other.
 
 > [!question] Fill in the gaps
 > Through touching: ______ . Carried by a moving fluid: ______ . By light or infrared: ______ .
@@ -249,6 +266,11 @@ $V$ and $n$ don't change, so $P$ goes with $T$: $\frac{400}{300} =$ **$\frac{4}{
 > [!answer]- Check
 > From **your work**. You pushed on the gas, and its molecules sped up.
 
+A gas's inner energy is a bank account. There are only two ways to change it: **heat** (energy passed on by jostling molecules) and **work** (energy passed on by pushing a wall). Add them up, and that's the change.
+
+> [!why] Why does pushing a piston in heat the gas?
+> Molecules hit a wall that's coming *toward* them, and bounce off faster, like a tennis ball off a swinging racket. Pull the piston out, and they bounce off a wall that's running away, and lose speed. So a gas that expands on its own gets colder.
+
 > [!key] First law: energy is kept
 > **$\Delta U = Q + W$**
 > $Q$ is heat *into* the gas. $W$ is work done *on* the gas. For an ideal gas (one kind of atom), $U = \frac{3}{2}nRT$.
@@ -261,6 +283,8 @@ $V$ and $n$ don't change, so $P$ goes with $T$: $\frac{400}{300} =$ **$\frac{4}{
 > **negative** · **positive** · **temperature**
 
 ![[pv-diagram.svg|The area under the path is the work]]
+
+**Why the work is the area.** Work is force times distance. The force on a piston is $P$ × area, and area × distance is the change in volume. So the work is $P \times\Delta V$: the height times the width of the graph.
 
 | Process | What stays the same | So |
 |---|---|---|
@@ -293,6 +317,12 @@ $V$ and $n$ don't change, so $P$ goes with $T$: $\frac{400}{300} =$ **$\frac{4}{
 > **Only $\Delta U$.** $Q$ and $W$ depend on the path.
 
 ## The second law
+
+## Why time has a direction
+
+Shake a box with 50 red balls on the left and 50 blue ones on the right. Soon they're mixed. Keep shaking, and they'll never sort themselves again. No law forbids it. It's just that there are a few ways to be sorted, and **astronomically many** ways to be mixed. Random shaking takes you to what's most common.
+
+Energy is the same. There are far more ways to have it spread out than gathered in one place. Entropy counts those ways. That's all the second law is: things end up in the state that can happen in the most ways.
 
 > [!key] Entropy
 > Heat flows by itself from **hot to cold**. The total entropy of a closed system never goes **down**.
@@ -377,6 +407,17 @@ $V$ and $n$ don't change, so $P$ goes with $T$: $\frac{400}{300} =$ **$\frac{4}{
 > [!answer]- Check
 > **Electrons.** They rubbed off onto you, then jumped to the metal. Protons stay put.
 
+## What charge does
+
+There are two kinds of charge, and people named them + and −. Like charges push apart, and opposite ones pull together. How strongly depends on two things.
+
+**How much charge.** Double one of them, and it's as if there were two of them, each pulling as before: double the force. So the force goes with $q_{1}$ *times* $q_{2}$.
+
+**How far apart.** The influence of a charge spreads out in every direction. At distance $r$, it's spread over a sphere of area $4\pi r^{2}$. Go twice as far, and it's spread over four times the area, so there's a quarter as much at each point. Bring them **closer**, and it grows fast: half the distance, four times the force.
+
+> [!why] Why talk about a "field" at all?
+> How does a charge "know" that another is there, across empty space? The best answer is that every charge changes the space around itself. That change is the **field**. A second charge feels the field *where it is*. If you wiggle the first one, the news travels outward at the speed of light. So the field is real, not just a trick for calculating.
+
 > [!question] Fill in the gaps
 > Charge is never ______ or ______ , only moved. It comes in lumps of $e =$ ______ .
 > Charging by touching gives the ______ sign. By induction, without touching: the ______ sign.
@@ -421,6 +462,15 @@ $12 \times\frac{2}{2^{2}} =$ **6.0 N**
 > [!answer]- Check
 > **Steep.** On a map of electric potential, close lines mean a **strong field**.
 
+## Voltage is electrical height
+
+A ball on a hill has energy because gravity could pull it down. A charge near another has energy because the field could push it away. Potential $V$ is like *height*: it belongs to the **place**, not to what you put there. Put a charge $q$ there, and its energy is $qV$, just as a mass $m$ at height $h$ has $mgh$.
+
+Positive charges "roll downhill", toward lower $V$. Negative ones are odd: they roll *up*.
+
+> [!why] Why is a 10,000 V shock from a carpet harmless, but 120 V from the wall can kill?
+> Voltage is energy for **each coulomb**. The carpet gives you a few billionths of a coulomb, so the total is tiny. The wall keeps delivering, coulomb after coulomb. A high cliff isn't dangerous if only a grain of sand falls off it.
+
 > [!key] Four formulas, two of a kind
 > | | Force kind (arrow) | Energy kind (number) |
 > |---|---|---|
@@ -434,6 +484,8 @@ $12 \times\frac{2}{2^{2}} =$ **6.0 N**
 > **$qV$** · **Ed** · **no** · **high** · **low**
 
 ![[equipotentials.svg|Field lines cross the equipotentials at right angles]]
+
+**Why field lines and equipotentials cross at right angles.** Along an equipotential, $V$ doesn't change, so the field does no work on you as you walk. If the field had any part *along* your path, it would. So it can't: it must point straight across.
 
 **Example 1 (worked).** An electron goes from rest through 100 V. Find the energy it gains.
 
@@ -453,11 +505,25 @@ $q\Delta V = 1.6 \times10^{-19}(100) =$ **$1.6 \times10^{-17} J$**, or simply **
 
 ## Conductors and capacitors
 
+## Why the field inside metal is zero
+
+Metals have electrons that are free to wander. Suppose there *were* a field inside. It would push those electrons, and they'd move. They'd pile up on one side and leave the other side positive. That builds a field of its own, pointing the **other way**. They keep moving until the two cancel completely, which takes less than a billionth of a second. Then there's no reason left to move.
+
+Extra charges all repel each other, so they get as far apart as they can: onto the **outside surface**.
+
 > [!question] Fill in the gaps, for metal with charges at rest
 > Inside, $E =$ ______ . Extra charge sits on the ______ . The whole piece is at ______ potential.
 
 > [!answer]- Check
 > **$0$** · **outside surface** · **one**
+
+## What a capacitor is
+
+Two metal plates, close but not touching. A battery pulls electrons off one and pushes them onto the other. They'd love to jump back, but there's a gap. So the charge waits: energy stored in the field between the plates.
+
+- **Bigger plates:** more room for the charges to spread out, so they repel each other less. More charge fits for the same voltage.
+- **Closer plates:** each + is nearer to a −, and that pull helps to hold it in place. More fits.
+- **Something in between (a dielectric):** its molecules turn to face the plates and cancel part of the field. More fits.
 
 > [!key] Capacitors
 > **$C = \frac{Q}{V} = \frac{\kappa\varepsilon_{0}A}{d}$**
@@ -547,6 +613,21 @@ $q\Delta V = 1.6 \times10^{-19}(100) =$ **$1.6 \times10^{-17} J$**, or simply **
 > [!answer]- Check
 > **No.** The same charge flows all the way around. What gets used is *energy*.
 
+## What moves in a wire
+
+A wire is already full of electrons, like a pipe already full of water. Turn on the tap, and water comes out at once, not because it rushed from the reservoir, but because everything in the pipe moves together.
+
+The battery makes one end of the wire "higher" (in volts) than the other, so there's a field along the wire, and all the electrons start to drift. They keep bumping into the metal's atoms, and that's **resistance**. Each bump hands over some energy, so the wire warms up.
+
+- A **longer** wire has more to bump into: more resistance
+- A **thicker** wire is like more lanes on a highway: less resistance
+
+> [!why] Why do parallel resistors have *less* resistance together?
+> You've opened another way through. Even a bad road beside a good one lets a few more cars pass. So the total is always less than the smallest one.
+
+> [!why] Why is the current the same all along one loop?
+> If more charge went into a bulb than came out, it would pile up there. The pile would push back at once, until in and out were equal. What gets used is not the charge but its **energy**.
+
 > [!question] Fill in the gaps
 > $I =$ ______ . $V =$ ______ . $R$ of a wire $=$ ______ . $P =$ ______ .
 
@@ -592,6 +673,15 @@ $q\Delta V = 1.6 \times10^{-19}(100) =$ **$1.6 \times10^{-17} J$**, or simply **
 
 > [!answer]- Check
 > Its **capacitor** is filling up through a resistor.
+
+## Why it slows down as it fills
+
+At first the plates are empty and nothing pushes back, so the current is only limited by $R$. But every charge that lands on the plate repels the next one. As it fills, the capacitor's own voltage grows and works *against* the battery. Less voltage is left to push current, so it fills more and more slowly. It never quite finishes.
+
+- **Bigger $R$:** a thinner pipe, so filling takes longer
+- **Bigger $C$:** a bigger tank, so it takes longer too
+
+That's why the time constant is $R \times C$.
 
 > [!key] The two moments
 > Right after the switch closes, an *empty* capacitor acts like a **plain wire**.
@@ -709,6 +799,15 @@ $q\Delta V = 1.6 \times10^{-19}(100) =$ **$1.6 \times10^{-17} J$**, or simply **
 > [!answer]- Check
 > **No**: two smaller magnets, each with both poles. Nobody has ever found a pole by itself.
 
+## What's special about magnetism
+
+An electric field pushes on every charge, moving or not, along the field. A magnetic field is stranger. It ignores a charge at rest, and it pushes a moving one **sideways**, at a right angle both to its motion and to the field.
+
+A push that's always sideways can't speed you up or slow you down. It only turns you. If it stays equally strong, you turn by the same amount every moment, and that's a **circle**.
+
+> [!why] Where does magnetism come from?
+> From **moving charge**. A current in a wire is charge moving. In a bar magnet, each electron acts like a tiny loop of current. In most materials these point every way and cancel out. In iron, whole regions line up, and you get a magnet. That's also why you can't cut out a single pole: every loop has two faces.
+
 > [!key] Force
 > Moving charge: **$F = qvB \sin\theta$**
 > Wire: **$F = ILB \sin\theta$**
@@ -749,6 +848,9 @@ Fingers east, curl to north, thumb **up**, out of the ground.
 > [!answer]- Check
 > $4\pi\times\frac{10^{-7}(20)}{2\pi(0.1)} =$ **$4.0 \times10^{-5} T$**, about as strong as the Earth's
 
+> [!why] Why does the field fall off as $\frac{1}{r}$ here, not $\frac{1}{r^{2}}$?
+> A point's influence spreads over a *sphere*, whose area grows with $r^{2}$. A long wire's spreads only outward from a line, over a *cylinder*, whose area grows with $r$. So it thins out more slowly.
+
 > [!question] Example 5
 > Two parallel wires carry currents the same way. Do they pull together or push apart?
 
@@ -766,6 +868,17 @@ Fingers east, curl to north, thumb **up**, out of the ground.
 
 > [!answer]- Check
 > **None.** Something has to be *changing*.
+
+## Why a changing field makes a current
+
+Move a wire through a magnetic field. The charges in it are moving, so the field pushes them sideways: *along the wire*. That's a current, with no battery.
+
+Now keep the wire still and move the magnet instead. It must come out the same, because it's only a matter of who you say is moving. But now the charges are at rest, so what pushes them? The answer changed physics: **a changing magnetic field creates an electric field**.
+
+What counts is the *change in flux*: how many field lines go through the loop, and how fast that number changes. A strong field that just sits there does nothing.
+
+> [!why] Why must the induced current fight the change?
+> Suppose it *helped*. You'd nudge a magnet toward a loop, the current would pull it in faster, which would make more current, and so on: free energy forever. Nature doesn't do that. So the current pushes **back**, and the work you do against that push is where the electrical energy comes from.
 
 > [!key] Faraday's law
 > Flux: **$\Phi= BA \cos\theta$**
@@ -889,6 +1002,17 @@ Fingers east, curl to north, thumb **up**, out of the ground.
 > [!answer]- Check
 > **The light**, as it leaves the water. The straw's fine.
 
+## Why light bends
+
+Picture a marching band walking at an angle from a road onto mud. The marchers on one side reach the mud first and slow down, while the other side is still on the road, going fast. So the whole row **swings around**. Light does the same when one side of its wave enters glass before the other.
+
+- Going into something *slower*, the row swings **toward** the normal
+- Coming out into something *faster*, it swings **away**
+- Marching straight at the edge, everyone slows down together, and there's no turn
+
+> [!why] Why is light slower in glass?
+> The light wave makes the glass's electrons wiggle. They send out little waves of their own, and all of them added together make a wave whose peaks travel more slowly than in empty space.
+
 > [!question] Fill in the gaps
 > Mirrors: the angle in ______ the angle out, both measured from the ______ .
 > Light in glass is ______ than in a vacuum: $n =$ ______ .
@@ -913,6 +1037,8 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 > Speed and wavelength get **smaller**. Frequency **doesn't change**, since the waves arrive as often as they leave.
 
 ## Total internal reflection
+
+Going from glass to air, light bends away from the normal. Make the angle bigger, and the ray outside comes closer and closer to the surface. At one angle it just skims along it. Beyond that there's *nowhere left to bend to*. So none gets out, and all of it is reflected.
 
 > [!question] Example 3
 > Light inside glass $(n = 1.5)$ hits the surface with air. At which angle does it stop getting out?
@@ -940,6 +1066,12 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 
 > [!answer]- Check
 > It's the **focal length**: rays from far away meet there.
+
+## How a lens makes a picture
+
+Every point of a candle sends light in all directions. A screen in front of it is just evenly lit, because light from every point lands everywhere. A lens fixes that. It's thick in the middle and thin at the edge, so it bends the outer rays more and the middle ones not at all. If the shape is right, all the light that left **one point** meets again at **one point**. Do that for every point, and you have an image.
+
+A **real** image is a place where light really meets, so you can catch it on paper. A **virtual** one is where the light only *seems* to come from. Your eye traces the rays straight back, as it always does, and there's nothing there.
 
 > [!key] One equation for lenses *and* mirrors
 > **$\frac{1}{f} = \frac{1}{d_{o}} + \frac{1}{d_{i}}$**
@@ -1061,6 +1193,12 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 > [!answer]- Check
 > **No.** It bobs up and down. A wave carries *energy*, not stuff.
 
+## What a wave is
+
+Flick a rope. Your hand lifts the first bit, which pulls up the next, which pulls the next. Each bit goes up and comes down again where it is. What travels is the **pattern**, and the energy in it.
+
+How fast? That depends on how quickly each bit can pull its neighbor along: tighter ropes are faster, heavier ropes slower. It doesn't depend on how you flick. So the *material* sets the speed. How often you flick is up to you: that's the frequency. And how far the pattern gets between two flicks is the wavelength: $\lambda= \frac{v}{f}$.
+
 > [!key] For every wave
 > **$v = f\lambda$**. The *material* sets $v$. The *source* sets $f$. So $\lambda$ is whatever is left.
 
@@ -1087,6 +1225,11 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 > **constructive** (bigger) · **destructive** (smaller, or nothing)
 
 ![[standing-waves.svg|Only whole numbers of half waves fit]]
+
+A wave on a guitar string runs to the end, bounces and comes back, and meets the ones still coming. For most wavelengths they get in each other's way, and nothing much happens. But if a whole number of half waves *just fits*, every trip adds to the last one, like pushing a swing at the right moment. Those are the notes the string can play.
+
+> [!why] Why must the ends be still?
+> They're tied down. At an open end of a pipe, though, the air is free to move the most. So a pipe closed at one end needs a still place at one end and a lively one at the other, and that takes a *quarter* wave.
 
 > [!key] Standing waves
 > String fixed at both ends, or a pipe open at both: **$\lambda= \frac{2L}{n}$**, with $n = 1$, 2, 3...
@@ -1116,6 +1259,15 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 > [!answer]- Check
 > Waves bend around things about as big as their **wavelength**. Sound's is about a meter. Light's is less than a thousandth of a millimeter.
 
+## Why there are dark places
+
+Two waves arrive at a spot on the screen. If they arrive in step, peak with peak, they add up: bright. If one is half a wavelength behind, a peak meets a trough and they cancel: dark. **Light plus light can give darkness.** Particles could never do that, which is how people knew that light is a wave.
+
+In the middle, both have come equally far, so it's bright. Move to one side, and one path gets longer. When it's longer by exactly one wavelength, they're in step again: the next bright spot.
+
+> [!why] Why does bringing the slits *closer* spread the pattern?
+> With slits close together, you have to go far to the side before one path is a whole wavelength longer than the other.
+
 > [!key] Two slits
 > Bright: **$d \sin\theta= m\lambda$**
 > Dark: $d \sin\theta= \left(m + \frac{1}{2}\right)\lambda$
@@ -1131,7 +1283,7 @@ $\sin\theta_{2} = \frac{\sin30^{\circ}}{1.5} = 0.333 \to$ **$19^{\circ}$**
 
 **Example 1 (worked).** Light of 600 nm goes through slits 0.20 mm apart, onto a screen 2.0 m away.
 
-$\frac{\lambda L}{d} = 600 \times\frac{10^{-9}(2)}{2 \times10^{-4}} =$ **6.0 mm** between bright spots
+$\frac{\lambda L}{d} = \frac{(600\times10^{-9})(2)}{2\times10^{-4}} =$ **6.0 mm** between bright spots
 
 > [!question] Example 2
 > What happens to the pattern if (a) the slits are closer together (b) you use blue light instead of red?
@@ -1140,7 +1292,7 @@ $\frac{\lambda L}{d} = 600 \times\frac{10^{-9}(2)}{2 \times10^{-4}} =$ **6.0 mm*
 > (a) It **spreads out**. (b) A shorter $\lambda$: it **squeezes together**.
 
 > [!key] One slit
-> Dark at **a $\sin\theta= m\lambda$**. A wide bright middle, with weaker ones beside it. A *narrower* slit gives a *wider* pattern.
+> Dark at $a\sin\theta = m\lambda$. A wide bright middle, with weaker ones beside it. A *narrower* slit gives a *wider* pattern.
 
 ## Thin films
 
@@ -1242,6 +1394,8 @@ $\frac{\lambda L}{d} = 600 \times\frac{10^{-9}(2)}{2 \times10^{-4}} =$ **6.0 mm*
 > [!answer]- Check
 > A brighter wave carries more energy, so it *should* work. It doesn't. So light must come in **packets**, and each red one is too small.
 
+Think of a vending machine that only takes a whole dollar. Fifty pennies one at a time do nothing, and neither does a flood of a million pennies. One dollar works at once. For an electron in metal, the price of getting out is $\varphi$. A red photon is a penny. A violet one is a dollar. Bright red light is just *many pennies*, and electrons take one photon at a time.
+
 > [!key] Photons
 > **$E = hf = \frac{hc}{\lambda}$**, with $hc = 1240$ eV·nm
 > **$p = \frac{h}{\lambda}$**
@@ -1272,6 +1426,9 @@ $\frac{\lambda L}{d} = 600 \times\frac{10^{-9}(2)}{2 \times10^{-4}} =$ **6.0 mm*
 ## Atoms
 
 ![[energy-levels.svg|Down: a photon goes out. Up: one goes in.]]
+
+> [!why] Why can electrons only have certain energies?
+> Electrons are waves too. In an atom, the wave has to close up on itself, like a standing wave on a round string. Only certain wavelengths fit, so only certain energies are possible. It's the guitar string again.
 
 > [!question] Fill in the gap
 > Electrons in an atom can only have certain energies. A photon's energy equals the ______ between two levels.
@@ -1311,6 +1468,9 @@ $\frac{\lambda L}{d} = 600 \times\frac{10^{-9}(2)}{2 \times10^{-4}} =$ **6.0 mm*
 > [!answer]- Check
 > The **strong force**: much stronger than electricity, but only over a tiny distance.
 
+> [!why] Why do some nuclei fall apart?
+> Two forces compete. The strong force pulls, but only between *neighbors*. The electric push between protons is weaker, but reaches across the whole nucleus. In a big nucleus, each proton is pushed by all the others and held only by the few next to it. So extra neutrons are needed as glue. If there are too many or too few, it changes into something more comfortable.
+
 > [!question] Fill in the gaps
 > In every reaction, two numbers are kept: the total ______ number (top) and the total ______ (bottom).
 
@@ -1337,6 +1497,9 @@ $238 - 4 = 234$ and $92 - 2 = 90$: **thorium-234**
 > [!key] Half-life
 > After each half-life, half of what's *left* is gone. **$N = N_{0}\left(\frac{1}{2}\right)^{t/T}$**
 
+> [!why] Why halves, and not a steady amount?
+> A nucleus doesn't age. Each one has the same chance to decay in the next hour, however long it has waited. So if half of them go each hour, then with half as many left, only half as many go. It's like flipping a room full of coins and taking out the heads each time.
+
 > [!question] Example 3
 > A sample has $\frac{1}{16}$ of its first activity after 20 days. Find the half-life.
 
@@ -1357,6 +1520,9 @@ $238 - 4 = 234$ and $92 - 2 = 90$: **thorium-234**
 
 1. The laws of physics are the same for everyone moving steadily
 2. Light goes at **$c$** for everyone, however they move
+
+> [!why] Why would a moving clock run slow?
+> Picture a clock where light bounces between two mirrors, one above the other. If it flies past you, you see the light travel a slanted, *longer* path. But light goes at $c$ for everyone. A longer path at the same speed takes more time. So each tick is longer. It isn't a trick of the clock. Time itself runs slower there, as seen by you.
 
 > [!question] What follows from that?
 > A fast spaceship passes you. What do you say about its clock and its length?
