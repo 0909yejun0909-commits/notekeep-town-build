@@ -27,6 +27,61 @@ Environment, Culture, Government, Economy, Social structure, Technology. Wheneve
 > **Comparison:** "**Both** ... **however** ... **because** ..."
 >
 > **Change:** "From X to Y, A changed ... **while** B stayed ..."
+=== The Exam/A C E C E Paragraphs
+A body paragraph has one job: make **one claim**, prove it **twice**, and explain each time *why the proof proves it*. This shape does that every time.
+
+| Letter | Sentence | Ask yourself |
+|---|---|---|
+| **A** | Answer the question with a claim | Could someone disagree? |
+| **C** | Concrete evidence: a name, a date, a place | Could I look it up? |
+| **E** | Explain how it proves the claim | Did I say *because*, *so* or *which*? |
+| **C** | A second, *different* piece of evidence | Not the same point again? |
+| **E** | Explain that one | |
+| **End** | Tie both together in one sentence | Did I go back to the question? |
+
+> [!why] Why two pieces of evidence, and why two explanations?
+> One example could be an accident. Two *different* ones show a pattern. And evidence never speaks for itself: a reader sees "the devshirme" and thinks "so what?" The **E** answers the "so what". That's where the points are, and it's the sentence most people leave out.
+
+## One, taken apart
+
+*What allowed early modern empires to control large territories?*
+
+> **A:** Land empires held large territories mainly by building officials who depended on the ruler alone.
+> **C:** The Ottomans took Christian boys through the **devshirme** and trained them as Janissaries and ministers.
+> **E:** Because these men had no land and no powerful family, they had nobody but the sultan to be loyal to, so local nobles lost their grip on the army.
+> **C:** In Mughal India, **mansabdars** were paid with the taxes of a piece of land, but the emperor moved them from place to place.
+> **E:** An official who never stays can't build a private power base, which kept even distant provinces tied to the throne.
+> **End:** In both empires, control came less from conquest than from making officials *unable* to become rivals.
+
+> [!question] Your turn 1. What's missing?
+> "The Treaty of Versailles caused World War II. It was signed in 1919 and made Germany pay reparations. The Great Depression also happened."
+
+> [!answer]- Check
+> Both **E**s. It never says *how* reparations led to war, or what the Depression has to do with it. Add: "...*which* humiliated Germans and ruined trust in the new democracy, *so* a leader who promised to tear up the treaty found millions of listeners."
+
+> [!question] Your turn 2. Write one
+> *What policy did the United States create in response to Soviet expansion after 1945?*
+
+> [!answer]- One good answer
+> **A:** The US answered with **containment**: not attacking communism, but stopping it from spreading.
+> **C:** In 1947 the **Truman Doctrine** sent money and weapons to Greece and Turkey.
+> **E:** It showed that the US would now step into conflicts far away, *because* it believed that one country's fall would put its neighbors at risk.
+> **C:** In 1948 the **Marshall Plan** gave billions to rebuild western Europe.
+> **E:** Hungry voters were turning to communist parties, *so* feeding them was as useful as arming them.
+> **End:** Together they show a strategy of holding the line with money as much as with force.
+
+## Say *which kind* of social, political or economic
+
+"Socially, things changed" says nothing. Swap the big word for a small one:
+
+| Instead of | Say |
+|---|---|
+| socially | the ranks of society, gender roles, race, a new class |
+| politically | who had the right to rule, central or local power, taxes, war |
+| economically | who controlled trade, which goods, money, labor |
+| culturally | a religion spreading, two faiths mixing, new ideas |
+| environmentally | crops, disease, population, land worn out |
+| technologically | ships, weapons, energy |
 === The Exam/The DBQ With an Example
 | Point | How |
 |---|---|
@@ -185,6 +240,39 @@ The photographs in this world come from Wikimedia Commons, shared by the people 
 | [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
 
 Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
+=== Unit 1 Global Tapestry 1200-1450/Big Questions, 1200-1450
+Period 1 is Units 1 and 2. If you can answer these three with named evidence, you're ready. Try each on paper: *a claim, and two pieces of evidence*.
+
+> [!question] 1. How did states build and keep power?
+> As an exam prompt: *Evaluate the extent to which states between 1200 and 1450 used religion or philosophy to legitimize their rule.*
+
+> [!answer]- An outline
+> **A great deal:** Song exams on Confucian texts; the Inca ruler as child of the sun; the Delhi Sultanate and Mali through Islam. **But not only:** Aztec tribute and fear, Mongol military skill, feudal land grants. *Possible claim:* belief explained why people *should* obey, while officials and armies made sure that they *did*.
+
+> [!question] 2. Why did trade networks grow, and what did they carry?
+> As an exam prompt: *Evaluate the extent to which trade changed societies in Afro-Eurasia.*
+
+> [!answer]- An outline
+> **Causes:** Mongol peace, caravanserais, bills of exchange, compass, camel saddle, monsoon knowledge. **Effects:** Islam in West Africa and Southeast Asia, Swahili culture, Champa rice, gunpowder moving west, the Black Death.
+
+> [!question] 3. What changed, and what stayed the same?
+
+> [!answer]- An outline
+> **Changed:** more and safer long-distance trade, plague, empires in the Americas, gunpowder. **Stayed:** nearly everyone farmed, men held power, China kept its exams, the big religions stayed where they were and spread along trade routes.
+
+## When
+
+| Date | What | So what |
+|---|---|---|
+| 960 to 1279 | Song China | Champa rice, exams, paper money |
+| 1206 | Genghis Khan unites the Mongols; Delhi Sultanate begins | New rulers from the steppe |
+| 1258 | Mongols destroy Baghdad | End of the Abbasid caliphs |
+| 1271 to 1368 | Yuan China | Mongols rule, Chinese officials pushed aside |
+| 1324 | Mansa Musa's pilgrimage | Mali on the map |
+| 1325 | Tenochtitlan founded | Aztec rise |
+| 1340s | Black Death | Labor gets dear in Europe |
+| 1405 to 1433 | Zheng He's voyages | Then China turns inward |
+| 1438 | Inca expansion begins | Roads, mit'a |
 === Unit 1 Global Tapestry 1200-1450/Notes 1, How Rulers Stayed in Power
 **How to use these notes.** Don't try to memorize every king. Ask the same questions everywhere: *Why did this work here? What did it lead to?* Then answer each question before you open the line under it.
 
@@ -262,6 +350,23 @@ In Cambodia, **Angkor Wat** was built as a Hindu temple and became a Buddhist on
 
 > [!answer]- Check
 > Help: a holy ruler is hard to disobey, as with the Inca. Threaten: a faith that says all are equal, or that God's law stands **above the king**, gives people a reason to resist.
+=== Unit 1 Global Tapestry 1200-1450/Must Know Terms
+For each one, know three things: **what** it is, **why it matters**, and **what to compare it with**. They work as flashcards at your study desk.
+
+- **Civil service exam:** tests on Confucian books for government jobs in China. *Why it matters:* it made loyal officials without giving land to nobles. *Compare:* the Inca used relatives and local chiefs.
+- **Filial piety:** respect for parents and ancestors. *Why it matters:* a family that obeys the father is practice for a country that obeys the emperor.
+- **Neo-Confucianism:** Confucian ethics with Buddhist and Daoist ideas about the universe. *Why it matters:* it shows a state taking in a foreign faith and making it Chinese.
+- **Champa rice:** early-ripening rice from Vietnam. *Why it matters:* two harvests, more people, bigger cities.
+- **Caliphate:** a state led by a caliph, seen as the Prophet's successor. *Why it matters:* one ruler for faith and politics. After 1258, many sultans claimed the role.
+- **Mamluks:** enslaved soldiers who took over Egypt. *Why it matters:* they stopped the Mongols in 1260. *Compare:* the later Janissaries.
+- **Delhi Sultanate:** Muslim rulers over mostly Hindu north India. *Why it matters:* they had to live with a majority of another faith, as the Mughals would later.
+- **Jizya:** a tax on non-Muslims. *Why it matters:* whether a ruler collects it tells you how tolerant he is. *Compare:* Akbar dropped it, Aurangzeb brought it back.
+- **Sufism:** Islam through love, music and poetry. *Why it matters:* it won more converts than armies did.
+- **Bhakti:** Hindu devotion to one god, open to every caste. *Compare:* Sufism.
+- **Feudalism and manorialism:** land for soldiers' service, and protection for serfs' work. *Why it matters:* power was split among lords. *Compare:* China's was in one place.
+- **Mit'a:** work owed to the Inca state. *Why it matters:* it built an empire without money. Spain later twisted it.
+- **Chinampas:** Aztec fields built in a lake. *Why it matters:* they fed a city of about 200,000.
+- **Five pillars:** faith, prayer, giving, fasting, pilgrimage. *Careful:* the giving (zakat) is usually **2.5%** of one's savings, not 25%.
 === Unit 1 Global Tapestry 1200-1450/Practice
 Each part of a short answer is worth one point: **answer** it, **name** something specific, **explain** how.
 
@@ -365,6 +470,31 @@ The same roads carried rats, their fleas, and the **plague**. In the 1340s it ki
 
 > [!answer]- Check
 > "**Although** the Mongols destroyed cities such as Baghdad and killed millions, their longest effect was to connect Eurasia, **because** their rule made it safe for goods, ideas, and even diseases to travel from end to end."
+=== Unit 2 Networks 1200-1450/Must Know Terms
+- **Caravanserai:** a walled inn for traders and animals. *Why it matters:* safe stops made long routes possible, and mixed people and ideas.
+- **Bill of exchange:** a paper promise that a banker elsewhere will pay you. *Why it matters:* nobody has to carry gold through bandit country.
+- **Monsoon winds:** they change direction with the season. *Why it matters:* waiting for them created foreign neighborhoods in every port.
+- **Diaspora community:** settlers who keep their own culture abroad. *Examples:* Muslims in Calicut, Chinese in Malacca. *Why it matters:* they carried religion without conquest.
+- **Swahili city-states:** Kilwa, Mombasa and others in East Africa. *Why it matters:* African and Arab culture grew into something new.
+- **Malacca:** a port on the narrow strait between the Indian Ocean and China. *Why it matters:* whoever holds a chokepoint can tax everyone. Portugal noticed.
+- **Trans-Saharan trade:** gold north, salt south. *Why it matters:* it paid for Mali and brought Islam.
+- **Mansa Musa:** Mali's richest king, on pilgrimage in 1324. *Why it matters:* he tied West Africa to the Islamic world and to Europe's maps.
+- **Pax Mongolica:** a century of safety under Mongol rule. *Why it matters:* goods, inventions and germs could cross all of Eurasia.
+- **Khanates:** Yuan, Golden Horde, Ilkhanate, Chagatai. *Why it matters:* each took on the culture of the people it ruled, so the empire came apart.
+- **Black Death:** plague spread by fleas on rats along trade routes. *Why it matters:* fewer workers, higher wages, weaker serfdom.
+- **Ibn Battuta and Marco Polo:** travelers who wrote down what they saw. *Why it matters:* useful as sources. Ask what each found *strange*, since that tells you about home.
+- **Zheng He:** admiral of the Ming treasure fleets. *Why it matters:* China *could* have ruled the ocean, and chose not to.
+=== Unit 2 Networks 1200-1450/SPICE-T Chart, 1200-1450
+For each theme, one change, one continuity, and **why**. The last column is what turns a list into an argument. Cover it, and try to say it first.
+
+| Theme | Changed | Stayed | Why |
+|---|---|---|---|
+| **Social** | Serfs in western Europe gained bargaining power | Men ruled families nearly everywhere | Plague made workers rare. No one gained by changing the family. |
+| **Political** | Mongols, then new states in their place | China's exam system came back after the Yuan | Conquerors still need people who can run the taxes |
+| **Environment** | Plague killed a third or more in many places | Crops kept spreading along trade routes | The same roads carry both |
+| **Culture** | Islam reached deep into Africa and Southeast Asia | The great religions kept their home regions | Traders converted those they met, mostly in ports |
+| **Economic** | Trade got bigger, with paper money and credit | Most people were still farmers | Better tools for trade didn't change how food was grown |
+| **Technology** | Gunpowder and the compass moved west | Farming by hand and with animals | Useful in war and at sea, but not in the fields |
 === Unit 2 Networks 1200-1450/Practice
 > [!question] 1.
 > Explain ONE environmental effect of trade.
@@ -420,6 +550,43 @@ The same roads carried rats, their fleas, and the **plague**. In the 1340s it ki
 > (a) 1 point: safe trade along the Silk Roads. (b) 1 point: skilled horse archers, organized by merit. (c) 1 point: fewer workers meant higher wages, which weakened serfdom
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** for each trade route, say *what it carried and why only that*.
+=== Unit 3 Land Empires 1450-1750/Big Questions, 1450-1750
+Period 2 is Units 3 and 4. Three questions cover almost everything.
+
+> [!question] 1. How did states build and keep power?
+> As an exam prompt: *Evaluate the extent to which the ways empires strengthened and justified their rule changed from 1450 to 1750.*
+
+> [!answer]- An outline
+> **Changed:** gunpowder armies, soldiers owned by the ruler (Janissaries, ghulams), ranks earned by service (Table of Ranks, mansabdars), taxes in silver. **Stayed:** religion as a reason to rule (divine right, Mandate of Heaven, caliph), grand buildings, tribute.
+
+> [!question] 2. Why did Europe expand overseas, and what followed?
+> As an exam prompt: *Evaluate the extent to which European expansion changed the economies of East or South Asia.*
+
+> [!answer]- An outline
+> **Changed:** cartaz passes and forts, silver flowing into China, companies like the VOC and EIC. **But less than you'd think:** Asian merchants still carried most of the trade, Japan and China set the rules. *Possible claim:* before 1750, Europeans changed who *profited* from Asian trade more than how it worked.
+
+> [!question] 3. What did global trade do to people?
+> As an exam prompt: *Evaluate the extent to which contact with Europe changed Native American or West African societies.*
+
+> [!answer]- An outline
+> **Americas:** population collapse, encomienda and mit'a, casta ranks, Christianity mixed with older beliefs. **West Africa:** states like Dahomey rose on the slave trade, more women than men, new crops. **Resistance:** Pueblo Revolt, Nzinga, Maroons.
+
+## When
+
+| Date | What | So what |
+|---|---|---|
+| 1453 | Ottomans take Constantinople | Cannons beat walls |
+| 1492 | Columbus; Spain finishes the Reconquista | Two worlds meet |
+| 1498 | Da Gama reaches Calicut | Europe in the Indian Ocean |
+| 1514 | Battle of Chaldiran | Ottoman guns beat Safavid cavalry |
+| 1517 | Luther's 95 Theses | Western Christianity splits |
+| 1526 | First Battle of Panipat | Babur founds the Mughal Empire |
+| 1545, 1571 | Potosí; first Manila galleons | Silver goes global |
+| 1600, 1602 | EIC and VOC founded | Companies with armies |
+| 1603, 1630s | Tokugawa rule; Japan closes | Christians seen as a danger |
+| 1644 | Qing replace the Ming | Manchus rule China |
+| 1648 | Thirty Years' War ends | Rulers decide on religion |
+| 1756 to 1763 | Seven Years' War | Britain on top, above all in India |
 === Unit 3 Land Empires 1450-1750/Notes 1, Gunpowder and Control
 > [!question] Warm up
 > For a thousand years, the walls of Constantinople had stopped every army. In 1453 they fell in 53 days. What was new?
@@ -483,6 +650,45 @@ In Punjab, meanwhile, a new faith grew up between Hinduism and Islam: **Sikhism*
 
 > [!answer]- Check
 > "**Both** the Ottomans and the Safavids used Islam. **But** Ottoman sultans claimed to lead *all* Muslims while letting others keep their faith, **whereas** the Safavids forced conversion to Shi'ism, **because** they needed an identity to set themselves apart from their Sunni neighbors."
+=== Unit 3 Land Empires 1450-1750/Must Know Terms
+Sort these as you learn them. Every one of them answers one of three questions: *Who works for the ruler? Where does the money come from? Why should people obey?*
+
+## Who works for the ruler?
+
+- **Devshirme and Janissaries:** Christian boys taken by the Ottomans, converted, and trained as soldiers and officials. *Why it matters:* no land, no family, so no rival. *Compare:* ghulams.
+- **Ghulams:** the Safavid version, mostly from the Caucasus. *Why it matters:* the Qizilbash warriors who'd put the shah in power had grown too strong, so he needed his own men.
+- **Mansabdars:** ranked Mughal officials. *Why it matters:* the emperor gave the rank, and could take it back. They lived on the taxes of land that they *didn't own*, and were moved around.
+- **Table of Ranks:** Peter the Great's 14 steps of service, 1722. *Why it matters:* a noble had to *earn* his place by serving the state. *Compare:* China's exams.
+- **Versailles:** the palace where Louis XIV kept his nobles busy and in sight. *Why it matters:* control without killing.
+- **Court of Colonial Affairs:** the Qing office for Mongolia, Tibet and Xinjiang. *Why it matters:* different peoples were ruled in different ways, all from Beijing.
+
+## Where does the money come from?
+
+- **Tax farming:** selling the right to collect taxes (Ottomans, Safavids, France). *Why it matters:* cash at once and no clerks needed, but the buyer squeezes the peasants.
+- **Zamindars:** local landholders who collected Mughal taxes. *Why it matters:* they made a huge country governable, and could turn into rivals when the center was weak.
+- **Yasak:** fur owed to Russia by Siberian peoples. *Why it matters:* it paid for Russia's push to the Pacific.
+- **Single-whip tax:** the Ming rolled many taxes into one, paid in silver. *Why it matters:* suddenly all of China needed silver, and that pulled it from Japan and Peru.
+
+## Why should people obey?
+
+- **Divine right:** God chose the king. *Compare:* the **Mandate of Heaven**, which can be *lost* if the emperor rules badly. So it can also excuse a rebellion.
+- **Sulh-i kul:** Akbar's policy of "peace with all" faiths. *Why it matters:* no religious reason to rebel. *Compare:* Ottoman **millets**.
+- **Aurangzeb:** he brought back the jizya and fought for decades in the south. *Why it matters:* the **Maratha** revolts wore the empire out.
+- **Forced Shi'ism:** Safavid subjects had to convert. *Why it matters:* one identity at home, and lasting enemies next door.
+- **St. Petersburg:** Peter's new capital on land taken from Sweden. *Why it matters:* a port to the West, and far from the old nobles of Moscow.
+- **Taj Mahal, Süleymaniye Mosque, Shah Mosque in Isfahan, Forbidden City:** buildings that say "this ruler has heaven on his side". Know *one* well.
+
+## Battles worth a sentence
+
+- **Chaldiran, 1514:** Ottoman cannons against Safavid horsemen. *Why it matters:* it fixed the border between Sunni and Shi'a power.
+- **Panipat, 1526:** Babur's small army with guns beat a far larger one. *Why it matters:* the start of the Mughals.
+- **Great Northern War, 1700 to 1721:** Russia beat Sweden. *Why it matters:* Russia became a European power.
+
+## Faith
+
+- **95 Theses:** Luther's attack on selling forgiveness, 1517. *Why it matters:* the printing press spread it, and princes used it to break free of the pope.
+- **Jesuits:** Catholic teachers and missionaries. *Why it matters:* Christianity went global as part of the answer to Luther.
+- **Sikhism:** one God, no caste, founded by Guru Nanak in Punjab. *Why it matters:* a new religion where Hinduism and Islam met.
 === Unit 3 Land Empires 1450-1750/Practice
 > [!question] 1. Read the source
 > A Mughal court historian writes that Akbar "invited scholars of every faith to debate before him, and took daughters of Hindu kings as his wives, so that the hearts of all his subjects might be won." What's the writer's purpose?
@@ -613,6 +819,54 @@ Spain ranked everyone by ancestry: the **casta** system. At the top, those *born
 
 > [!answer]- Check
 > "Spain **continued** to demand labor in turns from Andean villages, using the Inca system's name. But it **changed** its purpose from public works, repaid with food, to **deadly silver mining** for Spanish profit."
+=== Unit 4 Ocean Empires 1450-1750/Must Know Terms
+## Getting there
+
+- **Lateen sail, caravel, astrolabe, compass:** sails that work against the wind, a small tough ship, a way to find latitude, a way to find north. *Why it matters:* most came from Asia and the Islamic world, and Europe *combined* them.
+- **Prince Henry of Portugal:** paid for voyages down Africa's coast. *Why it matters:* the state took the risk that no merchant would.
+- **Vasco da Gama:** reached Calicut by sea in 1498. *Why it matters:* pepper without the middlemen.
+- **Magellan's voyage:** the first to go around the world, 1519 to 1522. *Careful:* educated people already knew that the Earth is round. What it showed was how *big* the Pacific is, and it led Spain to the Philippines.
+- **Cortés and Pizarro:** they toppled the Aztecs and the Inca. *Why it matters:* always name the three helpers: smallpox, Native allies, steel.
+
+## Portugal and the companies
+
+- **Cartaz:** a pass that ships in the Indian Ocean had to buy from Portugal. *Why it matters:* it was a way to profit from other people's trade by force. *Continuity:* Gujarati, Omani and Swahili merchants went on trading, and often got around it.
+- **Malabar pepper:** what Portugal came for. *Why it matters:* one spice paid for an empire.
+- **VOC (Dutch East India Company):** it could make war, sign treaties and coin money. *Why it matters:* a company acting as a state. It seized the Spice Islands and settled at Batavia, in Java.
+- **Amsterdam Stock Exchange:** where you could buy and sell shares in the VOC. *Why it matters:* thousands of small savers together could pay for fleets.
+- **British East India Company:** at first a trader in cloth, and after **Plassey (1757)** the ruler of Bengal. *Why it matters:* the first step to British India.
+- **Seven Years' War:** fought in Europe, America and India at once. *Why it matters:* Britain beat France everywhere, and was left with the debt that angered its American colonies.
+
+## Spain's America
+
+- **Encomienda:** a settler's right to the labor of a village. **Hacienda:** a landed estate with workers tied by debt. *Why it matters:* the first used people and the second used land, but both kept Native people working for others.
+- **Potosí:** a mountain of silver in the Andes, worked by mit'a labor and with mercury from **Huancavelica**. *Why it matters:* it fed trade all over the world.
+- **Manila galleons:** silver to Asia, silk back to Mexico. *Careful:* Manila was **Spain's**, not Portugal's.
+- **Price revolution:** so much silver that prices in Spain soared. *Why it matters:* more money isn't more wealth. *Compare:* Tokugawa Japan spent its silver on farming and roads, and came through better.
+- **Casta system:** ranks by birth and ancestry. *Why it matters:* it kept a small group on top, and made the Creoles resentful.
+
+## Saying no
+
+- **Closed country edicts:** Tokugawa rules of the 1630s: no foreign travel, no Christians, trade only through a few ports. *Why it matters:* the shogun controlled every contact. *Compare:* the Qing later allowed Europeans only at Canton.
+- **Queen Nzinga:** she ruled Ndongo and Matamba, and used treaties, Dutch help and war against Portugal.
+- **Pueblo Revolt, 1680:** Spain was thrown out of New Mexico for 12 years, and came back more careful.
+- **Stono Rebellion, 1739:** enslaved Africans marched toward Spanish Florida, which promised freedom. *Why it matters:* the answer was even harsher slave laws.
+- **Maroons:** free villages of people who'd escaped. *Why it matters:* some in Jamaica forced Britain to sign a treaty.
+=== Unit 4 Ocean Empires 1450-1750/SPICE-T Chart, 1450-1750
+| Theme | Changed | Stayed | Why |
+|---|---|---|---|
+| **Social** | Casta ranks, slavery based on race | Nobles and landowners on top | New colonies needed a rule for who works and who commands |
+| **Political** | Gunpowder empires, companies that rule | Religion used to justify power | Cannons win land. Belief keeps it. |
+| **Environment** | Crops, animals and diseases crossed the Atlantic | Most states still lived off farming | Two worlds met after 10,000 years apart |
+| **Culture** | Protestants, Sikhs, Vodun; Christianity in the Americas | Islam and Hinduism in South Asia | Printing and missionaries spread ideas; people blended them with their own |
+| **Economic** | Silver linked every continent; joint-stock companies | Asian merchants ran most Asian trade | China wanted silver. Europeans had little else that it wanted. |
+| **Technology** | Ships and guns | Muscle, wind and water power | The steam engine was still to come |
+
+> [!question] Try it
+> Pick one row and turn it into an A C E C E paragraph.
+
+> [!answer]- Check yourself
+> Is the first sentence a *claim* ("Silver tied China to the Americas for the first time") and not a topic? Do both pieces of evidence have a name or a date? Is there a *because* after each?
 === Unit 4 Ocean Empires 1450-1750/Practice
 > [!question] 1.
 > Explain ONE economic effect of the slave trade on the *Americas*. (Underline the place!)
@@ -669,6 +923,44 @@ Spain ranked everyone by ancestry: the **casta** system. At the top, those *born
 > (a) 1 point: chattel slavery. (b) 1 point: sugar needed many workers, and Native populations had collapsed. (c) 1 point: Maroon communities of escaped people
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** follow one silver coin from Potosí to Beijing, and name everyone whose life it touches.
+=== Unit 5 Revolutions 1750-1900/Big Questions, 1750-1900
+Period 3 is Units 5 and 6.
+
+> [!question] 1. What caused the revolutions, and how much did they change?
+> As an exam prompt: *Evaluate the extent to which Enlightenment ideas caused the political revolutions of 1750 to 1900.*
+
+> [!answer]- An outline
+> **Ideas:** natural rights in the American Declaration, the Rights of Man, Haiti's constitution, Bolívar's Letter from Jamaica. **But also:** debt and taxes after the Seven Years' War, hungry Paris, the cruelty of sugar slavery, Napoleon in Spain. *Possible claim:* hardship made people angry, and ideas told them what to ask for.
+
+> [!question] 2. Why did industry begin where it did?
+> As an exam prompt: *Evaluate whether the environment was the most important cause of industrialization.*
+
+> [!answer]- An outline
+> **For:** coal, iron, rivers, an island with harbors. **Against:** others had coal too. Britain also had capital from trade, safe property, workers pushed off the land, and colonies. Think **G.R.E.A.T.**: geography, resources, entrepreneurs, agriculture, technology.
+
+> [!question] 3. How much did industry change the world?
+> As an exam prompt: *Evaluate the extent to which industrialization brought change from 1750 to 1900.*
+
+> [!answer]- An outline
+> **Changed:** cities, new classes, unions, empires in Africa and Asia, women's movements. **Didn't:** most people on Earth still farmed; the rich still ruled; forced labor lived on as indenture. Both sides make a better essay.
+
+## When
+
+| Date | What | So what |
+|---|---|---|
+| 1760s | Industry starts in Britain | Coal, steam, cloth |
+| 1776, 1789, 1791, 1810 | US, France, Haiti, Latin America | Each one lit the next |
+| 1839 to 1842 | First Opium War | China forced open |
+| 1848 | *Communist Manifesto*; Seneca Falls | Workers and women speak up |
+| 1850 to 1864 | Taiping Rebellion | Over 20 million dead |
+| 1853, 1868 | Perry in Japan; Meiji Restoration | Change or be colonized |
+| 1857 | Indian Rebellion | Britain takes direct control |
+| 1861 | Russia frees the serfs | Losing a war forces reform |
+| 1869 | Suez Canal | Europe to Asia in half the time |
+| 1871 | Germany and Italy united | The balance in Europe shifts |
+| 1884 to 1885 | Berlin Conference | Africa divided |
+| 1896 | Adwa | Ethiopia stays free |
+| 1899 to 1901 | Boxer Rebellion | China humiliated again |
 === Unit 5 Revolutions 1750-1900/Notes 1, Ideas That Broke Thrones
 > [!question] Warm up
 > For thousands of years, most people accepted that kings rule. What has to change before someone says "Why him?"
@@ -773,6 +1065,42 @@ A craftsman had worked at his own speed, at home. Now a bell ruled the day, for 
 
 > [!answer]- Check
 > "In Britain, **private owners** slowly built factories for profit, **while** in Japan the **government** built them quickly, **because** it feared being colonized by the West."
+=== Unit 5 Revolutions 1750-1900/Must Know Terms
+## Ideas
+
+- **Empiricism:** believe what you can observe and test. *Why it matters:* once people tested nature, they began to test kings and priests too.
+- **Tabula rasa:** Locke's "blank slate": nobody is born better. *Why it matters:* it takes away the reason for nobles.
+- **Social contract:** power comes from an agreement. **Hobbes:** give it to one strong ruler, or there's chaos. **Locke:** take it back if he breaks the deal. **Rousseau:** follow the general will.
+- **Coffeehouses and the *Encyclopédie*:** places and books where ideas met. *Why it matters:* ideas need a way to travel.
+- **Adam Smith:** let people trade freely, and an "invisible hand" serves everyone. *Compare:* mercantilism, where the state steers.
+- **Olympe de Gouges:** wrote the Declaration of the Rights of Woman (1791). *Why it matters:* she used the revolution's words to show whom it had left out.
+
+## Revolutions
+
+For each: long-term causes, the spark, the turning point, what changed.
+
+- **Salutary neglect:** Britain hadn't enforced its trade laws in America. *Why it matters:* the colonists thought of self-rule as a right.
+- **Three Estates:** clergy, nobles, everyone else. *Why it matters:* the third had 97% of the people and paid nearly all the taxes.
+- **Gens de couleur libres:** free people of color in Saint-Domingue, some of them rich. *Why it matters:* they first asked for *their own* equality, and that opened the door to more.
+- **Boukman, Louverture, Dessalines:** the start, the leader, the finish of Haiti's revolution. *Why it matters:* Dessalines declared independence in 1804, after Louverture had been tricked and died in a French prison.
+- **Creoles and Peninsulares:** whites born in America, and whites born in Spain. *Why it matters:* rich men shut out of the top jobs made the revolution, and kept the rest of the pyramid.
+- **Juntas:** local councils that ruled "for the king" while Napoleon held him. *Why it matters:* self-rule began as loyalty.
+- **Caudillos:** strongmen who ruled after independence. *Why it matters:* a republic on paper isn't yet a republic.
+
+## Nations
+
+- **Bismarck:** united Germany through three short wars. **Garibaldi and Cavour:** a fighter and a planner who united Italy.
+- **Balkan nationalism:** Serbs, Greeks and others broke from the Ottomans. *Why it matters:* it's the road to 1914.
+- **Zionism:** the movement for a Jewish homeland. *Why it matters:* it grew because of attacks on Jews in Europe. You'll need it in Unit 8.
+
+## Industry
+
+- **First wave:** coal, steam, iron, cloth, in Britain. **Second wave, from about 1870:** steel, electricity, oil, chemicals, in Germany, the US and Japan.
+- **Factory system:** machines and workers under one roof, each doing one small task. *Why it matters:* faster and cheaper, but the worker is easy to replace.
+- **Limited liability:** if the company fails, you lose only what you put in. *Why it matters:* people dared to invest. *Examples:* HSBC, Unilever.
+- **Evolutionary and revolutionary socialism:** change through votes and laws, or by overthrowing the owners. *Why it matters:* the first gave Britain its Labour Party, and the second gave Russia 1917.
+- **Meiji Restoration:** Japan's leaders ended the samurai class and built industry in one generation. *Compare:* the **Tanzimat** and China's **Self-Strengthening**, which wanted new weapons but not a new society.
+- **Zaibatsu:** big Japanese family companies such as Mitsubishi. *Why it matters:* the state built factories, then sold them cheaply to its friends.
 === Unit 5 Revolutions 1750-1900/Practice
 > [!question] 1.
 > Explain ONE cause of the French Revolution that the American one didn't share.
@@ -895,6 +1223,47 @@ That uses three documents, sources one of them properly, and makes *one* point.
 ## Your turn
 
 Write four sentences arguing that railways **also** brought changes that some Africans used for their own goals. *(Think: spreading news, meeting people from other regions, traveling to protest.)*
+=== Unit 6 Effects of Industry 1750-1900/Must Know Terms
+## China under pressure
+
+- **Treaty of Nanjing, 1842:** China pays, opens five ports and gives up Hong Kong. *Why it matters:* the first of the **unequal treaties**.
+- **Extraterritoriality:** foreigners in China answer only to their own courts. *Why it matters:* a country that can't judge crimes on its own soil isn't fully in charge.
+- **Taiping Rebellion, 1850 to 1864:** Hong Xiuquan said that he was Jesus's younger brother, and promised land for all. *Why it matters:* over 20 million died, and the Qing survived only with regional armies and foreign help.
+- **Self-Strengthening:** "Chinese learning for the base, Western learning for use." *Why it matters:* guns without reform weren't enough. Japan proved it by winning in 1895.
+- **Hundred Days' Reform, 1898:** the emperor tried to change schools and government. Empress Dowager **Cixi** stopped it after 103 days.
+- **Boxer Rebellion:** fighters against foreigners and Christians, 1899 to 1901. *Why it matters:* eight powers marched in, and China paid again.
+
+## Three ways to control a place
+
+| Kind | How | Example |
+|---|---|---|
+| **State-run colony** | Officials rule over the local people | British West Africa, Belgian Congo |
+| **Settler colony** | Europeans move in and take the land | Algeria, South Africa, Australia |
+| **Economic control** | The local ruler stays, but foreigners run trade | China, much of Latin America |
+
+> [!why] Why does the kind matter so much later?
+> Officials can go home. Settlers *are* home. So when independence came, settler colonies like Algeria had the bloodiest wars. Remember this for Unit 8.
+
+## Tools and excuses
+
+- **Quinine, steamboats, telegraph, Maxim gun:** staying alive, getting inland, giving orders, winning. *Why it matters:* without them, Europe had stayed on the coast for 400 years.
+- **Civilizing mission and Social Darwinism:** "we must teach them" and "the strong should rule". *Why it matters:* they let people feel good about taking.
+- **Open Door Policy:** the US asked that all powers may trade in China. *Why it matters:* everyone shares, and nobody asks China.
+
+## Resistance: always say which kind
+
+- **With weapons:** Zulu, the Indian Rebellion, **Samory Touré**, Yaa Asantewaa's **War of the Golden Stool**
+- **With faith:** the **Mahdi** in Sudan, the **Xhosa** cattle-killing, the **Ghost Dance**. The **Maji Maji** fighters in German East Africa believed that sacred water would stop bullets. *Why it matters:* faith united peoples who'd never fought together.
+- **With a new state:** the **Cherokee** wrote a constitution like the US one, to show that they were a nation. **Ethiopia** bought modern guns and won at **Adwa**.
+=== Unit 6 Effects of Industry 1750-1900/SPICE-T Chart, 1750-1900
+| Theme | Changed | Stayed | Why |
+|---|---|---|---|
+| **Social** | Working and middle classes; slavery and serfdom ended | Women had few rights; forced labor went on as indenture | Machines changed who earned money, but owners still wanted cheap workers |
+| **Political** | Republics, nation-states, empires in Africa and Asia | A small group held most power | Rights were written for "man", and read narrowly |
+| **Environment** | Coal smoke, crowded cities, one-crop colonies | Most people still farmed | Industry reached only a part of the world |
+| **Culture** | Nationalism, liberalism, science | Religion as a source of hope and revolt | New ideas for the educated, older ones for those who suffered |
+| **Economic** | Factories, free trade, stock companies | Colonies sold raw goods and bought finished ones | The pattern of 1700, now with steam |
+| **Technology** | Steam, railways, telegraph, electricity | Uneven: rich countries first | Machines need capital, and capital was in a few places |
 === Unit 6 Effects of Industry 1750-1900/Practice
 > [!question] 1.
 > Explain ONE way that technology made imperialism possible.
@@ -950,6 +1319,44 @@ Write four sentences arguing that railways **also** brought changes that some Af
 > (a) 1 point: demand for raw materials. (b) 1 point: dependence on one crop. (c) 1 point: Ethiopia used modern weapons and diplomacy at Adwa, while the Xhosa turned to prophecy
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** make one long arrow: coal → factories → raw materials → colonies → resistance. Explain each arrow.
+=== Unit 7 Global Conflict 1900-Now/Big Questions, 1900 to Now
+Period 4 is Units 7, 8 and 9.
+
+> [!question] 1. What caused the century's great conflicts, and what did they change?
+> Think about: *How did World War I and the Russian Revolution change who held power? How did dictators rise between the wars?*
+
+> [!answer]- An outline
+> **Causes:** alliances and nationalism in 1914; Versailles, the Depression and appeasement by 1939. **Changes:** four empires gone, mandates, total war, genocide, two superpowers, the UN.
+
+> [!question] 2. What caused the Cold War, and what did it do to the rest of the world?
+> Think about: *Did the West or the USSR do more to start it? Why did China's communists survive and the USSR's not? How did colonies become free?*
+
+> [!answer]- An outline
+> **Causes:** Eastern Europe after Yalta, the bomb, Truman and Marshall. **Effects:** NATO and the Warsaw Pact, proxy wars, aid and coups in new states. **China or USSR:** Deng freed the economy but not politics; Gorbachev loosened both, and lost control.
+
+> [!question] 3. How much did globalization change life?
+> As an exam prompt: *Evaluate the extent to which science and technology brought change after 1900.*
+
+> [!answer]- An outline
+> **Changed:** antibiotics, Green Revolution, containers, internet, birth control. **Stayed:** gaps between rich and poor countries; raw goods for finished ones. **Pushback:** Seattle 1999, religious movements, climate protest.
+
+## When
+
+| Date | What | So what |
+|---|---|---|
+| 1905 | Japan beats Russia | An Asian power defeats a European one |
+| 1910, 1911, 1917 | Mexico, China, Russia | Old rulers fall |
+| 1914 to 1918 | World War I | |
+| 1929 | Depression | Democracies shaken |
+| 1933 | Hitler takes power | |
+| 1937 | Japan invades China | World War II begins in Asia |
+| 1945 | War ends; UN; Yalta | |
+| 1947 to 1949 | India free; Israel; NATO; Communist China | Two years that shaped the rest |
+| 1955 | Bandung | A third way |
+| 1956, 1962 | Suez; Cuba | Old empires weak, new ones dangerous |
+| 1979 | Iran's revolution; USSR invades Afghanistan | |
+| 1989, 1991 | Berlin Wall; end of the USSR | |
+| 2001 | September 11 | |
 === Unit 7 Global Conflict 1900-Now/Notes 1, World War I
 > [!question] Warm up
 > One man is shot in Sarajevo. Five weeks later, all of Europe is at war. How can one murder do that?
@@ -1028,6 +1435,41 @@ In this war, civilians weren't only hit by accident. They were the **target**: L
 
 > [!answer]- Check
 > "Mass unemployment made people lose faith in democratic governments, *so* leaders like Hitler, who promised jobs and national pride, gained millions of votes."
+=== Unit 7 Global Conflict 1900-Now/Must Know Terms
+## World War I
+
+- **Blank check:** Germany promised Austria its full support in July 1914. *Why it matters:* a small ally could now start a big war.
+- **Triple Alliance and Triple Entente:** Germany, Austria, Italy; and France, Russia, Britain. *Careful:* Italy stayed out in 1914, and then joined the *other* side.
+- **Command economy:** the government tells factories what to make. *Why it matters:* states learned that they could run everything, and some never stopped.
+- **ANZAC, Gurkhas, tirailleurs:** soldiers from Australia and New Zealand, Nepal, and French Africa. *Why it matters:* colonies paid in blood, and wanted something back. **Gallipoli** became part of Australia's idea of itself.
+
+## Old orders fall
+
+For each, sort it into long-term causes, spark, turning point, results.
+
+- **Russia, 1917:** February ended the tsar, October brought Lenin. *Why it matters:* the first communist state.
+- **Mexico, 1910:** against Porfirio Díaz, who'd given land and oil to a few and to foreigners. **Madero** began it, and **Huerta** betrayed and killed *Madero*. **Zapata** wanted land for the villages. *Why it matters:* the constitution of 1917 promised land reform and workers' rights.
+- **China, 1911:** the Qing fell, and **Sun Yat-sen** became president, but **Yuan Shikai** had the army. Then warlords. *Why it matters:* the **May Fourth Movement (1919)**, against Versailles, led some to nationalism (**KMT**) and some to Marx (**CCP**).
+- **Atatürk:** he built Turkey out of the Ottoman ruins: no caliph, a new alphabet, votes for women. *Compare:* Meiji Japan.
+
+## Between the wars
+
+- **War guilt clause:** Germany had to accept the blame. **Weimar:** the democracy that signed it, and was hated for it.
+- **Mandates:** Iraq, Palestine, Syria, Lebanon and others under British or French "guidance". *Why it matters:* colonies by another name.
+- **Corporatism:** fascism's economy: owners keep their firms, but the state decides. *Compare:* the USSR, where the state *owns* them.
+- **Enabling Act, 1933:** after the Reichstag fire, parliament gave Hitler its own power. *Why it matters:* a democracy voted itself out of existence.
+- **Nuremberg Laws, 1935; Kristallnacht, 1938:** first Jews lost their rights, then their shops and synagogues burned. *Why it matters:* the steps that led to murder.
+- **Five-Year Plans, collectivization, kulaks:** Stalin forced industry and took the farms. *Why it matters:* steel mills, and millions starved.
+- **Great Purge and gulag:** Stalin killed or jailed anyone who might oppose him, even old comrades.
+
+## World War II
+
+- **Lebensraum:** "living space" that Germany would take in the east. *Why it matters:* it explains why Hitler invaded the USSR.
+- **Nazi-Soviet Pact, 1939:** two enemies agreed to split Poland. *Why it matters:* it freed Hitler to start the war.
+- **Manchukuo and Vichy France:** puppet states. *Why it matters:* conquest with a local face.
+- **Nanjing, 1937:** Japanese soldiers murdered up to 300,000 people by many estimates.
+- **Stalingrad:** the turning point in the east. **D-Day:** the second front in the west.
+- **Firebombing and atomic bombs:** Dresden, Tokyo, Hiroshima, Nagasaki. *Why it matters:* civilians were the target, on both sides.
 === Unit 7 Global Conflict 1900-Now/Practice
 > [!question] 1.
 > Explain ONE continuity between the two world wars.
@@ -1132,6 +1574,60 @@ And many people moved to the country that had ruled them: Algerians to France, S
 
 > [!answer]- Check
 > "India's was largely **negotiated** after mass nonviolent protest, **while** Algeria's took an eight-year war, **because** about a million French settlers owned land there and refused to leave."
+=== Unit 8 Cold War and Decolonization/Must Know Terms
+## Who started it?
+
+- **Yalta, 1945:** Stalin promised free elections in Poland. They never came. *The West's view:* he broke his word. *The Soviet view:* he'd been invaded twice through Poland.
+- **Containment, Truman Doctrine, Marshall Plan:** hold the line, with arms and with money. *The Soviet view:* they're buying allies on our doorstep.
+- **Berlin blockade and airlift, 1948 to 1949:** Stalin closed the roads, and the West flew in food for nearly a year. *Why it matters:* no shot was fired, and Germany was split in two.
+- **NATO and the Warsaw Pact:** an attack on one is an attack on all, on each side.
+
+> [!question] Try it
+> *Which side did more to cause the Cold War?* One claim, two pieces of evidence.
+
+> [!answer]- Check
+> For example: "The **USSR** did more, because it set up communist governments in Poland and Hungary against its own promise at Yalta, and cut off Berlin." Or: "**Both** were driven by fear, because each side's defense looked like an attack to the other." The second needs evidence from each.
+
+## China's road
+
+- **Long March, 1934 to 1935:** the communists fled 9000 km. *Why it matters:* it made Mao their leader, and a legend.
+- **Great Leap Forward:** communes and backyard furnaces, 1958 to 1962. *Why it matters:* the worst famine in history.
+- **Cultural Revolution:** Mao set young **Red Guards** on teachers and officials, to win back power. *Compare:* Stalin's Purge.
+- **"Women hold up half the sky":** communist states brought women into jobs and schools, by order from above. *Compare:* Western feminism pushed from below. In both, women still did the housework.
+- **Deng's reforms:** farmers may sell what's left over; **special economic zones** like Shenzhen. *Why it matters:* a free market without free votes.
+
+## How colonies became free
+
+- **Satyagraha:** Gandhi's "holding on to truth": break unjust laws openly, and don't hit back. **Salt March, 1930.**
+- **Muslim League and Jinnah:** they feared Hindu rule, and won Pakistan. **Nehru** led India.
+- **Ho Chi Minh and Dien Bien Phu, 1954:** France is beaten. Vietnam is divided, and the US steps in.
+- **FLN:** the fighters for Algeria's freedom.
+- **Congo:** independent in 1960. **Lumumba** was murdered within months, with foreign help. **Mobutu** ruled for 32 years with American support. *Why it matters:* the Cold War could choose your dictator for you.
+- **Indira Gandhi** in India and **Sirimavo Bandaranaike** in Sri Lanka, the world's first woman prime minister: strong states that ran the economy, and deepened conflict with Sikhs and Tamils.
+- **Sukarno:** leader of Indonesia and host of Bandung. *Careful:* his successor **Suharto** was a different man, and close to the US.
+
+## The Middle East
+
+- **Sykes-Picot, 1916:** a secret deal between Britain and France to divide Ottoman lands. *Why it matters:* they'd promised the same land to the Arabs.
+- **Balfour Declaration, 1917:** Britain supports a Jewish homeland in Palestine. *Why it matters:* a third promise about the same place.
+- **Pan-Arabism:** Nasser's dream of one Arab nation. **Suez, 1956:** he took the canal, and Britain and France had to back down. *Why it matters:* everyone could see that their time was over.
+=== Unit 8 Cold War and Decolonization/Compare the Paths to Freedom
+The exam loves this comparison. The last column is the reason, and the reason earns the points.
+
+| Place | How | Why that way |
+|---|---|---|
+| **Ghana, 1957** | Strikes, votes, talks | Few settlers; Britain was ready to go |
+| **India, 1947** | Mass nonviolence, then Partition | Britain broke; Congress strong; Muslims feared being a minority |
+| **Algeria, 1962** | Eight-year war | A million settlers who wouldn't leave |
+| **Vietnam, 1954 and 1975** | War against France, then the US | The Cold War turned a fight for freedom into a front line |
+| **Congo, 1960** | Quick handover, then chaos | Belgium had trained almost no one, and wanted the mines |
+| **South Africa, 1994** | Protest, boycotts, talks | The rulers were settlers too, but strikes and sanctions made apartheid too costly |
+
+> [!question] Try it
+> *Compare independence in India and Vietnam.* Write the **A** and the first **C** and **E**.
+
+> [!answer]- Check
+> **A:** "Both used nationalism to unite their people, **but** India won mostly by nonviolence and Vietnam by war." **C:** "In 1930 Gandhi led thousands to the sea to make salt, against British law." **E:** "Because Britain needed India's cooperation to rule it, refusing to cooperate was a real weapon, **whereas** France was ready to fight to stay in Vietnam."
 === Unit 8 Cold War and Decolonization/Practice
 > [!question] 1.
 > Why did leaders like Nasser join the Non-Aligned Movement?
@@ -1249,6 +1745,44 @@ K-pop, reggae, Bollywood, the World Cup. You can hear the same song in Lagos and
 
 > [!answer]- Check
 > "Wealthier regions still buy **raw materials** from poorer ones and sell finished goods, as with sugar in 1700 and cobalt or coffee now."
+=== Unit 9 Globalization 1900-Now/Must Know Terms
+## Science
+
+- **Norman Borlaug:** the scientist whose wheat began the **Green Revolution**. *Why it matters:* hunger fell, and small farmers often lost out.
+- **Antibiotics and vaccines:** penicillin; smallpox gone by 1980. *Why it matters:* the main reason why populations soared.
+- **The pill, 1960:** women decide when to have children. *Why it matters:* longer schooling, new careers, smaller families.
+- **Container ship:** one box from factory to shop. *Why it matters:* it moved the world's factories.
+- **Megacities:** over ten million people, mostly in Asia and Africa. *Why it matters:* people leave farms faster than cities can build pipes.
+
+## Money
+
+- **Bretton Woods, 1944:** the deal that set up the **IMF** and **World Bank**. *Why it matters:* loans came with conditions: sell state companies, cut spending. Some countries grew, and others called it a new empire.
+- **WTO, NAFTA, EU:** agreements to lower tariffs. *Why it matters:* cheaper goods, and jobs that move.
+- **Export processing zone:** an area with low taxes and few rules, for foreign factories. *Examples:* Shenzhen, the maquiladoras of Mexico.
+- **Knowledge economy:** rich countries sell design, software and finance, while others make the things.
+
+## Resisting globalization
+
+- **OPEC, 1960:** oil states acting together. **1973:** they cut off supply, and prices went up fourfold. *Why it matters:* former colonies had power over the rich.
+- **Iranian Revolution, 1979:** against the shah, who was modern, brutal and backed by the US. **Khomeini** built a state led by clerics. *Why it matters:* it showed that religion could beat a Western-style ruler.
+- **Muslim Brotherhood, 1928:** an Egyptian movement that wanted a society based on Islam. *Careful:* **Islamism** is a political idea with many forms, most of them not violent. **Al-Qaeda** is a terrorist group that most Muslims reject.
+- **September 11 and the war on terror:** wars in Afghanistan and Iraq. *Why it matters:* a small group, using planes and the internet, changed world politics.
+- **Arab Spring, 2011:** protests spread by phone brought down rulers in Tunisia, Egypt and Libya. In Syria, they led to a long war and millions of refugees.
+- **Hindutva:** the idea that India is a Hindu nation. *Why it matters:* religious nationalism isn't only found in one religion.
+
+## Environment
+
+- **Paris Agreement, 2015:** nearly all countries promise to limit warming. *Why it matters:* the first deal for rich *and* poor, but nobody can force them.
+- **Greta Thunberg:** a school strike in 2018 that became a world movement. *Compare:* **Wangari Maathai's** trees in Kenya.
+=== Unit 9 Globalization 1900-Now/SPICE-T Chart, 1900 to Now
+| Theme | Changed | Stayed | Why |
+|---|---|---|---|
+| **Social** | Women's votes, jobs and rights; end of apartheid | Racism, and gaps in pay | Laws can change in a day. Habits take generations. |
+| **Political** | Empires ended; about 190 states | Strong countries still steer weak ones | A flag brings a vote at the UN, not wealth |
+| **Environment** | Warming, population from under 2 to over 8 billion | Dependence on farming and water | Fossil fuels made growth cheap |
+| **Culture** | One world of music, film and sport | Religion and nation still matter, sometimes more | When everything mixes, people hold on to what's theirs |
+| **Economic** | World supply chains, free markets | Poor regions export raw goods | Factories went where wages were low, but not everywhere |
+| **Technology** | Nuclear power, computers, internet | Not everyone has it | It follows money |
 === Unit 9 Globalization 1900-Now/Practice
 > [!question] 1.
 > Explain ONE way that the Green Revolution helped and ONE way that it harmed.
