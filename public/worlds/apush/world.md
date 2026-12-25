@@ -1,3 +1,224 @@
+=== The Exam/How the Exam Works Now
+Checked against the College Board's page for the **May 2027** exam (Friday, May 7). It's fully digital, typed in the Bluebook app.
+
+| Part | | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 55, in sets of 3 or 4 | 55 min | **40%** |
+| Short answer | **3, all required** | 40 min | **20%** |
+| DBQ | 7 documents, 1754 to 1980 | 60 min (15 reading) | **25%** |
+| Long essay | **One prompt, required** | 40 min | **15%** |
+
+> **What changed:** older books say you choose between short answers 3 and 4, and between three long essays. **Not anymore.** All three short answers are required, and there's one broad long-essay prompt covering about half the course. You pick which developments *inside* it to write about.
+
+## The short answers
+
+1. A historian's text (or two)
+2. A primary text
+3. An image, map or chart
+
+Each has a, b and c, one point each. **No thesis.** Two or three sentences for each part, labeled.
+
+**A.C.E.: Answer** the question, **Cite** something specific, **Explain** how it proves it.
+
+> *"One effect was the growth of cities [A]. Chicago went from 300,000 people in 1870 to over a million by 1890 [C], because factories and railroads drew workers from farms and from Europe [E]."*
+
+## Multiple choice
+
+1. Read the **source line** first: who, when
+2. Ask *what period, what theme?*
+3. Wrong answers are often **true but from the wrong time**
+=== The Exam/Writing the DBQ
+![[dbq.svg|You can earn five or six without anything fancy]]
+
+## The first 15 minutes
+
+1. Read the prompt **twice**. Underline the dates and the skill (*evaluate the extent*).
+2. Write down everything you know, before the documents tempt you
+3. For each document: **five words on what it says**, and which side it helps
+4. Group into two or three. Those groups are your paragraphs.
+5. Write the thesis
+
+![[essay.svg|The same shape works for the long essay]]
+
+## Thesis formula
+
+**"Although [other side], [claim] because [reason 1] and [reason 2]."**
+
+> **No point:** "There were many changes in America in this period."
+>
+> **Point:** "Although many Americans kept supporting New Deal programs, ideas about government shifted toward conservatism from 1960 to 1980, because of anger at the Great Society's costs and distrust after Vietnam."
+
+## Using a document
+
+Not a quote. **Say what it says, then why it matters.**
+
+> "In Document 3, a steelworker complains that welfare 'pays people not to work.' **This shows** that even union members, once loyal Democrats, had begun to resent federal spending."
+
+## Sourcing (HIPP) for two or more
+
+**H**istorical situation, **I**ntended audience, **P**oint of view, **P**urpose. Pick **one**, then say *why it matters to your argument*:
+
+> "**Because** he was speaking to business owners, whose money he needed, he stressed low taxes, **which shows** how far conservatives depended on their support."
+
+## Outside evidence
+
+One specific thing that's in **no** document, *explained*, not just dropped in.
+
+## Complexity: more reachable than people think
+
+The Chief Reader says too many skip it. Ways to earn it: explain **both** change and continuity; use **all seven** documents well; source **four**; connect to another period and *explain* it. A single sentence at the end isn't enough.
+=== The Exam/Long Essay, Mistakes and Channels
+## Long essay: 6 points
+
+Thesis 1, context 1, evidence 2 (two specific pieces, used to support), reasoning 1, complexity 1.
+
+**Plan for five minutes.** Two body paragraphs, two named pieces of evidence in each.
+
+The three types, and their words:
+
+| Type | Say |
+|---|---|
+| **Causation** | led to, resulted in, the most important cause |
+| **Comparison** | whereas, both, unlike |
+| **Continuity and change** | remained, shifted, before and after |
+
+## What the 2025 graders kept seeing
+
+- **Wrong time period.** Evidence from outside the dates earns nothing.
+- **Vague.** "Reforms helped the poor." *Which one? Who? When?*
+- **Populists and Progressives** swapped
+- Events instead of the **policy** that responded to them
+- Doing things *to* a group when asked what the group *did*
+- Context that's one sentence, or not connected to the thesis
+
+## Six weeks
+
+| Week | Periods | Write |
+|---|---|---|
+| 1 | 1 to 3 | 3 short answers |
+| 2 | 4 and 5 | 1 long essay |
+| 3 | 6 and 7 | 1 DBQ, untimed |
+| 4 | 8 and 9 | 1 DBQ, timed |
+| 5 | Weakest two | 1 of each, timed |
+| 6 | All | A full practice exam |
+
+[Past questions with real student answers](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Reading a top-scoring essay is worth ten videos.
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic, plus how to write each essay. Start here. |
+| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter |
+| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | Detailed, with humor |
+| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | Overviews |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Official review |
+
+Check a video's date. Anything before 2026 may describe the old essay choices.
+=== The Exam/Mixed Practice Test
+Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
+
+1. Which best explains the shift from indentured servants to enslaved Africans in the Chesapeake after 1676?
+   a) the end of tobacco farming
+   b) planters' fear of rebellion by freed servants, and fewer English migrants
+   c) the invention of the cotton gin
+   d) a law banning servitude
+
+2. The end of "salutary neglect" after 1763 was mainly a result of
+   a) French demands
+   b) the Navigation Acts being cancelled
+   c) the Declaration of Independence
+   d) Britain's war debt
+
+3. Shays' Rebellion and the Whiskey Rebellion differed most in
+   a) the use of enslaved soldiers
+   b) their location near the sea
+   c) how strongly the national government could respond
+   d) being about slavery
+
+4. The Second Great Awakening most directly encouraged
+   a) Indian removal
+   b) the end of tariffs
+   c) the Federalist Party
+   d) reform movements such as abolition and temperance
+
+5. The Kansas-Nebraska Act angered many northerners because it
+   a) ended the Fugitive Slave Act
+   b) opened land to slavery where the Missouri Compromise had banned it
+   c) banned slavery in the West
+   d) admitted California
+
+6. Sharecropping in the postwar South most often led to
+   a) quick industrial growth
+   b) higher cotton prices
+   c) long-term debt and dependence
+   d) land ownership for freed people
+
+7. The Populists of the 1890s wanted
+   a) an end to farming subsidies
+   b) free coinage of silver and government control of railroads
+   c) Prohibition only
+   d) a stricter gold standard
+
+8. Muckrakers such as Upton Sinclair helped bring about
+   a) the Sherman Act
+   b) Social Security
+   c) the Dawes Act
+   d) the Pure Food and Drug Act
+
+9. The most lasting effect of the New Deal was
+   a) a larger federal role in the economy and people's welfare
+   b) equal pay for women
+   c) the end of the two-party system
+   d) ending unemployment by 1937
+
+10. The policy of containment is best shown by
+    a) the Neutrality Acts
+    b) the Fourteen Points
+    c) the Marshall Plan
+    d) the Open Door notes
+
+11. The Voting Rights Act of 1965 followed most directly from
+    a) the marches at Selma
+    b) Freedom Summer in 1955
+    c) *Plessy v. Ferguson*
+    d) the Montgomery bus boycott
+
+12. The rise of the conservative movement in the 1970s was helped by
+    a) stagflation and distrust of government
+    b) the New Deal coalition growing
+    c) the success of the Great Society
+    d) the end of the Cold War
+
+## Answers
+
+1. **b.** Bacon's Rebellion. The cotton gin came in 1793.
+2. **d.**
+3. **c.** Under the Articles Congress could do little. Under the Constitution Washington sent an army.
+4. **d.**
+5. **b.** Popular sovereignty replaced the 36°30′ line.
+6. **c.**
+7. **b.**
+8. **d.** 1906.
+9. **a.** Unemployment was still about 14% in 1937.
+10. **c.** Aid to stop communism from spreading in Europe.
+11. **a.** March 1965. (b) has the wrong date: it was 1964.
+12. **a.**
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [The able doctor, or America swallowing the bitter draught (NYPL Hades-](https://commons.wikimedia.org/wiki/File:The_able_doctor%2C_or_America_swallowing_the_bitter_draught_%28NYPL_Hades-248165-425086%29_%28cropped%29.jpg) | Scan by NYPL | Public domain |
+| [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
+| [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
+| [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
+| [Civil rights march on Washington, D.C. from Lincoln (cropped)](https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg) | This photograph was made by Rowland Scherman at the March on Washingto | Public domain |
+| [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
+| [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
+| [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Contact 1491-1607/Before and After Columbus
 ![[periods.svg|Spend your time where the points are: periods 3 to 8]]
 
@@ -702,224 +923,3 @@ The long essay covers about half the course, so know a few stories from beginnin
 > "Reagan called government 'the problem', yet he left Social Security in place, just as Jefferson had attacked Hamilton's bank and then let it stand. In both cases, a program that people had come to rely on outlived the ideas against it."
 
 Connect **two periods**, say *how* they're alike, and carry it through your argument. That's one honest way to the complexity point.
-=== Unit Review The Exam/How the Exam Works Now
-Checked against the College Board's page for the **May 2027** exam (Friday, May 7). It's fully digital, typed in the Bluebook app.
-
-| Part | | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 55, in sets of 3 or 4 | 55 min | **40%** |
-| Short answer | **3, all required** | 40 min | **20%** |
-| DBQ | 7 documents, 1754 to 1980 | 60 min (15 reading) | **25%** |
-| Long essay | **One prompt, required** | 40 min | **15%** |
-
-> **What changed:** older books say you choose between short answers 3 and 4, and between three long essays. **Not anymore.** All three short answers are required, and there's one broad long-essay prompt covering about half the course. You pick which developments *inside* it to write about.
-
-## The short answers
-
-1. A historian's text (or two)
-2. A primary text
-3. An image, map or chart
-
-Each has a, b and c, one point each. **No thesis.** Two or three sentences for each part, labeled.
-
-**A.C.E.: Answer** the question, **Cite** something specific, **Explain** how it proves it.
-
-> *"One effect was the growth of cities [A]. Chicago went from 300,000 people in 1870 to over a million by 1890 [C], because factories and railroads drew workers from farms and from Europe [E]."*
-
-## Multiple choice
-
-1. Read the **source line** first: who, when
-2. Ask *what period, what theme?*
-3. Wrong answers are often **true but from the wrong time**
-=== Unit Review The Exam/Writing the DBQ
-![[dbq.svg|You can earn five or six without anything fancy]]
-
-## The first 15 minutes
-
-1. Read the prompt **twice**. Underline the dates and the skill (*evaluate the extent*).
-2. Write down everything you know, before the documents tempt you
-3. For each document: **five words on what it says**, and which side it helps
-4. Group into two or three. Those groups are your paragraphs.
-5. Write the thesis
-
-![[essay.svg|The same shape works for the long essay]]
-
-## Thesis formula
-
-**"Although [other side], [claim] because [reason 1] and [reason 2]."**
-
-> **No point:** "There were many changes in America in this period."
->
-> **Point:** "Although many Americans kept supporting New Deal programs, ideas about government shifted toward conservatism from 1960 to 1980, because of anger at the Great Society's costs and distrust after Vietnam."
-
-## Using a document
-
-Not a quote. **Say what it says, then why it matters.**
-
-> "In Document 3, a steelworker complains that welfare 'pays people not to work.' **This shows** that even union members, once loyal Democrats, had begun to resent federal spending."
-
-## Sourcing (HIPP) for two or more
-
-**H**istorical situation, **I**ntended audience, **P**oint of view, **P**urpose. Pick **one**, then say *why it matters to your argument*:
-
-> "**Because** he was speaking to business owners, whose money he needed, he stressed low taxes, **which shows** how far conservatives depended on their support."
-
-## Outside evidence
-
-One specific thing that's in **no** document, *explained*, not just dropped in.
-
-## Complexity: more reachable than people think
-
-The Chief Reader says too many skip it. Ways to earn it: explain **both** change and continuity; use **all seven** documents well; source **four**; connect to another period and *explain* it. A single sentence at the end isn't enough.
-=== Unit Review The Exam/Long Essay, Mistakes and Channels
-## Long essay: 6 points
-
-Thesis 1, context 1, evidence 2 (two specific pieces, used to support), reasoning 1, complexity 1.
-
-**Plan for five minutes.** Two body paragraphs, two named pieces of evidence in each.
-
-The three types, and their words:
-
-| Type | Say |
-|---|---|
-| **Causation** | led to, resulted in, the most important cause |
-| **Comparison** | whereas, both, unlike |
-| **Continuity and change** | remained, shifted, before and after |
-
-## What the 2025 graders kept seeing
-
-- **Wrong time period.** Evidence from outside the dates earns nothing.
-- **Vague.** "Reforms helped the poor." *Which one? Who? When?*
-- **Populists and Progressives** swapped
-- Events instead of the **policy** that responded to them
-- Doing things *to* a group when asked what the group *did*
-- Context that's one sentence, or not connected to the thesis
-
-## Six weeks
-
-| Week | Periods | Write |
-|---|---|---|
-| 1 | 1 to 3 | 3 short answers |
-| 2 | 4 and 5 | 1 long essay |
-| 3 | 6 and 7 | 1 DBQ, untimed |
-| 4 | 8 and 9 | 1 DBQ, timed |
-| 5 | Weakest two | 1 of each, timed |
-| 6 | All | A full practice exam |
-
-[Past questions with real student answers](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Reading a top-scoring essay is worth ten videos.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic, plus how to write each essay. Start here. |
-| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter |
-| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | Detailed, with humor |
-| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | Overviews |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Official review |
-
-Check a video's date. Anything before 2026 may describe the old essay choices.
-=== Unit Review The Exam/Mixed Practice Test
-Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
-
-1. Which best explains the shift from indentured servants to enslaved Africans in the Chesapeake after 1676?
-   a) the end of tobacco farming
-   b) planters' fear of rebellion by freed servants, and fewer English migrants
-   c) the invention of the cotton gin
-   d) a law banning servitude
-
-2. The end of "salutary neglect" after 1763 was mainly a result of
-   a) French demands
-   b) the Navigation Acts being cancelled
-   c) the Declaration of Independence
-   d) Britain's war debt
-
-3. Shays' Rebellion and the Whiskey Rebellion differed most in
-   a) the use of enslaved soldiers
-   b) their location near the sea
-   c) how strongly the national government could respond
-   d) being about slavery
-
-4. The Second Great Awakening most directly encouraged
-   a) Indian removal
-   b) the end of tariffs
-   c) the Federalist Party
-   d) reform movements such as abolition and temperance
-
-5. The Kansas-Nebraska Act angered many northerners because it
-   a) ended the Fugitive Slave Act
-   b) opened land to slavery where the Missouri Compromise had banned it
-   c) banned slavery in the West
-   d) admitted California
-
-6. Sharecropping in the postwar South most often led to
-   a) quick industrial growth
-   b) higher cotton prices
-   c) long-term debt and dependence
-   d) land ownership for freed people
-
-7. The Populists of the 1890s wanted
-   a) an end to farming subsidies
-   b) free coinage of silver and government control of railroads
-   c) Prohibition only
-   d) a stricter gold standard
-
-8. Muckrakers such as Upton Sinclair helped bring about
-   a) the Sherman Act
-   b) Social Security
-   c) the Dawes Act
-   d) the Pure Food and Drug Act
-
-9. The most lasting effect of the New Deal was
-   a) a larger federal role in the economy and people's welfare
-   b) equal pay for women
-   c) the end of the two-party system
-   d) ending unemployment by 1937
-
-10. The policy of containment is best shown by
-    a) the Neutrality Acts
-    b) the Fourteen Points
-    c) the Marshall Plan
-    d) the Open Door notes
-
-11. The Voting Rights Act of 1965 followed most directly from
-    a) the marches at Selma
-    b) Freedom Summer in 1955
-    c) *Plessy v. Ferguson*
-    d) the Montgomery bus boycott
-
-12. The rise of the conservative movement in the 1970s was helped by
-    a) stagflation and distrust of government
-    b) the New Deal coalition growing
-    c) the success of the Great Society
-    d) the end of the Cold War
-
-## Answers
-
-1. **b.** Bacon's Rebellion. The cotton gin came in 1793.
-2. **d.**
-3. **c.** Under the Articles Congress could do little. Under the Constitution Washington sent an army.
-4. **d.**
-5. **b.** Popular sovereignty replaced the 36°30′ line.
-6. **c.**
-7. **b.**
-8. **d.** 1906.
-9. **a.** Unemployment was still about 14% in 1937.
-10. **c.** Aid to stop communism from spreading in Europe.
-11. **a.** March 1965. (b) has the wrong date: it was 1964.
-12. **a.**
-=== Unit Review The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [The able doctor, or America swallowing the bitter draught (NYPL Hades-](https://commons.wikimedia.org/wiki/File:The_able_doctor%2C_or_America_swallowing_the_bitter_draught_%28NYPL_Hades-248165-425086%29_%28cropped%29.jpg) | Scan by NYPL | Public domain |
-| [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
-| [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
-| [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
-| [Civil rights march on Washington, D.C. from Lincoln (cropped)](https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg) | This photograph was made by Rowland Scherman at the March on Washingto | Public domain |
-| [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
-| [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
-| [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

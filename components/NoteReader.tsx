@@ -297,6 +297,8 @@ const READER_CSS = `
   .callout-mistake > .callout-title, .callout-warning > .callout-title { color: #9d3027; }
   .callout-tip, .callout-key { border-color: #3f8a46; background: rgba(63, 138, 70, 0.1); }
   .callout-tip > .callout-title, .callout-key > .callout-title { color: #2f6b35; }
+  .callout-why { border-color: #c98a1b; background: rgba(217, 154, 27, 0.11); }
+  .callout-why > .callout-title { color: #8a5a0a; }
   details.callout { padding: 0; border-style: dashed; background: none; }
   details.callout > :not(summary) { margin-left: 12px; margin-right: 12px; }
   details.callout > :last-child:not(summary) { margin-bottom: 9px; }

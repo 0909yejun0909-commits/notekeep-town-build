@@ -1,3 +1,186 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Monday, May 3). The times and the number of questions are new this year, so older books are out of date.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 42 | **85 min** | 50% |
+| Free response | 4 | **95 min** | 50% |
+
+A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response.
+
+## How much each unit counts
+
+| Unit | Share of the multiple choice |
+|---|---|
+| 1 Kinematics | 10 to 15% |
+| 2 Forces | 20 to 25% |
+| 3 Energy | 15 to 25% |
+| 4 Momentum | 10 to 20% |
+| 5 Torque, 6 Rotating, 7 Oscillations | 10 to 15% each |
+
+## The four free-response questions
+
+| Type | What you do |
+|---|---|
+| **Mathematical routines** | Derive with symbols and calculus, then calculate |
+| **Translation between representations** | Draw a diagram, derive, sketch a graph, and check that they agree |
+| **Experimental design** | Plan an experiment, then graph data and use the line |
+| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
+
+## Five habits that earn points
+
+1. **Start each derivation with a law**: $\sum F = ma$, or $K_{1} + U_{1} = K_{2} + U_{2}$. It often earns a point by itself.
+2. Write the **differential equation** even if you can't solve it
+3. Show the **limits** on your integrals
+4. Finish using **only the letters you were given**
+5. Check the extremes: what if the angle is 0? What if one mass is huge?
+=== The Exam/The Lab Question
+You'll plan an experiment and work with data. The trick is nearly always the same: **get a straight line**.
+
+> [!key] Make it straight
+> 1. Write the law
+> 2. Rearrange it to look like $y =$ (slope)$x + b$
+> 3. Say what you plot on each axis
+> 4. Say what the *slope* means
+
+**Example 1 (worked).** Find $g$ from a pendulum. You measure $T$ for several $L$.
+
+$T = 2\pi\sqrt{\frac{L}{g}}$, so $T^{2} = \left(\frac{4\pi^{2}}{g}\right)L$. Plot **$T^{2}$ against $L$**. The slope is $\frac{4\pi^{2}}{g}$, so **$g = 4\pi^{2}$/slope**.
+
+> [!question] Example 2
+> A block slides from rest down a ramp of length $d$, taking time $t$. What do you plot to get a?
+
+> [!answer]- Check
+> $d = \frac{1}{2}at^{2}$: plot **$d$ against $t^{2}$**, slope $\frac{1}{2}a$.
+
+> [!question] Example 3
+> A falling coffee filter reaches terminal speed $v$ for different masses. How could you tell $F = bv$ from $F = cv^{2}$?
+
+> [!answer]- Check
+> At terminal speed, $mg$ equals the drag. Plot **m against $v$** and **m against $v^{2}$**. Whichever is straight is right.
+
+> [!question] Example 4
+> How would you measure a wheel's rotational inertia with a string and a hanging mass?
+
+> [!answer]- Check
+> Let the mass m fall a height $h$ from rest and time it: $a = \frac{2h}{t^{2}}$. Then $T = m(g - a)$, and $TR = I\left(\frac{a}{R}\right)$, so **$I = \frac{m(g - a)R^{2}}{a}$**. Repeat with other masses.
+
+## Plan it so a stranger could do it
+
+- What you measure, **with which tool**
+- What you change, and what you keep the same
+- **Several values, and several tries of each**
+- One way to make the error smaller, and *why* it helps
+
+## Drawing the line
+
+A best-fit line goes *through the middle* of the points, not from the first to the last. For the slope, use two spots **on the line**, far apart, and not data points. Give units.
+=== The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Acceleration, three ways:** $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}} = v\left(\frac{dv}{dx}\right)$
+- **Work by a changing force:** $W = \int F\,dx$
+- **Force from potential energy:** $F = -\frac{dU}{dx}$
+- **Impulse:** $J = \int F\,dt = \Delta p$
+- **Center of mass of a solid:** $x_{\text{cm}} = \frac{1}{M}\int x\,dm$
+- **Rotational inertia of a solid:** $I = \int r^{2}\,dm$
+- **Parallel axis theorem:** $I = I_{\text{cm}} + Md^{2}$
+- **Newton's second law for turning:** $\sum\tau= I\alpha$
+- **Angular momentum of a particle:** $L = mvr \sin\theta$
+- **Torque and angular momentum:** $\tau= \frac{dL}{dt}$
+- **Rolling without slipping:** $v = R\omega$
+- **Simple harmonic motion:** $\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$
+- **Period of a spring:** $T = 2\pi\sqrt{\frac{m}{k}}$
+- **Period of a simple pendulum:** $T = 2\pi\sqrt{\frac{L}{g}}$
+- **Period of a physical pendulum:** $T = 2\pi\sqrt{\frac{I}{Mgd}}$
+- **Terminal speed when drag is $bv$:** $v_{\text{T}} = \frac{mg}{b}$
+- **Speed in a circular orbit:** $v = \sqrt{\frac{GM}{r}}$
+- **Escape speed:** $v = \sqrt{\frac{2GM}{R}}$
+- **Energy in a circular orbit:** $E = -\frac{GMm}{2r}$
+- **Stable equilibrium:** $\frac{dU}{dx} = 0$ and $\frac{d^{2}U}{dx^{2}} > 0$
+
+## Watch
+
+| Channel | Good for |
+|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Mechanics) | Short, clear, made for this exam |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of worked problems |
+| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Real university lectures, with demonstrations |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Review by AP teachers |
+
+Pause before they solve it, and try first.
+=== The Exam/Mixed Practice Test
+Ten questions, 20 minutes. Do each on paper, then open it.
+
+> [!question] 1.
+> $v(t) = 3t^{2} - 12$. When is the object's speed smallest, for $t \ge0$?
+
+> [!answer]- Check
+> When $v = 0$: **$t = 2$ s**. (Unit 1)
+
+> [!question] 2.
+> A 2 kg block on a smooth floor feels $F = 8 - 2x$ (in $N$), starting from rest at $x = 0$. Where does it stop again?
+
+> [!answer]- Check
+> The work must add to 0: $8x - x^{2} = 0 \to$ **$x = 8$ m**. (Unit 3)
+
+> [!question] 3.
+> A ball falls with drag $bv$. What's its acceleration when it's at half its terminal speed?
+
+> [!answer]- Check
+> $ma = mg - b\left(\frac{mg}{2b}\right) \to$ **$\frac{g}{2}$**. (Unit 2)
+
+> [!question] 4.
+> A 1 kg cart at 4 m/s hits a 3 kg cart at rest, elastically. Find both velocities.
+
+> [!answer]- Check
+> $4 = v_{1} + 3v_{2}$ and $v_{2} - v_{1} = 4 \to$ **$-2$ m/s and $+2$ m/s**. (Unit 4)
+
+> [!question] 5.
+> Where should you hit a rod (pivoted at one end) to give it the greatest $\alpha$?
+
+> [!answer]- Check
+> **At the free end, at a right angle**: the longest arm. (Unit 5)
+
+> [!question] 6.
+> A disk and a hoop roll up the same hill, starting at the same speed. Which goes higher?
+
+> [!answer]- Check
+> **The hoop.** At the same $v$, it has more kinetic energy per kilogram. (Unit 6)
+
+> [!question] 7.
+> A planet's orbit takes it from $r$ to $3r$ from its star. By what factor does its kinetic energy change?
+
+> [!answer]- Check
+> $v$ is 3 times smaller, so $K$ is **9 times smaller**. (Unit 6)
+
+> [!question] 8.
+> $U(x) = \frac{1}{2}kx^{2}$ + mgx. Where is the equilibrium?
+
+> [!answer]- Check
+> $kx + mg = 0 \to$ **$x = -\frac{mg}{k}$**. (Units 3 and 7)
+
+> [!question] 9.
+> A spring is cut in half. What happens to $k$, and to the period with the same mass?
+
+> [!answer]- Check
+> $k$ **doubles**, since each half stretches half as much. $T$ is **$\sqrt{2}$ times shorter**. (Unit 7)
+
+> [!question] 10.
+> A rocket has thrust $F$ and mass $m(t) = m_{0}$ − ct, far from any planet. Find $v(t)$, starting from rest.
+
+> [!answer]- Check
+> $dv = F\,dt$/($m_{0}$ − ct) $\to$ **$v = \frac{F}{c} \ln$[$m_{0}$/($m_{0}$ − ct)]**. (Units 1 and 2)
+
+**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Kinematics/Notes 1, Motion with Calculus
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. We use $g = 10$ m/s² to keep the numbers simple, and so may you on the exam.
 
@@ -1343,186 +1526,3 @@ A mass on a spring: $F = -kx$, so $m\left(\frac{d^{2}x}{dt^{2}}\right) = -kx$.
 > (c) 1 point: $\omega= 10$ rad/s. 1 point: **$x = 0.20 \sin(10t)$**
 
 **11 or 12:** you've finished the course. Go to the exam review. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice getting to "$\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$". Everything else follows from that line.
-=== Unit Review The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Monday, May 3). The times and the number of questions are new this year, so older books are out of date.
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 42 | **85 min** | 50% |
-| Free response | 4 | **95 min** | 50% |
-
-A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response.
-
-## How much each unit counts
-
-| Unit | Share of the multiple choice |
-|---|---|
-| 1 Kinematics | 10 to 15% |
-| 2 Forces | 20 to 25% |
-| 3 Energy | 15 to 25% |
-| 4 Momentum | 10 to 20% |
-| 5 Torque, 6 Rotating, 7 Oscillations | 10 to 15% each |
-
-## The four free-response questions
-
-| Type | What you do |
-|---|---|
-| **Mathematical routines** | Derive with symbols and calculus, then calculate |
-| **Translation between representations** | Draw a diagram, derive, sketch a graph, and check that they agree |
-| **Experimental design** | Plan an experiment, then graph data and use the line |
-| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
-
-## Five habits that earn points
-
-1. **Start each derivation with a law**: $\sum F = ma$, or $K_{1} + U_{1} = K_{2} + U_{2}$. It often earns a point by itself.
-2. Write the **differential equation** even if you can't solve it
-3. Show the **limits** on your integrals
-4. Finish using **only the letters you were given**
-5. Check the extremes: what if the angle is 0? What if one mass is huge?
-=== Unit Review The Exam/The Lab Question
-You'll plan an experiment and work with data. The trick is nearly always the same: **get a straight line**.
-
-> [!key] Make it straight
-> 1. Write the law
-> 2. Rearrange it to look like $y =$ (slope)$x + b$
-> 3. Say what you plot on each axis
-> 4. Say what the *slope* means
-
-**Example 1 (worked).** Find $g$ from a pendulum. You measure $T$ for several $L$.
-
-$T = 2\pi\sqrt{\frac{L}{g}}$, so $T^{2} = \left(\frac{4\pi^{2}}{g}\right)L$. Plot **$T^{2}$ against $L$**. The slope is $\frac{4\pi^{2}}{g}$, so **$g = 4\pi^{2}$/slope**.
-
-> [!question] Example 2
-> A block slides from rest down a ramp of length $d$, taking time $t$. What do you plot to get a?
-
-> [!answer]- Check
-> $d = \frac{1}{2}at^{2}$: plot **$d$ against $t^{2}$**, slope $\frac{1}{2}a$.
-
-> [!question] Example 3
-> A falling coffee filter reaches terminal speed $v$ for different masses. How could you tell $F = bv$ from $F = cv^{2}$?
-
-> [!answer]- Check
-> At terminal speed, $mg$ equals the drag. Plot **m against $v$** and **m against $v^{2}$**. Whichever is straight is right.
-
-> [!question] Example 4
-> How would you measure a wheel's rotational inertia with a string and a hanging mass?
-
-> [!answer]- Check
-> Let the mass m fall a height $h$ from rest and time it: $a = \frac{2h}{t^{2}}$. Then $T = m(g - a)$, and $TR = I\left(\frac{a}{R}\right)$, so **$I = \frac{m(g - a)R^{2}}{a}$**. Repeat with other masses.
-
-## Plan it so a stranger could do it
-
-- What you measure, **with which tool**
-- What you change, and what you keep the same
-- **Several values, and several tries of each**
-- One way to make the error smaller, and *why* it helps
-
-## Drawing the line
-
-A best-fit line goes *through the middle* of the points, not from the first to the last. For the slope, use two spots **on the line**, far apart, and not data points. Give units.
-=== Unit Review The Exam/Quick Cards
-Cover the right side and say it aloud. These also work as flashcards.
-
-- **Acceleration, three ways:** $a = \frac{dv}{dt} = \frac{d^{2}x}{dt^{2}} = v\left(\frac{dv}{dx}\right)$
-- **Work by a changing force:** $W = \int F\,dx$
-- **Force from potential energy:** $F = -\frac{dU}{dx}$
-- **Impulse:** $J = \int F\,dt = \Delta p$
-- **Center of mass of a solid:** $x_{\text{cm}} = \frac{1}{M}\int x\,dm$
-- **Rotational inertia of a solid:** $I = \int r^{2}\,dm$
-- **Parallel axis theorem:** $I = I_{\text{cm}} + Md^{2}$
-- **Newton's second law for turning:** $\sum\tau= I\alpha$
-- **Angular momentum of a particle:** $L = mvr \sin\theta$
-- **Torque and angular momentum:** $\tau= \frac{dL}{dt}$
-- **Rolling without slipping:** $v = R\omega$
-- **Simple harmonic motion:** $\frac{d^{2}x}{dt^{2}} = -\omega^{2}x$
-- **Period of a spring:** $T = 2\pi\sqrt{\frac{m}{k}}$
-- **Period of a simple pendulum:** $T = 2\pi\sqrt{\frac{L}{g}}$
-- **Period of a physical pendulum:** $T = 2\pi\sqrt{\frac{I}{Mgd}}$
-- **Terminal speed when drag is $bv$:** $v_{\text{T}} = \frac{mg}{b}$
-- **Speed in a circular orbit:** $v = \sqrt{\frac{GM}{r}}$
-- **Escape speed:** $v = \sqrt{\frac{2GM}{R}}$
-- **Energy in a circular orbit:** $E = -\frac{GMm}{2r}$
-- **Stable equilibrium:** $\frac{dU}{dx} = 0$ and $\frac{d^{2}U}{dx^{2}} > 0$
-
-## Watch
-
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Mechanics) | Short, clear, made for this exam |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of worked problems |
-| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Real university lectures, with demonstrations |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Review by AP teachers |
-
-Pause before they solve it, and try first.
-=== Unit Review The Exam/Mixed Practice Test
-Ten questions, 20 minutes. Do each on paper, then open it.
-
-> [!question] 1.
-> $v(t) = 3t^{2} - 12$. When is the object's speed smallest, for $t \ge0$?
-
-> [!answer]- Check
-> When $v = 0$: **$t = 2$ s**. (Unit 1)
-
-> [!question] 2.
-> A 2 kg block on a smooth floor feels $F = 8 - 2x$ (in $N$), starting from rest at $x = 0$. Where does it stop again?
-
-> [!answer]- Check
-> The work must add to 0: $8x - x^{2} = 0 \to$ **$x = 8$ m**. (Unit 3)
-
-> [!question] 3.
-> A ball falls with drag $bv$. What's its acceleration when it's at half its terminal speed?
-
-> [!answer]- Check
-> $ma = mg - b\left(\frac{mg}{2b}\right) \to$ **$\frac{g}{2}$**. (Unit 2)
-
-> [!question] 4.
-> A 1 kg cart at 4 m/s hits a 3 kg cart at rest, elastically. Find both velocities.
-
-> [!answer]- Check
-> $4 = v_{1} + 3v_{2}$ and $v_{2} - v_{1} = 4 \to$ **$-2$ m/s and $+2$ m/s**. (Unit 4)
-
-> [!question] 5.
-> Where should you hit a rod (pivoted at one end) to give it the greatest $\alpha$?
-
-> [!answer]- Check
-> **At the free end, at a right angle**: the longest arm. (Unit 5)
-
-> [!question] 6.
-> A disk and a hoop roll up the same hill, starting at the same speed. Which goes higher?
-
-> [!answer]- Check
-> **The hoop.** At the same $v$, it has more kinetic energy per kilogram. (Unit 6)
-
-> [!question] 7.
-> A planet's orbit takes it from $r$ to $3r$ from its star. By what factor does its kinetic energy change?
-
-> [!answer]- Check
-> $v$ is 3 times smaller, so $K$ is **9 times smaller**. (Unit 6)
-
-> [!question] 8.
-> $U(x) = \frac{1}{2}kx^{2}$ + mgx. Where is the equilibrium?
-
-> [!answer]- Check
-> $kx + mg = 0 \to$ **$x = -\frac{mg}{k}$**. (Units 3 and 7)
-
-> [!question] 9.
-> A spring is cut in half. What happens to $k$, and to the period with the same mass?
-
-> [!answer]- Check
-> $k$ **doubles**, since each half stretches half as much. $T$ is **$\sqrt{2}$ times shorter**. (Unit 7)
-
-> [!question] 10.
-> A rocket has thrust $F$ and mass $m(t) = m_{0}$ − ct, far from any planet. Find $v(t)$, starting from rest.
-
-> [!answer]- Check
-> $dv = F\,dt$/($m_{0}$ − ct) $\to$ **$v = \frac{F}{c} \ln$[$m_{0}$/($m_{0}$ − ct)]**. (Units 1 and 2)
-
-**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
-=== Unit Review The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

@@ -1,3 +1,189 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Thursday, May 6).
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 60 | 90 min | 50% |
+| Free response | **3 long** (10 points each), **4 short** (4 points each) | 105 min | 50% |
+
+Calculators are allowed throughout, and you get a periodic table and formula sheet. Multiple choice is in the Bluebook app. You handwrite the free response in a booklet.
+
+## Timing
+
+- **Multiple choice:** 90 seconds each. Never stay past two minutes.
+- **Long questions:** about 23 minutes each. **Short:** about 9.
+- Read all seven first. Start with the one you like most.
+
+## Showing work
+
+- Write the formula, put in numbers **with units**, then the answer
+- **Significant figures** are checked, usually on one question. When in doubt, three.
+- Use an earlier wrong answer correctly, and you still get the later points
+- Label parts: $(a)(i)$, (a)(ii)
+
+## The shape of a good explanation
+
+**Claim $\to$ evidence $\to$ reason, about particles.**
+
+> "Compound Y has the higher boiling point (**claim**). It has 74 electrons and X has 58 (**evidence**). More electrons make the cloud more polarizable, so dispersion forces between molecules are stronger and take more energy to overcome (**reason**)."
+
+Two or three sentences. Stop when you've answered. Extra wrong statements can cancel a right one.
+=== The Exam/What Loses Points
+Straight from the College Board's report on the 2025 exam.
+
+| They wrote | Problem |
+|---|---|
+| "It has a higher molar mass, so stronger forces" | Say **more electrons, more polarizable** |
+| "Boiling breaks the bonds" | It overcomes forces **between** molecules |
+| "Mg is $+2$ and Na is $+1$" and stopped | Finish: *so by Coulomb's law it attracts water more strongly* |
+| "Less disorder" | Name the particles and their **states** |
+| $q =$ (0.1 g)$(4.18)(\Delta T)$ | Use the mass of the **whole solution** |
+| $K = \frac{1}{K_{b}}$ | $K_{a} =$ **$K_{w}$**/$K_{b}$ |
+| pKa read at the equivalence point | Read it at **half-way** |
+| "sp³" for C in $\mathrm{H_{2}CO}$ | Count **groups**, not pairs: sp² |
+| T in °C, or $R = 8.314$ with atm | Kelvin, and 0.08206 for gases |
+| $\mathrm{Al\,(s) \to Al^{3+}\,(aq)}$ | Show the electrons: **+ $\mathrm{3e^{-}}$** |
+| Two answers, "tetrahedral pyramidal" | Give **one** |
+| Described only compound X | "Compare" needs **both** |
+
+## Lab questions
+
+Know these tools and why you'd choose them:
+
+| Tool | For |
+|---|---|
+| Volumetric flask | One exact volume of solution |
+| Volumetric pipet | Moving one exact volume |
+| Burette | Measuring a volume you don't know beforehand |
+| Graduated cylinder | Roughly |
+| Beaker | Holding, never measuring |
+
+**For any error question:** which measurement's wrong $\to$ which way $\to$ follow it through the formula to the answer.
+=== The Exam/Six Weeks and Channels
+| Week | Topics | Every day |
+|---|---|---|
+| 1 | Units 1 and 2 | 5 mole problems, 3 Lewis structures |
+| 2 | Units 3 and 4 | 1 "explain the boiling point", 1 net ionic |
+| 3 | Units 5 and 6 | 1 rate table, 1 calorimetry |
+| 4 | Unit 7 and first half of 8 | 1 ICE table |
+| 5 | Buffers, titrations, Unit 9 | 1 titration curve, 1 cell |
+| 6 | Mixed | Two full practice exams, graded with the rubric |
+
+Units 3 and 8 are among the biggest parts of the exam. Give them extra.
+
+Real questions with scoring guides: [AP Central](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions).
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Jeremy Krug, AP Chemistry](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam |
+| [Bozeman Science, AP Chemistry](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute concept videos |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one type |
+| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The clearest start if you're lost |
+| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | Quick overviews |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Official review |
+
+A free textbook: [OpenStax Chemistry 2e](https://openstax.org/details/books/chemistry-2e). Free experiments on screen: [PhET](https://phet.colorado.edu/).
+=== The Exam/Mixed Practice Test
+Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the end.
+
+1. Which has the smallest radius?
+   a) $\mathrm{Mg^{2+}}$
+   b) $\mathrm{F^{-}}$
+   c) $\mathrm{Na^{+}}$
+   d) $\mathrm{O^{2-}}$
+
+2. The first four ionization energies of an element are 738, 1451, 7733 and 10,540 kJ/mol. It's in group
+   a) 13
+   b) 14
+   c) 2
+   d) 1
+
+3. The bond angle in $\mathrm{NF_{3}}$ is closest to
+   a) 102°
+   b) 90°
+   c) 180°
+   d) 120°
+
+4. Which has the highest boiling point?
+   a) $\mathrm{CH_{4}}$
+   b) $\mathrm{CH_{3}OH}$
+   c) $\mathrm{CH_{3}F}$
+   d) $\mathrm{CH_{3}CH_{3}}$
+
+5. A rigid flask of gas is heated from 27°C to 327°C. The pressure
+   a) goes up 12 times
+   b) stays the same
+   c) goes up by 300 atm
+   d) doubles
+
+6. The net ionic equation for HF(aq) with NaOH(aq) is
+   a) $\mathrm{HF + NaOH \to NaF + H_{2}O}$
+   b) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$
+   c) $\mathrm{Na^{+} + F^{-} \to NaF}$
+   d) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
+
+7. For $\mathrm{A \to}$ products, a plot of $\ln[A]$ against time is a straight line. After three half-lives, the fraction left is
+   a) $\frac{1}{8}$
+   b) 0
+   c) $\frac{1}{3}$
+   d) $\frac{1}{6}$
+
+8. $\mathrm{N_{2}O_{4}\,(g)}$ ⇄ $\mathrm{2NO_{2}\,(g)}$ is endothermic. Which change increases K?
+   a) a catalyst
+   b) a bigger container
+   c) raising the temperature
+   d) adding $\mathrm{N_{2}O_{4}}$
+
+9. A buffer contains equal moles of HA and $\mathrm{A^{-}}$, pKa 4.2. After a little strong acid is added, the pH is
+   a) slightly above 4.2
+   b) slightly below 4.2
+   c) 7.0
+   d) exactly 4.2
+
+10. Which salt makes a basic solution?
+    a) $\mathrm{KNO_{3}}$
+    b) $\mathrm{NH_{4}Cl}$
+    c) $\mathrm{NaCH_{3}COO}$
+    d) NaCl
+
+11. A reaction has $\Delta H > 0$ and $\Delta S > 0$. It's thermodynamically favorable
+    a) always
+    b) never
+    c) only at low temperature
+    d) only at high temperature
+
+12. In a cell, $\mathrm{Ag^{+}}$/Ag ($+0.80$ V) and $\mathrm{Fe^{2+}}$/Fe ($-0.44$ V). While it runs
+    a) the Ag electrode loses mass
+    b) $\mathrm{Fe^{2+}}$ is reduced
+    c) electrons flow from Ag to Fe
+    d) the voltage starts at 1.24 V under standard conditions
+
+## Answers
+
+1. **a.** All have 10 electrons. Mg has the most protons of these.
+2. **$c$.** The jump is after the second.
+3. **a.** Four groups with one lone pair: under 109.5°.
+4. **$b$.** Hydrogen bonds: H attached to O. In $\mathrm{CH_{3}F}$ the H's are on carbon.
+5. **$d$.** 300 K to 600 K.
+6. **$b$.** HF is weak, so keep it whole.
+7. **a.** $\left(\frac{1}{2}\right)^{3}$.
+8. **$c$.** Only temperature changes K. (b) shifts it but leaves K alone.
+9. **$b$.** Some $\mathrm{A^{-}}$ becomes HA, so the ratio drops a bit.
+10. **$c$.** Acetate comes from a weak acid and takes $\mathrm{H^{+}}$ from water.
+11. **$d$.** $-T\Delta S$ must outweigh ΔH.
+12. **$d$.** $0.80 - (-0.44) = 1.24$. Fe is the anode and loses mass, and electrons go from Fe to Ag.
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Coloured flames of methanol solutions of metal salts and compounds](https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg) | Hegelrast | CC BY-SA 4.0 |
+| [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
+| [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Atoms/Moles and Isotopes
 ## The mole map
 
@@ -832,189 +1018,3 @@ Uses electricity to force an unfavorable reaction. **$q =$ It**, then divide by 
 4. $K = 1$. What's ΔG°?
 
 **Answers:** 1. **1.06 V**, nickel. 2. $-50 + 29.8 =$ **$-20.2$, yes**; $-50 + 60 =$ **$+10$, no**. 3. **Positive**. 4. **$0$**.
-=== Unit Review The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Thursday, May 6).
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 60 | 90 min | 50% |
-| Free response | **3 long** (10 points each), **4 short** (4 points each) | 105 min | 50% |
-
-Calculators are allowed throughout, and you get a periodic table and formula sheet. Multiple choice is in the Bluebook app. You handwrite the free response in a booklet.
-
-## Timing
-
-- **Multiple choice:** 90 seconds each. Never stay past two minutes.
-- **Long questions:** about 23 minutes each. **Short:** about 9.
-- Read all seven first. Start with the one you like most.
-
-## Showing work
-
-- Write the formula, put in numbers **with units**, then the answer
-- **Significant figures** are checked, usually on one question. When in doubt, three.
-- Use an earlier wrong answer correctly, and you still get the later points
-- Label parts: $(a)(i)$, (a)(ii)
-
-## The shape of a good explanation
-
-**Claim $\to$ evidence $\to$ reason, about particles.**
-
-> "Compound Y has the higher boiling point (**claim**). It has 74 electrons and X has 58 (**evidence**). More electrons make the cloud more polarizable, so dispersion forces between molecules are stronger and take more energy to overcome (**reason**)."
-
-Two or three sentences. Stop when you've answered. Extra wrong statements can cancel a right one.
-=== Unit Review The Exam/What Loses Points
-Straight from the College Board's report on the 2025 exam.
-
-| They wrote | Problem |
-|---|---|
-| "It has a higher molar mass, so stronger forces" | Say **more electrons, more polarizable** |
-| "Boiling breaks the bonds" | It overcomes forces **between** molecules |
-| "Mg is $+2$ and Na is $+1$" and stopped | Finish: *so by Coulomb's law it attracts water more strongly* |
-| "Less disorder" | Name the particles and their **states** |
-| $q =$ (0.1 g)$(4.18)(\Delta T)$ | Use the mass of the **whole solution** |
-| $K = \frac{1}{K_{b}}$ | $K_{a} =$ **$K_{w}$**/$K_{b}$ |
-| pKa read at the equivalence point | Read it at **half-way** |
-| "sp³" for C in $\mathrm{H_{2}CO}$ | Count **groups**, not pairs: sp² |
-| T in °C, or $R = 8.314$ with atm | Kelvin, and 0.08206 for gases |
-| $\mathrm{Al\,(s) \to Al^{3+}\,(aq)}$ | Show the electrons: **+ $\mathrm{3e^{-}}$** |
-| Two answers, "tetrahedral pyramidal" | Give **one** |
-| Described only compound X | "Compare" needs **both** |
-
-## Lab questions
-
-Know these tools and why you'd choose them:
-
-| Tool | For |
-|---|---|
-| Volumetric flask | One exact volume of solution |
-| Volumetric pipet | Moving one exact volume |
-| Burette | Measuring a volume you don't know beforehand |
-| Graduated cylinder | Roughly |
-| Beaker | Holding, never measuring |
-
-**For any error question:** which measurement's wrong $\to$ which way $\to$ follow it through the formula to the answer.
-=== Unit Review The Exam/Six Weeks and Channels
-| Week | Topics | Every day |
-|---|---|---|
-| 1 | Units 1 and 2 | 5 mole problems, 3 Lewis structures |
-| 2 | Units 3 and 4 | 1 "explain the boiling point", 1 net ionic |
-| 3 | Units 5 and 6 | 1 rate table, 1 calorimetry |
-| 4 | Unit 7 and first half of 8 | 1 ICE table |
-| 5 | Buffers, titrations, Unit 9 | 1 titration curve, 1 cell |
-| 6 | Mixed | Two full practice exams, graded with the rubric |
-
-Units 3 and 8 are among the biggest parts of the exam. Give them extra.
-
-Real questions with scoring guides: [AP Central](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions).
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Jeremy Krug, AP Chemistry](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam |
-| [Bozeman Science, AP Chemistry](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute concept videos |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one type |
-| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The clearest start if you're lost |
-| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | Quick overviews |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Official review |
-
-A free textbook: [OpenStax Chemistry 2e](https://openstax.org/details/books/chemistry-2e). Free experiments on screen: [PhET](https://phet.colorado.edu/).
-=== Unit Review The Exam/Mixed Practice Test
-Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the end.
-
-1. Which has the smallest radius?
-   a) $\mathrm{Mg^{2+}}$
-   b) $\mathrm{F^{-}}$
-   c) $\mathrm{Na^{+}}$
-   d) $\mathrm{O^{2-}}$
-
-2. The first four ionization energies of an element are 738, 1451, 7733 and 10,540 kJ/mol. It's in group
-   a) 13
-   b) 14
-   c) 2
-   d) 1
-
-3. The bond angle in $\mathrm{NF_{3}}$ is closest to
-   a) 102°
-   b) 90°
-   c) 180°
-   d) 120°
-
-4. Which has the highest boiling point?
-   a) $\mathrm{CH_{4}}$
-   b) $\mathrm{CH_{3}OH}$
-   c) $\mathrm{CH_{3}F}$
-   d) $\mathrm{CH_{3}CH_{3}}$
-
-5. A rigid flask of gas is heated from 27°C to 327°C. The pressure
-   a) goes up 12 times
-   b) stays the same
-   c) goes up by 300 atm
-   d) doubles
-
-6. The net ionic equation for HF(aq) with NaOH(aq) is
-   a) $\mathrm{HF + NaOH \to NaF + H_{2}O}$
-   b) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$
-   c) $\mathrm{Na^{+} + F^{-} \to NaF}$
-   d) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
-
-7. For $\mathrm{A \to}$ products, a plot of $\ln[A]$ against time is a straight line. After three half-lives, the fraction left is
-   a) $\frac{1}{8}$
-   b) 0
-   c) $\frac{1}{3}$
-   d) $\frac{1}{6}$
-
-8. $\mathrm{N_{2}O_{4}\,(g)}$ ⇄ $\mathrm{2NO_{2}\,(g)}$ is endothermic. Which change increases K?
-   a) a catalyst
-   b) a bigger container
-   c) raising the temperature
-   d) adding $\mathrm{N_{2}O_{4}}$
-
-9. A buffer contains equal moles of HA and $\mathrm{A^{-}}$, pKa 4.2. After a little strong acid is added, the pH is
-   a) slightly above 4.2
-   b) slightly below 4.2
-   c) 7.0
-   d) exactly 4.2
-
-10. Which salt makes a basic solution?
-    a) $\mathrm{KNO_{3}}$
-    b) $\mathrm{NH_{4}Cl}$
-    c) $\mathrm{NaCH_{3}COO}$
-    d) NaCl
-
-11. A reaction has $\Delta H > 0$ and $\Delta S > 0$. It's thermodynamically favorable
-    a) always
-    b) never
-    c) only at low temperature
-    d) only at high temperature
-
-12. In a cell, $\mathrm{Ag^{+}}$/Ag ($+0.80$ V) and $\mathrm{Fe^{2+}}$/Fe ($-0.44$ V). While it runs
-    a) the Ag electrode loses mass
-    b) $\mathrm{Fe^{2+}}$ is reduced
-    c) electrons flow from Ag to Fe
-    d) the voltage starts at 1.24 V under standard conditions
-
-## Answers
-
-1. **a.** All have 10 electrons. Mg has the most protons of these.
-2. **$c$.** The jump is after the second.
-3. **a.** Four groups with one lone pair: under 109.5°.
-4. **$b$.** Hydrogen bonds: H attached to O. In $\mathrm{CH_{3}F}$ the H's are on carbon.
-5. **$d$.** 300 K to 600 K.
-6. **$b$.** HF is weak, so keep it whole.
-7. **a.** $\left(\frac{1}{2}\right)^{3}$.
-8. **$c$.** Only temperature changes K. (b) shifts it but leaves K alone.
-9. **$b$.** Some $\mathrm{A^{-}}$ becomes HA, so the ratio drops a bit.
-10. **$c$.** Acetate comes from a weak acid and takes $\mathrm{H^{+}}$ from water.
-11. **$d$.** $-T\Delta S$ must outweigh ΔH.
-12. **$d$.** $0.80 - (-0.44) = 1.24$. Fe is the anode and loses mass, and electrons go from Fe to Ag.
-=== Unit Review The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Coloured flames of methanol solutions of metal salts and compounds](https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg) | Hegelrast | CC BY-SA 4.0 |
-| [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
-| [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

@@ -89,7 +89,9 @@ for (const preset of PRESETS) {
     units.forEach((id, n) => {
       const look = lookOf(preset, n);
       assert.ok(availableWallColors(look.material, look.variant).includes(look.wall), `${id} walls`);
-      assert.match(id, new RegExp(`/Unit (${n + 1} |Review)`));
+      // A course opens with its exam, so you know what the units are for.
+      if (preset.group === 'course') assert.match(id, n === 0 ? /\/The Exam$/ : new RegExp(`/Unit ${n} `));
+      else assert.match(id, new RegExp(`/Unit ${n + 1} `));
     });
     for (const name of picturesOf(files).values()) assert.ok(existsSync(new URL(`../../public/worlds/${preset.id}/${name}`, import.meta.url)), `no picture ${name}`);
     const resolve = makeLinkResolver(paths);

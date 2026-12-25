@@ -1,3 +1,193 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Tuesday, May 4). Fully digital, in the Bluebook app.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 55 | 80 min | 50% |
+| Free response | 4 | 100 min | 50% |
+
+## The four free responses
+
+| | Type | Points | Time |
+|---|---|---|---|
+| 1 | **Concept application:** a news-like scenario | 3 | 20 min |
+| 2 | **Quantitative analysis:** a chart | 4 | 20 min |
+| 3 | **SCOTUS comparison:** a new case and a required one | 4 | 20 min |
+| 4 | **Argument essay** | 6 | 40 min |
+
+Numbers 1 to 3 need no introduction and no thesis. Label a, b, c, and **use the words from the question**.
+
+## 1. Concept application
+
+Link **everything** back to the scenario. "Partisanship means..." is a definition. "**Because** most Democrats supported *this bill* and Republicans opposed it, partisanship made reaching 60 votes unlikely" is an answer.
+
+## 2. Quantitative
+
+- (a) Read a number, exactly
+- (b) Describe a **trend** with a direction: "concern **increased** overall between 1997 and 2015, with a dip around 2010". One point isn't a trend.
+- (c), (d) Connect it to politics, naming the actor, the action, and the direction
+
+## 3. SCOTUS comparison
+
+- (a) **One** clause or amendment both share
+- (b) Facts and ruling of the **required** case, *then* why the new one came out the same or different (2 points)
+- (c) How it connects to a bigger principle, or what people could do in response
+=== The Exam/The Argument Essay
+| Point | How |
+|---|---|
+| **Claim** (1) | Answer it, with reasons |
+| **Evidence** (3) | **Two** pieces, relevant and accurate. At least one from a **listed document**. Must *support the claim*. |
+| **Reasoning** (1) | Explain *how or why* the evidence proves it |
+| **Other view** (1) | Name one, **and answer it** |
+
+## Example
+
+> *Does the expanded power of the presidency help or harm American democracy? Use one of: Constitution, Federalist 51, Federalist 70.*
+>
+> **Claim:** "Although a strong president can act fast in a crisis, expanded presidential power harms democracy, **because** it weakens the checks that prevent tyranny **and** moves lawmaking away from the people's representatives."
+>
+> **Evidence 1:** "In **Federalist 51**, Madison says 'ambition must be made to counteract ambition.'" **Reasoning:** "Each branch is supposed to block the others. When presidents act through executive orders and Congress doesn't respond, that ambition meets no resistance, and one person controls policy."
+>
+> **Evidence 2:** "Presidents have sent troops into combat without a declaration of war, even though **Article I** gives that power to Congress." **Reasoning:** "Voters choose representatives to make that decision. When it's skipped, the most serious choice a country can make isn't debated in public."
+>
+> **Other view:** "Some would point to **Federalist 70**, where Hamilton argues that a single, energetic executive is easier to hold responsible. **However**, responsibility depends on information, and actions taken in secret can't be judged by voters."
+
+## What lost points in 2025
+
+- A claim **with no reasoning**, or arguing **both sides**
+- Getting a document **wrong**, or listing it without using it
+- Evidence with no "this shows that..."
+- Mentioning another view but **never answering it**
+=== The Exam/Plan and Channels
+| Week | Do |
+|---|---|
+| 1 | Unit 1, nine documents: main claim of each from memory |
+| 2 | Unit 2 (the biggest) |
+| 3 | Unit 3, all fourteen cases |
+| 4 | Units 4 and 5 |
+| 5 | One free response of each type a day |
+| 6 | Two full practice exams |
+
+**Units 2 and 5 together are about half of the exam.**
+
+[Past questions, scoring and samples](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam/past-exam-questions)
+
+## Turn the news into practice
+
+Once a week, take one headline and answer in three sentences: *Which branch acted? Which power did it use? Who can check it?*
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case |
+| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents |
+| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Overviews |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Interviews with experts on both sides of each case |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Official |
+
+Read: [Oyez](https://www.oyez.org/) for short, fair case summaries, and the [Constitution Center's Interactive Constitution](https://constitutioncenter.org/the-constitution), where two scholars who disagree explain each clause.
+=== The Exam/Mixed Practice Test
+Twelve questions, 18 minutes. Answers and reasons at the end.
+
+1. "The accumulation of all powers in the same hands may justly be pronounced the very definition of tyranny." The author would most support
+   a) direct democracy
+   b) a strong single executive
+   c) a return to the Articles
+   d) separation of powers
+
+2. *Federalist No. 10* says the best way to deal with factions is to
+   a) keep the country small
+   b) control their effects in a large republic
+   c) ban them
+   d) make everyone agree
+
+3. Which gives states the most freedom?
+   a) an unfunded mandate
+   b) a categorical grant
+   c) a block grant
+   d) a preemption
+
+4. *US v. Lopez* limited Congress's use of the
+   a) supremacy clause
+   b) commerce clause
+   c) establishment clause
+   d) equal protection clause
+
+5. Which power belongs only to the Senate?
+   a) overriding vetoes
+   b) confirming judges
+   c) impeaching
+   d) starting tax bills
+
+6. A president who wants an agreement with another country without the Senate's vote can use
+   a) an executive agreement
+   b) a pocket veto
+   c) a treaty
+   d) cloture
+
+7. An agency writes detailed rules to carry out a clean water law. This is an example of
+   a) discretionary rule-making authority
+   b) judicial review
+   c) logrolling
+   d) patronage
+
+8. A public school punishes students for silently wearing protest pins. Which case best helps the students?
+   a) *Engel v. Vitale*
+   b) *Schenck v. US*
+   c) *New York Times v. US*
+   d) *Tinker v. Des Moines*
+
+9. *Gideon v. Wainwright* is an example of
+   a) selective incorporation
+   b) prior restraint
+   c) judicial restraint
+   d) racial gerrymandering
+
+10. In a recession, a Keynesian economist would recommend
+    a) raising taxes
+    b) balancing the budget at once
+    c) cutting government spending
+    d) more government spending
+
+11. The "free rider" problem explains why
+    a) third parties lose
+    b) turnout is higher in presidential years
+    c) people benefit from groups without joining
+    d) members of Congress are reelected
+
+12. The winner-take-all system of electoral votes leads candidates to
+    a) campaign equally in every state
+    b) skip primaries
+    c) focus on swing states
+    d) ignore large states
+
+## Answers
+
+1. **d.** Madison, *Federalist 47*. Power must be divided.
+2. **b.**
+3. **c.** Few strings.
+4. **b.**
+5. **b.** The House does (d) and (c), and both do (a).
+6. **a.**
+7. **a.**
+8. **d.** Silent, symbolic, no disruption.
+9. **a.** The 6th Amendment applied to states through the 14th.
+10. **d.**
+11. **c.**
+12. **c.**
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [US Capitol east side](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner (1978–) | CC BY-SA 3.0 |
+| [Bloody Sunday-officers await demonstrators](https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg) | U.S. Department of Justice | Public domain |
+| [Scene at the Signing of the Constitution of the United States](https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg) | Howard Chandler Christy (1873–1952) | Public domain |
+| [Panorama of United States Supreme Court Building at Dusk](https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg) | Joe Ravi | CC BY-SA 3.0 |
+| [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Foundations/Ideas Behind the Constitution
 ![[we-the-people.jpg|The opening words of the Constitution, 1787]]
 
@@ -468,193 +658,3 @@ A small comic or one-line story for each case sticks better than the table.
 - **Horse-race journalism:** covering who's ahead and not the issues
 - **Federal Reserve:** sets monetary policy through interest rates
 - **Divided government:** different parties control the presidency and at least one house of Congress
-=== Unit 7 The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Tuesday, May 4). Fully digital, in the Bluebook app.
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 55 | 80 min | 50% |
-| Free response | 4 | 100 min | 50% |
-
-## The four free responses
-
-| | Type | Points | Time |
-|---|---|---|---|
-| 1 | **Concept application:** a news-like scenario | 3 | 20 min |
-| 2 | **Quantitative analysis:** a chart | 4 | 20 min |
-| 3 | **SCOTUS comparison:** a new case and a required one | 4 | 20 min |
-| 4 | **Argument essay** | 6 | 40 min |
-
-Numbers 1 to 3 need no introduction and no thesis. Label a, b, c, and **use the words from the question**.
-
-## 1. Concept application
-
-Link **everything** back to the scenario. "Partisanship means..." is a definition. "**Because** most Democrats supported *this bill* and Republicans opposed it, partisanship made reaching 60 votes unlikely" is an answer.
-
-## 2. Quantitative
-
-- (a) Read a number, exactly
-- (b) Describe a **trend** with a direction: "concern **increased** overall between 1997 and 2015, with a dip around 2010". One point isn't a trend.
-- (c), (d) Connect it to politics, naming the actor, the action, and the direction
-
-## 3. SCOTUS comparison
-
-- (a) **One** clause or amendment both share
-- (b) Facts and ruling of the **required** case, *then* why the new one came out the same or different (2 points)
-- (c) How it connects to a bigger principle, or what people could do in response
-=== Unit 7 The Exam/The Argument Essay
-| Point | How |
-|---|---|
-| **Claim** (1) | Answer it, with reasons |
-| **Evidence** (3) | **Two** pieces, relevant and accurate. At least one from a **listed document**. Must *support the claim*. |
-| **Reasoning** (1) | Explain *how or why* the evidence proves it |
-| **Other view** (1) | Name one, **and answer it** |
-
-## Example
-
-> *Does the expanded power of the presidency help or harm American democracy? Use one of: Constitution, Federalist 51, Federalist 70.*
->
-> **Claim:** "Although a strong president can act fast in a crisis, expanded presidential power harms democracy, **because** it weakens the checks that prevent tyranny **and** moves lawmaking away from the people's representatives."
->
-> **Evidence 1:** "In **Federalist 51**, Madison says 'ambition must be made to counteract ambition.'" **Reasoning:** "Each branch is supposed to block the others. When presidents act through executive orders and Congress doesn't respond, that ambition meets no resistance, and one person controls policy."
->
-> **Evidence 2:** "Presidents have sent troops into combat without a declaration of war, even though **Article I** gives that power to Congress." **Reasoning:** "Voters choose representatives to make that decision. When it's skipped, the most serious choice a country can make isn't debated in public."
->
-> **Other view:** "Some would point to **Federalist 70**, where Hamilton argues that a single, energetic executive is easier to hold responsible. **However**, responsibility depends on information, and actions taken in secret can't be judged by voters."
-
-## What lost points in 2025
-
-- A claim **with no reasoning**, or arguing **both sides**
-- Getting a document **wrong**, or listing it without using it
-- Evidence with no "this shows that..."
-- Mentioning another view but **never answering it**
-=== Unit 7 The Exam/Plan and Channels
-| Week | Do |
-|---|---|
-| 1 | Unit 1, nine documents: main claim of each from memory |
-| 2 | Unit 2 (the biggest) |
-| 3 | Unit 3, all fourteen cases |
-| 4 | Units 4 and 5 |
-| 5 | One free response of each type a day |
-| 6 | Two full practice exams |
-
-**Units 2 and 5 together are about half of the exam.**
-
-[Past questions, scoring and samples](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam/past-exam-questions)
-
-## Turn the news into practice
-
-Once a week, take one headline and answer in three sentences: *Which branch acted? Which power did it use? Who can check it?*
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case |
-| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents |
-| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Overviews |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Interviews with experts on both sides of each case |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Official |
-
-Read: [Oyez](https://www.oyez.org/) for short, fair case summaries, and the [Constitution Center's Interactive Constitution](https://constitutioncenter.org/the-constitution), where two scholars who disagree explain each clause.
-=== Unit 7 The Exam/Mixed Practice Test
-Twelve questions, 18 minutes. Answers and reasons at the end.
-
-1. "The accumulation of all powers in the same hands may justly be pronounced the very definition of tyranny." The author would most support
-   a) direct democracy
-   b) a strong single executive
-   c) a return to the Articles
-   d) separation of powers
-
-2. *Federalist No. 10* says the best way to deal with factions is to
-   a) keep the country small
-   b) control their effects in a large republic
-   c) ban them
-   d) make everyone agree
-
-3. Which gives states the most freedom?
-   a) an unfunded mandate
-   b) a categorical grant
-   c) a block grant
-   d) a preemption
-
-4. *US v. Lopez* limited Congress's use of the
-   a) supremacy clause
-   b) commerce clause
-   c) establishment clause
-   d) equal protection clause
-
-5. Which power belongs only to the Senate?
-   a) overriding vetoes
-   b) confirming judges
-   c) impeaching
-   d) starting tax bills
-
-6. A president who wants an agreement with another country without the Senate's vote can use
-   a) an executive agreement
-   b) a pocket veto
-   c) a treaty
-   d) cloture
-
-7. An agency writes detailed rules to carry out a clean water law. This is an example of
-   a) discretionary rule-making authority
-   b) judicial review
-   c) logrolling
-   d) patronage
-
-8. A public school punishes students for silently wearing protest pins. Which case best helps the students?
-   a) *Engel v. Vitale*
-   b) *Schenck v. US*
-   c) *New York Times v. US*
-   d) *Tinker v. Des Moines*
-
-9. *Gideon v. Wainwright* is an example of
-   a) selective incorporation
-   b) prior restraint
-   c) judicial restraint
-   d) racial gerrymandering
-
-10. In a recession, a Keynesian economist would recommend
-    a) raising taxes
-    b) balancing the budget at once
-    c) cutting government spending
-    d) more government spending
-
-11. The "free rider" problem explains why
-    a) third parties lose
-    b) turnout is higher in presidential years
-    c) people benefit from groups without joining
-    d) members of Congress are reelected
-
-12. The winner-take-all system of electoral votes leads candidates to
-    a) campaign equally in every state
-    b) skip primaries
-    c) focus on swing states
-    d) ignore large states
-
-## Answers
-
-1. **d.** Madison, *Federalist 47*. Power must be divided.
-2. **b.**
-3. **c.** Few strings.
-4. **b.**
-5. **b.** The House does (d) and (c), and both do (a).
-6. **a.**
-7. **a.**
-8. **d.** Silent, symbolic, no disruption.
-9. **a.** The 6th Amendment applied to states through the 14th.
-10. **d.**
-11. **c.**
-12. **c.**
-=== Unit 7 The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [US Capitol east side](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner (1978–) | CC BY-SA 3.0 |
-| [Bloody Sunday-officers await demonstrators](https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg) | U.S. Department of Justice | Public domain |
-| [Scene at the Signing of the Constitution of the United States](https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg) | Howard Chandler Christy (1873–1952) | Public domain |
-| [Panorama of United States Supreme Court Building at Dusk](https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg) | Joe Ravi | CC BY-SA 3.0 |
-| [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

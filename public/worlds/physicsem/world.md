@@ -1,3 +1,182 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Wednesday, May 5). The times and the number of questions are new this year, so older books are out of date.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 42 | **85 min** | 50% |
+| Free response | 4 | **95 min** | 50% |
+
+A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response. It's a separate exam from Mechanics, with its own score.
+
+## How much each unit counts
+
+| Unit here | On the College Board's list | Share of the multiple choice |
+|---|---|---|
+| 1 Fields and Gauss's law | Unit 8 | 15 to 25% |
+| 2 Potential | Unit 9 | 10 to 20% |
+| 3 Conductors and capacitors | Unit 10 | 10 to 15% |
+| 4 Circuits | Unit 11 | 15 to 25% |
+| 5 Magnetic fields | Unit 12 | 10 to 20% |
+| 6 Induction | Unit 13 | 10 to 20% |
+
+## The four free-response questions
+
+| Type | What you do |
+|---|---|
+| **Mathematical routines** | Derive with symbols and calculus, then calculate |
+| **Translation between representations** | Draw a field or a graph, derive, and check that they agree |
+| **Experimental design** | Plan an experiment, then graph data and use the line |
+| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
+
+## Habits that earn points
+
+1. **Start with a law**: write $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$, or $\mathcal{E} = -\frac{d\Phi}{dt}$, before anything else
+2. **Draw your surface or loop**, and say why the field is the same along it
+3. For circuits, redraw at **$t = 0$** and after a **long time**
+4. Show the limits on integrals, and what $dq$, $dA$ or $dl$ becomes
+5. For Lenz's law, say all three: the flux's direction, how it's changing, and what the loop does about it
+=== The Exam/The Lab Question
+The trick is nearly always the same: **get a straight line**, then say what its slope means.
+
+> [!question] Example 1
+> You time how a capacitor's voltage falls as it empties through a known $R$. What do you plot to get $C$?
+
+> [!answer]- Check
+> $V = V_{0}e^{-t/RC} \to\ln V = \ln V_{0} - \frac{t}{RC}$. Plot **$\ln V$ against $t$**. The slope is $-\frac{1}{RC}$.
+
+> [!question] Example 2
+> You measure a battery's end voltage $V$ for several currents I. How do you get $\mathcal{E}$ and $r$?
+
+> [!answer]- Check
+> $V = \mathcal{E} - Ir$. Plot **$V$ against I**: the intercept is **$\mathcal{E}$**, the slope is **$-r$**.
+
+> [!question] Example 3
+> How do you find a metal's resistivity from wires of different length?
+
+> [!answer]- Check
+> $R = \frac{\rho L}{A}$. Measure $V$ and I for each length, with the same thickness. Plot **$R$ against $L$**: the slope is $\frac{\rho}{A}$. Measure the width with a micrometer.
+
+> [!question] Example 4
+> You measure $B$ at several distances $r$ from a long wire. What's straight?
+
+> [!answer]- Check
+> **$B$ against $\frac{1}{r}$**, with slope $\frac{\mu_{0}I}{2\pi}$
+
+> [!question] Example 5
+> You vary the distance $d$ between a capacitor's plates and measure $C$. How do you find $\varepsilon_{0}$?
+
+> [!answer]- Check
+> Plot **$C$ against $\frac{1}{d}$**. The slope is $\varepsilon_{0}A$.
+
+## Plan it so a stranger could do it
+
+- What you measure, **with which meter, connected how**
+- What you change, and what you keep the same
+- **Several values, and several tries of each**
+- One way to make the error smaller, and *why* it helps
+=== The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Gauss's law:** $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$
+- **Field of a long wire of charge:** $E = \frac{\lambda}{2\pi\varepsilon_{0}r}$
+- **Field of a big sheet:** $E = \frac{\sigma}{2\varepsilon_{0}}$
+- **Field inside an evenly charged ball:** $E = \frac{kQr}{R^{3}}$
+- **Potential of a point charge:** $V = \frac{kq}{r}$
+- **Field from potential:** $E = -\frac{dV}{dx}$
+- **Potential from field:** $\Delta V = -\int E\,dr$
+- **Field just outside a conductor:** $E = \frac{\sigma}{\varepsilon_{0}}$
+- **Capacitance of flat plates:** $C = \frac{\kappa\varepsilon_{0}A}{d}$
+- **Energy in a capacitor:** $U = \frac{1}{2}CV^{2}$
+- **Current:** $I = \frac{dQ}{dt}$
+- **Resistance of a wire:** $R = \frac{\rho L}{A}$
+- **Charging a capacitor:** $Q = C\mathcal{E}(1 - e^{-t/RC})$
+- **Time constant of an $RC$ circuit:** $\tau= RC$
+- **Radius of a charge's circle in a magnetic field:** $r = \frac{mv}{qB}$
+- **Ampere's law:** $\oint B \cdot dl = \mu_{0}I_{\text{enc}}$
+- **Field of a long current:** $B = \frac{\mu_{0}I}{2\pi r}$
+- **Field in a solenoid:** $B = \mu_{0}$nI
+- **Faraday's law:** $\mathcal{E} = -N\left(\frac{d\Phi}{dt}\right)$
+- **Emf of a sliding bar:** $\mathcal{E} = BLv$
+- **Emf of an inductor:** $\mathcal{E} = -L\left(\frac{dI}{dt}\right)$
+- **Energy in an inductor:** $U = \frac{1}{2}LI^{2}$
+- **Time constant of an RL circuit:** $\tau= \frac{L}{R}$
+- **$LC$ circuit:** $\omega= \frac{1}{\sqrt{LC}}$
+
+## Watch
+
+| Channel | Good for |
+|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Electricity+and+Magnetism) | Short, clear, made for this exam |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+Gauss+law+electricity) | Hundreds of worked problems |
+| [Walter Lewin, 8.02](https://www.youtube.com/results?search_query=Walter+Lewin+8.02+lectures) | Real university lectures, with demonstrations |
+| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+divergence+curl) | *Seeing* flux and circulation |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Electricity+Magnetism+review) | Review by AP teachers |
+
+Pause before they solve it, and try first.
+=== The Exam/Mixed Practice Test
+Ten questions, 20 minutes. Do each on paper, then open it.
+
+> [!question] 1.
+> $E = 0$ all over a closed surface. What do you know about the charge inside?
+
+> [!answer]- Check
+> The **net** charge is 0. There can still be equal + and − charges. (Unit 1)
+
+> [!question] 2.
+> An evenly charged ball: at which two radii is $E$ half its greatest value?
+
+> [!answer]- Check
+> Inside at **$\frac{R}{2}$**, outside at **$\sqrt{2} \cdot R$**. (Unit 1)
+
+> [!question] 3.
+> $V = 100 - 5x^{2}$ (in volts). Which way is a positive charge at $x = 2$ pushed?
+
+> [!answer]- Check
+> $E = 10x = 20$ V/m: **toward $+x$**, downhill in $V$. (Unit 2)
+
+> [!question] 4.
+> A capacitor is charged and unplugged. Its plates are pushed together to half the distance. What happens to the energy?
+
+> [!answer]- Check
+> $Q$ is fixed and $C$ doubles, so $U = \frac{Q^{2}}{2C}$ **halves**. (Unit 3)
+
+> [!question] 5.
+> A 6 Ω and a 12 Ω resistor are in parallel on a battery. Which makes more heat?
+
+> [!answer]- Check
+> The same $V$, so $P = \frac{V^{2}}{R}$: the **6 Ω**, twice as much. (Unit 4)
+
+> [!question] 6.
+> A capacitor is charging. When does it take in energy fastest: at the start, the end or in between?
+
+> [!answer]- Check
+> **In between.** $P =$ IV_$c$. At the start $V_{\text{c}} = 0$, at the end $I = 0$. (Unit 4)
+
+> [!question] 7.
+> An electron moves east in a field that points north. Which way is the force?
+
+> [!answer]- Check
+> For a positive charge, east × north is up. For an electron: **down**. (Unit 5)
+
+> [!question] 8.
+> A thick wire's current doubles, and so does its radius. What happens to $B$ at its surface?
+
+> [!answer]- Check
+> $\frac{\mu_{0}I}{2\pi R}$: **the same**. (Unit 5)
+
+> [!question] 9.
+> A bar slides on rails at a steady $v$. You double $B$. How does the force you need change?
+
+> [!answer]- Check
+> $F = \frac{B^{2}L^{2}v}{R}$: **4 times**. (Unit 6)
+
+> [!question] 10.
+> In an $LC$ circuit, the capacitor is empty for an instant. Where's all the energy?
+
+> [!answer]- Check
+> In the **inductor**, as $\frac{1}{2}LI^{2}$. The current is at its greatest. (Unit 6)
+
+**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
 === Unit 1 Fields and Gauss's Law/Notes 1, Charge, Force and Field
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. On the College Board's list, this course is Units 8 to 13. Here it starts at 1.
 
@@ -1050,182 +1229,3 @@ $\mathcal{E} = 100(0.020)(t) = 2t = 4.0$ V $\to I =$ **1.0 A**
 > 1 point: $\frac{1}{2}LI^{2} =$ **9.0 J**. 1 point: $\tau= 0.20$ s. 1 point: $\frac{3.0}{e} =$ **1.1 A**
 
 **12 or 13:** you've finished the course. Go to the exam review. **9 to 11:** redo what you missed tomorrow. **Under 9:** do the sliding bar again, from the flux to $v(t)$. It has the whole unit in it.
-=== Unit Review The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Wednesday, May 5). The times and the number of questions are new this year, so older books are out of date.
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 42 | **85 min** | 50% |
-| Free response | 4 | **95 min** | 50% |
-
-A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response. It's a separate exam from Mechanics, with its own score.
-
-## How much each unit counts
-
-| Unit here | On the College Board's list | Share of the multiple choice |
-|---|---|---|
-| 1 Fields and Gauss's law | Unit 8 | 15 to 25% |
-| 2 Potential | Unit 9 | 10 to 20% |
-| 3 Conductors and capacitors | Unit 10 | 10 to 15% |
-| 4 Circuits | Unit 11 | 15 to 25% |
-| 5 Magnetic fields | Unit 12 | 10 to 20% |
-| 6 Induction | Unit 13 | 10 to 20% |
-
-## The four free-response questions
-
-| Type | What you do |
-|---|---|
-| **Mathematical routines** | Derive with symbols and calculus, then calculate |
-| **Translation between representations** | Draw a field or a graph, derive, and check that they agree |
-| **Experimental design** | Plan an experiment, then graph data and use the line |
-| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
-
-## Habits that earn points
-
-1. **Start with a law**: write $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$, or $\mathcal{E} = -\frac{d\Phi}{dt}$, before anything else
-2. **Draw your surface or loop**, and say why the field is the same along it
-3. For circuits, redraw at **$t = 0$** and after a **long time**
-4. Show the limits on integrals, and what $dq$, $dA$ or $dl$ becomes
-5. For Lenz's law, say all three: the flux's direction, how it's changing, and what the loop does about it
-=== Unit Review The Exam/The Lab Question
-The trick is nearly always the same: **get a straight line**, then say what its slope means.
-
-> [!question] Example 1
-> You time how a capacitor's voltage falls as it empties through a known $R$. What do you plot to get $C$?
-
-> [!answer]- Check
-> $V = V_{0}e^{-t/RC} \to\ln V = \ln V_{0} - \frac{t}{RC}$. Plot **$\ln V$ against $t$**. The slope is $-\frac{1}{RC}$.
-
-> [!question] Example 2
-> You measure a battery's end voltage $V$ for several currents I. How do you get $\mathcal{E}$ and $r$?
-
-> [!answer]- Check
-> $V = \mathcal{E} - Ir$. Plot **$V$ against I**: the intercept is **$\mathcal{E}$**, the slope is **$-r$**.
-
-> [!question] Example 3
-> How do you find a metal's resistivity from wires of different length?
-
-> [!answer]- Check
-> $R = \frac{\rho L}{A}$. Measure $V$ and I for each length, with the same thickness. Plot **$R$ against $L$**: the slope is $\frac{\rho}{A}$. Measure the width with a micrometer.
-
-> [!question] Example 4
-> You measure $B$ at several distances $r$ from a long wire. What's straight?
-
-> [!answer]- Check
-> **$B$ against $\frac{1}{r}$**, with slope $\frac{\mu_{0}I}{2\pi}$
-
-> [!question] Example 5
-> You vary the distance $d$ between a capacitor's plates and measure $C$. How do you find $\varepsilon_{0}$?
-
-> [!answer]- Check
-> Plot **$C$ against $\frac{1}{d}$**. The slope is $\varepsilon_{0}A$.
-
-## Plan it so a stranger could do it
-
-- What you measure, **with which meter, connected how**
-- What you change, and what you keep the same
-- **Several values, and several tries of each**
-- One way to make the error smaller, and *why* it helps
-=== Unit Review The Exam/Quick Cards
-Cover the right side and say it aloud. These also work as flashcards.
-
-- **Gauss's law:** $\oint E \cdot dA = \frac{Q_{\text{enc}}}{\varepsilon_{0}}$
-- **Field of a long wire of charge:** $E = \frac{\lambda}{2\pi\varepsilon_{0}r}$
-- **Field of a big sheet:** $E = \frac{\sigma}{2\varepsilon_{0}}$
-- **Field inside an evenly charged ball:** $E = \frac{kQr}{R^{3}}$
-- **Potential of a point charge:** $V = \frac{kq}{r}$
-- **Field from potential:** $E = -\frac{dV}{dx}$
-- **Potential from field:** $\Delta V = -\int E\,dr$
-- **Field just outside a conductor:** $E = \frac{\sigma}{\varepsilon_{0}}$
-- **Capacitance of flat plates:** $C = \frac{\kappa\varepsilon_{0}A}{d}$
-- **Energy in a capacitor:** $U = \frac{1}{2}CV^{2}$
-- **Current:** $I = \frac{dQ}{dt}$
-- **Resistance of a wire:** $R = \frac{\rho L}{A}$
-- **Charging a capacitor:** $Q = C\mathcal{E}(1 - e^{-t/RC})$
-- **Time constant of an $RC$ circuit:** $\tau= RC$
-- **Radius of a charge's circle in a magnetic field:** $r = \frac{mv}{qB}$
-- **Ampere's law:** $\oint B \cdot dl = \mu_{0}I_{\text{enc}}$
-- **Field of a long current:** $B = \frac{\mu_{0}I}{2\pi r}$
-- **Field in a solenoid:** $B = \mu_{0}$nI
-- **Faraday's law:** $\mathcal{E} = -N\left(\frac{d\Phi}{dt}\right)$
-- **Emf of a sliding bar:** $\mathcal{E} = BLv$
-- **Emf of an inductor:** $\mathcal{E} = -L\left(\frac{dI}{dt}\right)$
-- **Energy in an inductor:** $U = \frac{1}{2}LI^{2}$
-- **Time constant of an RL circuit:** $\tau= \frac{L}{R}$
-- **$LC$ circuit:** $\omega= \frac{1}{\sqrt{LC}}$
-
-## Watch
-
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+Electricity+and+Magnetism) | Short, clear, made for this exam |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+Gauss+law+electricity) | Hundreds of worked problems |
-| [Walter Lewin, 8.02](https://www.youtube.com/results?search_query=Walter+Lewin+8.02+lectures) | Real university lectures, with demonstrations |
-| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+divergence+curl) | *Seeing* flux and circulation |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Electricity+Magnetism+review) | Review by AP teachers |
-
-Pause before they solve it, and try first.
-=== Unit Review The Exam/Mixed Practice Test
-Ten questions, 20 minutes. Do each on paper, then open it.
-
-> [!question] 1.
-> $E = 0$ all over a closed surface. What do you know about the charge inside?
-
-> [!answer]- Check
-> The **net** charge is 0. There can still be equal + and − charges. (Unit 1)
-
-> [!question] 2.
-> An evenly charged ball: at which two radii is $E$ half its greatest value?
-
-> [!answer]- Check
-> Inside at **$\frac{R}{2}$**, outside at **$\sqrt{2} \cdot R$**. (Unit 1)
-
-> [!question] 3.
-> $V = 100 - 5x^{2}$ (in volts). Which way is a positive charge at $x = 2$ pushed?
-
-> [!answer]- Check
-> $E = 10x = 20$ V/m: **toward $+x$**, downhill in $V$. (Unit 2)
-
-> [!question] 4.
-> A capacitor is charged and unplugged. Its plates are pushed together to half the distance. What happens to the energy?
-
-> [!answer]- Check
-> $Q$ is fixed and $C$ doubles, so $U = \frac{Q^{2}}{2C}$ **halves**. (Unit 3)
-
-> [!question] 5.
-> A 6 Ω and a 12 Ω resistor are in parallel on a battery. Which makes more heat?
-
-> [!answer]- Check
-> The same $V$, so $P = \frac{V^{2}}{R}$: the **6 Ω**, twice as much. (Unit 4)
-
-> [!question] 6.
-> A capacitor is charging. When does it take in energy fastest: at the start, the end or in between?
-
-> [!answer]- Check
-> **In between.** $P =$ IV_$c$. At the start $V_{\text{c}} = 0$, at the end $I = 0$. (Unit 4)
-
-> [!question] 7.
-> An electron moves east in a field that points north. Which way is the force?
-
-> [!answer]- Check
-> For a positive charge, east × north is up. For an electron: **down**. (Unit 5)
-
-> [!question] 8.
-> A thick wire's current doubles, and so does its radius. What happens to $B$ at its surface?
-
-> [!answer]- Check
-> $\frac{\mu_{0}I}{2\pi R}$: **the same**. (Unit 5)
-
-> [!question] 9.
-> A bar slides on rails at a steady $v$. You double $B$. How does the force you need change?
-
-> [!answer]- Check
-> $F = \frac{B^{2}L^{2}v}{R}$: **4 times**. (Unit 6)
-
-> [!question] 10.
-> In an $LC$ circuit, the capacitor is empty for an instant. Where's all the energy?
-
-> [!answer]- Check
-> In the **inductor**, as $\frac{1}{2}LI^{2}$. The current is at its greatest. (Unit 6)
-
-**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.

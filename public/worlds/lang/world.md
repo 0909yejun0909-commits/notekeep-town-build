@@ -1,3 +1,75 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Wednesday, May 12). It's fully digital, and essays are typed in the Bluebook app.
+
+| Section | | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 45 questions | 60 min | 45% |
+| Free response | **3 essays** | 2 h 15 min, including 15 for reading | 55% |
+
+## Order and time
+
+| Essay | Time |
+|---|---|
+| Reading period | 15 min, for the synthesis sources |
+| 1. Synthesis | 40 min |
+| 2. Rhetorical analysis | 40 min |
+| 3. Argument | 40 min |
+
+**Watch the clock yourself.** Nobody tells you to move on. Three complete essays beat two brilliant ones and a blank. You may do them in any order, so start with your best.
+
+## When you've ten minutes left and no essay
+
+Thesis, one body paragraph with one good example and three sentences of commentary. That can earn 3 of 6.
+
+## Typing practice
+
+- [ ] Try the free Bluebook preview at least twice
+- [ ] Practice highlighting and notes in the app
+- [ ] Type one whole essay a week in the last month
+- [ ] Leave two minutes to reread. Fix missing words, not style.
+=== The Exam/What Loses Points, Plan, Channels
+## From the 2025 graders
+
+| Essay | Weak responses | Strong responses |
+|---|---|---|
+| **Synthesis** | Summarized sources. General opinions about pollution when the topic was *space debris*. | A source in every body paragraph, joined to others, explained |
+| **Rhetorical analysis** | Thesis repeated the prompt. Broad evidence: "uses imagery to show they've been through a lot". | Specific words, and why they matter to that audience |
+| **Argument** | Never defined "living in the moment". Repeated the idea as advice. | A clear meaning, exact examples, a developing idea |
+
+**The same lesson three times:** be specific, then explain.
+
+## Six weeks
+
+| Week | Write | Read |
+|---|---|---|
+| 1 | 3 theses a day | One opinion column a day: speaker, audience, purpose |
+| 2 | 2 rhetorical analysis paragraphs | A famous speech, marked up |
+| 3 | 1 full rhetorical analysis | Your bank of ten examples |
+| 4 | 2 argument essays | Columns you disagree with |
+| 5 | 1 full synthesis | Real top-scoring essays |
+| 6 | A full practice exam | Sleep |
+
+[Past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Read a 6 and a 3 on the same prompt side by side. It's the fastest way to improve.
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Step-by-step for each essay, with live scoring |
+| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official |
+| [American Rhetoric speeches](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hear the pauses |
+| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun |
+
+Read: [American Rhetoric](https://www.americanrhetoric.com/) (speech texts and recordings) and any newspaper's opinion page.
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Lincolnatgettysburg](https://commons.wikimedia.org/wiki/File:Lincolnatgettysburg.jpg) | Photographer attributions vary from unidentified (William Frassanito)  | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Reading Like a Writer/The Rhetorical Situation
 Every piece of writing is someone trying to do something to someone. Before anything else, find these:
 
@@ -544,75 +616,3 @@ About 80 seconds a question. Never leave a blank, since there's no penalty. Do t
 2. **b.** Once, on the *last* of forty pages.
 3. **b.** Short, controlled, ironic. (a) is too strong, and (c) misses the edge.
 4. **b.** The only one supporting *hazard*. (d) helps the writer.
-=== Unit 8 The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Wednesday, May 12). It's fully digital, and essays are typed in the Bluebook app.
-
-| Section | | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 45 questions | 60 min | 45% |
-| Free response | **3 essays** | 2 h 15 min, including 15 for reading | 55% |
-
-## Order and time
-
-| Essay | Time |
-|---|---|
-| Reading period | 15 min, for the synthesis sources |
-| 1. Synthesis | 40 min |
-| 2. Rhetorical analysis | 40 min |
-| 3. Argument | 40 min |
-
-**Watch the clock yourself.** Nobody tells you to move on. Three complete essays beat two brilliant ones and a blank. You may do them in any order, so start with your best.
-
-## When you've ten minutes left and no essay
-
-Thesis, one body paragraph with one good example and three sentences of commentary. That can earn 3 of 6.
-
-## Typing practice
-
-- [ ] Try the free Bluebook preview at least twice
-- [ ] Practice highlighting and notes in the app
-- [ ] Type one whole essay a week in the last month
-- [ ] Leave two minutes to reread. Fix missing words, not style.
-=== Unit 8 The Exam/What Loses Points, Plan, Channels
-## From the 2025 graders
-
-| Essay | Weak responses | Strong responses |
-|---|---|---|
-| **Synthesis** | Summarized sources. General opinions about pollution when the topic was *space debris*. | A source in every body paragraph, joined to others, explained |
-| **Rhetorical analysis** | Thesis repeated the prompt. Broad evidence: "uses imagery to show they've been through a lot". | Specific words, and why they matter to that audience |
-| **Argument** | Never defined "living in the moment". Repeated the idea as advice. | A clear meaning, exact examples, a developing idea |
-
-**The same lesson three times:** be specific, then explain.
-
-## Six weeks
-
-| Week | Write | Read |
-|---|---|---|
-| 1 | 3 theses a day | One opinion column a day: speaker, audience, purpose |
-| 2 | 2 rhetorical analysis paragraphs | A famous speech, marked up |
-| 3 | 1 full rhetorical analysis | Your bank of ten examples |
-| 4 | 2 argument essays | Columns you disagree with |
-| 5 | 1 full synthesis | Real top-scoring essays |
-| 6 | A full practice exam | Sleep |
-
-[Past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Read a 6 and a 3 on the same prompt side by side. It's the fastest way to improve.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Step-by-step for each essay, with live scoring |
-| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official |
-| [American Rhetoric speeches](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hear the pauses |
-| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun |
-
-Read: [American Rhetoric](https://www.americanrhetoric.com/) (speech texts and recordings) and any newspaper's opinion page.
-=== Unit 8 The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Lincolnatgettysburg](https://commons.wikimedia.org/wiki/File:Lincolnatgettysburg.jpg) | Photographer attributions vary from unidentified (William Frassanito)  | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

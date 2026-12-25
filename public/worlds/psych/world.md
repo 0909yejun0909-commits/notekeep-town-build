@@ -1,3 +1,192 @@
+=== The Exam/The Two Free-Response Questions
+Checked against the College Board's page for the **May 2027** exam (Friday, May 14): 75 multiple choice in 90 minutes (two thirds of your score), then **two free responses in 70 minutes** (one third). Fully digital.
+
+## Question 1: Article Analysis (AAQ), 7 points
+
+One study, summarized. Six parts:
+
+| Part | Do | Example |
+|---|---|---|
+| A. **Method** | Name it | "An **experiment**" |
+| B. **Variable** | Say how it was **measured** | "Memory was measured as the **number of details recalled correctly**" |
+| C. **Statistic** | Say what it **means**, not the number again | "The high-misinformation group remembered **less accurately** than the low group" |
+| D. **Ethics** | One guideline **the article mentions** | "Participants gave informed consent before starting" |
+| E. **Generalize** | Can it apply to others? Use the sample | "Not to older adults, since all participants were **college students aged 18 to 22**" |
+| F. **Argument** (2) | A **result** that supports or refutes an idea, and **explain** | "Accuracy dropped from 80 to 55 percent, *which supports the misinformation effect because...*" |
+
+**In 2025, points were lost for:** naming the *topic* in part A; describing the effect in general in B; repeating the averages in C, or reading them backwards; naming a guideline that **wasn't in the article** in D.
+
+## Question 2: Evidence-Based (EBQ), 7 points
+
+Three studies, one question.
+
+1. **Claim** (1): a clear answer. Not "There are many views".
+2. **Evidence** (1) from one source, **cited**: "(Source A)"
+3. **Reasoning** (2): why it supports the claim, **plus a psychology concept** from the course
+4. **Evidence** (1) from a **different** source
+5. **Reasoning** (2): with a **different concept**
+
+> *Do audiences help performance?*
+> **Claim:** Audiences help on easy tasks but hurt on hard ones.
+> **Evidence:** Source B found that runners were 5% faster with people watching.
+> **Reasoning:** This supports the claim because running is well practiced. By **social facilitation**, others raise arousal, and arousal strengthens the most likely response, which for an easy task is the right one.
+> **Evidence:** Source C found more mistakes on a new puzzle in front of others.
+> **Reasoning:** The **Yerkes-Dodson law** explains this: hard tasks need lower arousal, so extra arousal from being watched pushed people past their best.
+
+**Use findings, not methods, as evidence.** Different concept each time. No introduction needed.
+=== The Exam/Practice Article, Plan and Channels
+## Try an article analysis
+
+> **Researchers** wanted to know if phones nearby affect concentration. 120 university students (ages 18 to 24) gave signed consent and were **randomly assigned** to leave their phone on the desk or in another room. All took the same 40-question reasoning test. **Phone on desk:** mean 24.1 correct (SD 5). **Other room:** mean 28.3 (SD 5), p < .01.
+
+a) Method? b) Operational definition of concentration? c) What does the difference in means show? d) An ethical guideline used? e) Can it be generalized to 50-year-olds? f) Does it support the idea that attention is limited?
+
+**Answers**
+
+a) **Experiment** (random assignment, one thing changed)
+b) **Number of questions answered correctly** out of 40
+c) Students whose phones were **in another room did better**, so having a phone nearby seems to lower reasoning
+d) **Informed consent**: they signed before taking part
+e) Not safely. Everyone was a **student aged 18 to 24**, who may be more attached to phones.
+f) Yes. The desk group got about 4 fewer right **although no phone was used**. If attention is limited, *resisting* the phone uses some of it, leaving less for the test.
+
+## Six weeks
+
+| Week | Do |
+|---|---|
+| 1 | Unit 1 and research methods. 20 cards a day from here on. |
+| 2 | Unit 2 |
+| 3 | Unit 3. Label ten conditioning stories a day. |
+| 4 | Unit 4 |
+| 5 | Unit 5, and one AAQ and one EBQ a day |
+| 6 | Two full practice exams |
+
+This course is about 60% vocabulary **in action**. For each term, write an example *from your own life*.
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the new course |
+| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Quick and fun |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain and senses |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | Official, including the AAQ and EBQ |
+| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained |
+
+The course changed in 2024-25, so older videos may cover things no longer tested. Free textbook: [OpenStax Psychology 2e](https://openstax.org/details/books/psychology-2e).
+=== The Exam/Mixed Practice Test
+Fourteen questions, 16 minutes. Answers and reasons at the end.
+
+1. After an accident a woman understands what's said to her but speaks slowly, in broken words. The damage is probably in
+   a) Broca's area
+   b) Wernicke's area
+   c) the occipital lobe
+   d) the cerebellum
+
+2. A drug that blocks receptors for a neurotransmitter is
+   a) an antagonist
+   b) a hormone
+   c) an agonist
+   d) a reuptake inhibitor
+
+3. You jump at a loud noise and your heart races. Which system calms you afterward?
+   a) central
+   b) parasympathetic
+   c) somatic
+   d) sympathetic
+
+4. After news of a shark attack, people overestimate the danger of sharks. This is
+   a) anchoring
+   b) the gambler's fallacy
+   c) the availability heuristic
+   d) functional fixedness
+
+5. You keep typing your old password when you try to remember your new one. This is
+   a) encoding failure
+   b) retroactive interference
+   c) the spacing effect
+   d) proactive interference
+
+6. A child sees water poured into a taller glass and says there's more now. The child lacks
+   a) conservation
+   b) attachment
+   c) a schema
+   d) object permanence
+
+7. A mother stops nagging when the room is clean, so her son cleans more often. For the son, this is
+   a) negative punishment
+   b) positive punishment
+   c) positive reinforcement
+   d) negative reinforcement
+
+8. A slot machine pays after an unpredictable number of plays. The schedule is
+   a) fixed ratio
+   b) variable ratio
+   c) fixed interval
+   d) variable interval
+
+9. "He failed because he's lazy; I failed because the test was unfair." This shows
+   a) deindividuation
+   b) groupthink
+   c) the actor-observer bias
+   d) the halo effect
+
+10. A man angry with his boss goes home and shouts at his dog. Freud would call it
+    a) denial
+    b) regression
+    c) projection
+    d) displacement
+
+11. "My heart is pounding, so I must be afraid" fits which theory best?
+    a) Cannon-Bard
+    b) James-Lange
+    c) drive reduction
+    d) Lazarus
+
+12. A person hears voices that aren't there. This is
+    a) a negative symptom
+    b) a compulsion
+    c) a positive symptom
+    d) dissociation
+
+13. Researchers find r = −0.85 between screen time at night and hours of sleep. They can say
+    a) people with more screen time tend to sleep less
+    b) sleep causes less screen time
+    c) the two are weakly related
+    d) screens cause less sleep
+
+14. The main purpose of random *assignment* is to
+    a) make the sample represent the population
+    b) make the groups similar at the start
+    c) hide the purpose of the study
+    d) protect privacy
+
+## Answers
+
+1. **a.** Broken speech, good understanding.
+2. **a.**
+3. **b.**
+4. **c.** Easy to recall seems common.
+5. **d.** *Old* gets in the way of new.
+6. **a.**
+7. **d.** Something unpleasant is removed and the behavior goes up.
+8. **b.** Number of plays, unpredictable.
+9. **c.** Personality for them, situation for me.
+10. **d.** A safer target.
+11. **b.** Body first, then the feeling.
+12. **c.** Something *added*.
+13. **a.** Strong, but a correlation. It never shows cause.
+14. **b.** (a) is random *sampling*.
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Human brain](https://commons.wikimedia.org/wiki/File:Human_brain.jpg) | Erald Mecani | CC BY-SA 3.0 |
+| [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
+| [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Biological Bases/Neurons and Chemicals
 ![[neuron.svg|One cell, one direction]]
 
@@ -526,192 +715,3 @@ This is tested in *every* unit, and it's half of the free response.
 ## Ethics
 
 **Informed consent** (or assent for children), **no harm**, **confidentiality**, right to leave, **debriefing** (especially after deception), approval by an **IRB**.
-=== Unit 6 Research/The Two Free-Response Questions
-Checked against the College Board's page for the **May 2027** exam (Friday, May 14): 75 multiple choice in 90 minutes (two thirds of your score), then **two free responses in 70 minutes** (one third). Fully digital.
-
-## Question 1: Article Analysis (AAQ), 7 points
-
-One study, summarized. Six parts:
-
-| Part | Do | Example |
-|---|---|---|
-| A. **Method** | Name it | "An **experiment**" |
-| B. **Variable** | Say how it was **measured** | "Memory was measured as the **number of details recalled correctly**" |
-| C. **Statistic** | Say what it **means**, not the number again | "The high-misinformation group remembered **less accurately** than the low group" |
-| D. **Ethics** | One guideline **the article mentions** | "Participants gave informed consent before starting" |
-| E. **Generalize** | Can it apply to others? Use the sample | "Not to older adults, since all participants were **college students aged 18 to 22**" |
-| F. **Argument** (2) | A **result** that supports or refutes an idea, and **explain** | "Accuracy dropped from 80 to 55 percent, *which supports the misinformation effect because...*" |
-
-**In 2025, points were lost for:** naming the *topic* in part A; describing the effect in general in B; repeating the averages in C, or reading them backwards; naming a guideline that **wasn't in the article** in D.
-
-## Question 2: Evidence-Based (EBQ), 7 points
-
-Three studies, one question.
-
-1. **Claim** (1): a clear answer. Not "There are many views".
-2. **Evidence** (1) from one source, **cited**: "(Source A)"
-3. **Reasoning** (2): why it supports the claim, **plus a psychology concept** from the course
-4. **Evidence** (1) from a **different** source
-5. **Reasoning** (2): with a **different concept**
-
-> *Do audiences help performance?*
-> **Claim:** Audiences help on easy tasks but hurt on hard ones.
-> **Evidence:** Source B found that runners were 5% faster with people watching.
-> **Reasoning:** This supports the claim because running is well practiced. By **social facilitation**, others raise arousal, and arousal strengthens the most likely response, which for an easy task is the right one.
-> **Evidence:** Source C found more mistakes on a new puzzle in front of others.
-> **Reasoning:** The **Yerkes-Dodson law** explains this: hard tasks need lower arousal, so extra arousal from being watched pushed people past their best.
-
-**Use findings, not methods, as evidence.** Different concept each time. No introduction needed.
-=== Unit 6 Research/Practice Article, Plan and Channels
-## Try an article analysis
-
-> **Researchers** wanted to know if phones nearby affect concentration. 120 university students (ages 18 to 24) gave signed consent and were **randomly assigned** to leave their phone on the desk or in another room. All took the same 40-question reasoning test. **Phone on desk:** mean 24.1 correct (SD 5). **Other room:** mean 28.3 (SD 5), p < .01.
-
-a) Method? b) Operational definition of concentration? c) What does the difference in means show? d) An ethical guideline used? e) Can it be generalized to 50-year-olds? f) Does it support the idea that attention is limited?
-
-**Answers**
-
-a) **Experiment** (random assignment, one thing changed)
-b) **Number of questions answered correctly** out of 40
-c) Students whose phones were **in another room did better**, so having a phone nearby seems to lower reasoning
-d) **Informed consent**: they signed before taking part
-e) Not safely. Everyone was a **student aged 18 to 24**, who may be more attached to phones.
-f) Yes. The desk group got about 4 fewer right **although no phone was used**. If attention is limited, *resisting* the phone uses some of it, leaving less for the test.
-
-## Six weeks
-
-| Week | Do |
-|---|---|
-| 1 | Unit 1 and research methods. 20 cards a day from here on. |
-| 2 | Unit 2 |
-| 3 | Unit 3. Label ten conditioning stories a day. |
-| 4 | Unit 4 |
-| 5 | Unit 5, and one AAQ and one EBQ a day |
-| 6 | Two full practice exams |
-
-This course is about 60% vocabulary **in action**. For each term, write an example *from your own life*.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the new course |
-| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Quick and fun |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain and senses |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | Official, including the AAQ and EBQ |
-| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained |
-
-The course changed in 2024-25, so older videos may cover things no longer tested. Free textbook: [OpenStax Psychology 2e](https://openstax.org/details/books/psychology-2e).
-=== Unit 6 Research/Mixed Practice Test
-Fourteen questions, 16 minutes. Answers and reasons at the end.
-
-1. After an accident a woman understands what's said to her but speaks slowly, in broken words. The damage is probably in
-   a) Broca's area
-   b) Wernicke's area
-   c) the occipital lobe
-   d) the cerebellum
-
-2. A drug that blocks receptors for a neurotransmitter is
-   a) an antagonist
-   b) a hormone
-   c) an agonist
-   d) a reuptake inhibitor
-
-3. You jump at a loud noise and your heart races. Which system calms you afterward?
-   a) central
-   b) parasympathetic
-   c) somatic
-   d) sympathetic
-
-4. After news of a shark attack, people overestimate the danger of sharks. This is
-   a) anchoring
-   b) the gambler's fallacy
-   c) the availability heuristic
-   d) functional fixedness
-
-5. You keep typing your old password when you try to remember your new one. This is
-   a) encoding failure
-   b) retroactive interference
-   c) the spacing effect
-   d) proactive interference
-
-6. A child sees water poured into a taller glass and says there's more now. The child lacks
-   a) conservation
-   b) attachment
-   c) a schema
-   d) object permanence
-
-7. A mother stops nagging when the room is clean, so her son cleans more often. For the son, this is
-   a) negative punishment
-   b) positive punishment
-   c) positive reinforcement
-   d) negative reinforcement
-
-8. A slot machine pays after an unpredictable number of plays. The schedule is
-   a) fixed ratio
-   b) variable ratio
-   c) fixed interval
-   d) variable interval
-
-9. "He failed because he's lazy; I failed because the test was unfair." This shows
-   a) deindividuation
-   b) groupthink
-   c) the actor-observer bias
-   d) the halo effect
-
-10. A man angry with his boss goes home and shouts at his dog. Freud would call it
-    a) denial
-    b) regression
-    c) projection
-    d) displacement
-
-11. "My heart is pounding, so I must be afraid" fits which theory best?
-    a) Cannon-Bard
-    b) James-Lange
-    c) drive reduction
-    d) Lazarus
-
-12. A person hears voices that aren't there. This is
-    a) a negative symptom
-    b) a compulsion
-    c) a positive symptom
-    d) dissociation
-
-13. Researchers find r = −0.85 between screen time at night and hours of sleep. They can say
-    a) people with more screen time tend to sleep less
-    b) sleep causes less screen time
-    c) the two are weakly related
-    d) screens cause less sleep
-
-14. The main purpose of random *assignment* is to
-    a) make the sample represent the population
-    b) make the groups similar at the start
-    c) hide the purpose of the study
-    d) protect privacy
-
-## Answers
-
-1. **a.** Broken speech, good understanding.
-2. **a.**
-3. **b.**
-4. **c.** Easy to recall seems common.
-5. **d.** *Old* gets in the way of new.
-6. **a.**
-7. **d.** Something unpleasant is removed and the behavior goes up.
-8. **b.** Number of plays, unpredictable.
-9. **c.** Personality for them, situation for me.
-10. **d.** A safer target.
-11. **b.** Body first, then the feeling.
-12. **c.** Something *added*.
-13. **a.** Strong, but a correlation. It never shows cause.
-14. **b.** (a) is random *sampling*.
-=== Unit 6 Research/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Human brain](https://commons.wikimedia.org/wiki/File:Human_brain.jpg) | Erald Mecani | CC BY-SA 3.0 |
-| [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
-| [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

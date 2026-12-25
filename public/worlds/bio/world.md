@@ -1,3 +1,215 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Monday, May 3).
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 60 | 90 min | 50% |
+| Free response | 6 | 90 min | 50% |
+
+Multiple choice is in the Bluebook app. You read the free-response questions there too, but **handwrite** answers in a booklet. Calculators are allowed, and there's a formula sheet.
+
+## The six free-response questions
+
+| # | Type | Points | Time |
+|---|---|---|---|
+| 1 | Interpret an experiment | 9 | 22 min |
+| 2 | Interpret an experiment, **with graphing** | 9 | 22 min |
+| 3 | Scientific investigation | 4 | 9 min |
+| 4 | Conceptual analysis | 4 | 9 min |
+| 5 | Analyze a model or picture | 4 | 9 min |
+| 6 | Analyze data | 4 | 9 min |
+
+Leave ten minutes to check.
+
+## What the verb wants
+
+| Verb | Do |
+|---|---|
+| **Identify, state** | A word or a sentence. No explanation. |
+| **Describe** | What it's like. Give details or the trend. |
+| **Explain** | How or why. Must include *because*. |
+| **Predict** | Which way it'll change |
+| **Justify** | The reason for your prediction, with biology or data |
+| **Calculate** | Show the setup and units |
+
+Label parts (a), (b), (c). Write in sentences, not lists of words. No introduction and no repeating the question.
+=== The Exam/Experiments and Graphs
+This skill is on *every* free response.
+
+## Parts of an experiment
+
+- **Independent variable:** what *you* change
+- **Dependent variable:** what you *measure*
+- **Controlled variables:** everything kept the same
+- **Control group:** the group that **doesn't get the treatment**, to compare with
+
+> **The graders' number one confusion:** the *control group* isn't the *controlled variables*. "Same water, same light" are controlled variables. "The plants with no fertilizer" is the control group.
+
+**Why this control?** Don't write "for a baseline". Say what it *rules out*: "The plants sprayed with water only show that any change is caused by the chemical and not by the spraying."
+
+## Null hypothesis
+
+"[Independent variable] has **no effect** on [dependent variable]." Always *no effect* or *no difference*.
+
+## Error bars
+
+![[error-bars.svg|Compare the ends of the bars, not the tops of the columns]]
+
+**Overlap:** no statistically significant difference. **No overlap:** likely significant. The numbers may be different and still not *significantly* different.
+
+## Drawing a graph (question 2)
+
+- [ ] Title, and both axes labeled **with units**
+- [ ] Even scale that uses most of the space
+- [ ] Independent variable across the bottom
+- [ ] The right type: **line** for a continuous variable such as time, **bars** for separate groups
+- [ ] Points plotted exactly
+- [ ] **Error bars**, if they give you values
+- [ ] A key if there's more than one set
+
+## Describing data
+
+Use numbers: "Enzyme activity rose from 5 to 20 units between 10 and 30°C, then fell to 2 by 60°C."
+=== The Exam/What Loses Points and Channels
+## From the College Board's report on 2025
+
+| They wrote | Should be |
+|---|---|
+| "Ribosomes make amino acids" | They make **proteins** from amino acids |
+| "Opposite polarities attract" | Polar mixes with polar, nonpolar with nonpolar. Opposite **charges** attract. |
+| "The environment caused new traits" | It selected traits **already there** |
+| "Adapted" for everything | Say *which* process: selection, drift, speciation |
+| "The mutation means no protein" | It might still work, partly work, or not change |
+| Phenotype for gene frequency | Phenotype is what you see. Allele frequency is a number. |
+| Population, community, ecosystem mixed up | One species; all the species; plus the nonliving parts |
+
+Also: read **which figure** they tell you to use. Many answers used the wrong one.
+
+## Six weeks
+
+| Week | Do |
+|---|---|
+| 1 | Units 1 and 2, 15 multiple choice a day |
+| 2 | Unit 3. Draw both energy pathways from memory, daily. |
+| 3 | Units 4 and 5, chi-square twice |
+| 4 | Unit 6, one operon question a day |
+| 5 | Units 7 and 8, Hardy-Weinberg twice |
+| 6 | Two full practice exams, graded with the real rubrics |
+
+Past free-response questions with answers: [AP Central](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions).
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons. The best first look at a topic. |
+| [Bozeman Science, AP Biology](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by a teacher |
+| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | Quick overviews |
+| [HHMI BioInteractive](https://www.youtube.com/results?search_query=HHMI+BioInteractive) | Beautiful films on real evolution and ecology |
+| [Khan Academy, AP Biology](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Step-by-step practice |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Official review sessions |
+
+A free textbook: [OpenStax Biology for AP Courses](https://openstax.org/details/books/biology-ap-courses).
+=== The Exam/Mixed Practice Test
+Twelve questions, 18 minutes. Answers and reasons at the end.
+
+1. Water climbs a narrow glass tube mainly because of
+   a) low density of ice
+   b) high specific heat
+   c) ionic bonds
+   d) cohesion and adhesion
+
+2. A plant cell is placed in a solution and its membrane pulls away from the wall. The solution was
+   a) hypotonic
+   b) hypertonic
+   c) pure water
+   d) isotonic
+
+3. Adding more substrate returns an enzyme to its top speed although an inhibitor is present. The inhibitor
+   a) competes for the active site
+   b) broke the enzyme's peptide bonds
+   c) raised the reaction's ΔG
+   d) changed the enzyme's shape at an allosteric site
+
+4. A poison makes the inner mitochondrial membrane leak H⁺. What happens first?
+   a) oxygen use stops
+   b) glycolysis stops
+   c) ATP synthase makes less ATP
+   d) the Krebs cycle runs backward
+
+5. A cell has a receptor stuck in its active shape. Most likely
+   a) the response happens without any ligand
+   b) the pathway needs more ligand
+   c) no second messenger is made
+   d) the ligand enters the nucleus
+
+6. A cell with 2n = 12 finishes meiosis I. Each new cell has
+   a) 3 chromosomes
+   b) 12 chromosomes, each with one chromatid
+   c) 6 chromosomes, each with two chromatids
+   d) 6 chromosomes, each with one chromatid
+
+7. Two unaffected parents have a daughter with a genetic disorder. It's most likely
+   a) mitochondrial
+   b) autosomal recessive
+   c) X-linked recessive
+   d) autosomal dominant
+
+8. In *E. coli* a mutation stops the lac repressor from binding DNA. The lac genes are
+   a) deleted
+   b) transcribed all the time
+   c) never transcribed
+   d) transcribed only with lactose
+
+9. In a population 9% show a recessive trait. If it's in equilibrium, what share are carriers?
+   a) 42%
+   b) 49%
+   c) 21%
+   d) 9%
+
+10. After a storm, 12 birds of 4,000 survive by luck and start a new population. This is
+    a) natural selection
+    b) gene flow
+    c) a bottleneck
+    d) convergent evolution
+
+11. In the logistic model a population grows fastest when N is
+    a) equal to K
+    b) above K
+    c) very small
+    d) half of K
+
+12. Plants with a chemical grew 14 ± 2 cm, plants without it 11 ± 2 cm (±2 standard errors). The best conclusion is
+    a) the chemical works, because 14 is more than 11
+    b) the experiment had no control
+    c) the null hypothesis is proven
+    d) the bars overlap, so the difference may not be significant
+
+## Answers
+
+1. **d.** Adhesion to glass, cohesion between molecules.
+2. **b.** Water left the cell for the higher solute outside.
+3. **a.** Competitive. Noncompetitive can't be overcome this way.
+4. **c.** The gradient is lost, so less H⁺ flows through ATP synthase. Electrons still move, so oxygen is still used.
+5. **a.**
+6. **c.** Pairs have separated, but sisters are still joined.
+7. **b.** Both parents carry it. If it were X-linked recessive, her father would have shown it.
+8. **b.** Nothing blocks RNA polymerase.
+9. **a.** q = 0.3, p = 0.7, 2pq = 0.42.
+10. **c.** Chance, not fitness: genetic drift.
+11. **d.**
+12. **d.** 12 to 16 and 9 to 13 overlap.
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
+| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann at en.wikipedia | Public domain |
+| [Lichte en zwarte versie berkenspanner crop](https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner_crop.jpg) | Martinowsky; Chiswick Chap | CC BY-SA 4.0 |
+| [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Chemistry of Life/Water
 Almost every property of water comes from one thing: it's **polar**. Oxygen pulls the shared electrons, so it's slightly negative and the hydrogens slightly positive. Neighbors stick together with **hydrogen bonds**: weak one at a time, strong in huge numbers.
 
@@ -828,215 +1040,3 @@ Has an effect far bigger than its numbers. Sea otters eat urchins, urchins eat k
 - **Trophic level:** a step in a food chain
 - **Endotherm:** an animal that makes its own body heat
 - **Ectotherm:** an animal that gets its heat from outside
-=== Unit 9 The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Monday, May 3).
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 60 | 90 min | 50% |
-| Free response | 6 | 90 min | 50% |
-
-Multiple choice is in the Bluebook app. You read the free-response questions there too, but **handwrite** answers in a booklet. Calculators are allowed, and there's a formula sheet.
-
-## The six free-response questions
-
-| # | Type | Points | Time |
-|---|---|---|---|
-| 1 | Interpret an experiment | 9 | 22 min |
-| 2 | Interpret an experiment, **with graphing** | 9 | 22 min |
-| 3 | Scientific investigation | 4 | 9 min |
-| 4 | Conceptual analysis | 4 | 9 min |
-| 5 | Analyze a model or picture | 4 | 9 min |
-| 6 | Analyze data | 4 | 9 min |
-
-Leave ten minutes to check.
-
-## What the verb wants
-
-| Verb | Do |
-|---|---|
-| **Identify, state** | A word or a sentence. No explanation. |
-| **Describe** | What it's like. Give details or the trend. |
-| **Explain** | How or why. Must include *because*. |
-| **Predict** | Which way it'll change |
-| **Justify** | The reason for your prediction, with biology or data |
-| **Calculate** | Show the setup and units |
-
-Label parts (a), (b), (c). Write in sentences, not lists of words. No introduction and no repeating the question.
-=== Unit 9 The Exam/Experiments and Graphs
-This skill is on *every* free response.
-
-## Parts of an experiment
-
-- **Independent variable:** what *you* change
-- **Dependent variable:** what you *measure*
-- **Controlled variables:** everything kept the same
-- **Control group:** the group that **doesn't get the treatment**, to compare with
-
-> **The graders' number one confusion:** the *control group* isn't the *controlled variables*. "Same water, same light" are controlled variables. "The plants with no fertilizer" is the control group.
-
-**Why this control?** Don't write "for a baseline". Say what it *rules out*: "The plants sprayed with water only show that any change is caused by the chemical and not by the spraying."
-
-## Null hypothesis
-
-"[Independent variable] has **no effect** on [dependent variable]." Always *no effect* or *no difference*.
-
-## Error bars
-
-![[error-bars.svg|Compare the ends of the bars, not the tops of the columns]]
-
-**Overlap:** no statistically significant difference. **No overlap:** likely significant. The numbers may be different and still not *significantly* different.
-
-## Drawing a graph (question 2)
-
-- [ ] Title, and both axes labeled **with units**
-- [ ] Even scale that uses most of the space
-- [ ] Independent variable across the bottom
-- [ ] The right type: **line** for a continuous variable such as time, **bars** for separate groups
-- [ ] Points plotted exactly
-- [ ] **Error bars**, if they give you values
-- [ ] A key if there's more than one set
-
-## Describing data
-
-Use numbers: "Enzyme activity rose from 5 to 20 units between 10 and 30°C, then fell to 2 by 60°C."
-=== Unit 9 The Exam/What Loses Points and Channels
-## From the College Board's report on 2025
-
-| They wrote | Should be |
-|---|---|
-| "Ribosomes make amino acids" | They make **proteins** from amino acids |
-| "Opposite polarities attract" | Polar mixes with polar, nonpolar with nonpolar. Opposite **charges** attract. |
-| "The environment caused new traits" | It selected traits **already there** |
-| "Adapted" for everything | Say *which* process: selection, drift, speciation |
-| "The mutation means no protein" | It might still work, partly work, or not change |
-| Phenotype for gene frequency | Phenotype is what you see. Allele frequency is a number. |
-| Population, community, ecosystem mixed up | One species; all the species; plus the nonliving parts |
-
-Also: read **which figure** they tell you to use. Many answers used the wrong one.
-
-## Six weeks
-
-| Week | Do |
-|---|---|
-| 1 | Units 1 and 2, 15 multiple choice a day |
-| 2 | Unit 3. Draw both energy pathways from memory, daily. |
-| 3 | Units 4 and 5, chi-square twice |
-| 4 | Unit 6, one operon question a day |
-| 5 | Units 7 and 8, Hardy-Weinberg twice |
-| 6 | Two full practice exams, graded with the real rubrics |
-
-Past free-response questions with answers: [AP Central](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions).
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons. The best first look at a topic. |
-| [Bozeman Science, AP Biology](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by a teacher |
-| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | Quick overviews |
-| [HHMI BioInteractive](https://www.youtube.com/results?search_query=HHMI+BioInteractive) | Beautiful films on real evolution and ecology |
-| [Khan Academy, AP Biology](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Step-by-step practice |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Official review sessions |
-
-A free textbook: [OpenStax Biology for AP Courses](https://openstax.org/details/books/biology-ap-courses).
-=== Unit 9 The Exam/Mixed Practice Test
-Twelve questions, 18 minutes. Answers and reasons at the end.
-
-1. Water climbs a narrow glass tube mainly because of
-   a) low density of ice
-   b) high specific heat
-   c) ionic bonds
-   d) cohesion and adhesion
-
-2. A plant cell is placed in a solution and its membrane pulls away from the wall. The solution was
-   a) hypotonic
-   b) hypertonic
-   c) pure water
-   d) isotonic
-
-3. Adding more substrate returns an enzyme to its top speed although an inhibitor is present. The inhibitor
-   a) competes for the active site
-   b) broke the enzyme's peptide bonds
-   c) raised the reaction's ΔG
-   d) changed the enzyme's shape at an allosteric site
-
-4. A poison makes the inner mitochondrial membrane leak H⁺. What happens first?
-   a) oxygen use stops
-   b) glycolysis stops
-   c) ATP synthase makes less ATP
-   d) the Krebs cycle runs backward
-
-5. A cell has a receptor stuck in its active shape. Most likely
-   a) the response happens without any ligand
-   b) the pathway needs more ligand
-   c) no second messenger is made
-   d) the ligand enters the nucleus
-
-6. A cell with 2n = 12 finishes meiosis I. Each new cell has
-   a) 3 chromosomes
-   b) 12 chromosomes, each with one chromatid
-   c) 6 chromosomes, each with two chromatids
-   d) 6 chromosomes, each with one chromatid
-
-7. Two unaffected parents have a daughter with a genetic disorder. It's most likely
-   a) mitochondrial
-   b) autosomal recessive
-   c) X-linked recessive
-   d) autosomal dominant
-
-8. In *E. coli* a mutation stops the lac repressor from binding DNA. The lac genes are
-   a) deleted
-   b) transcribed all the time
-   c) never transcribed
-   d) transcribed only with lactose
-
-9. In a population 9% show a recessive trait. If it's in equilibrium, what share are carriers?
-   a) 42%
-   b) 49%
-   c) 21%
-   d) 9%
-
-10. After a storm, 12 birds of 4,000 survive by luck and start a new population. This is
-    a) natural selection
-    b) gene flow
-    c) a bottleneck
-    d) convergent evolution
-
-11. In the logistic model a population grows fastest when N is
-    a) equal to K
-    b) above K
-    c) very small
-    d) half of K
-
-12. Plants with a chemical grew 14 ± 2 cm, plants without it 11 ± 2 cm (±2 standard errors). The best conclusion is
-    a) the chemical works, because 14 is more than 11
-    b) the experiment had no control
-    c) the null hypothesis is proven
-    d) the bars overlap, so the difference may not be significant
-
-## Answers
-
-1. **d.** Adhesion to glass, cohesion between molecules.
-2. **b.** Water left the cell for the higher solute outside.
-3. **a.** Competitive. Noncompetitive can't be overcome this way.
-4. **c.** The gradient is lost, so less H⁺ flows through ATP synthase. Electrons still move, so oxygen is still used.
-5. **a.**
-6. **c.** Pairs have separated, but sisters are still joined.
-7. **b.** Both parents carry it. If it were X-linked recessive, her father would have shown it.
-8. **b.** Nothing blocks RNA polymerase.
-9. **a.** q = 0.3, p = 0.7, 2pq = 0.42.
-10. **c.** Chance, not fitness: genetic drift.
-11. **d.**
-12. **d.** 12 to 16 and 9 to 13 overlap.
-=== Unit 9 The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
-| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann at en.wikipedia | Public domain |
-| [Lichte en zwarte versie berkenspanner crop](https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner_crop.jpg) | Martinowsky; Chiswick Chap | CC BY-SA 4.0 |
-| [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

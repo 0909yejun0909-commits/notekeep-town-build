@@ -1,3 +1,190 @@
+=== The Exam/How the Exam Works Now
+Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). Fully digital: you type in the Bluebook app.
+
+| Part | | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 55, in sets | 55 min | **40%** |
+| Short answer | **3, all required** | 40 min | **20%** |
+| DBQ | 7 documents, 1200 to 2001 | 60 min (15 reading) | **25%** |
+| Long essay | **One broad prompt, required** | 40 min | **15%** |
+
+> **What changed:** earlier books describe a *choice* of short answers and three essay options. Now all three short answers are required, and there's one long-essay prompt covering about half the course. You choose the developments within it.
+
+## Short answers
+
+1. A historian's text. 2. A primary text. 3. An image, map or chart. Each has three one-point parts.
+
+**Answer, Cite, Explain.** Two or three sentences for each. No thesis.
+
+## Six themes
+
+Environment, Culture, Government, Economy, Social structure, Technology. Whenever you're stuck: *what changed in each of these?*
+
+## Essay formulas
+
+> **Causation:** "The most important cause of X was Y, **because** ... **and** ..."
+>
+> **Comparison:** "**Both** ... **however** ... **because** ..."
+>
+> **Change:** "From X to Y, A changed ... **while** B stayed ..."
+=== The Exam/The DBQ With an Example
+| Point | How |
+|---|---|
+| **Thesis** (1) | Claim plus reasons |
+| **Context** (1) | 3 to 4 sentences on what came before, linked to your topic |
+| **Documents** (2) | Use 3 for one. Use **4 to support your argument** for both. |
+| **Outside evidence** (1) | One named thing, explained |
+| **Sourcing** (1) | For **2** documents, say why its author, audience, purpose or situation matters |
+| **Complexity** (1) | Several causes, both sides, another period; carried through |
+
+## Planning grid (15 minutes)
+
+| Doc | Says, in 5 words | Side | Why did they say it? |
+|---|---|---|---|
+| 1 | Railway brings cotton faster | Helps economy | Company report, for investors |
+| 2 | Village lost its men | Harms society | African teacher, in a letter |
+
+## From quote to evidence
+
+> **Weak:** "Document 4 says 'huge new cotton mills'."
+>
+> **Strong:** "Document 4, an **advertisement by a British shipping line**, praises Cairo's modern hotels and mills. **Because** it's meant to sell tickets to tourists, it leaves out the workers who lived in poverty nearby, **which shows** how Europeans presented colonial change as progress."
+
+That one paragraph uses the document, sources it, *and* argues.
+
+## Context that works
+
+> "Before 1850, trade within Africa moved mostly by foot, camel and river, and Europeans held only coastal forts. After the Industrial Revolution, factories in Britain and France demanded raw materials, and steamships and quinine let them move inland. In 1884-85 the Berlin Conference divided the continent."
+
+**Right before, and connected.** Not "since the beginning of time".
+=== The Exam/Mistakes, Plan and Channels
+## What the 2025 graders saw
+
+- **Wrong place:** asked about the Americas, answered about Africa
+- **Wrong century:** Leopold's Congo in an essay ending in 1750
+- **Misread words:** "American Indians" taken as people from India
+- Repeating the question's words as the answer
+- **Name nothing:** "revolutionaries used ideologies". Which? Where?
+- Modern ideas put on the past
+- Copying documents instead of using them
+
+**Fix for most of them:** in every sentence, include a **proper noun and a date or century**.
+
+## Six weeks
+
+| Week | Units | Write |
+|---|---|---|
+| 1 | 1 and 2 | 3 short answers |
+| 2 | 3 and 4 | 1 long essay |
+| 3 | 5 and 6 | 1 DBQ, untimed |
+| 4 | 7 and 8 | 1 DBQ, timed |
+| 5 | 9, then your weakest | 1 of each |
+| 6 | All | A full practice exam |
+
+[Past questions and sample essays](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions)
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and essay how-to's |
+| [Freemanpedia](https://www.youtube.com/results?search_query=Freeman-pedia+AP+World+History) | Clear charts and comparisons |
+| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Overviews, fun |
+| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | The wars and revolutions, told as comedy. Check facts elsewhere. |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Official review |
+
+Anything filmed before 2026 may describe the old essay choices.
+=== The Exam/Mixed Practice Test
+Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
+
+1. Champa rice mattered in Song China because it
+   a) allowed more harvests and population growth
+   b) came from the Americas
+   c) was used as money
+   d) replaced the civil service exam
+
+2. Merchants in the Indian Ocean formed diaspora communities mainly because
+   a) the Mongols required it
+   b) they had to wait for monsoon winds to change
+   c) camels couldn't cross the sea
+   d) they were forced out of their homes
+
+3. One effect of Mongol rule across Eurasia was
+   a) safer long-distance trade
+   b) the first joint-stock companies
+   c) the spread of Christianity to China's majority
+   d) the end of the Silk Roads
+
+4. The devshirme system gave Ottoman sultans
+   a) control of Persia
+   b) tax income from trade
+   c) printing presses
+   d) loyal soldiers and officials without local ties
+
+5. In the 1500s and 1600s much of the silver mined in Spanish America ended up in
+   a) China
+   b) Russia
+   c) West Africa
+   d) Japan
+
+6. The Haitian Revolution was different from other Atlantic revolutions because
+   a) it was led by Creole landowners
+   b) it had no Enlightenment influence
+   c) it kept its king
+   d) enslaved people won freedom and independence
+
+7. Japan's government began the Meiji reforms mainly to
+   a) spread Buddhism
+   b) restore the shogun
+   c) avoid being dominated by Western powers
+   d) join the Ottoman Empire
+
+8. The Berlin Conference of 1884-85
+   a) ended the First World War
+   b) set rules for Europeans claiming land in Africa
+   c) united Germany
+   d) freed the Congo
+
+9. Governments' response to the Great Depression in the USSR and the US had in common
+   a) ending all trade
+   b) more government involvement in the economy
+   c) collectivizing farms
+   d) one-party rule
+
+10. Leaders such as Nehru and Nkrumah supported the Non-Aligned Movement to
+    a) spread communism
+    b) bring back empires
+    c) stay independent of both superpowers
+    d) join NATO
+
+11. Algeria's independence was more violent than Ghana's largely because Algeria had
+    a) no natural resources
+    b) been neutral in the Second World War
+    c) no independence movement
+    d) a large population of European settlers
+
+12. The Green Revolution refers to
+    a) independence movements in Africa
+    b) solar energy
+    c) high-yield crops and fertilizers
+    d) environmental protests
+
+## Answers
+
+1. **a.** 2. **b.** 3. **a.** The Pax Mongolica. 4. **d.** 5. **a.** Through Manila and Europe, since China collected taxes in silver. 6. **d.** 7. **c.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **c.** 11. **d.** 12. **c.**
+=== The Exam/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Berlin Wall 1961-11-20](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) | National Archives | Public domain |
+| [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
+| [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
+| [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
+| [SeidenstrasseGMT](https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG) | Kelvin Case | CC BY-SA 3.0 |
+| [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Global Tapestry 1200-1450/States Around the World
 ![[units.svg|Units 3 to 6 are worth the most]]
 
@@ -619,190 +806,3 @@ Each row is one long-essay topic. Pick a row and argue *how much really changed*
 > "Although new technology since 1900 made trade faster than ever, it **continued** older patterns more than it changed them, **because** poorer regions still export raw materials to richer ones, as they did in the age of silver and sugar."
 
 Now write the opposite one.
-=== Unit Review The Exam/How the Exam Works Now
-Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). Fully digital: you type in the Bluebook app.
-
-| Part | | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 55, in sets | 55 min | **40%** |
-| Short answer | **3, all required** | 40 min | **20%** |
-| DBQ | 7 documents, 1200 to 2001 | 60 min (15 reading) | **25%** |
-| Long essay | **One broad prompt, required** | 40 min | **15%** |
-
-> **What changed:** earlier books describe a *choice* of short answers and three essay options. Now all three short answers are required, and there's one long-essay prompt covering about half the course. You choose the developments within it.
-
-## Short answers
-
-1. A historian's text. 2. A primary text. 3. An image, map or chart. Each has three one-point parts.
-
-**Answer, Cite, Explain.** Two or three sentences for each. No thesis.
-
-## Six themes
-
-Environment, Culture, Government, Economy, Social structure, Technology. Whenever you're stuck: *what changed in each of these?*
-
-## Essay formulas
-
-> **Causation:** "The most important cause of X was Y, **because** ... **and** ..."
->
-> **Comparison:** "**Both** ... **however** ... **because** ..."
->
-> **Change:** "From X to Y, A changed ... **while** B stayed ..."
-=== Unit Review The Exam/The DBQ With an Example
-| Point | How |
-|---|---|
-| **Thesis** (1) | Claim plus reasons |
-| **Context** (1) | 3 to 4 sentences on what came before, linked to your topic |
-| **Documents** (2) | Use 3 for one. Use **4 to support your argument** for both. |
-| **Outside evidence** (1) | One named thing, explained |
-| **Sourcing** (1) | For **2** documents, say why its author, audience, purpose or situation matters |
-| **Complexity** (1) | Several causes, both sides, another period; carried through |
-
-## Planning grid (15 minutes)
-
-| Doc | Says, in 5 words | Side | Why did they say it? |
-|---|---|---|---|
-| 1 | Railway brings cotton faster | Helps economy | Company report, for investors |
-| 2 | Village lost its men | Harms society | African teacher, in a letter |
-
-## From quote to evidence
-
-> **Weak:** "Document 4 says 'huge new cotton mills'."
->
-> **Strong:** "Document 4, an **advertisement by a British shipping line**, praises Cairo's modern hotels and mills. **Because** it's meant to sell tickets to tourists, it leaves out the workers who lived in poverty nearby, **which shows** how Europeans presented colonial change as progress."
-
-That one paragraph uses the document, sources it, *and* argues.
-
-## Context that works
-
-> "Before 1850, trade within Africa moved mostly by foot, camel and river, and Europeans held only coastal forts. After the Industrial Revolution, factories in Britain and France demanded raw materials, and steamships and quinine let them move inland. In 1884-85 the Berlin Conference divided the continent."
-
-**Right before, and connected.** Not "since the beginning of time".
-=== Unit Review The Exam/Mistakes, Plan and Channels
-## What the 2025 graders saw
-
-- **Wrong place:** asked about the Americas, answered about Africa
-- **Wrong century:** Leopold's Congo in an essay ending in 1750
-- **Misread words:** "American Indians" taken as people from India
-- Repeating the question's words as the answer
-- **Name nothing:** "revolutionaries used ideologies". Which? Where?
-- Modern ideas put on the past
-- Copying documents instead of using them
-
-**Fix for most of them:** in every sentence, include a **proper noun and a date or century**.
-
-## Six weeks
-
-| Week | Units | Write |
-|---|---|---|
-| 1 | 1 and 2 | 3 short answers |
-| 2 | 3 and 4 | 1 long essay |
-| 3 | 5 and 6 | 1 DBQ, untimed |
-| 4 | 7 and 8 | 1 DBQ, timed |
-| 5 | 9, then your weakest | 1 of each |
-| 6 | All | A full practice exam |
-
-[Past questions and sample essays](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions)
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and essay how-to's |
-| [Freemanpedia](https://www.youtube.com/results?search_query=Freeman-pedia+AP+World+History) | Clear charts and comparisons |
-| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Overviews, fun |
-| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | The wars and revolutions, told as comedy. Check facts elsewhere. |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Official review |
-
-Anything filmed before 2026 may describe the old essay choices.
-=== Unit Review The Exam/Mixed Practice Test
-Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
-
-1. Champa rice mattered in Song China because it
-   a) allowed more harvests and population growth
-   b) came from the Americas
-   c) was used as money
-   d) replaced the civil service exam
-
-2. Merchants in the Indian Ocean formed diaspora communities mainly because
-   a) the Mongols required it
-   b) they had to wait for monsoon winds to change
-   c) camels couldn't cross the sea
-   d) they were forced out of their homes
-
-3. One effect of Mongol rule across Eurasia was
-   a) safer long-distance trade
-   b) the first joint-stock companies
-   c) the spread of Christianity to China's majority
-   d) the end of the Silk Roads
-
-4. The devshirme system gave Ottoman sultans
-   a) control of Persia
-   b) tax income from trade
-   c) printing presses
-   d) loyal soldiers and officials without local ties
-
-5. In the 1500s and 1600s much of the silver mined in Spanish America ended up in
-   a) China
-   b) Russia
-   c) West Africa
-   d) Japan
-
-6. The Haitian Revolution was different from other Atlantic revolutions because
-   a) it was led by Creole landowners
-   b) it had no Enlightenment influence
-   c) it kept its king
-   d) enslaved people won freedom and independence
-
-7. Japan's government began the Meiji reforms mainly to
-   a) spread Buddhism
-   b) restore the shogun
-   c) avoid being dominated by Western powers
-   d) join the Ottoman Empire
-
-8. The Berlin Conference of 1884-85
-   a) ended the First World War
-   b) set rules for Europeans claiming land in Africa
-   c) united Germany
-   d) freed the Congo
-
-9. Governments' response to the Great Depression in the USSR and the US had in common
-   a) ending all trade
-   b) more government involvement in the economy
-   c) collectivizing farms
-   d) one-party rule
-
-10. Leaders such as Nehru and Nkrumah supported the Non-Aligned Movement to
-    a) spread communism
-    b) bring back empires
-    c) stay independent of both superpowers
-    d) join NATO
-
-11. Algeria's independence was more violent than Ghana's largely because Algeria had
-    a) no natural resources
-    b) been neutral in the Second World War
-    c) no independence movement
-    d) a large population of European settlers
-
-12. The Green Revolution refers to
-    a) independence movements in Africa
-    b) solar energy
-    c) high-yield crops and fertilizers
-    d) environmental protests
-
-## Answers
-
-1. **a.** 2. **b.** 3. **a.** The Pax Mongolica. 4. **d.** 5. **a.** Through Manila and Europe, since China collected taxes in silver. 6. **d.** 7. **c.** It had seen what happened to China in the Opium Wars. 8. **b.** With no Africans present. 9. **b.** Five-Year Plans and the New Deal were very different, but both expanded the state. 10. **c.** 11. **d.** 12. **c.**
-=== Unit Review The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Berlin Wall 1961-11-20](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) | National Archives | Public domain |
-| [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
-| [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
-| [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
-| [SeidenstrasseGMT](https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG) | Kelvin Case | CC BY-SA 3.0 |
-| [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

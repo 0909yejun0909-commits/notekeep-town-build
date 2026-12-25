@@ -70,62 +70,62 @@ export const PRESETS: Preset[] = [
   {
     id: 'calc', code: 'AP-CALC', name: 'AP Calculus', group: 'course', biome: 'desert', style: 'campus',
     blurb: 'Limits, derivatives, integrals and series, for AB and BC, with practice and a quiz for every unit.',
-    rooms: ['mathroom', 'study', 'mathroom', 'observatory', 'mathroom', 'library', 'greenhouse', 'bank', 'study'],
+    rooms: ['study', 'mathroom', 'study', 'mathroom', 'observatory', 'mathroom', 'library', 'greenhouse', 'bank', 'study'],
   },
   {
     id: 'bio', code: 'AP-BIO', name: 'AP Biology', group: 'course', biome: 'forest', style: 'village',
     blurb: 'Molecules, cells, energy, genetics, evolution and ecology.',
-    rooms: ['lab', 'lab', 'greenhouse', 'lounge', 'museum', 'lab', 'museum', 'greenhouse', 'study'],
+    rooms: ['study', 'lab', 'lab', 'greenhouse', 'lounge', 'museum', 'lab', 'museum', 'greenhouse'],
   },
   {
     id: 'chem', code: 'AP-CHEM', name: 'AP Chemistry', group: 'course', biome: 'snow', style: 'campus',
     blurb: 'Atoms, bonds, reactions, rates, equilibrium, acids and electrochemistry.',
-    rooms: ['observatory', 'lab', 'lab', 'lab', 'workshop', 'cafe', 'council', 'lab', 'workshop', 'study'],
+    rooms: ['study', 'observatory', 'lab', 'lab', 'lab', 'workshop', 'cafe', 'council', 'lab', 'workshop'],
   },
   {
     id: 'physics', code: 'AP-PHYSICS-1', name: 'AP Physics 1', group: 'course', biome: 'desert', style: 'oldtown',
     blurb: 'Motion, forces, energy, momentum, rotation, oscillations and fluids, with algebra.',
-    rooms: ['gym', 'workshop', 'lab', 'gym', 'workshop', 'observatory', 'music', 'lab', 'study'],
+    rooms: ['study', 'gym', 'workshop', 'lab', 'gym', 'workshop', 'observatory', 'music', 'lab'],
   },
   {
     id: 'physics2', code: 'AP-PHYSICS-2', name: 'AP Physics 2', group: 'course', biome: 'forest', style: 'campus',
     blurb: 'Heat, electricity, circuits, magnetism, light, waves and atoms, with algebra.',
-    rooms: ['lab', 'code', 'workshop', 'lab', 'observatory', 'music', 'museum', 'study'],
+    rooms: ['study', 'lab', 'code', 'workshop', 'lab', 'observatory', 'music', 'museum'],
   },
   {
     id: 'physicscm', code: 'AP-C-MECH', name: 'AP Physics C Mech', group: 'course', biome: 'snow', style: 'oldtown',
     blurb: 'Mechanics with calculus: motion, forces, energy, momentum, rotation and oscillations.',
-    rooms: ['gym', 'workshop', 'lab', 'mathroom', 'workshop', 'observatory', 'music', 'study'],
+    rooms: ['study', 'gym', 'workshop', 'lab', 'mathroom', 'workshop', 'observatory', 'music'],
   },
   {
     id: 'physicsem', code: 'AP-C-EM', name: 'AP Physics C E&M', group: 'course', biome: 'desert', style: 'campus',
     blurb: "Electricity and magnetism with calculus: Gauss's law, circuits, fields and induction.",
-    rooms: ['lab', 'mathroom', 'code', 'workshop', 'lab', 'observatory', 'study'],
+    rooms: ['study', 'lab', 'mathroom', 'code', 'workshop', 'lab', 'observatory'],
   },
   {
     id: 'apush', code: 'APUSH', name: 'AP US History', group: 'course', biome: 'forest', style: 'oldtown',
     blurb: 'All nine periods, from 1491 to today, and how to write the DBQ.',
-    rooms: ['museum', 'cafe', 'court', 'council', 'library', 'bank', 'newsroom', 'clubroom', 'lounge', 'study'],
+    rooms: ['study', 'museum', 'cafe', 'court', 'council', 'library', 'bank', 'newsroom', 'clubroom', 'lounge'],
   },
   {
     id: 'world', code: 'AP-WORLD', name: 'AP World History', group: 'course', biome: 'desert', style: 'oldtown',
     blurb: 'From the Silk Roads to globalization, 1200 to the present.',
-    rooms: ['museum', 'cafe', 'museum', 'observatory', 'debate', 'workshop', 'newsroom', 'mun', 'clubroom', 'library'],
+    rooms: ['library', 'museum', 'cafe', 'museum', 'observatory', 'debate', 'workshop', 'newsroom', 'mun', 'clubroom'],
   },
   {
     id: 'psych', code: 'AP-PSYCH', name: 'AP Psychology', group: 'course', biome: 'snow', style: 'village',
     blurb: 'The brain, thinking, learning, people in groups, and mental health.',
-    rooms: ['lab', 'library', 'clubroom', 'theater', 'lounge', 'study'],
+    rooms: ['study', 'lab', 'library', 'clubroom', 'theater', 'lounge', 'lab'],
   },
   {
     id: 'gov', code: 'AP-GOV', name: 'AP US Government', group: 'course', biome: 'forest', style: 'campus',
     blurb: 'The documents, the branches, rights and cases, elections, and the four free responses.',
-    rooms: ['library', 'council', 'court', 'newsroom', 'debate', 'study', 'study'],
+    rooms: ['study', 'library', 'council', 'court', 'newsroom', 'debate', 'study'],
   },
   {
     id: 'lang', code: 'AP-LANG', name: 'AP English Lang', group: 'course', biome: 'snow', style: 'oldtown',
     blurb: 'Reading like a writer, the three essays, style, multiple choice and practice passages.',
-    rooms: ['theater', 'debate', 'museum', 'clubroom', 'newsroom', 'art', 'library', 'study'],
+    rooms: ['study', 'theater', 'debate', 'museum', 'clubroom', 'newsroom', 'art', 'library'],
   },
 ];
 
@@ -147,7 +147,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
 // (lib/vault/open.ts), keeping any the player changed or added.
-export const WORLDS_VERSION = 8;
+export const WORLDS_VERSION = 9;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

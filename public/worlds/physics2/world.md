@@ -1,3 +1,189 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). The times and the number of questions are new this year, so older books are out of date.
+
+| Section | Questions | Time | Worth |
+|---|---|---|---|
+| Multiple choice | 42 | **85 min** | 50% |
+| Free response | 4 | **95 min** | 50% |
+
+A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response.
+
+## Where each unit is on the College Board's list
+
+| Unit here | Theirs |
+|---|---|
+| 1 Thermodynamics | Unit 9 |
+| 2 Electric force, field and potential | Unit 10 |
+| 3 Circuits | Unit 11 |
+| 4 Magnetism | Unit 12 |
+| 5 Geometric optics | Unit 13 |
+| 6 Waves and physical optics | Unit 14 |
+| 7 Modern physics | Unit 15 |
+
+They count about the same, each between 12 and 18% of the multiple choice. So there's no unit you can skip.
+
+## The four free-response questions
+
+| Type | What you do |
+|---|---|
+| **Mathematical routines** | Derive with symbols, calculate, explain |
+| **Translation between representations** | Draw a diagram or graph, derive, and check that they agree |
+| **Experimental design** | Plan an experiment, then graph data and use the line |
+| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
+
+## Explaining without equations
+
+Claim, evidence, reason. Use *because* and *so*, and name what stays the same.
+
+> "Bulb $C$ gets brighter **because** taking out $B$ raises the total resistance, **so** the current through A drops and A takes less voltage, **leaving** more of the battery's voltage for $C$."
+
+Never write "it". Name the thing: *the capacitor's charge*, *the gas's temperature*.
+=== The Exam/The Lab Question
+The trick is nearly always the same: **get a straight line**, then say what its slope means.
+
+> [!question] Example 1
+> You measure a gas's pressure at several volumes, at a steady temperature. What's straight?
+
+> [!answer]- Check
+> $P = nRT\left(\frac{1}{V}\right)$: plot **$P$ against $\frac{1}{V}$**, slope nRT
+
+> [!question] Example 2
+> You shine light into a plastic block at several angles. How do you get its $n$?
+
+> [!answer]- Check
+> $\sin\theta_{1} = n \sin\theta_{2}$: plot **$\sin\theta_{1}$ against $\sin\theta_{2}$**, slope $n$
+
+> [!question] Example 3
+> You measure the spacing of bright spots $x$ for several slit-to-screen distances $L$. How do you find $\lambda$?
+
+> [!answer]- Check
+> $x = \frac{\lambda}{d}L$: plot **$x$ against $L$**, slope $\frac{\lambda}{d}$. Then multiply by $d$.
+
+> [!question] Example 4
+> You measure $K_{\text{max}}$ for light of several frequencies. How do you find Planck's constant and $\varphi$?
+
+> [!answer]- Check
+> $K_{\text{max}} = hf - \varphi$: plot **$K_{\text{max}}$ against $f$**. Slope **$h$**, intercept **$-\varphi$**.
+
+> [!question] Example 5
+> You have wires of the same metal and length, but different thickness. How do you find the resistivity?
+
+> [!answer]- Check
+> $R = \frac{\rho L}{A}$: plot **$R$ against $\frac{1}{A}$**, slope ρL. Measure each diameter with a micrometer, and $R$ from $\frac{V}{I}$.
+
+## Plan it so a stranger could do it
+
+- What you measure, **with which tool**
+- What you change, and what you keep the same
+- **Several values, and several tries of each**
+- One way to make the error smaller, and *why* it helps
+
+A best-fit line goes *through the middle* of the points. For its slope, use two spots **on the line**, far apart, and give units.
+=== The Exam/Quick Cards
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Ideal gas law:** $PV = nRT$
+- **Average kinetic energy of a gas molecule:** $K_{\text{avg}} = \frac{3}{2}k_{\text{B}} T$
+- **First law of thermodynamics:** $\Delta U = Q + W$
+- **Work on a gas at a steady pressure:** $W = -P\Delta V$
+- **Heat to warm something:** $Q = mc\Delta T$
+- **Force between charges:** $F = \frac{kq_{1}q_{2}}{r^{2}}$
+- **Field of a point charge:** $E = \frac{kq}{r^{2}}$
+- **Potential of a point charge:** $V = \frac{kq}{r}$
+- **Field between flat plates:** $E = \frac{V}{d}$
+- **Capacitance of flat plates:** $C = \frac{\kappa\varepsilon_{0}A}{d}$
+- **Energy in a capacitor:** $U = \frac{1}{2}CV^{2}$
+- **Resistance of a wire:** $R = \frac{\rho L}{A}$
+- **Power in a resistor:** $P =$ IV $= I^{2}R = \frac{V^{2}}{R}$
+- **Force on a moving charge:** $F = qvB \sin\theta$
+- **Field of a long wire:** $B = \frac{\mu_{0}I}{2\pi r}$
+- **Faraday's law:** $\mathcal{E} = -N\left(\frac{\Delta\Phi}{\Delta t}\right)$
+- **Emf of a sliding bar:** $\mathcal{E} = BLv$
+- **Snell's law:** $n_{1} \sin\theta_{1} = n_{2} \sin\theta_{2}$
+- **Lens and mirror equation:** $\frac{1}{f} = \frac{1}{d_{o}} + \frac{1}{d_{i}}$
+- **Magnification:** $M = -\frac{d_{i}}{d_{o}}$
+- **Any wave:** $v = f\lambda$
+- **Two slits, bright:** $d \sin\theta= m\lambda$
+- **Photon energy:** $E = hf = \frac{hc}{\lambda}$
+- **Photoelectric effect:** $K_{\text{max}} = hf - \varphi$
+- **Wavelength of a particle:** $\lambda= \frac{h}{p}$
+- **Mass and energy:** $E = mc^{2}$
+
+## Watch
+
+| Channel | Good for |
+|---|---|
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Short, clear, made for AP |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Patient, step by step |
+| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A quick first look at a topic |
+| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Surprising experiments that test what you *think* you know |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Review by AP teachers |
+
+Pause before they solve it, and try first. The free [PhET simulations](https://phet.colorado.edu) are perfect for circuits, lenses and gases.
+=== The Exam/Mixed Practice Test
+Ten questions, 20 minutes. Do each on paper, then open it.
+
+> [!question] 1.
+> A gas is squeezed at a steady temperature. What are the signs of $W$, $Q$ and $\Delta U$?
+
+> [!answer]- Check
+> $W$ **+**, $\Delta U$ **$0$**, so $Q$ is **−**: heat flows out. (Unit 1)
+
+> [!question] 2.
+> Two charges are moved to 3 times the distance. What happens to the force, and to their potential energy?
+
+> [!answer]- Check
+> $F$: **a ninth**. $U$: **a third**. (Unit 2)
+
+> [!question] 3.
+> A capacitor stays connected to its battery while its plates move closer. What happens to its charge?
+
+> [!answer]- Check
+> $C$ grows and $V$ stays: $Q$ **grows**. (Unit 2)
+
+> [!question] 4.
+> Two identical bulbs in series, then in parallel, on the same battery. In which case is the total power greater, and how much?
+
+> [!answer]- Check
+> Series: $\frac{V^{2}}{2R}$. Parallel: $\frac{2V^{2}}{R}$. **Parallel, 4 times.** (Unit 3)
+
+> [!question] 5.
+> A loop is squashed to a smaller area in a steady field pointing into the page. Which way does the current flow?
+
+> [!answer]- Check
+> The inward flux shrinks, so the loop adds inward field: **clockwise**. (Unit 4)
+
+> [!question] 6.
+> Light goes from glass into water. Does it bend toward or away from the normal? ($n$: 1.5 and 1.33)
+
+> [!answer]- Check
+> **Away.** It speeds up. (Unit 5)
+
+> [!question] 7.
+> An image is upright and smaller. Which kinds of lens and mirror could have made it?
+
+> [!answer]- Check
+> A **diverging lens** or a **convex mirror**. (Unit 5)
+
+> [!question] 8.
+> You replace a two-slit card with a grating that has the same spacing. What changes?
+
+> [!answer]- Check
+> The bright lines are in the **same places**, but much **sharper and brighter**. (Unit 6)
+
+> [!question] 9.
+> Light just above the cutoff frequency hits a metal. The frequency is doubled. Does $K_{\text{max}}$ double?
+
+> [!answer]- Check
+> **No, far more than that.** It was nearly 0, and becomes about $\varphi$. (Unit 7)
+
+> [!question] 10.
+> A nucleus gives off a gamma ray. How do its mass number and charge change?
+
+> [!answer]- Check
+> **They don't.** It only loses energy. (Unit 7)
+
+**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
 === Unit 1 Thermodynamics/Notes 1, Gases and Temperature
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. On the College Board's list, this course is Units 9 to 15. Here it starts at 1.
 
@@ -1245,189 +1431,3 @@ $238 - 4 = 234$ and $92 - 2 = 90$: **thorium-234**
 > 1 point: 222 and 86 after the alpha. 1 point: **$222$**. 1 point: **$87$**
 
 **11 or 12:** you've finished the course. Go to the exam review. **8 to 10:** redo what you missed tomorrow. **Under 8:** do every photon question with $hc = 1240$ eV·nm. It turns them all into one division.
-=== Unit Review The Exam/How the Exam Works
-Checked against the College Board's page for the **May 2027** exam (Thursday, May 6). The times and the number of questions are new this year, so older books are out of date.
-
-| Section | Questions | Time | Worth |
-|---|---|---|---|
-| Multiple choice | 42 | **85 min** | 50% |
-| Free response | 4 | **95 min** | 50% |
-
-A calculator is allowed throughout, and there's an equation sheet. You handwrite the free response.
-
-## Where each unit is on the College Board's list
-
-| Unit here | Theirs |
-|---|---|
-| 1 Thermodynamics | Unit 9 |
-| 2 Electric force, field and potential | Unit 10 |
-| 3 Circuits | Unit 11 |
-| 4 Magnetism | Unit 12 |
-| 5 Geometric optics | Unit 13 |
-| 6 Waves and physical optics | Unit 14 |
-| 7 Modern physics | Unit 15 |
-
-They count about the same, each between 12 and 18% of the multiple choice. So there's no unit you can skip.
-
-## The four free-response questions
-
-| Type | What you do |
-|---|---|
-| **Mathematical routines** | Derive with symbols, calculate, explain |
-| **Translation between representations** | Draw a diagram or graph, derive, and check that they agree |
-| **Experimental design** | Plan an experiment, then graph data and use the line |
-| **Qualitative/quantitative translation** | Predict in words, derive, then connect the two |
-
-## Explaining without equations
-
-Claim, evidence, reason. Use *because* and *so*, and name what stays the same.
-
-> "Bulb $C$ gets brighter **because** taking out $B$ raises the total resistance, **so** the current through A drops and A takes less voltage, **leaving** more of the battery's voltage for $C$."
-
-Never write "it". Name the thing: *the capacitor's charge*, *the gas's temperature*.
-=== Unit Review The Exam/The Lab Question
-The trick is nearly always the same: **get a straight line**, then say what its slope means.
-
-> [!question] Example 1
-> You measure a gas's pressure at several volumes, at a steady temperature. What's straight?
-
-> [!answer]- Check
-> $P = nRT\left(\frac{1}{V}\right)$: plot **$P$ against $\frac{1}{V}$**, slope nRT
-
-> [!question] Example 2
-> You shine light into a plastic block at several angles. How do you get its $n$?
-
-> [!answer]- Check
-> $\sin\theta_{1} = n \sin\theta_{2}$: plot **$\sin\theta_{1}$ against $\sin\theta_{2}$**, slope $n$
-
-> [!question] Example 3
-> You measure the spacing of bright spots $x$ for several slit-to-screen distances $L$. How do you find $\lambda$?
-
-> [!answer]- Check
-> $x = \frac{\lambda}{d}L$: plot **$x$ against $L$**, slope $\frac{\lambda}{d}$. Then multiply by $d$.
-
-> [!question] Example 4
-> You measure $K_{\text{max}}$ for light of several frequencies. How do you find Planck's constant and $\varphi$?
-
-> [!answer]- Check
-> $K_{\text{max}} = hf - \varphi$: plot **$K_{\text{max}}$ against $f$**. Slope **$h$**, intercept **$-\varphi$**.
-
-> [!question] Example 5
-> You have wires of the same metal and length, but different thickness. How do you find the resistivity?
-
-> [!answer]- Check
-> $R = \frac{\rho L}{A}$: plot **$R$ against $\frac{1}{A}$**, slope ρL. Measure each diameter with a micrometer, and $R$ from $\frac{V}{I}$.
-
-## Plan it so a stranger could do it
-
-- What you measure, **with which tool**
-- What you change, and what you keep the same
-- **Several values, and several tries of each**
-- One way to make the error smaller, and *why* it helps
-
-A best-fit line goes *through the middle* of the points. For its slope, use two spots **on the line**, far apart, and give units.
-=== Unit Review The Exam/Quick Cards
-Cover the right side and say it aloud. These also work as flashcards.
-
-- **Ideal gas law:** $PV = nRT$
-- **Average kinetic energy of a gas molecule:** $K_{\text{avg}} = \frac{3}{2}k_{\text{B}} T$
-- **First law of thermodynamics:** $\Delta U = Q + W$
-- **Work on a gas at a steady pressure:** $W = -P\Delta V$
-- **Heat to warm something:** $Q = mc\Delta T$
-- **Force between charges:** $F = \frac{kq_{1}q_{2}}{r^{2}}$
-- **Field of a point charge:** $E = \frac{kq}{r^{2}}$
-- **Potential of a point charge:** $V = \frac{kq}{r}$
-- **Field between flat plates:** $E = \frac{V}{d}$
-- **Capacitance of flat plates:** $C = \frac{\kappa\varepsilon_{0}A}{d}$
-- **Energy in a capacitor:** $U = \frac{1}{2}CV^{2}$
-- **Resistance of a wire:** $R = \frac{\rho L}{A}$
-- **Power in a resistor:** $P =$ IV $= I^{2}R = \frac{V^{2}}{R}$
-- **Force on a moving charge:** $F = qvB \sin\theta$
-- **Field of a long wire:** $B = \frac{\mu_{0}I}{2\pi r}$
-- **Faraday's law:** $\mathcal{E} = -N\left(\frac{\Delta\Phi}{\Delta t}\right)$
-- **Emf of a sliding bar:** $\mathcal{E} = BLv$
-- **Snell's law:** $n_{1} \sin\theta_{1} = n_{2} \sin\theta_{2}$
-- **Lens and mirror equation:** $\frac{1}{f} = \frac{1}{d_{o}} + \frac{1}{d_{i}}$
-- **Magnification:** $M = -\frac{d_{i}}{d_{o}}$
-- **Any wave:** $v = f\lambda$
-- **Two slits, bright:** $d \sin\theta= m\lambda$
-- **Photon energy:** $E = hf = \frac{hc}{\lambda}$
-- **Photoelectric effect:** $K_{\text{max}} = hf - \varphi$
-- **Wavelength of a particle:** $\lambda= \frac{h}{p}$
-- **Mass and energy:** $E = mc^{2}$
-
-## Watch
-
-| Channel | Good for |
-|---|---|
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Short, clear, made for AP |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Patient, step by step |
-| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A quick first look at a topic |
-| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Surprising experiments that test what you *think* you know |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Review by AP teachers |
-
-Pause before they solve it, and try first. The free [PhET simulations](https://phet.colorado.edu) are perfect for circuits, lenses and gases.
-=== Unit Review The Exam/Mixed Practice Test
-Ten questions, 20 minutes. Do each on paper, then open it.
-
-> [!question] 1.
-> A gas is squeezed at a steady temperature. What are the signs of $W$, $Q$ and $\Delta U$?
-
-> [!answer]- Check
-> $W$ **+**, $\Delta U$ **$0$**, so $Q$ is **−**: heat flows out. (Unit 1)
-
-> [!question] 2.
-> Two charges are moved to 3 times the distance. What happens to the force, and to their potential energy?
-
-> [!answer]- Check
-> $F$: **a ninth**. $U$: **a third**. (Unit 2)
-
-> [!question] 3.
-> A capacitor stays connected to its battery while its plates move closer. What happens to its charge?
-
-> [!answer]- Check
-> $C$ grows and $V$ stays: $Q$ **grows**. (Unit 2)
-
-> [!question] 4.
-> Two identical bulbs in series, then in parallel, on the same battery. In which case is the total power greater, and how much?
-
-> [!answer]- Check
-> Series: $\frac{V^{2}}{2R}$. Parallel: $\frac{2V^{2}}{R}$. **Parallel, 4 times.** (Unit 3)
-
-> [!question] 5.
-> A loop is squashed to a smaller area in a steady field pointing into the page. Which way does the current flow?
-
-> [!answer]- Check
-> The inward flux shrinks, so the loop adds inward field: **clockwise**. (Unit 4)
-
-> [!question] 6.
-> Light goes from glass into water. Does it bend toward or away from the normal? ($n$: 1.5 and 1.33)
-
-> [!answer]- Check
-> **Away.** It speeds up. (Unit 5)
-
-> [!question] 7.
-> An image is upright and smaller. Which kinds of lens and mirror could have made it?
-
-> [!answer]- Check
-> A **diverging lens** or a **convex mirror**. (Unit 5)
-
-> [!question] 8.
-> You replace a two-slit card with a grating that has the same spacing. What changes?
-
-> [!answer]- Check
-> The bright lines are in the **same places**, but much **sharper and brighter**. (Unit 6)
-
-> [!question] 9.
-> Light just above the cutoff frequency hits a metal. The frequency is doubled. Does $K_{\text{max}}$ double?
-
-> [!answer]- Check
-> **No, far more than that.** It was nearly 0, and becomes about $\varphi$. (Unit 7)
-
-> [!question] 10.
-> A nucleus gives off a gamma ray. How do its mass number and charge change?
-
-> [!answer]- Check
-> **They don't.** It only loses energy. (Unit 7)
-
-**Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.

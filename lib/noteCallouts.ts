@@ -5,7 +5,7 @@ import type { Blockquote, Paragraph, PhrasingContent, RootContent } from 'mdast'
 // answer out of sight until you've tried it.
 const HEAD = /^\[!([\w-]+)\]([+-]?)[ \t]*/;
 
-const TITLES: Record<string, string> = { question: 'Your turn', hint: 'Hint', answer: 'Show the answer', mistake: 'Find the mistake', tip: 'Tip', warning: 'Careful', example: 'Example' };
+const TITLES: Record<string, string> = { question: 'Your turn', hint: 'Hint', answer: 'Show the answer', mistake: 'Find the mistake', why: 'Why?', tip: 'Tip', warning: 'Careful', example: 'Example' };
 const nice = (type: string) => TITLES[type] ?? type[0].toUpperCase() + type.slice(1).replace(/-/g, ' ');
 
 type Parent = { children: RootContent[] };

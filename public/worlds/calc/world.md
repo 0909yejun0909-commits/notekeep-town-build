@@ -1,3 +1,310 @@
+=== The Exam/How the Exam Works
+Checked against the College Board's pages for the **May 2027** exams (Monday, May 10). AB and BC are on the same day with the *same* times and numbers of questions. They changed this year, so older books are out of date.
+
+| Part | Questions | Time | Calculator | Worth |
+|---|---|---|---|---|
+| Multiple choice A | 29 | 62 min | No | together |
+| Multiple choice $B$ | 13 | 38 min | **Yes** | **50%** |
+| Free response A | 2 | 30 min | **Yes** | together |
+| Free response $B$ | 4 | 60 min | No | **50%** |
+
+It's a *hybrid* exam: you answer multiple choice and read the questions in the Bluebook app, and **handwrite** the free response in a booklet.
+
+## The free-response questions you can expect
+
+| Usually about | Practice in |
+|---|---|
+| A rate in and out, in context | Unit 6 |
+| Area and volume | Unit 6 |
+| A table: estimate a derivative, a Riemann sum, IVT or MVT | Units 1, 2, 4, 5 |
+| A graph of $f$, with $g = \int f$ | Units 4 and 5 |
+| A particle moving | Units 4 and 5 |
+| Differential equation, or implicit differentiation | Units 3 and 7 |
+| **BC:** a particle in the plane, or a polar curve | Unit 9 |
+| **BC:** a series, very often the last question | Unit 8 |
+
+Each is worth 9 points, and you earn them **one at a time**. A blank earns nothing, while a correct setup alone may earn 2 or 3.
+
+## Four things the calculator may do without explanation
+
+Graph, solve an equation, find a derivative at a point, evaluate a definite integral. Anything else needs work shown.
+
+## Before the exam
+
+- [ ] Calculator in **radians**
+- [ ] Fresh batteries or a full charge, and a spare if you can
+- [ ] Bluebook installed and tried at least once
+- [ ] Rules in Unit 2 written from memory without a miss
+=== The Exam/What Loses Points
+From the College Board's own report on the 2025 exam, by the person in charge of grading.
+
+## Not answering the question asked
+
+- "Average **value**" isn't "average rate of change"
+- "Find the coordinate" and "is it a max?" both need a clear final sentence
+- They gave the function's *derivative*; you used it as the function
+
+## Weak reasons
+
+| Loses | Earns |
+|---|---|
+| "It's increasing" | "**$f' > 0$** on $(2,\, 5)$, so $f$ is increasing" |
+| "A max because $A'$ changes sign" (for an *absolute* max) | A table with both ends and every critical point |
+| "By the IVT, yes" | "$R$ is continuous, and $150 < 155 < 162$, so by the IVT..." |
+| "Speeding up because a $> 0$" | "Speeding up because $v(2) > 0$ **and** $a(2) > 0$" |
+
+## Notation
+
+- Missing **$dx$**, or missing limits
+- Renaming a function without saying so. If they call it $x_{\text{H}}(t)$, so should you.
+- Dropping parentheses: $2t - 4 \cdot e^{\dots}$ isn't $(2t - 4) \cdot e^{\dots}$
+- "$=$" between things that aren't equal. Use $\approx$ for estimates.
+- Fewer than three correct decimals
+
+## Time
+
+- **Don't simplify.** $2(3) + 4(5)$ is a full-credit answer. Every year people do the calculus right, then lose the point to arithmetic.
+- Part (c) usually doesn't need (b)'s answer. If you're stuck, go on. If it does, make up a sensible answer to (b) and use it.
+- Cross out neatly, don't erase. Crossed-out work isn't graded, so don't cross it out unless you've replaced it.
+=== The Exam/Formulas on One Page
+Cover the right side and say it aloud. These also work as flashcards.
+
+- **Definition of the derivative:** $\lim_{h\to0} \frac{f(x + h) - f(x)}{h}$
+- **Product rule:** $f'g$ + fg′
+- **Quotient rule:** ($f'g$ − fg′)/$g^{2}$
+- **Chain rule:** $f'(g(x)) \cdot g'(x)$
+- **Derivative of an inverse at $b$:** $\frac{1}{f'}(f^{-1}(b))$
+- **Tangent line at a:** $y - f(a) = f'(a)(x - a)$
+- **Mean Value Theorem:** $f'(c) = \frac{f(b) - f(a)}{b - a}$, if continuous and differentiable
+- **Intermediate Value Theorem:** a continuous $f$ hits every value between $f(a)$ and $f(b)$
+- **Average value:** $\frac{1}{b - a} \int_{a}^{b} f\,dx$
+- **Net change:** $f(b) = f(a) + \int_{a}^{b} f'\,dx$
+- **Derivative of an integral from a to $g(x)$:** $f(g(x)) \cdot g'(x)$
+- **Displacement:** $\int v\,dt$
+- **Total distance:** $\int|v|\,dt$
+- **Disk:** $\pi\int R^{2}\,dx$
+- **Washer:** $\pi\int(R^{2} - r^{2})\,dx$
+- **Solution of $\frac{dy}{dt} =$ ky:** $y = y_{0}e^{kt}$
+- **Speeding up:** $v$ and a have the same sign
+- **Tangent line estimate when concave up:** too small
+- **Trapezoid sum when concave up:** too big
+
+## More for BC
+
+- **By parts:** $\int u\,dv = uv - \int v\,du$
+- **Arc length:** $\int_{a}^{b} \sqrt{1 + [f'(x)]^{2}}\,dx$
+- **Euler's method:** new $y =$ old $y$ + slope$\cdot\Delta x$
+- **Logistic, $\frac{dP}{dt} = kP\left(1 - \frac{P}{L}\right)$:** heads for $L$, and grows fastest at $P = \frac{L}{2}$
+- **Parametric slope:** $\frac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}}$
+- **Parametric second derivative:** [$\frac{d}{dt}$ of $\frac{dy}{dx}$]/$\left(\frac{dx}{dt}\right)$
+- **Speed in a plane:** $\sqrt{(x')^{2} + (y')^{2}}$
+- **Polar area:** $\frac{1}{2} \int_{\alpha}^{\beta} r^{2}\,d\theta$
+- **Geometric series:** $\frac{a}{1 - r}$, when $|r| < 1$
+- **$p$-series converges when:** $p > 1$
+- **Ratio test converges when:** the limit is less than 1
+- **Alternating series error:** at most the first term left out
+- **Taylor coefficient of $(x - a)^{n}$:** $\frac{f^{(n)}(a)}{n!}$
+- **Lagrange error bound:** $M \cdot\frac{|x - a|^{n+1}}{(n + 1)!}$
+- **Maclaurin series for the exponential:** $e^{x} = 1 + x + \frac{x^{2}}{2!} + \frac{x^{3}}{3!} + \dots$
+- **Maclaurin series for sine:** $\sin x = x - \frac{x^{3}}{3!} + \frac{x^{5}}{5!} - \dots$
+- **Maclaurin series for cosine:** $\cos x = 1 - \frac{x^{2}}{2!} + \frac{x^{4}}{4!} - \dots$
+
+## Trig values to know without thinking
+
+| | 0 | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
+|---|---|---|---|---|---|
+| $\sin$ | 0 | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | 1 |
+| $\cos$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | 0 |
+| $\tan$ | 0 | $\frac{\sqrt{3}}{3}$ | 1 | $\sqrt{3}$ | none |
+
+$\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^{2} x$.
+=== The Exam/Six-Week Plan and Channels
+| Week | Topics | Do |
+|---|---|---|
+| 1 | Units 1 to 3 | All three quizzes. 20 derivatives a day until they're automatic. |
+| 2 | Unit 4 | One related rates and one optimization a day |
+| 3 | Unit 5 | Ten integrals a day. Two "graph of $f$" free-response questions. |
+| 4 | Units 6 and 7 | One differential equation, one volume a day |
+| 5 | **BC:** Units 8 and 9. **AB:** your weakest unit. | BC: name the test for ten series a day |
+| 6 | Mixed | One full practice exam, timed, **graded with the real rubric**. Fix only what you missed. |
+
+**The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides ([BC ones](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) too). Grade yourself strictly. You'll learn exactly what earns a point.
+
+## Channels
+
+| Watch | Good for |
+|---|---|
+| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it all works. Watch first. |
+| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Patient, step by step, for any one topic |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind |
+| [Professor Leonard, Calculus 1](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, clear lectures if you missed class |
+| [Professor Leonard, Calculus 2](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) | **BC:** series and integration, slowly and fully |
+| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to "how do I do this one?" |
+| [AP Daily, from the College Board](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Exam review by AP teachers |
+
+## How to watch
+
+Pause **before** they solve it and try. Then compare. Ten minutes like this beats an hour of nodding along.
+
+[Desmos](https://www.desmos.com/calculator) is free. Whenever something confuses you, graph it.
+=== The Exam/Mixed Practice Test (AB)
+Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
+
+1. $\lim_{x\to0} \frac{\tan3x}{2x} =$
+   a) $\frac{2}{3}$
+   b) 0
+   c) does not exist
+   d) $\frac{3}{2}$
+
+2. If $f(x) = x^{2} \cdot e^{2x}$, then $f'(1) =$
+   a) $3e^{2}$
+   b) $2e^{2}$
+   c) $4e^{2}$
+   d) $e^{2}$
+
+3. The function $f$ is continuous on [1, 6] with $f(1) = 4$ and $f(6) = -2$. Which *must* be true?
+   a) $f'(c) = -\frac{6}{5}$ for some $c$
+   b) $f$ is decreasing
+   c) $f$ has a maximum at $x = 1$
+   d) $f(c) = 0$ for some $c$
+
+4. If $x^{2}y + y^{3} = 10$, then $\frac{dy}{dx}$ at $(3,\, 1) =$
+   a) $-2$
+   b) $-\frac{1}{2}$
+   c) $-\frac{2}{3}$
+   d) $\frac{1}{2}$
+
+5. A function has $f'(x) = (x + 2)(x - 3)^{2}$. Where does $f$ have a relative minimum?
+   a) $x = -2$ only
+   b) nowhere
+   c) $x = 3$ only
+   d) $x = -2$ and $x = 3$
+
+6. $\int_{0}^{\pi/2} \cos x \cdot e^{\sin x}\,dx =$
+   a) $e - 1$
+   b) 1
+   c) e
+   d) $1 - e$
+
+7. If $g(x) = \int_{2}^{x^{2}} \sqrt{1 + t^{3}}\,dt$, then $g'(1) =$
+   a) $2\sqrt{2}$
+   b) $\sqrt{2}$
+   c) 3
+   d) 0
+
+8. A particle has $v(t) = t^{2} - 4t + 3$. On which interval is it slowing down?
+   a) $(0,\, 2)$
+   b) $(0,\, 1)$
+   c) $(1,\, 2)$
+   d) $(3,\, 5)$
+
+9. The table shows $f$, which is increasing and concave up. Which estimate of $\int f$ is certainly too *small*?
+   a) right Riemann sum
+   b) trapezoidal sum
+   c) left Riemann sum
+   d) none of them
+
+10. The solution of $\frac{dy}{dx} = 2xy$ with $y(0) = 5$ is
+    a) $y = e^{x^{2}} + 4$
+    b) $y = 5e^{2x}$
+    c) $y = 5e^{x^{2}}$
+    d) $y = x^{2} + 5$
+
+11. The region between $y = x^{2}$ and $y = 4$ is the base of a solid with square cross-sections perpendicular to the **$y$-axis**. Its volume is
+    a) $\pi\int_{0}^{4} y\,dy$
+    b) $\int_{0}^{4} 4y\,dy$
+    c) $\int_{0}^{4} y\,dy$
+    d) $\int_{-2}^{2} (4 - x^{2})^{2}\,dx$
+
+12. $f(3) = 2$, $f'(3) = 5$, and $f'' < 0$ everywhere. The tangent line estimate of $f(3.1)$ is
+    a) 7.5, too small
+    b) 2.5, too small
+    c) 2.05, too big
+    d) 2.5, too big
+
+## Answers
+
+1. **$d$.** $\tan3x$ behaves like $3x$ near 0, so $\frac{3x}{2x}$.
+2. **$c$.** $f' = 2x \cdot e^{2x} + 2x^{2} \cdot e^{2x} = 2e^{2} + 2e^{2}$.
+3. **$d$.** IVT: 0 is between 4 and $-2$. (a) needs *differentiable*, which wasn't given.
+4. **$b$.** $2xy + x^{2}y' + 3y^{2}y' = 0 \to6 + 9y' + 3y' = 0 \to-\frac{1}{2}$.
+5. **a.** $f'$ changes from − to + at $-2$. At 3 the square keeps the sign the same.
+6. **a.** $u = \sin x$, from 0 to 1: $e - 1$.
+7. **a.** $\sqrt{1 + (x^{2})^{3}} \cdot2x$ at $1 = \sqrt{2} \cdot2$.
+8. **$b$.** $v > 0$ and $a = 2t - 4 < 0$ on $(0,\, 1)$: opposite signs. On $(1,\, 2)$ both are negative, so it speeds up.
+9. **$c$.** Increasing: left is too low, right too high. Concave up: trapezoids too high.
+10. **$c$.** $\ln|y| = x^{2} + C$, and $C = \ln5$.
+11. **$b$.** At height $y$ the width is $2\sqrt{y}$, so the square's area is $4y$.
+12. **$d$.** $2 + 5(0.1) = 2.5$. Concave down means the tangent's above the curve.
+
+**Score:** 10 or more, you're ready for free response. 7 to 9, review what you missed. Under 7, go back to that unit's first book.
+=== The Exam/Mixed Practice Test (BC)
+Ten questions on the BC-only topics, 20 minutes, no calculator. Do each on paper, then open it.
+
+> [!question] 1.
+> $\int x \cdot e^{3x}\,dx$
+
+> [!answer]- Check
+> By parts: **$\frac{1}{3}x \cdot e^{3x} - \frac{1}{9}e^{3x} + C$** (Unit 5, Notes 6)
+
+> [!question] 2.
+> $\int_{2}^{\infty} \frac{1}{x^{2}}\,dx$
+
+> [!answer]- Check
+> $\lim_{b\to\infty} \left(-\frac{1}{b} + \frac{1}{2}\right) =$ **$\frac{1}{2}$** (Unit 5, Notes 7)
+
+> [!question] 3.
+> $\frac{dP}{dt} = 0.4P\left(1 - \frac{P}{250}\right)$. At which $P$ is the population growing fastest, and how fast is that?
+
+> [!answer]- Check
+> **$P = 125$**, and $0.4(125)\left(\frac{1}{2}\right) =$ **$25$** (Unit 7, Notes 3)
+
+> [!question] 4.
+> $\frac{dy}{dx} = y - x$, $y(0) = 2$. Estimate $y(1)$ with two equal Euler steps.
+
+> [!answer]- Check
+> Slope 2: $y(0.5) \approx3$. Slope 2.5: $y(1) \approx$ **$4.25$** (Unit 7, Notes 1)
+
+> [!question] 5.
+> $x = 3t^{2}$, $y = t^{3} + 1$. Find $\frac{d^{2}y}{dx^{2}}$ at $t = 2$.
+
+> [!answer]- Check
+> $\frac{dy}{dx} = \frac{3t^{2}}{6t} = \frac{t}{2}$. Then $\frac{\dfrac{1}{2}}{6t} = \frac{1}{12t}$, so **$\frac{1}{24}$** (Unit 9, Notes 1)
+
+> [!question] 6.
+> Which converge? (a) $\sum\frac{1}{n^{1/3}}$
+> (b) $\sum\frac{(-1)^{n}}{n^{1/3}}$
+> (c) $\sum\frac{3^{n}}{n!}$
+> (d) $\sum\frac{n + 1}{n}$
+
+> [!answer]- Check
+> **(b) and (c).** (a) is a $p$-series with $p < 1$. (d) has terms going to 1. (Unit 8, Notes 2 to 4)
+
+> [!question] 7.
+> Find the interval of convergence of $\sum_{n=1}^{\infty} \frac{x^{n}}{n \cdot5^{n}}$.
+
+> [!answer]- Check
+> $|x| < 5$. At 5 it's harmonic, at $-5$ it alternates: **$-5 \le x < 5$** (Unit 8, Notes 4)
+
+> [!question] 8.
+> The third-degree Taylor polynomial of $f$ at 0 is $4 - x + 5x^{2} - 2x^{3}$. Find f ‴(0).
+
+> [!answer]- Check
+> $-2 \cdot3! =$ **$-12$** (Unit 8, Notes 5)
+
+> [!question] 9.
+> First three nonzero terms of the Maclaurin series for $x \cdot e^{-x}$
+
+> [!answer]- Check
+> **$x - x^{2} + \frac{x^{3}}{2}$** (Unit 8, Notes 6)
+
+> [!question] 10.
+> The area inside $r = 2 \cos\theta$
+
+> [!answer]- Check
+> A circle of radius 1: **$\pi$**. As an integral, $\frac{1}{2} \int_{-\pi/2}^{\pi/2} 4 \cos^{2} \theta\,d\theta$. (Unit 9, Notes 3)
+
+**Score:** 9 or 10, you're ready for real free-response questions. 6 to 8, go back to the pages named beside what you missed. Under 6, spend this week on Units 8 and 9.
 === Unit 1 Limits and Continuity/Notes 1, Rates of Change and Limits
 **How to use these notes.** Where there's a gap, fill it in on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours.
 
@@ -4091,310 +4398,3 @@ A thin slice is a pizza slice, not a rectangle. Its area is $\frac{1}{2}r^{2}$ t
 > (c) 1 point: crossing where $\sin\theta= 0$, so 0 and $\pi$. 1 point: **$\frac{1}{2} \int_{0}^{\pi} [(2 + 2 \sin\theta)^{2} - 4]\,d\theta$**
 
 **14 to 16:** you've finished the course. Go to the exam review. **11 to 13:** redo what you missed tomorrow. **Under 11:** go over the formulas in the three green boxes on each page, then try again.
-=== Unit Review The Exam/How the Exam Works
-Checked against the College Board's pages for the **May 2027** exams (Monday, May 10). AB and BC are on the same day with the *same* times and numbers of questions. They changed this year, so older books are out of date.
-
-| Part | Questions | Time | Calculator | Worth |
-|---|---|---|---|---|
-| Multiple choice A | 29 | 62 min | No | together |
-| Multiple choice $B$ | 13 | 38 min | **Yes** | **50%** |
-| Free response A | 2 | 30 min | **Yes** | together |
-| Free response $B$ | 4 | 60 min | No | **50%** |
-
-It's a *hybrid* exam: you answer multiple choice and read the questions in the Bluebook app, and **handwrite** the free response in a booklet.
-
-## The free-response questions you can expect
-
-| Usually about | Practice in |
-|---|---|
-| A rate in and out, in context | Unit 6 |
-| Area and volume | Unit 6 |
-| A table: estimate a derivative, a Riemann sum, IVT or MVT | Units 1, 2, 4, 5 |
-| A graph of $f$, with $g = \int f$ | Units 4 and 5 |
-| A particle moving | Units 4 and 5 |
-| Differential equation, or implicit differentiation | Units 3 and 7 |
-| **BC:** a particle in the plane, or a polar curve | Unit 9 |
-| **BC:** a series, very often the last question | Unit 8 |
-
-Each is worth 9 points, and you earn them **one at a time**. A blank earns nothing, while a correct setup alone may earn 2 or 3.
-
-## Four things the calculator may do without explanation
-
-Graph, solve an equation, find a derivative at a point, evaluate a definite integral. Anything else needs work shown.
-
-## Before the exam
-
-- [ ] Calculator in **radians**
-- [ ] Fresh batteries or a full charge, and a spare if you can
-- [ ] Bluebook installed and tried at least once
-- [ ] Rules in Unit 2 written from memory without a miss
-=== Unit Review The Exam/What Loses Points
-From the College Board's own report on the 2025 exam, by the person in charge of grading.
-
-## Not answering the question asked
-
-- "Average **value**" isn't "average rate of change"
-- "Find the coordinate" and "is it a max?" both need a clear final sentence
-- They gave the function's *derivative*; you used it as the function
-
-## Weak reasons
-
-| Loses | Earns |
-|---|---|
-| "It's increasing" | "**$f' > 0$** on $(2,\, 5)$, so $f$ is increasing" |
-| "A max because $A'$ changes sign" (for an *absolute* max) | A table with both ends and every critical point |
-| "By the IVT, yes" | "$R$ is continuous, and $150 < 155 < 162$, so by the IVT..." |
-| "Speeding up because a $> 0$" | "Speeding up because $v(2) > 0$ **and** $a(2) > 0$" |
-
-## Notation
-
-- Missing **$dx$**, or missing limits
-- Renaming a function without saying so. If they call it $x_{\text{H}}(t)$, so should you.
-- Dropping parentheses: $2t - 4 \cdot e^{\dots}$ isn't $(2t - 4) \cdot e^{\dots}$
-- "$=$" between things that aren't equal. Use $\approx$ for estimates.
-- Fewer than three correct decimals
-
-## Time
-
-- **Don't simplify.** $2(3) + 4(5)$ is a full-credit answer. Every year people do the calculus right, then lose the point to arithmetic.
-- Part (c) usually doesn't need (b)'s answer. If you're stuck, go on. If it does, make up a sensible answer to (b) and use it.
-- Cross out neatly, don't erase. Crossed-out work isn't graded, so don't cross it out unless you've replaced it.
-=== Unit Review The Exam/Formulas on One Page
-Cover the right side and say it aloud. These also work as flashcards.
-
-- **Definition of the derivative:** $\lim_{h\to0} \frac{f(x + h) - f(x)}{h}$
-- **Product rule:** $f'g$ + fg′
-- **Quotient rule:** ($f'g$ − fg′)/$g^{2}$
-- **Chain rule:** $f'(g(x)) \cdot g'(x)$
-- **Derivative of an inverse at $b$:** $\frac{1}{f'}(f^{-1}(b))$
-- **Tangent line at a:** $y - f(a) = f'(a)(x - a)$
-- **Mean Value Theorem:** $f'(c) = \frac{f(b) - f(a)}{b - a}$, if continuous and differentiable
-- **Intermediate Value Theorem:** a continuous $f$ hits every value between $f(a)$ and $f(b)$
-- **Average value:** $\frac{1}{b - a} \int_{a}^{b} f\,dx$
-- **Net change:** $f(b) = f(a) + \int_{a}^{b} f'\,dx$
-- **Derivative of an integral from a to $g(x)$:** $f(g(x)) \cdot g'(x)$
-- **Displacement:** $\int v\,dt$
-- **Total distance:** $\int|v|\,dt$
-- **Disk:** $\pi\int R^{2}\,dx$
-- **Washer:** $\pi\int(R^{2} - r^{2})\,dx$
-- **Solution of $\frac{dy}{dt} =$ ky:** $y = y_{0}e^{kt}$
-- **Speeding up:** $v$ and a have the same sign
-- **Tangent line estimate when concave up:** too small
-- **Trapezoid sum when concave up:** too big
-
-## More for BC
-
-- **By parts:** $\int u\,dv = uv - \int v\,du$
-- **Arc length:** $\int_{a}^{b} \sqrt{1 + [f'(x)]^{2}}\,dx$
-- **Euler's method:** new $y =$ old $y$ + slope$\cdot\Delta x$
-- **Logistic, $\frac{dP}{dt} = kP\left(1 - \frac{P}{L}\right)$:** heads for $L$, and grows fastest at $P = \frac{L}{2}$
-- **Parametric slope:** $\frac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}}$
-- **Parametric second derivative:** [$\frac{d}{dt}$ of $\frac{dy}{dx}$]/$\left(\frac{dx}{dt}\right)$
-- **Speed in a plane:** $\sqrt{(x')^{2} + (y')^{2}}$
-- **Polar area:** $\frac{1}{2} \int_{\alpha}^{\beta} r^{2}\,d\theta$
-- **Geometric series:** $\frac{a}{1 - r}$, when $|r| < 1$
-- **$p$-series converges when:** $p > 1$
-- **Ratio test converges when:** the limit is less than 1
-- **Alternating series error:** at most the first term left out
-- **Taylor coefficient of $(x - a)^{n}$:** $\frac{f^{(n)}(a)}{n!}$
-- **Lagrange error bound:** $M \cdot\frac{|x - a|^{n+1}}{(n + 1)!}$
-- **Maclaurin series for the exponential:** $e^{x} = 1 + x + \frac{x^{2}}{2!} + \frac{x^{3}}{3!} + \dots$
-- **Maclaurin series for sine:** $\sin x = x - \frac{x^{3}}{3!} + \frac{x^{5}}{5!} - \dots$
-- **Maclaurin series for cosine:** $\cos x = 1 - \frac{x^{2}}{2!} + \frac{x^{4}}{4!} - \dots$
-
-## Trig values to know without thinking
-
-| | 0 | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
-|---|---|---|---|---|---|
-| $\sin$ | 0 | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | 1 |
-| $\cos$ | 1 | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | 0 |
-| $\tan$ | 0 | $\frac{\sqrt{3}}{3}$ | 1 | $\sqrt{3}$ | none |
-
-$\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^{2} x$.
-=== Unit Review The Exam/Six-Week Plan and Channels
-| Week | Topics | Do |
-|---|---|---|
-| 1 | Units 1 to 3 | All three quizzes. 20 derivatives a day until they're automatic. |
-| 2 | Unit 4 | One related rates and one optimization a day |
-| 3 | Unit 5 | Ten integrals a day. Two "graph of $f$" free-response questions. |
-| 4 | Units 6 and 7 | One differential equation, one volume a day |
-| 5 | **BC:** Units 8 and 9. **AB:** your weakest unit. | BC: name the test for ten series a day |
-| 6 | Mixed | One full practice exam, timed, **graded with the real rubric**. Fix only what you missed. |
-
-**The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides ([BC ones](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) too). Grade yourself strictly. You'll learn exactly what earns a point.
-
-## Channels
-
-| Watch | Good for |
-|---|---|
-| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it all works. Watch first. |
-| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Patient, step by step, for any one topic |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind |
-| [Professor Leonard, Calculus 1](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, clear lectures if you missed class |
-| [Professor Leonard, Calculus 2](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) | **BC:** series and integration, slowly and fully |
-| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to "how do I do this one?" |
-| [AP Daily, from the College Board](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Exam review by AP teachers |
-
-## How to watch
-
-Pause **before** they solve it and try. Then compare. Ten minutes like this beats an hour of nodding along.
-
-[Desmos](https://www.desmos.com/calculator) is free. Whenever something confuses you, graph it.
-=== Unit Review The Exam/Mixed Practice Test (AB)
-Twelve questions, 25 minutes, no calculator. Answers and reasons are at the end.
-
-1. $\lim_{x\to0} \frac{\tan3x}{2x} =$
-   a) $\frac{2}{3}$
-   b) 0
-   c) does not exist
-   d) $\frac{3}{2}$
-
-2. If $f(x) = x^{2} \cdot e^{2x}$, then $f'(1) =$
-   a) $3e^{2}$
-   b) $2e^{2}$
-   c) $4e^{2}$
-   d) $e^{2}$
-
-3. The function $f$ is continuous on [1, 6] with $f(1) = 4$ and $f(6) = -2$. Which *must* be true?
-   a) $f'(c) = -\frac{6}{5}$ for some $c$
-   b) $f$ is decreasing
-   c) $f$ has a maximum at $x = 1$
-   d) $f(c) = 0$ for some $c$
-
-4. If $x^{2}y + y^{3} = 10$, then $\frac{dy}{dx}$ at $(3,\, 1) =$
-   a) $-2$
-   b) $-\frac{1}{2}$
-   c) $-\frac{2}{3}$
-   d) $\frac{1}{2}$
-
-5. A function has $f'(x) = (x + 2)(x - 3)^{2}$. Where does $f$ have a relative minimum?
-   a) $x = -2$ only
-   b) nowhere
-   c) $x = 3$ only
-   d) $x = -2$ and $x = 3$
-
-6. $\int_{0}^{\pi/2} \cos x \cdot e^{\sin x}\,dx =$
-   a) $e - 1$
-   b) 1
-   c) e
-   d) $1 - e$
-
-7. If $g(x) = \int_{2}^{x^{2}} \sqrt{1 + t^{3}}\,dt$, then $g'(1) =$
-   a) $2\sqrt{2}$
-   b) $\sqrt{2}$
-   c) 3
-   d) 0
-
-8. A particle has $v(t) = t^{2} - 4t + 3$. On which interval is it slowing down?
-   a) $(0,\, 2)$
-   b) $(0,\, 1)$
-   c) $(1,\, 2)$
-   d) $(3,\, 5)$
-
-9. The table shows $f$, which is increasing and concave up. Which estimate of $\int f$ is certainly too *small*?
-   a) right Riemann sum
-   b) trapezoidal sum
-   c) left Riemann sum
-   d) none of them
-
-10. The solution of $\frac{dy}{dx} = 2xy$ with $y(0) = 5$ is
-    a) $y = e^{x^{2}} + 4$
-    b) $y = 5e^{2x}$
-    c) $y = 5e^{x^{2}}$
-    d) $y = x^{2} + 5$
-
-11. The region between $y = x^{2}$ and $y = 4$ is the base of a solid with square cross-sections perpendicular to the **$y$-axis**. Its volume is
-    a) $\pi\int_{0}^{4} y\,dy$
-    b) $\int_{0}^{4} 4y\,dy$
-    c) $\int_{0}^{4} y\,dy$
-    d) $\int_{-2}^{2} (4 - x^{2})^{2}\,dx$
-
-12. $f(3) = 2$, $f'(3) = 5$, and $f'' < 0$ everywhere. The tangent line estimate of $f(3.1)$ is
-    a) 7.5, too small
-    b) 2.5, too small
-    c) 2.05, too big
-    d) 2.5, too big
-
-## Answers
-
-1. **$d$.** $\tan3x$ behaves like $3x$ near 0, so $\frac{3x}{2x}$.
-2. **$c$.** $f' = 2x \cdot e^{2x} + 2x^{2} \cdot e^{2x} = 2e^{2} + 2e^{2}$.
-3. **$d$.** IVT: 0 is between 4 and $-2$. (a) needs *differentiable*, which wasn't given.
-4. **$b$.** $2xy + x^{2}y' + 3y^{2}y' = 0 \to6 + 9y' + 3y' = 0 \to-\frac{1}{2}$.
-5. **a.** $f'$ changes from − to + at $-2$. At 3 the square keeps the sign the same.
-6. **a.** $u = \sin x$, from 0 to 1: $e - 1$.
-7. **a.** $\sqrt{1 + (x^{2})^{3}} \cdot2x$ at $1 = \sqrt{2} \cdot2$.
-8. **$b$.** $v > 0$ and $a = 2t - 4 < 0$ on $(0,\, 1)$: opposite signs. On $(1,\, 2)$ both are negative, so it speeds up.
-9. **$c$.** Increasing: left is too low, right too high. Concave up: trapezoids too high.
-10. **$c$.** $\ln|y| = x^{2} + C$, and $C = \ln5$.
-11. **$b$.** At height $y$ the width is $2\sqrt{y}$, so the square's area is $4y$.
-12. **$d$.** $2 + 5(0.1) = 2.5$. Concave down means the tangent's above the curve.
-
-**Score:** 10 or more, you're ready for free response. 7 to 9, review what you missed. Under 7, go back to that unit's first book.
-=== Unit Review The Exam/Mixed Practice Test (BC)
-Ten questions on the BC-only topics, 20 minutes, no calculator. Do each on paper, then open it.
-
-> [!question] 1.
-> $\int x \cdot e^{3x}\,dx$
-
-> [!answer]- Check
-> By parts: **$\frac{1}{3}x \cdot e^{3x} - \frac{1}{9}e^{3x} + C$** (Unit 5, Notes 6)
-
-> [!question] 2.
-> $\int_{2}^{\infty} \frac{1}{x^{2}}\,dx$
-
-> [!answer]- Check
-> $\lim_{b\to\infty} \left(-\frac{1}{b} + \frac{1}{2}\right) =$ **$\frac{1}{2}$** (Unit 5, Notes 7)
-
-> [!question] 3.
-> $\frac{dP}{dt} = 0.4P\left(1 - \frac{P}{250}\right)$. At which $P$ is the population growing fastest, and how fast is that?
-
-> [!answer]- Check
-> **$P = 125$**, and $0.4(125)\left(\frac{1}{2}\right) =$ **$25$** (Unit 7, Notes 3)
-
-> [!question] 4.
-> $\frac{dy}{dx} = y - x$, $y(0) = 2$. Estimate $y(1)$ with two equal Euler steps.
-
-> [!answer]- Check
-> Slope 2: $y(0.5) \approx3$. Slope 2.5: $y(1) \approx$ **$4.25$** (Unit 7, Notes 1)
-
-> [!question] 5.
-> $x = 3t^{2}$, $y = t^{3} + 1$. Find $\frac{d^{2}y}{dx^{2}}$ at $t = 2$.
-
-> [!answer]- Check
-> $\frac{dy}{dx} = \frac{3t^{2}}{6t} = \frac{t}{2}$. Then $\frac{\dfrac{1}{2}}{6t} = \frac{1}{12t}$, so **$\frac{1}{24}$** (Unit 9, Notes 1)
-
-> [!question] 6.
-> Which converge? (a) $\sum\frac{1}{n^{1/3}}$
-> (b) $\sum\frac{(-1)^{n}}{n^{1/3}}$
-> (c) $\sum\frac{3^{n}}{n!}$
-> (d) $\sum\frac{n + 1}{n}$
-
-> [!answer]- Check
-> **(b) and (c).** (a) is a $p$-series with $p < 1$. (d) has terms going to 1. (Unit 8, Notes 2 to 4)
-
-> [!question] 7.
-> Find the interval of convergence of $\sum_{n=1}^{\infty} \frac{x^{n}}{n \cdot5^{n}}$.
-
-> [!answer]- Check
-> $|x| < 5$. At 5 it's harmonic, at $-5$ it alternates: **$-5 \le x < 5$** (Unit 8, Notes 4)
-
-> [!question] 8.
-> The third-degree Taylor polynomial of $f$ at 0 is $4 - x + 5x^{2} - 2x^{3}$. Find f ‴(0).
-
-> [!answer]- Check
-> $-2 \cdot3! =$ **$-12$** (Unit 8, Notes 5)
-
-> [!question] 9.
-> First three nonzero terms of the Maclaurin series for $x \cdot e^{-x}$
-
-> [!answer]- Check
-> **$x - x^{2} + \frac{x^{3}}{2}$** (Unit 8, Notes 6)
-
-> [!question] 10.
-> The area inside $r = 2 \cos\theta$
-
-> [!answer]- Check
-> A circle of radius 1: **$\pi$**. As an integral, $\frac{1}{2} \int_{-\pi/2}^{\pi/2} 4 \cos^{2} \theta\,d\theta$. (Unit 9, Notes 3)
-
-**Score:** 9 or 10, you're ready for real free-response questions. 6 to 8, go back to the pages named beside what you missed. Under 6, spend this week on Units 8 and 9.
