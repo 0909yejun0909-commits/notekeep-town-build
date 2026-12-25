@@ -2,7 +2,7 @@
 
 import '@/lib/testMode';
 import dynamic from 'next/dynamic';
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { VaultProvider, useVault } from '@/lib/vault/open';
 import NoteReader from '@/components/NoteReader';
 import Bookshelf from '@/components/Bookshelf';
@@ -42,7 +42,7 @@ import NotebookMode from '@/components/NotebookMode';
 import PictureViewer from '@/components/PictureViewer';
 import { bus } from '@/game/bus';
 import { readInvite, type Invite } from '@/lib/multiplayer/guest';
-import { enterTown, enterTunnel } from '@/lib/multiplayer/travel';
+import { enterTown, enterTunnel, onTownChange } from '@/lib/multiplayer/travel';
 import type { NoteRef } from '@/lib/types';
 
 const PhaserCanvas = dynamic(() => import('@/components/PhaserCanvas'), { ssr: false });
@@ -56,6 +56,18 @@ function Game() {
   const arrived = useRef(false);
   // Why the world travelled to couldn't be opened, said on the title screen.
   const [arrivalError, setArrivalError] = useState<string | null>(null);
+
+  // Changing towns without a reload: everything drawn over the game starts again for the new one.
+  const [town, setTown] = useState(0);
+  useEffect(() => {
+    onTownChange((next) => {
+      setOpenNote(null);
+      setVisitors(false);
+      setVault(next);
+      setTown((n) => n + 1);
+    });
+    return () => onTownChange(null);
+  }, [setVault]);
 
   // Travelling here from another world: the tunnel stays up until this one is on screen.
   useEffect(() => {
@@ -87,6 +99,7 @@ function Game() {
     <div className="relative h-screen w-screen overflow-hidden bg-black">
       <PhaserCanvas />
 
+      <Fragment key={town}>
       {!vault && !invite && <TitleMenu onVault={setVault} notice={arrivalError} />}
       {!vault && invite && <JoinScreen invite={invite} onVault={setVault} onBack={() => setInvite(null)} />}
 
@@ -124,6 +137,7 @@ function Game() {
       <NotebookMode />
       <PictureViewer />
       {visitors && <VisitorsPanel onClose={() => setVisitors(false)} />}
+      </Fragment>
       <TeleportOverlay />
     </div>
   );

@@ -9,8 +9,8 @@ export const DEFAULT_TOWN_BIOME: TownBiome = 'forest';
 let KEY = 'notekeep-town:biome';
 let fallback: TownBiome = DEFAULT_TOWN_BIOME;
 
-export function setBiomeWorld(world: string, first: TownBiome) {
-  KEY = `notekeep-town:biome:${world}`;
+export function setBiomeWorld(world: string | null, first: TownBiome = DEFAULT_TOWN_BIOME) {
+  KEY = world ? `notekeep-town:biome:${world}` : 'notekeep-town:biome';
   fallback = first;
 }
 

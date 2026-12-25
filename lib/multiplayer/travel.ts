@@ -6,21 +6,22 @@ import { saveOpenWork } from '@/lib/displayPrefs';
 import { townWithCode } from '@/lib/vault/open';
 import type { VaultHandle } from '@/lib/types';
 import { townUrl, travelUrl } from './guest.ts';
-import { endSession } from './session.ts';
+import { endSession, getSession } from './session.ts';
 import { formatCode, normalizeCode } from './worldCode.ts';
 
 // Travelling between worlds. The player is beamed up (game/teleport.ts), a tunnel of stars
 // covers the screen (components/TeleportOverlay.tsx) while the page reloads into the other
-// world, and it opens again on them being set down there. A reload, like going home, so
-// nothing of the one world is left behind in the other.
+// world, and it opens again on them being set down there. A reload, so nothing of the one world
+// is left behind in the other; between a player's own towns (home and the ready-made worlds),
+// with nobody visiting, the game keeps running and only the town is changed, which is quicker.
 //
 //   idle -> out (beam) -> tunnel (covering, reload, joining) -> in (opening) -> idle
 
 // `sealed`: the tunnel starts already closed (it was, before the page reloaded).
 export type Travel = { phase: 'idle' | 'out' | 'tunnel' | 'in'; label: string; sealed?: boolean };
 const IDLE: Travel = { phase: 'idle', label: '' };
-const BEAM_MS = 700;
-const COVER_MS = 650;
+const BEAM_MS = 220;
+const COVER_MS = 300;
 
 let state: Travel = IDLE;
 const listeners = new Set<() => void>();
@@ -43,6 +44,37 @@ export function useTravel(): Travel {
   );
 }
 
+// Puts another town on screen in place of the one that's open: app/page.tsx starts everything
+// that's drawn over the game anew for it.
+let showTown: ((v: VaultHandle) => void) | null = null;
+export function onTownChange(show: ((v: VaultHandle) => void) | null) {
+  showTown = show;
+}
+
+// What the old town left where every scene can see it.
+const TOWN_KEYS = ['world', 'vaultFingerprint', 'player', 'isWalkable', 'houseDoors', 'returnTile', 'resumeBuilding', 'revealPlot', 'role', 'sessionLayouts', 'sessionTown'];
+
+async function changeTown(town: NonNullable<ReturnType<typeof townWithCode>>, restart: boolean): Promise<boolean> {
+  const game = (window as any).__game;
+  if (!showTown || !game?.registry?.get('world') || getSession().status === 'live') return false;
+  try {
+    game.scene.stop('InteriorScene');
+    game.scene.stop('OverworldScene');
+    for (const key of TOWN_KEYS) game.registry.remove(key);
+    game.registry.set('minView', null);
+    game.registry.set('arriving', true);
+    const vault = await town.open(restart);
+    if (!vault) return false;
+    showTown(vault);
+    game.scene.start('OverworldScene');
+    void arrive();
+    return true;
+  } catch {
+    // Reloading into it says what went wrong, on the title screen.
+    return false;
+  }
+}
+
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function away(label: string) {
@@ -63,6 +95,7 @@ export async function travelTo(input: string, restart = false): Promise<'ok' | '
   if (state.phase !== 'idle') return 'ok';
   if (!(await saveOpenWork())) return 'unsaved';
   await away(`Travelling to ${town ? town.name : formatCode(code)}`);
+  if (town && (await changeTown(town, restart))) return 'ok';
   endSession(null);
   // Only the part after the # changes, which on its own wouldn't load anything.
   history.replaceState(null, '', town ? townUrl(code, restart) : travelUrl(code));
@@ -149,12 +182,13 @@ export async function arrive() {
   const game = (window as any).__game;
   if (!game?.scene?.isActive?.('OverworldScene')) game?.registry?.set('arriving', true);
   // The town is drawn a moment after its world lands.
-  for (let i = 0; i < 80 && !(window as any).__game?.scene?.isActive?.('OverworldScene'); i++) await wait(100);
-  await wait(250);
+  const until = performance.now() + 8000;
+  while (performance.now() < until && !(window as any).__game?.scene?.isActive?.('OverworldScene')) await wait(16);
+  await wait(50);
   set({ phase: 'in', label: '' });
-  await wait(350);
+  await wait(120);
   bus.emit('teleport-in', undefined);
-  await wait(500);
+  await wait(180);
   set(IDLE);
 }
 

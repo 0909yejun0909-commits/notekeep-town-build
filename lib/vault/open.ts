@@ -207,6 +207,9 @@ export async function openTown(): Promise<VaultHandle | null> {
     await home.getFileHandle(HOUSE_MARKER, { create: true });
     await writeFile(await home.getFileHandle('Welcome.md', { create: true }), WELCOME);
   }
+  // It may be come home to from a ready-made world, with its own look.
+  setBiomeWorld(null);
+  opened = null;
   return openFolder(dir, { name: TOWN_NAME, key: TOWN_KEY, grant: TOWN_GRANT });
 }
 

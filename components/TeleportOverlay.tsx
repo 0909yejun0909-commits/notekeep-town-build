@@ -9,7 +9,7 @@ import styles from './TeleportOverlay.module.css';
 // on the world arrived in.
 const PX = 5;
 const COLORS = ['#ffffff', '#b9ecff', '#7fd8ff', '#d9b8ff', '#ffe066'];
-const TURN_MS = 550;
+const TURN_MS = 280;
 
 export default function TeleportOverlay() {
   const { phase, label, sealed } = useTravel();
