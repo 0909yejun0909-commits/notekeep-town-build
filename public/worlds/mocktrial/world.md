@@ -3,6 +3,12 @@ You get a made-up case: a story, sworn witness statements, exhibits and the law.
 
 ![[team.jpg|A high school team in Illinois with their certificates]]
 
+> [!question] Warm up
+> Your little brother has chocolate on his chin, and the last cookie is gone. He says the dog ate it. How would you *prove* what happened to someone who wasn't there?
+
+> [!answer]- Check
+> The chin (an exhibit). Who saw him in the kitchen (a witness). The dog was outside (another). And a story that explains all three. That's a trial. You already know how, and the rest is manners and rules.
+
 ## The team
 
 Usually 6 to 10 people. Each side needs about three attorneys and three witnesses, plus a timekeeper.
@@ -35,6 +41,9 @@ Usually 6 to 10 people. Each side needs about three attorneys and three witnesse
 | Must prove | **Beyond a reasonable doubt** | **Preponderance of the evidence:** more likely than not |
 | Result | Guilty or not guilty | Liable or not liable |
 
+> [!why] Why does a criminal case need so much more proof?
+> The state can take away someone's freedom, and it has far more power than one person. So we'd rather let a guilty person go than lock up an innocent one. In a civil case, two people quarrel over money. A mistake either way is about equally bad, so *more likely than not* is enough.
+
 > **You can win the trial and lose the round.** Most competitions score *how well* you performed, not which side the law favors.
 === Unit 1 Getting Started/Reading the Case
 Do this the first week, before anyone argues about parts.
@@ -62,6 +71,9 @@ Make a chart. This is the most useful page your team will ever make.
 
 Write **line numbers**. In a trial you've about four seconds to find it.
 
+> [!why] Why write the bad facts down first?
+> The other team has the same packet. They'll find every fact that hurts you, so the only question is who tells the jury first. If *you* say it, with your explanation, it's a detail. If *they* do, it's something you hid.
+
 ## Then ask
 
 - What's our story in one sentence?
@@ -72,6 +84,38 @@ Write **line numbers**. In a trial you've about four seconds to find it.
 ## Rules first
 
 Your competition's rulebook says what a witness may add, how long you get, and which evidence rules count. **It beats anything you've seen on TV and anything in these notes.**
+=== Unit 1 Getting Started/The Bakery Case
+A small case for practice. Every unit in this world comes back to it. Read it twice, as [[Reading the Case]] tells you.
+
+> **State v. Ben Marsh.** On Friday, March 3, $300 went missing from the cash box of Rise Bakery. Ben is charged with **theft**: he (1) took (2) someone else's property (3) without permission (4) meaning to keep it.
+
+## Statements, all sworn and signed on March 4
+
+> **Ana Ruiz, owner.** *(1)* I counted $300 into the box and locked up at 6:00. *(2)* Two weeks ago Ben asked for his pay early. I said no. He was upset. *(3)* The back door sticks. If you don't push it hard, it doesn't lock. *(4)* I came back at 7:15. The box was empty. *(5)* Ben has worked for me for three years. Until now I'd never missed a dollar.
+
+> **Cara Lin, owner of the shop next door.** *(1)* At 6:30 I saw Ben at the bakery's back door. I was in my shop, about 60 feet away. *(2)* It was getting dark. *(3)* I wear glasses for distance. I don't remember if I had them on. *(4)* He had something in his hand. *(5)* Ben and I had an argument about parking in January.
+
+> **Ben Marsh, employee.** *(1)* I went back at 6:30 because I'd left my phone. *(2)* The door was open. I went in, took my phone from the counter, and left. Two minutes. *(3)* I didn't touch the box. *(4)* I asked for my pay early to fix my car. My uncle lent me the money that same week.
+
+**Exhibit 1:** a photo of the back door, open by an inch. **Exhibit 2:** Ben's bank record: $300 deposited in cash on Monday, March 6.
+
+> [!question] 1. Which element is weakest for the prosecution?
+
+> [!answer]- Check
+> **Took.** Nobody saw him take anything. They have a chance (he was there), a reason (he needed money) and $300 in the bank. All of it points at him, and none of it *shows* him doing it.
+
+> [!question] 2. What's the worst fact for each side?
+
+> [!answer]- Check
+> **Defense:** Exhibit 2, exactly $300. **Prosecution:** the door that doesn't lock, for more than an hour. *Anyone* could've come in.
+
+> [!question] 3. How could the defense answer Exhibit 2?
+
+> [!answer]- One way
+> The uncle's loan, in cash. But careful: Ben says that was "that same week", two weeks *before*. Why deposit it on March 6? They need to have an answer before the prosecution asks.
+
+> [!why] Why is a case with holes better for learning?
+> Real cases are like this. If one side were clearly right, there'd be no trial. Your job isn't to have the better facts. It's to do the most with the ones you've got.
 === Unit 2 Telling the Story/Theory and Theme
 ## Theory: what really happened
 
@@ -82,6 +126,9 @@ One or two sentences that explain **every** fact, including the bad ones.
 > **Defense:** The police stopped looking the moment they found someone easy to blame.
 
 **Test:** go down your bad facts. If the theory can't live with one of them, change the theory. Don't hide the fact.
+
+> [!why] Why must the theory explain the bad facts too?
+> A jury tries to make *one* story out of everything they hear. If yours leaves a hole, the other side's story will fill it. The best theory isn't the one with the most good facts. It's the one that **still stands when all the facts are in**.
 
 ## Theme: how it sticks
 
@@ -116,6 +163,9 @@ You'll argue each. Build the second side by attacking the first: hand your chart
 >
 > Only three people know those numbers. Two are asleep at home, and you'll hear how we know. The third is sitting right there."
 
+> [!why] Why isn't an opening allowed to argue?
+> Nothing has been proved yet. The jury hasn't met one witness. So you may tell them what they'll *hear*, and they draw the conclusion. It works better anyway: people hold on to a conclusion they reached themselves.
+
 ## Say "you will hear"
 
 "The evidence will show...", "Officer Shaw will tell you...". If you say "The defendant is clearly lying", that's argument, and you'll draw an objection.
@@ -132,6 +182,37 @@ You'll argue each. Build the second side by attacking the first: hand your chart
 You go second. Listen, and change at least one line to answer them: "Counsel told you about four numbers. They didn't tell you the code was on a sticky note by the register."
 
 Raise doubt right away and give the jury one question to carry with them: "As you listen, keep asking: who else?"
+=== Unit 2 Telling the Story/Practice, Two Stories, One Bakery
+Use [[The Bakery Case]]. Write your own first, always.
+
+> [!question] 1. A theory for each side, in one or two sentences
+
+> [!answer]- One way
+> **Prosecution:** Ben needed money, knew that the back door sticks, and came back when he knew the shop would be empty.
+> **Defense:** Ana left cash behind a door that doesn't lock for over an hour, and blamed the first name she heard.
+
+> [!question] 2. Test them. Does each one explain the *other* side's best fact?
+
+> [!answer]- Check
+> **Prosecution and the door:** yes. *Ben knew it stuck.* The bad fact becomes a good one.
+> **Defense and the $300:** not yet. Add: "The money in his account was a loan from his uncle for his car."
+
+> [!question] 3. A theme for each, under seven words
+
+> [!answer]- One way
+> **Prosecution:** "He knew which door to push." **Defense:** "An open door, and an easy answer."
+
+> [!question] 4. Open for the defense, in 45 seconds
+
+> [!answer]- One way
+> "**One inch.** That's how far open the back door of Rise Bakery stood on the evening of March third. You'll see the photograph. You'll hear the owner tell you that it doesn't lock unless you push it hard. For an hour and fifteen minutes, anyone on that street could have walked in.
+> One person did, and he'll tell you so himself. Ben Marsh left his phone on the counter. He went back for it. Two minutes.
+> The State must prove, beyond a reasonable doubt, that he also took the money. **Listen for the witness who saw him do it. You won't hear one.** An open door, and an easy answer. At the end of today, we'll ask you to find Ben Marsh not guilty."
+
+> [!why] Why is "listen for the witness who saw him" so strong?
+> It isn't an argument, so nobody can object. And now, with each witness, the jury asks *your* question: *did this one see it?* You've given them a job to do for the whole trial.
+
+**Your turn:** open for the prosecution. Begin with the time, 6:30, and the door.
 === Unit 3 Witnesses/Direct Examination
 **Your** witness. They're the star, you're the interviewer. No leading questions.
 
@@ -146,6 +227,9 @@ Raise doubt right away and give the jury one question to carry with them: "As yo
 | "It was dark, wasn't it?" | "What was the lighting like?" |
 
 But not *too* open. "Tell us everything about that night" gets a **narrative** objection. Take it in steps.
+
+> [!why] Why can't you lead your own witness?
+> You'd be testifying, and the witness would only nod. The jury needs to hear it from the one who was *there*. On cross it's different: that witness isn't on your side, and wouldn't agree with you just to be nice.
 
 ## Order
 
@@ -194,6 +278,9 @@ Practice until you can do it while thinking of something else.
 
 **Stop.** Don't ask "So you couldn't really see, could you?" They'll say, "Actually, I know his walk, I've lived next to him for ten years."
 
+> [!why] Why stop before the best question?
+> You *have* it already. The jury can see that she had no glasses. If you ask "so you couldn't see?", you give her the one thing she wants: a chance to explain. Say it in **closing**, when nobody can answer.
+
 ## Chapters
 
 Plan three or four **chapters**, each with a goal: *she couldn't see*, *she doesn't like him*, *she changed her story*. Put the strongest first and second strongest last. If a chapter goes wrong, close it and go to the next.
@@ -222,6 +309,9 @@ When a witness says something **different from their sworn statement**, show the
 > *Confront:* "Your Honor, may I approach? Page 2, line 14. Please read along silently as I read aloud. 'The car was dark green.' Did I read that correctly?" *Yes.*
 
 **Then stop.** Don't ask them to explain. Move on, and use it in closing.
+
+> [!why] Why build up the statement before you use it against them?
+> If you only show that two versions differ, the jury may think, "well, today's is the right one." So first let the witness say it: written the next morning, sworn, signed. *Then* the difference can only mean one thing.
 
 ## Leaving something out
 
@@ -270,6 +360,9 @@ Learn your statement well enough to answer in any order. Have someone quiz you o
 - If you truly must explain: "Yes, though there's a reason for that." A good lawyer will move on. A weaker one will ask why, and now you can tell the jury.
 - If someone says "Objection", **stop talking** immediately
 
+> [!why] Why say "yes" to a point that hurts you?
+> The jury saw the question coming and knows the answer. If you wriggle, they stop trusting you on *everything*. A quick, calm "yes" costs you one fact and keeps your good name, which you'll need for the big one.
+
 ## A question your statement doesn't answer
 
 Give something small that fits and doesn't change the case, or say you don't recall. Inventing a big new fact can lose points.
@@ -282,6 +375,41 @@ Give something small that fits and doesn't change the case, or say you don't rec
 | Police officer | Exact, calm, a bit formal |
 | Victim or family | Quiet truth, not drama |
 | The accused | Human. Admit small faults, hold firm on the big one. |
+=== Unit 3 Witnesses/Practice, Question Cara
+Use Cara's statement from [[The Bakery Case]]. **Direct** for the prosecution first, then **cross** for the defense.
+
+> [!question] 1. Make these questions legal on direct
+> a) "You saw Ben at the door, didn't you?" b) "It was only just getting dark, right?" c) "Tell us everything you did that evening."
+
+> [!answer]- One way
+> a) "**What did you see** at the back of the bakery?" b) "**What was the light like?**" c) "**Where were you at 6:30?**" ... "What could you see from there?"
+
+> [!question] 2. On direct, how do you bring up the glasses and the argument?
+
+> [!answer]- One way
+> Yourself, calmly, near the middle. "Do you wear glasses?" "For distance." "How did you know it was Ben?" "**I've seen him go in that door every morning for three years. I know how he walks.**" And: "Do you two get along?" "We had words about parking once." Now the defense has nothing new to reveal.
+
+> [!question] 3. Write the cross. Three chapters, only "yes" answers, each from a line in her statement.
+
+> [!answer]- One way
+> **She couldn't see well.** You were in your own shop. *(1)* That's about 60 feet away. *(1)* It was getting dark. *(2)* You wear glasses for distance. *(3)* You don't remember if you had them on. *(3)*
+> **What she didn't see.** You say he had something in his hand. *(4)* You can't tell us what it was. You didn't see any money.
+> **The argument.** You had an argument with Ben in January. *(5)*
+> **Sit down.**
+
+> [!mistake] The question that ruins it
+> "So you couldn't really tell it was him, could you?"
+
+> [!answer]- Why?
+> "Oh yes, I know his walk. I've seen him every day for three years." You've just let the prosecution's best answer in, on *your* time. And why fight about it? Ben *admits* he was there! The useful point is that she **didn't see money**.
+
+> [!question] 4. In court Cara says, "He was carrying a bundle of cash." Go.
+
+> [!answer]- One way
+> *Commit:* "You're telling us today that it was cash?" *Credibility:* "You gave a statement the next day. You swore it was complete, and signed it." *Confront:* "Line 4. Read along with me: 'He had **something in his hand**.' Did I read that correctly? The word *cash* isn't there, is it?" **Stop.**
+
+> [!why] Why ask yourself what the other side *admits*?
+> Every minute spent proving something nobody denies is wasted. Ben was there. So the whole case is about two minutes *inside*. Aim everything at those.
 === Unit 4 Evidence/The Main Objections
 Stand up, say **"Objection, Your Honor"**, then the reason in a word or two. The judge may ask for more.
 
@@ -304,6 +432,9 @@ Stand up, say **"Objection, Your Honor"**, then the reason in a word or two. The
 | **Unfair prejudice** | Makes the jury angry more than it proves anything | |
 
 Your rulebook has its own list. Use only what's on it.
+
+> [!why] Why have objections at all?
+> Each one keeps out something that would trick a jury. *Leading*: the lawyer's words in the witness's mouth. *Speculation*: a guess dressed as a fact. *Hearsay*: a story from someone who can't be questioned. If you know **what each one protects**, you'll hear it coming, and won't need to memorize a list.
 
 ## Should I object?
 
@@ -383,11 +514,57 @@ Pause. Breathe. You've three good choices:
 | Foundation | "I'll lay it" |
 | Asked and answered | "The witness hasn't answered yet" |
 
+> [!question] Your turn
+> You ask a neighbor, "Did they fight a lot?" The other side says, "Objection, relevance." You're the prosecution, and the husband is accused.
+
+> [!answer]- One way
+> "It goes to **motive**, Your Honor. The fights were about the insurance, which is why we say he did it." One word from the table below, and *one fact* that ties it to the case.
+
 ## After the ruling
 
 **Sustained** = objection wins. Move on, or ask it another way. **Overruled** = objection fails, the question stands. Repeat it, because the witness has forgotten.
 
 Either way: "Thank you, Your Honor." No face, no sigh. Judges score composure, and the ruling you lose with grace often earns more points than one you win with a smirk.
+=== Unit 4 Evidence/Practice, Object or Sit Still
+You're the **defense**, and the prosecution is asking. For each: do you object? With which word? Then what does the prosecution answer?
+
+> [!question] 1. To Ana: "Ben needed money badly, didn't he?"
+
+> [!answer]- Check
+> **Leading** (it's direct). She'd say: "I'll rephrase. *What, if anything, did Ben ask you for?*" Also **speculation**: how would Ana know what he needed?
+
+> [!question] 2. Ana: "My sister told me she saw Ben counting money."
+
+> [!answer]- Check
+> **Hearsay.** The sister isn't here, and it's offered to prove that he had the money. No exception fits. Fight hard for this one, because it hurts.
+
+> [!question] 3. Ana: "Ben told me, 'I'm desperate for cash.'"
+
+> [!answer]- Check
+> It's an out-of-court statement, but by the **other party**: allowed when the prosecution offers it. Sit still. If you object and lose, the jury hears it twice.
+
+> [!question] 4. To Cara: "Why do you think he was there?"
+
+> [!answer]- Check
+> **Speculation.** She can say what she *saw*, not what he meant.
+
+> [!question] 5. To Ana: "What's your favorite thing to bake?"
+
+> [!answer]- Check
+> Not relevant, strictly. But does it hurt you? No. **Sit still.** Objecting to a warm little question makes you look mean.
+
+> [!question] 6. The prosecutor holds up the photo and begins to describe it.
+
+> [!answer]- Check
+> **Lack of foundation.** Nobody has said what it is. She'd answer, "I can lay that foundation", and ask Ana: *Do you recognize this? How? Is it a fair and accurate picture of the door that evening?*
+
+> [!question] 7. Now *you* offer Ben's words: "I told Ana that night, 'I only took my phone.'"
+
+> [!answer]- Check
+> The prosecution should object: **hearsay**. The other-party exception works only *against* a party, so Ben can't bring in his own words. But he can simply say it *here*: "What did you take?" "My phone."
+
+> [!why] Why can't you use your own earlier words?
+> Anyone could walk around saying "I'm innocent" and then call it evidence. When the *other* side uses your words, it's different: people don't usually say things that hurt them unless they're true.
 === Unit 5 Closing/Closing Arguments
 **Now** you argue. Pull together what the jury *actually heard* today.
 
@@ -411,6 +588,9 @@ Write 70% before the trial. Leave spaces marked **[what X admitted on cross]**. 
 > "Remember what Ms. Reed said when I asked about her glasses? 'Across the room.' Those were *her* words."
 
 Judges give high marks for this, because it can't have been memorized.
+
+> [!why] Why use the witness's exact words?
+> The jury heard them two hours ago. When you repeat them, they think, "yes, that's right, she said that", and they trust the sentence that comes after. It also proves you were *listening*, and that can't be rehearsed.
 
 ## Prosecution and defense
 
@@ -444,6 +624,9 @@ Say "I believe" or "I think". Bring in facts nobody testified to. Insult the oth
 - When your teammate speaks, watch *them* with interest. You're being scored all the time.
 - At the table: sit up, no whispering, pass notes instead
 
+> [!why] Why do scorers watch the lawyers who aren't speaking?
+> Because the jury does. If your teammate finishes a fine cross and you're rolling your eyes at the table, that's what they'll remember. In a courtroom you're always telling a story, even when you're silent.
+
 ## Time
 
 Know your limits and give your timekeeper a signal for 1 minute and 30 seconds. If you're running out on cross, jump to your last chapter.
@@ -451,6 +634,36 @@ Know your limits and give your timekeeper a signal for 1 minute and 30 seconds. 
 ## When something goes wrong
 
 A witness blanks: "Would it help to look at your statement?" An exhibit's missing: describe it and go on. You lose your place: look at the jury, breathe, say your theme. Judges have all seen it happen in real courts, and what they score is the recovery.
+=== Unit 5 Closing/Practice, Close the Bakery Case
+At trial you got these answers, and your teammate wrote them down:
+
+- Ana: "The door sticks. **You really have to shove it.**"
+- Cara: "**No, I didn't see any money.**"
+- Ana, on cross: "In three years? **Not a single dollar.**"
+- Ben, on cross: "I put my uncle's money in the bank **when I had time**."
+
+> [!question] 1. Close for the defense. Two minutes. Use three of the four quotes.
+
+> [!answer]- One way
+> "This morning I asked you to listen for the witness who saw Ben Marsh take that money. **Did you hear one?**
+> The State has to prove four things. We'll save you some time. Ben was there. He told you so. The question is the first one: did he **take** it?
+> Ms. Lin was 60 feet away, in the dark. I asked if she saw any money. '**No**,' she said. '**I didn't see any money.**'
+> So what's left? A door. 'You really have to shove it,' Ms. Ruiz told us. For an hour and fifteen minutes nobody did.
+> They'll point to $300 in the bank. His uncle lent him that. And ask yourselves: would someone who'd just stolen exactly $300 put exactly $300 in the bank, in his own name, on Monday morning?
+> Three years. '**Not a single dollar.**' If you're still wondering who came through that door, that's reasonable doubt. Find Ben Marsh not guilty."
+
+> [!question] 2. You're the prosecution. What's your answer to the open door?
+
+> [!answer]- One way
+> "They say anyone could've come in. But *who knew*? A stranger sees a closed bakery. Only someone who'd worked there for three years knows which door doesn't lock." Turn their best fact into yours.
+
+> [!question] 3. And in rebuttal, one minute: which one thing do you answer?
+
+> [!answer]- One way
+> The bank. "'When I had time.' He was in such a hurry for this money that he begged for his pay early. Then, he says, he carried it around for **two weeks**. That's not a loan. That's a story." End there.
+
+> [!why] Why ask the jury a question instead of telling them?
+> "He wouldn't bank stolen money" is *your* opinion. "Would someone do that?" makes each juror answer in their own head, and people rarely argue with themselves.
 === Unit 6 Practice/Drills
 | Drill | People | How |
 |---|---|---|
@@ -473,14 +686,13 @@ A witness blanks: "Would it help to look at your statement?" An exhibit's missin
 | Weeks 7 to 8 | Full trials against each other, timed |
 | Weeks 9+ | Scrimmage other schools. Invite a real lawyer to watch. |
 
-## A short case to practice with
+## The case to practice on
 
-> A bakery's cash box is missing $300. **Ana**, the baker, locked up at 6. **Ben**, an employee, was seen by the back door at 6:30 by **Cara**, who runs the shop next door and wears glasses for distance. Ben says he came back for his phone. Two weeks ago he asked Ana for a pay advance. The back door doesn't lock properly.
+Use [[The Bakery Case]] for all of these. It's short enough that everyone can know it by heart after two readings, and it has a good fact and a bad one for each side.
 
-- [ ] Elements of theft: took, someone else's property, without permission, meaning to keep it. Which is weakest?
-- [ ] A theory and theme for each side
-- [ ] Five cross questions for Cara, all "yes"
-- [ ] One hearsay problem you could create, and the answer to it
+- [ ] Run the whole trial in 30 minutes: 2-minute openings, 4-minute witnesses, 2-minute closings
+- [ ] Then swap sides, straight away, with the same witnesses
+- [ ] Ask someone who hasn't read it to be the jury. **What do they remember?** That's what your theme really was.
 === Unit 6 Practice/What to Watch and Read
 ![[courtroom.jpg|A real courtroom in North Carolina]]
 

@@ -1,6 +1,12 @@
 === Unit 1 Getting Started/How DECA Works
 DECA is a business competition. Most events have two parts: a **100-question test** and a **live performance** in front of a judge who's playing a role.
 
+> [!question] Warm up
+> A café owner says, "Afternoons are empty. What should I do?" You have ten minutes to think. What would you ask yourself first?
+
+> [!answer]- Check
+> *Who* could come in the afternoon, and *why don't they now*? If your first thought was "advertise!", you've skipped the reason. DECA rewards people who find the reason first and then sell a plan, politely, to the person who can say yes.
+
 ## Types of event
 
 | Type | People | Prep | What you do |
@@ -25,6 +31,9 @@ Rules change each year. Read your event's current guidelines on [deca.org](https
 
 District, then state (or "association"), then the International Career Development Conference (**ICDC**), in late April. At ICDC, finalists earn the glass trophies people call "DECA glass".
 
+> [!why] Why is there a test *and* a performance?
+> A business needs people who know things and people who can explain them to a stranger. Each half checks what the other can't. A charming plan with a wrong idea of profit fails, and so does a perfect sum that nobody understood.
+
 ## Words to know
 
 - **Performance indicators (PIs):** the specific skills the judge scores
@@ -42,6 +51,9 @@ Winners say the same thing: **20 to 30 minutes, three or four times a week**, fo
 | 5 | One full timed test | Three. Practice questions from the judge. | Draw your three standard charts from memory |
 | 6 | One full timed test early, then only misses | One a day, relaxed | Clothes ready, sleep |
 
+> [!why] Why short sessions, spread out?
+> You forget most of what you cram within days. If you come back to a term just as it's fading, your brain marks it as worth keeping. So ten questions a day for a month beats 300 on one Sunday, though it's the same number.
+
 ## Track it
 
 | Date | Test score | Role-play score | One thing to fix |
@@ -55,6 +67,33 @@ If the test is **half** your score, it deserves half your time. People skip it b
 - A parent or teacher who'll interrupt with questions
 - Someone in the business. Ten minutes with a store manager teaches more than an hour of reading.
 - Alone, to a wall, out loud. Odd, but it works.
+=== Unit 1 Getting Started/Practice, Think Like a Manager
+No terms needed yet. Read, answer aloud, then open.
+
+> [!question] 1. A gym gives away a free month in January. In March most of the new people have stopped coming. What went wrong?
+
+> [!answer]- Check
+> The offer brought them **in**, but nothing made them **stay**. In January everybody *wants* to be fit. The gym could've used the free month to build a habit: a plan, a class with the same people, someone who notices when you're missing.
+
+> [!question] 2. Two lemonade stands. One charges $1 and sells 60 cups, one charges $2 and sells 40. Each cup costs 50 cents. Who earns more?
+
+> [!answer]- Check
+> First: 60 × 0.50 = **$30**. Second: 40 × 1.50 = **$60**. Fewer customers, twice the profit. Selling more isn't the goal.
+
+> [!question] 3. A shoe shop's owner says, "We need a better website." What do you ask before you agree?
+
+> [!answer]- Check
+> "**What makes you think so?**" Maybe people visit and don't buy. Maybe nobody visits. Maybe a cousin said it. The owner told you a *solution*. Your job is to find the *problem*.
+
+> [!question] 4. A customer wants to return a jacket after the deadline. They've bought from you for six years. What do you do?
+
+> [!answer]- One way
+> Take it back, or offer store credit, and say why: "You've been with us for six years." One jacket costs 40 dollars. A regular brings in hundreds. **But** tell the staff how you decided, so that the next case is treated fairly.
+
+> [!why] Why practice on small shops?
+> Every DECA case is one of these with a longer story around it: get people in, get them to buy, get them to stay, and do it for less than it brings in. If you can do it for lemonade, you can do it for a hotel.
+
+**Do one a day:** choose a shop you know. *What's its problem? How would you find out?*
 === Unit 2 The Test/Studying Smart
 100 questions, usually 100 minutes, four choices each. No penalty for guessing.
 
@@ -67,6 +106,14 @@ For every question you missed **or guessed**, write three things:
 3. Why the one you picked is wrong
 
 Questions are reused in slightly different forms, so patterns show up after three or four full tests.
+
+> [!question] Try it
+> *Which of the following is the BEST first response to an angry customer? a) Offer a refund b) Explain the policy c) Listen without interrupting d) Call the manager*
+
+> [!answer]- Check, the way you should write it down
+> 1. It tests **handling complaints**, and the job word is *first*
+> 2. **c)** is right: you can't solve a problem you haven't heard, and people calm down when they're listened to
+> 3. **a)** is tempting. It may be the right *second* step, but you don't know yet if they want money.
 
 ## How to answer
 
@@ -92,6 +139,9 @@ Around half is **your cluster**, and the rest is business basics that all cluste
 | Marketing | Which part of the mix is packaging? |
 | Operations | What's the best way to track stock? |
 | Professional development | What should a cover letter do? |
+
+> [!why] Why is the general, friendly answer usually right?
+> The questions are written from lists of good practice. "Always refuse" and "only the manager" describe one odd shop. "Find out what the customer needs" is true in nearly all of them.
 
 > **Quick win:** customer relations, communication and emotional intelligence questions are mostly careful reading. Get these to near 100% first.
 === Unit 2 The Test/Words You Must Know
@@ -134,6 +184,117 @@ These make flashcards. Open this note at your study desk.
 - **Limited liability:** owners can lose only what they put in
 - **Franchise:** paying to run a store under a known company's name and rules
 - **Tariff:** a tax on imported goods
+=== Unit 2 The Test/Practice Test, 15 Questions
+Fifteen minutes. Then, for each miss, write the three things from [[Studying Smart]].
+
+1. When the supply of a good falls and demand stays the same, its price usually
+   a) rises
+   b) falls
+   c) stays the same
+   d) becomes elastic
+
+2. A company opens with a very low price to win customers fast. This is
+   a) skimming
+   b) penetration pricing
+   c) a loss leader
+   d) cost-plus
+
+3. Rent is best described as
+   a) a variable cost
+   b) an asset
+   c) a fixed cost
+   d) equity
+
+4. Which is an example of public relations?
+   a) A 20% coupon
+   b) A television advert
+   c) A salesperson's visit
+   d) A news story on the shop's food drive
+
+5. Price $25, variable cost $15, fixed costs $2,000. The break-even point is
+   a) 80 units
+   b) 133 units
+   c) 200 units
+   d) 50 units
+
+6. Splitting a market by hobbies and values is
+   a) demographic
+   b) psychographic
+   c) geographic
+   d) behavioral
+
+7. An upset customer comes in. What should an employee do FIRST?
+   a) Explain the store's policy
+   b) Offer a discount
+   c) Listen
+   d) Find the manager
+
+8. Which form of business protects its owners' personal property?
+   a) Sole proprietorship
+   b) Corporation
+   c) General partnership
+   d) None of them
+
+9. A bracelet costs $10 and sells for $25. The markup on cost is
+   a) 60%
+   b) 40%
+   c) 250%
+   d) 150%
+
+10. You choose to study instead of working a shift. The pay you gave up is
+    a) an opportunity cost
+    b) a fixed cost
+    c) a liability
+    d) inflation
+
+11. The BEST feedback to a new employee is
+    a) "Good job."
+    b) "You need a better attitude."
+    c) "You greeted each guest by name today. Next time, offer a drink too."
+    d) "Watch how others do it."
+
+12. A shop shows a profit but can't pay its bills this week. The likely cause is
+    a) poor cash flow
+    b) too many assets
+    c) low prices
+    d) high demand
+
+13. Which is a primary source of marketing information?
+    a) A census table
+    b) Your own customer survey
+    c) A news article
+    d) A trade magazine
+
+14. A goal that is SMART is
+    a) "Sell more."
+    b) "Be the best shop in town."
+    c) "Improve service soon."
+    d) "Raise online orders by 10% by June 1."
+
+15. A contract needs all of these EXCEPT
+    a) an offer
+    b) acceptance
+    c) a lawyer
+    d) something of value on both sides
+
+> [!answer]- Answers and reasons
+> 1. **a.** Fewer goods, the same number of buyers: they compete.
+> 2. **b.** A loss leader is *one product*, to bring people in for others.
+> 3. **c.** It's due whether you sell nothing or a thousand.
+> 4. **d.** Free, and told by someone else.
+> 5. **c.** 2,000 ÷ (25 − 15).
+> 6. **b.** What's in their heads.
+> 7. **c.** *First* is the job word.
+> 8. **b.** It's legally separate from them.
+> 9. **d.** 15 ÷ 10. The *margin* is 15 ÷ 25 = 60%, which is why a) is there.
+> 10. **a.** The next best thing you gave up.
+> 11. **c.** Exact, kind, and says what to do next.
+> 12. **a.** The money is earned but hasn't arrived.
+> 13. **b.** You gathered it yourself.
+> 14. **d.** A number and a date.
+> 15. **c.** Useful, but not required.
+
+**13 or more:** you're ready for a full test. **9 to 12:** learn the terms you missed. **Under 9:** start with [[Words You Must Know]], ten a day.
 === Unit 3 Role-plays/The Ten Minutes of Prep
 You get a case, some indicators, and paper. Plan it the same way every time so you don't think about *how*.
 
@@ -150,6 +311,9 @@ You get a case, some indicators, and paper. Plan it the same way every time so y
 ![[prep-sheet.svg|Plan the talk first, then connect the indicators to it with arrows]]
 
 Use most of the paper for **what you'll say** and a strip down the side for the indicators. Finalists do this because reciting PIs one after another sounds like a quiz, and burying them in a real plan sounds like business.
+
+> [!why] Why not write out what you'll say?
+> Because you'd *read* it. The judge would see the top of your head, and one lost line would sink you. Keywords make you find the sentence as you speak, and that's what sounds like a person who knows the job.
 
 ## If you go blank
 
@@ -181,6 +345,9 @@ Every case can be answered with this skeleton:
 > "Good morning, Ms. Patel. I'm Jordan, your assistant marketing manager. Thanks for making time. You asked how we can bring students back in the afternoons, and I think we can do it for under five hundred dollars. May I show you?"
 
 It names the problem, gives a number, and asks permission. Now it's a meeting, not a speech.
+
+> [!why] Why does a number in the first 20 seconds help so much?
+> The owner is thinking, "What will this cost me?" Until that's answered, they can't listen to anything else. "Under five hundred dollars" lets them relax, and hear your idea.
 
 ## Keep the judge involved
 
@@ -218,6 +385,9 @@ Judges score each PI from "little value" to "exceeds expectations". Saying the w
 > **Explain:** "For a café near a school it's the cheapest way to reach students, because that's where they already are."
 > **Connect:** "So for Study Hour we'll post at 1:45 each day, right before school ends, and give a free cookie to anyone who tags a friend."
 > **Above:** "We'll use a different code for each app, so in two weeks we'll know which one actually brings people in."
+
+> [!why] Why isn't a definition enough?
+> A dictionary has definitions. The judge is asking: *would I trust this person with my shop?* You show that when you take the idea and **use** it, on this café, with these students, this week.
 
 ## Make it flow
 
@@ -263,6 +433,9 @@ Say where a number is from, and never invent one. A judge who works in the field
 
 Practice drawing three until you can do each in 60 seconds: **a bar chart, a budget table, a timeline**. Some competitors fold the paper into a menu or table card. It's a nice touch when it fits.
 
+> [!why] Why does a store sell something at a loss?
+> The hot dog isn't there to make money. It's there to get you through the door, past the televisions. If one visitor in ten buys one more thing, it's paid for. If you can explain *that*, you've understood more than the word "loss leader".
+
 ## Realistic numbers
 
 "Sales will rise 300% overnight" sounds like a student. "I'd expect 8 to 10 percent in the first month, about $60 a day" sounds like a manager.
@@ -280,6 +453,33 @@ Walk in as if you're glad to see them. Sit slightly forward. Smile at the start 
 - Staff training and a small team reward
 - Simple survey with a prize
 - Better signs, layout or website order page
+=== Unit 3 Role-plays/Practice, Fix These Answers
+> [!question] 1. A PI: "Explain the nature of customer loyalty"
+> "Customer loyalty is when customers are loyal to a business and keep coming back. It's very important for every business."
+> Which D.E.C.A. steps are missing? Say it properly, for a pizza shop.
+
+> [!answer]- One way
+> Only *Define* is there, and it goes in a circle.
+> "Loyalty is when people come back **without** a discount. **It matters here because** a new customer costs you flyers, and a regular costs you nothing. **So** I'd write each regular's usual order on a card by the phone: 'The mushroom one, Mrs. Diaz?' **And we can measure it:** today 3 in 10 orders come from people we know. Let's aim for 4 by summer."
+
+> [!question] 2. An opening
+> "Hi, um, so my first performance indicator is to explain the marketing mix."
+
+> [!answer]- One way
+> "Good afternoon, Mr. Reyes. I'm Kim, your assistant manager. **You asked why weekday lunches are slow. I think people don't know that we serve lunch**, and we can fix that for about 200 dollars. May I show you how?" The problem, a reason, a number, a question.
+
+> [!question] 3. The judge asks: "And if my staff refuse?"
+
+> [!answer]- One way
+> "Then I'd want to know why, **because they'll have seen something I haven't**. I'd ask two of them to try it for a week and tell us what gets in the way. If it's extra work, we could share the tips from those lunches." You don't get upset, you respect the staff, and you've a next step.
+
+> [!question] 4. You've forgotten one PI, and there's a minute left
+
+> [!answer]- One way
+> Put it into the summary: "**Before we finish, one thing that makes this work: pricing.** A $9 lunch is under what the place next door charges, and it leaves us four dollars." Late beats never. An unmentioned PI scores nothing.
+
+> [!why] Why answer a hard question with "I'd want to know why"?
+> The judge isn't checking if you know everything. They're checking how you'd behave on a bad day at work. Someone who gets curious instead of defensive is someone they'd put in charge.
 === Unit 4 Business Know-how/Marketing
 ## The four Ps
 
@@ -287,6 +487,9 @@ Walk in as if you're glad to see them. Sit slightly forward. Smile at the start 
 
 > **A bakery that's slow on weekdays**
 > **Product:** a breakfast box. **Price:** $6, cheaper than buying separately. **Place:** pick-up window by the bus stop. **Promotion:** samples on Monday, a stamp card after.
+
+> [!why] Why is "everyone" never a target market?
+> A message for everyone has to be so general that nobody feels it's for them. "Hungry?" could be anyone. "**Home from practice at five, and dinner's at seven?**" makes one kind of person look up. Fewer people, and many more buyers.
 
 ## Choosing who to sell to
 
@@ -304,6 +507,12 @@ Walk in as if you're glad to see them. Sit slightly forward. Smile at the start 
 ![[funnel.svg|Different problems need fixing at different steps]]
 
 Ask **where the leak is**. Lots of visitors but few buyers? That's not an advertising problem.
+
+> [!question] Where's the leak?
+> 1,000 people see a post. 400 visit the page. 6 buy. What would you fix?
+
+> [!answer]- Check
+> 40% click, which is great, so the *advert* works. Only 6 of 400 buy (1.5%), so the leak is on the **page**: the price, the photos, or an annoying checkout. More advertising would only pour water into a bucket with a hole.
 
 ## Pricing
 
@@ -331,6 +540,9 @@ Few competitors do math in front of a judge. Do one simple sum correctly and you
 
 That last sentence is what makes it useful.
 
+> [!why] Why divide by price *minus* cost?
+> Each shirt brings in 20 dollars, but 8 of them go straight to the maker. Only **12** are left to pay off the 1,800. So the question is, *how many twelves make 1,800?* If you understand that, you'll never forget the formula.
+
 ## Four more
 
 | Name | How | Example |
@@ -347,6 +559,9 @@ People mix up margin and markup. Margin is out of the **price**, markup is on to
 - **Income statement:** did we make money *this period*? Sales − costs = profit.
 - **Balance sheet:** what do we have and owe *right now*? Assets = liabilities + equity.
 - **Cash flow statement:** where did the *cash* go? A profitable business can still run out of cash if customers pay late.
+
+> [!why] Why can a business with a profit run out of money?
+> You sell 5,000 dollars of cakes for a wedding. On paper that's profit *today*. But they pay in 60 days, and the flour, the rent and the baker must be paid on Friday. **Profit is an opinion about the month. Cash is what's in the till.**
 
 ## Tiny budget for any plan
 
@@ -367,6 +582,9 @@ People mix up margin and markup. Margin is out of the **price**, markup is on to
 4. **Thank** them for telling you
 
 > "I'm sorry, that's not the visit we wanted you to have. I can replace it now or refund you, whichever's easier. Thanks for telling me. It helps us fix it."
+
+> [!why] Why two choices and not one solution?
+> An angry customer feels that something was *done to* them. Choosing gives back control. It costs you nothing, because you'd be happy with either.
 
 Then the manager's part: *why did it happen, and how do we stop it next time?*
 
@@ -397,6 +615,38 @@ An offer, acceptance, something of value on both sides, people legally able to a
 ## Ethics questions
 
 The right answer is almost always: be honest, protect the customer, follow the law, tell your manager. Judges like: "In the short term it costs us. In the long term it's why people trust us."
+=== Unit 4 Business Know-how/Practice, Do the Math Aloud
+Speak while you calculate, as you would with a judge. All five are the kind you can do on paper in a minute.
+
+> [!question] 1. Your concert needs $1,200 for the hall and $300 for sound. Tickets are $12, and each guest gets a $2 drink. How many must come?
+
+> [!answer]- Check
+> "Our fixed costs are 1,500. Each ticket leaves 12 − 2 = 10. So **150 people**. The hall holds 400, so we break even when it's a bit over a third full."
+
+> [!question] 2. A hoodie costs $18 and sells for $45. Margin and markup?
+
+> [!answer]- Check
+> Profit is 27. **Margin** = 27 ÷ 45 = **60%** of the price. **Markup** = 27 ÷ 18 = **150%** on the cost.
+
+> [!question] 3. We spend $400 on posters. They bring 80 extra customers who each leave $9 profit. Was it worth it?
+
+> [!answer]- Check
+> 80 × 9 = 720. (720 − 400) ÷ 400 = **80% return**. "Yes. Each dollar came back with 80 cents on top. And if a quarter of them come again, it's more."
+
+> [!question] 4. We cut the price of a $5 smoothie to $4. It costs $2 to make. We sold 100 a day. How many must we sell now to earn the same?
+
+> [!answer]- Check
+> Before: 100 × 3 = 300. Now each leaves 2, so 300 ÷ 2 = **150**. "So a 20% cut needs **50% more** customers. I'd rather add something small than cut the price."
+
+> [!why] Why does a small price cut hurt so much?
+> The cut doesn't come out of the *price*. It comes out of your *share* of it. One dollar is a fifth of the price, but a third of the profit. Few competitors see this, and every owner knows it.
+
+> [!question] 5. Sales rose from 240 to 300. By what percent? Next month they fall by the same percent. Where are they?
+
+> [!answer]- Check
+> 60 ÷ 240 = **25%** up. 25% of 300 is 75, so they're at **225**, *below* where they began. The same percent of a bigger number is more.
+
+**Make it a habit:** in any role-play, do **one** sum aloud, and finish it with a sentence about *people*: "...that's one in every six students."
 === Unit 5 Written Events/Building the Project
 Written events are won in **October**, by picking a real problem and doing real research.
 
@@ -424,6 +674,9 @@ Written events are won in **October**, by picking a real problem and doing real 
 
 Ask questions that lead to decisions. Not "Do you like our store?" but "What almost stopped you from buying today?"
 
+> [!why] Why is "What almost stopped you from buying?" a better question?
+> "Do you like our store?" gets a polite yes, and then what? You can't act on a yes. "The line was too long" tells you what to do on Monday. Before you add any question, ask: *what would we do differently, depending on the answer?*
+
 ## Penalty points
 
 These are lost for nothing at all:
@@ -447,6 +700,9 @@ You've 10 or 15 minutes and the judge may not have read a word. Present as if th
 5. **Results**, or how we'll measure them
 6. **What we learned**, and what we'd do next
 
+> [!why] Why say what you learned, and not only what went well?
+> A judge from business knows that no plan works perfectly. If yours did, either you're hiding something or you didn't look. "Posters did nothing, so we moved the money to samples" shows exactly the person they'd hire.
+
 ## Slides and boards
 
 - One idea each. Readable from two meters.
@@ -467,6 +723,41 @@ Twice a week in the last month. Record it. Present once to someone who knows not
 ## Between conferences
 
 Judges' comments are the best coaching you'll get. Make a list, fix *every* one, and note what you changed.
+=== Unit 5 Written Events/Practice, From Survey to Plan
+A team surveyed 80 customers of a small bookshop. Here's what came back, made up for practice.
+
+| Question | Answers |
+|---|---|
+| How did you hear of us? | Friend 44, walked past 28, online 8 |
+| Do you buy books elsewhere? | Yes, online 61. No 19. |
+| What almost stopped you today? | Couldn't find it 37, price 14, line 5, nothing 24 |
+
+> [!question] 1. What are the two most important findings? Give each a number.
+
+> [!answer]- Check
+> **46% nearly left because they couldn't find a book** (37 of 80). And **55% come through a friend** (44 of 80), and only 10% online. The price, which the owner was worried about, bothered just 14.
+
+> [!question] 2. What should they do? It must *follow* from the findings.
+
+> [!answer]- One way
+> 1. **Findable:** clear signs, a "can't find it? Ask us" bell, and a book fetched in two minutes
+> 2. **Friends:** a card for each buyer: bring a friend, and you both get $3 off
+> Not a discount on everything. The survey says price isn't the problem.
+
+> [!question] 3. How will they know if it worked?
+
+> [!answer]- One way
+> Ask the *same* question again after two months. "Couldn't find it" should fall from 46% to under 20%. And count the friend cards.
+
+> [!question] 4. A judge asks: "You only asked people inside the shop. What does that miss?"
+
+> [!answer]- One way
+> "Everyone who's *stopped* coming, or never did. You're right, and we saw it late. If we did it again, we'd ask 40 people on the street first." Admit it, and say what you'd do.
+
+> [!why] Why must the plan follow from the data?
+> Judges read many projects where the survey says one thing and the plan was clearly chosen in advance. If you can draw an arrow from *each* recommendation to a number, yours will feel different: it'll feel *true*.
+
+**Before you hand it in:** put your findings and recommendations in two columns, and draw the arrows. A recommendation with no arrow goes out.
 === Unit 6 Practice/Sample Role-play with Answers
 Give yourself 10 minutes with paper, then speak for 10. Only then read on.
 
