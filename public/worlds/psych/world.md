@@ -354,6 +354,30 @@ Neurons don't touch. At the end of the axon, the signal makes little bags releas
 
 > [!why] Why does a drug user need more and more?
 > The brain likes balance. Flood it with a chemical, and it **removes some receptors** to get back to normal. Now the same dose does less: *tolerance*. Take the drug away, and there are too few receptors for the normal amount, so the person feels terrible: *withdrawal*.
+
+## More practice
+
+> [!question] 1.
+> Put these in order: neurotransmitters cross the gap; the axon fires; dendrites get a signal; the threshold is reached.
+
+> [!answer]- Check
+> **Dendrites → threshold → axon fires → neurotransmitters cross.** Inside a neuron it's electrical, and between neurons it's chemical.
+
+> [!question] 2.
+> A disease strips myelin off axons. Messages will
+> a) get stronger
+> b) travel faster
+> c) not change
+> d) travel more slowly
+
+> [!answer]- Check
+> **d) travel more slowly.** Myelin lets the signal jump from gap to gap. It's what happens in multiple sclerosis.
+
+> [!question] 3.
+> Someone who has used a painkiller for months needs more and more for the same effect. What's this called, and what happens in the brain?
+
+> [!answer]- Check
+> **Tolerance**. The brain makes less of its own (endorphins), or takes away receptors, to get back to balance.
 === Unit 1 Biological Bases/Notes 2, The Nervous System and Brain
 > [!question] Warm up
 > Before a speech your mouth goes dry, your heart pounds and you're not hungry. What do these have in common?
@@ -411,6 +435,30 @@ The left half of your brain runs the right side of your body, and the right half
 > They say **"ring"**, which reached the talking left half. The left hand picks a **key**.
 
 **Plasticity.** Lose a finger, and the piece of brain that listened to it starts listening to its neighbors. Brain cells that aren't used find new work. It's best in children, which is why a child can recover from damage that would leave an adult silent.
+
+## More practice
+
+> [!question] 1.
+> Which lobe is working hardest when you: read a map, choose not to shout, listen to a song?
+
+> [!answer]- Check
+> **Parietal** (space; also occipital, for seeing), **frontal**, **temporal**.
+
+> [!question] 2.
+> A man can't form new memories after brain surgery, but remembers his childhood. The part removed was the
+> a) thalamus
+> b) hippocampus
+> c) cerebellum
+> d) amygdala
+
+> [!answer]- Check
+> **b) hippocampus.** It *makes* long-term memories. Old ones are stored elsewhere, so they stayed.
+
+> [!question] 3.
+> Children who lose half their brain can often learn to talk again. What's this called?
+
+> [!answer]- Check
+> **Plasticity**: other areas take over the job. It works best when you're young.
 === Unit 1 Biological Bases/Notes 3, Sleep and Genes
 > [!question] Warm up
 > Why does a bad night make you worse at a test, even if you know everything?
@@ -455,6 +503,30 @@ It's never only one. Genes may give a child a good ear, but without a piano nobo
 
 > [!answer]- Check
 > Heritability is about the **differences between people in a group**. It can't be split up for one person. In a place where every child eats equally well, nearly all the differences left are due to genes, so heritability goes *up*, though nobody's genes changed.
+
+## More practice
+
+> [!question] 1.
+> You sleep five hours instead of eight. Which kind of sleep do you lose most of?
+
+> [!answer]- Check
+> **REM**: it gets longer toward morning. You'd have more of it the next night (REM rebound).
+
+> [!question] 2.
+> Falling asleep suddenly in the middle of a laugh is a sign of
+> a) insomnia
+> b) narcolepsy
+> c) sleepwalking
+> d) sleep apnea
+
+> [!answer]- Check
+> **b) narcolepsy.** Strong feelings can bring it on, and the person goes straight into REM.
+
+> [!question] 3.
+> "This trait has a heritability of 60%." Does it mean that 60% of *your* trait came from your genes?
+
+> [!answer]- Check
+> **No.** It means that 60% of the *differences between people* in that group go with differences in their genes. It says nothing about one person.
 === Unit 1 Biological Bases/Notes 4, The Senses
 > [!question] Warm up
 > You put on your socks this morning. Did you feel them five minutes ago?
@@ -486,6 +558,30 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
 
 > [!answer]- Check
 > Most of what you call taste is **smell**, and your nose is blocked: *sensory interaction*.
+
+## More practice
+
+> [!question] 1.
+> You can just notice when 1 lb is added to 20 lb. How much must be added to 60 lb?
+
+> [!answer]- Check
+> Weber's law: the same *proportion*, so **3 lb**.
+
+> [!question] 2.
+> You stare at a green square, look at a white wall, and see red. This supports
+> a) place theory
+> b) gate-control theory
+> c) opponent-process theory
+> d) trichromatic theory
+
+> [!answer]- Check
+> **c) opponent-process theory.** The green side got tired, so red wins for a while.
+
+> [!question] 3.
+> You have a cold and food tastes of nothing. Why?
+
+> [!answer]- Check
+> Most of flavor is **smell**. Your tongue still gives you sweet, salty, sour, bitter and umami.
 === Unit 1 Biological Bases/Practice
 > [!question] 1.
 > A stronger light makes a neuron fire... stronger, faster, or more often?
@@ -694,6 +790,30 @@ But some things get through. Say someone's name across a noisy party, and they'l
 
 > [!answer]- Check
 > Probably **not**. The light reached their eyes, but attention was on the call. Free hands don't free your attention.
+
+## More practice
+
+> [!question] 1.
+> You're at a loud party and hear your own name across the room. Which effect is it?
+
+> [!answer]- Check
+> The **cocktail party effect**: attention filters the rest out, but lets through what matters to you.
+
+> [!question] 2.
+> People counting basketball passes miss a person in a gorilla suit. This is
+> a) change blindness
+> b) a hallucination
+> c) inattentional blindness
+> d) closure
+
+> [!answer]- Check
+> **c) inattentional blindness.** Your eyes got it, and your attention was busy. It's why texting drivers "didn't see" the bike.
+
+> [!question] 3.
+> Railway tracks seem to meet far away. Which depth cue is this, and how many eyes does it need?
+
+> [!answer]- Check
+> **Linear perspective**, and **one**, which is why it works in a painting.
 === Unit 2 Cognition/Notes 2, Thinking and Its Traps
 > [!question] Warm up
 > A bat and a ball cost $1.10. The bat costs $1 more than the ball. How much is the ball?
@@ -728,6 +848,30 @@ You make thousands of decisions a day, so you live by shortcuts. That's sensible
 
 > [!answer]- Check
 > (a) **Gambler's fallacy**: the coin has no memory (b) **availability** (c) **confirmation bias** (d) **mental set**
+
+## More practice
+
+> [!question] 1.
+> A machine lost you $50, so you put in more, "or the $50 was for nothing". Name the trap.
+
+> [!answer]- Check
+> The **sunk-cost fallacy**. The $50 is gone either way. Only what happens *next* should count.
+
+> [!question] 2.
+> "90% survive this operation" sounds better than "10% die". This is
+> a) the gambler's fallacy
+> b) anchoring
+> c) framing
+> d) availability
+
+> [!answer]- Check
+> **c) framing.** Same fact, different wording, different choice.
+
+> [!question] 3.
+> Heads has come up five times, and you bet on tails because it's "due". What's the chance of tails?
+
+> [!answer]- Check
+> **50%**. The coin has no memory. It's the gambler's fallacy.
 === Unit 2 Cognition/Notes 3, Memory
 > [!question] Warm up
 > Draw a penny from memory: which way does Lincoln face? You've seen hundreds.
@@ -787,6 +931,30 @@ You don't replay a memory. You **rebuild** it, every time, from pieces, and fill
 
 > [!answer]- Check
 > The first ones (**primacy**: you had time to rehearse them) and the last (**recency**: still on the desk). After an hour, only the first ones still have an advantage.
+
+## More practice
+
+> [!question] 1.
+> Remember 1 4 9 2 1 7 7 6 2 0 0 1 more easily. How?
+
+> [!answer]- Check
+> **Chunk** it into years: 1492, 1776, 2001. Three things instead of twelve.
+
+> [!question] 2.
+> You learned to ride a bike at six and still can. This is
+> a) semantic memory
+> b) implicit (procedural) memory
+> c) episodic memory
+> d) sensory memory
+
+> [!answer]- Check
+> **b) implicit (procedural) memory.** You can't put it into words, and don't need to. People with amnesia often keep it.
+
+> [!question] 3.
+> Why does learning something, then sleeping, work better than staying up?
+
+> [!answer]- Check
+> **Consolidation**: sleep helps to make new memories last, and nothing new comes in to interfere.
 === Unit 2 Cognition/Notes 4, Intelligence and Testing
 > [!question] Warm up
 > A bathroom scale always shows 5 kg too much. Is it any good?
@@ -824,6 +992,30 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
 > It's the **Flynn effect**, about 3 points every ten years. Genes don't change that fast. So it must be the world: better food, more school, and lives full of puzzles and symbols.
 
 **Stereotype threat.** Remind students before a math test that "people like you" are bad at math, and they do worse. The worry takes up room on the desk of working memory. Take away the reminder, and much of the gap goes away.
+
+## More practice
+
+> [!question] 1.
+> A test meant to choose pilots has no questions about flying, only about poetry. Which kind of validity does it lack?
+
+> [!answer]- Check
+> **Content** validity (and probably predictive validity as well).
+
+> [!question] 2.
+> Average scores on intelligence tests have gone up over the last 100 years. It's called
+> a) the *g* factor
+> b) the halo effect
+> c) the Flynn effect
+> d) stereotype threat
+
+> [!answer]- Check
+> **c) the Flynn effect.** Genes don't change that fast. Better food, more schooling and more practice with puzzles are the likely reasons.
+
+> [!question] 3.
+> A girl is reminded, just before a math test, that "girls aren't good at math". Her score drops. What's this?
+
+> [!answer]- Check
+> **Stereotype threat**: worrying about proving it right uses up her attention.
 === Unit 2 Cognition/Practice
 > [!question] 1.
 > You hear your name across a loud room. What does it show about attention?
@@ -1044,6 +1236,30 @@ Mary Ainsworth then watched babies when their parent left a strange room and cam
 
 > [!answer]- Check
 > She isn't just copying. She has worked out a **rule** and uses it too widely: *overgeneralization*.
+
+## More practice
+
+> [!question] 1.
+> A baby looks for a toy you've hidden under a blanket. What does she have now, and at about which age?
+
+> [!answer]- Check
+> **Object permanence**, at about 8 months, in the sensorimotor stage.
+
+> [!question] 2.
+> A 4-year-old picks a toy truck as his mother's birthday present. Piaget would say it's
+> a) conservation
+> b) abstract thinking
+> c) egocentrism
+> d) animism
+
+> [!answer]- Check
+> **c) egocentrism.** It isn't selfish. He can't yet see that she'd want something he doesn't.
+
+> [!question] 3.
+> Name one thing Vygotsky thought mattered that Piaget said less about.
+
+> [!answer]- Check
+> **Other people**: language, culture and helpers. Piaget's child is a little scientist. Vygotsky's is an apprentice.
 === Unit 3 Development and Learning/Notes 2, Classical Conditioning
 > [!question] Warm up
 > You hear the dentist's drill in the waiting room, and your hands sweat. Nobody's touching you. Why?
@@ -1089,6 +1305,30 @@ The drool is the same. It only changes its *name*, depending on what caused it.
 
 > [!answer]- Check
 > The happy scene (UCS) brings good feelings (UCR). They hope that the **car** (CS) will come to bring them alone (CR).
+
+## More practice
+
+> [!question] 1.
+> A dog drools at a bell. You ring the bell many times with no food. Name what happens. After a week's rest it drools again. Name that too.
+
+> [!answer]- Check
+> **Extinction**, then **spontaneous recovery**. So extinction hides the link and doesn't erase it.
+
+> [!question] 2.
+> You ate fish, got sick six hours later, and can't stand fish now. This is odd for classical conditioning, because
+> a) there was no unconditioned stimulus
+> b) it took one time and a long gap
+> c) it needs a reward
+> d) animals can't learn it
+
+> [!answer]- Check
+> **b) it took one time and a long gap.** We're ready by nature to link taste with sickness. That kept our ancestors alive.
+
+> [!question] 3.
+> Name the US, UR, CS and CR: a child gets a shot from a nurse in a white coat, and cries. Now she cries at any white coat.
+
+> [!answer]- Check
+> US: **the shot**. UR: **crying from pain**. CS: **the white coat**. CR: **crying at the coat**. *Any* coat shows generalization.
 === Unit 3 Development and Learning/Notes 3, Operant Conditioning
 > [!question] Warm up
 > A child screams in a shop until the parent buys candy. Who's training whom?
@@ -1145,6 +1385,30 @@ If a vending machine fails once, you stop at once, because it *always* paid befo
 > (a) **fixed ratio** (b) **variable interval** (c) **fixed interval** (d) **variable ratio** if you count casts, and **variable interval** if you just wait. Say which, and explain it.
 
 **Shaping.** You can't reward a trick the dog has never done. So reward anything close, then only what's closer, and so on.
+
+## More practice
+
+> [!question] 1.
+> Name each: you lose your phone for being late; you get a sticker for being on time; you get extra chores for being late.
+
+> [!answer]- Check
+> **Negative punishment** (taken away, less of it); **positive reinforcement** (added, more of it); **positive punishment** (added, less of it).
+
+> [!question] 2.
+> Fishing pays off after an unknown amount of *time*. That's
+> a) fixed interval
+> b) fixed ratio
+> c) variable ratio
+> d) variable interval
+
+> [!answer]- Check
+> **d) variable interval.** More casting won't hurry the fish. A slot machine depends on the *number* of tries.
+
+> [!question] 3.
+> Why don't psychologists recommend punishment much?
+
+> [!answer]- Check
+> It teaches what **not** to do, and not what to do. It can also teach fear, and that hitting works.
 === Unit 3 Development and Learning/Notes 4, Learning Without Doing
 > [!question] Warm up
 > You've never been in a car crash. How did you learn to be careful?
@@ -1169,6 +1433,30 @@ Skinner said that we need only look at behavior and its results. What goes on in
 
 > [!answer]- Check
 > (a) **Vicarious reinforcement**: he saw *her* rewarded (b) **a cognitive map**, latent learning (c) **learned helplessness**
+
+## More practice
+
+> [!question] 1.
+> A rat wanders through a maze with no reward. When food appears, it runs straight there. What had it made?
+
+> [!answer]- Check
+> A **cognitive map**: this is latent learning. It learned without a reward, and showed it only when there was a reason.
+
+> [!question] 2.
+> A chimp looks at a banana and some boxes, stops, and suddenly stacks them up. This is
+> a) extinction
+> b) insight
+> c) classical conditioning
+> d) shaping
+
+> [!answer]- Check
+> **b) insight.** No small steps, no rewards along the way: *aha*.
+
+> [!question] 3.
+> Dogs that couldn't escape small shocks later didn't try, even when they could. Name this, and link it to people.
+
+> [!answer]- Check
+> **Learned helplessness**. If nothing you did ever helped, you stop trying, and that's part of how depression can work.
 === Unit 3 Development and Learning/Notes 5, Growing Up and Older
 > [!question] Warm up
 > Why do teenagers take more risks when their friends are watching?
@@ -1207,6 +1495,30 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
 
 > [!answer]- Check
 > **No.** They also grew up in different times: a *cohort effect*. It's the weak spot of **cross-sectional** studies. Follow the *same people* for 50 years (**longitudinal**), and you'd know. But it's slow, and people drop out.
+
+## More practice
+
+> [!question] 1.
+> Strict rules, no reasons, "because I said so". Which parenting style is it? Which one usually goes with the best results?
+
+> [!answer]- Check
+> **Authoritarian**. **Authoritative**: clear rules, with warmth and reasons.
+
+> [!question] 2.
+> A 15-year-old tries new clothes, friends and beliefs every month. Erikson would say the task is
+> a) integrity against despair
+> b) trust against mistrust
+> c) intimacy against isolation
+> d) identity against role confusion
+
+> [!answer]- Check
+> **d) identity against role confusion.** Trying things on is how you find out what fits.
+
+> [!question] 3.
+> Harlow's baby monkeys clung to a cloth mother, and not to the wire one with milk. What did it show?
+
+> [!answer]- Check
+> Attachment is about **comfort**, not only about food.
 === Unit 3 Development and Learning/Practice
 > [!question] 1.
 > A baby looks for a toy under a blanket. What has the baby learned?
@@ -1420,6 +1732,30 @@ The ones who got **$1**. Those with $20 knew why they'd lied: for the money. Tho
 - **Door-in-the-face:** say no to something huge, and the smaller one looks like a favor to you. So you give something back.
 - **Central route:** good arguments, for people who care and have time. It lasts.
 - **Peripheral route:** a famous face, a nice song. Quick, but it fades.
+
+## More practice
+
+> [!question] 1.
+> A student fails a test. Give one dispositional reason and one situational one.
+
+> [!answer]- Check
+> "Not very smart" is **dispositional** (about the person). "Was up all night with a sick brother" is **situational**. For strangers, we jump to the first.
+
+> [!question] 2.
+> First you agree to sign a petition, then to put a big sign on your lawn. It's the
+> a) door-in-the-face
+> b) halo effect
+> c) bystander effect
+> d) foot-in-the-door
+
+> [!answer]- Check
+> **d) foot-in-the-door.** Small yes, then a big one. *Door-in-the-face* begins with a huge request that you refuse.
+
+> [!question] 3.
+> An ad has a famous actor praising a watch, and nothing about how it works. Which route to persuasion is it?
+
+> [!answer]- Check
+> The **peripheral** route. The central one would give reasons, and lasts longer if people are paying attention.
 === Unit 4 Social and Personality/Notes 2, The Power of Groups
 > [!question] Warm up
 > Everyone in the room gives an answer that's clearly wrong. It's your turn. What do you say?
@@ -1470,6 +1806,30 @@ That's the **bystander effect**. So if you ever need help, point at *one* person
 
 > [!answer]- Check
 > (a) **social loafing** (b) **social facilitation** (c) **groupthink**
+
+## More practice
+
+> [!question] 1.
+> In Milgram's study, what made people obey *less*?
+
+> [!answer]- Check
+> Being **close to the victim**, having the person in charge **far away**, or seeing **someone else refuse**.
+
+> [!question] 2.
+> In group projects, some people do less since nobody will notice. That's
+> a) social loafing
+> b) deindividuation
+> c) social facilitation
+> d) groupthink
+
+> [!answer]- Check
+> **a) social loafing.** Give each person a part with their name on it, and it mostly goes away.
+
+> [!question] 3.
+> People in masks and in a crowd do things they never would alone. Why?
+
+> [!answer]- Check
+> **Deindividuation**: excited and unnamed, they lose their sense of being a person with a name.
 === Unit 4 Social and Personality/Notes 3, Us and Them
 > [!question] Warm up
 > Strangers are split into two groups by the flip of a coin. Then they hand out money. Who gets more?
@@ -1495,6 +1855,30 @@ It begins with something useful. The brain sorts everything into categories to s
 
 > [!answer]- Check
 > Give them **a shared task that needs both**, such as a project where each has half of the information. Just seating them side by side, or having them compete, won't do it.
+
+## More practice
+
+> [!question] 1.
+> What's the difference between a stereotype, prejudice and discrimination?
+
+> [!answer]- Check
+> A **belief**, a **feeling** and an **action**. Thinking a group is lazy; disliking them; not hiring them.
+
+> [!question] 2.
+> "My team's fans are all different, but theirs are all the same." This is
+> a) the just-world belief
+> b) outgroup homogeneity
+> c) ingroup favoritism
+> d) scapegoating
+
+> [!answer]- Check
+> **b) outgroup homogeneity.** You know your own group as people, and the other one as a crowd.
+
+> [!question] 3.
+> You liked a song only after hearing it ten times. Name the effect, and say how it could help two groups get along.
+
+> [!answer]- Check
+> **Mere exposure**. Just meeting often can help, but works best with **equal status and a shared goal**.
 === Unit 4 Social and Personality/Notes 4, Personality
 > [!question] Warm up
 > Describe a friend in three words. Now ask: are they like that at home, too?
@@ -1529,6 +1913,30 @@ It begins with something useful. The brain sorts everything into categories to s
 
 > [!answer]- Check
 > Low **self-efficacy** → he practices less and gives up sooner → he gets worse grades → that "proves" the belief. Each part feeds the next.
+
+## More practice
+
+> [!question] 1.
+> Someone thinks, "If I work, I get results." Another: "It's all luck." What did Rotter call these?
+
+> [!answer]- Check
+> **Internal** and **external locus of control**. Internal goes with doing better at school and handling stress.
+
+> [!question] 2.
+> Which test asks you to tell a story about a blurry picture?
+> a) a projective test (TAT)
+> b) a personality inventory (MMPI)
+> c) an IQ test
+> d) a Big Five survey
+
+> [!answer]- Check
+> **a) a projective test (TAT).** You're meant to project hidden feelings onto it. The results aren't very reliable.
+
+> [!question] 3.
+> Bandura said that people, their behavior and their surroundings all change each other. Give an example.
+
+> [!answer]- Check
+> It's **reciprocal determinism**. A shy person avoids parties (behavior), so meets few people (surroundings), so stays shy (person).
 === Unit 4 Social and Personality/Notes 5, Motivation and Emotion
 > [!question] Warm up
 > A girl loves to draw. Her father starts to pay her for each picture. A month later he stops paying. What happens?
@@ -1567,6 +1975,30 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
 > **Schachter-Singer.** Their hearts were pounding from the bridge. They looked for a reason, and there she was.
 
 **Faces.** Paul Ekman found that people everywhere, even those who'd never seen a film, read the same few faces: joy, anger, fear, sadness, disgust, surprise. What differs is *when you may show them*: **display rules**.
+
+## More practice
+
+> [!question] 1.
+> You do a puzzle for fun. Then someone pays you for it, and you lose interest when the money stops. What's this?
+
+> [!answer]- Check
+> The **overjustification effect**: an outside reward pushed out the one inside.
+
+> [!question] 2.
+> The Yerkes-Dodson law says that for a **hard** task you do best with
+> a) none at all
+> b) as much arousal as possible
+> c) anger
+> d) low to medium arousal
+
+> [!answer]- Check
+> **d) low to medium arousal.** For something easy, more excitement helps. For a hard exam, too much of it hurts.
+
+> [!question] 3.
+> Two people have pounding hearts. One's on a roller coaster and feels joy, and the other's on a shaky bridge and feels fear. Which theory explains it best?
+
+> [!answer]- Check
+> **Two-factor** (Schachter-Singer): the same body, but a different **label**.
 === Unit 4 Social and Personality/Practice
 > [!question] 1.
 > "I only failed because the test was unfair, but last time I passed because I'm smart."
@@ -1780,6 +2212,30 @@ For a century, psychology studied what goes wrong. Martin Seligman asked what go
 - **Flow:** you're so lost in something that time disappears. It happens when the challenge just fits your skill: harder is stressful, and easier is boring.
 - **Gratitude:** people who write down good things each week report being happier. It turns attention to what's there.
 - **Hedonic adaptation:** lottery winners aren't much happier a year later. You get used to anything that stays the same. That's sensory adaptation again, for life.
+
+## More practice
+
+> [!question] 1.
+> Sort these: a wedding, a flat tire, an earthquake. Which is a daily hassle, a big life change, a catastrophe?
+
+> [!answer]- Check
+> Flat tire: **hassle**. Wedding: **life change** (good things can be stressful too). Earthquake: **catastrophe**.
+
+> [!question] 2.
+> Long stress makes you catch more colds since
+> a) you breathe more slowly
+> b) cortisol weakens the immune system
+> c) adrenaline carries viruses
+> d) stress raises your temperature
+
+> [!answer]- Check
+> **b) cortisol weakens the immune system.** Your body spends on the emergency, and puts repairs off.
+
+> [!question] 3.
+> Give one example of a thought that turns a threat into a challenge.
+
+> [!answer]- Check
+> "This exam will show if I'm stupid" → "This exam will show me what to work on." The way you **appraise** it changes the stress.
 === Unit 5 Health/Notes 2, Understanding Disorders
 > [!question] Warm up
 > Someone talks to their dead grandfather. Is it a disorder?
@@ -1818,6 +2274,30 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
 
 > [!answer]- Check
 > (a) **OCD**. The picture is the obsession, the checking the compulsion. (b) A **positive symptom** of a psychotic disorder. (c) **Major depression**. (d) **Agoraphobia**, after panic attacks.
+
+## More practice
+
+> [!question] 1.
+> What three signs help to tell a disorder from being unusual?
+
+> [!answer]- Check
+> **Distress, dysfunction** (it gets in the way of life) and **deviance** from what's usual. Being unusual isn't enough by itself.
+
+> [!question] 2.
+> Weeks of almost no sleep, wild plans and spending everything, then months of deep sadness. This fits
+> a) OCD
+> b) bipolar I disorder
+> c) major depressive disorder
+> d) schizophrenia
+
+> [!answer]- Check
+> **b) bipolar I disorder.** The high part is mania. Depression alone doesn't have it.
+
+> [!question] 3.
+> What's good and what's risky about giving a person a diagnosis?
+
+> [!answer]- Check
+> Good: it points to **treatments that work**, and tells people they're not alone. Risky: a **label** can change how others see everything they do (Rosenhan's study).
 === Unit 5 Health/Notes 3, How Treatment Works
 > [!question] Warm up
 > You're afraid of dogs. What would help more: talking about why, or spending time with a calm dog?
@@ -1854,6 +2334,30 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
 > Cognitive: "Does one test show that? What about your other grades?" Humanistic: "It sounds as if you're really hurt." Behavioral: "Let's set up a study plan, with a reward for each step."
 
 **What helps in every therapy** is a relationship of trust between the two people: the **therapeutic alliance**.
+
+## More practice
+
+> [!question] 1.
+> Match each to its aim: psychoanalysis, person-centered, behavioral, cognitive.
+
+> [!answer]- Check
+> **Find hidden conflicts; accept and listen; change actions by learning; change thoughts.**
+
+> [!question] 2.
+> In a hospital, patients earn tokens for making their beds, and swap them for treats. This is based on
+> a) classical conditioning
+> b) insight
+> c) free association
+> d) operant conditioning
+
+> [!answer]- Check
+> **d) operant conditioning.** A token economy is reinforcement you can save up.
+
+> [!question] 3.
+> Most people get better whatever kind of therapy they have. What might the kinds share?
+
+> [!answer]- Check
+> Hope, a fresh way of seeing it, and above all a **good relationship** with the therapist.
 === Unit 5 Health/Practice
 > [!question] 1.
 > Name Selye's three stages in order.
@@ -2065,6 +2569,30 @@ How do you keep "all the rest" equal, when people are all different? You can't e
 
 > [!answer]- Check
 > **Time of day** and the **class** itself are confounds. Assign students at random, and test both at the same hour.
+
+## More practice
+
+> [!question] 1.
+> "Students who sit in front get better grades, so move everyone to the front." What's wrong?
+
+> [!answer]- Check
+> It's a **correlation**. Perhaps keen students *choose* the front.
+
+> [!question] 2.
+> What makes a study double-blind?
+> a) nobody sees the results
+> b) two studies are done
+> c) people wear blindfolds
+> d) neither the people in it nor the ones measuring know who got what
+
+> [!answer]- Check
+> **d) neither the people in it nor the ones measuring know who got what.** If the measurer knows, they may see what they hope to.
+
+> [!question] 3.
+> Give operational definitions for "happy" and "tired".
+
+> [!answer]- Check
+> Something you can **count**: number of smiles in ten minutes, or a score on a 1 to 10 scale; hours of sleep, or time to press a button.
 === Unit 6 Research/Notes 2, Other Methods and the Numbers
 > [!question] Warm up
 > Why can't you do an experiment on whether childhood abuse causes depression?
@@ -2113,6 +2641,30 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
 
 > [!answer]- Check
 > If Asch had said "we're testing whether you conform", nobody would have. It's allowed only when there's no other way, the harm is small, and they're told the truth right after.
+
+## More practice
+
+> [!question] 1.
+> You want to know how children share when nobody's watching. Which method, and one problem with it?
+
+> [!answer]- Check
+> **Naturalistic observation**. You can't say *why* they do it, and they may act differently if they see you.
+
+> [!question] 2.
+> Scores are 4, 6, 6, 8, 11. The mean, median and mode are
+> a) 6, 7, 6
+> b) 7, 6, 6
+> c) 7, 7, 6
+> d) 6, 6, 7
+
+> [!answer]- Check
+> **b) 7, 6, 6.** $\frac{35}{5} = 7$. The middle one is 6, and 6 comes up most.
+
+> [!question] 3.
+> A study finds that a new app raises scores by 0.2%, with p < .001 and 50,000 people. Would you buy it?
+
+> [!answer]- Check
+> Probably **not**. It's *statistically* significant (not chance) but the **effect is tiny**.
 === Unit 6 Research/Practice
 > [!question] 1.
 > Does more sleep improve test scores? Design an experiment, in four sentences.

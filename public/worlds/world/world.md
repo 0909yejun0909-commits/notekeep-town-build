@@ -419,6 +419,30 @@ By 1200 the caliph in Baghdad ruled little more than his palace. Turkish soldier
 
 > [!answer]- Check
 > "**Both** used belief to justify power. **However**, the Song chose officials by an exam in Confucian texts, **whereas** the Inca ruler claimed to descend from the sun god. **This came from** China's long tradition of written learning, which let it train and test officials."
+
+## More practice
+
+> [!question] 1.
+> Match each ruler's tool to a state: exams; chinampas and tribute; *mit'a* labor; land for soldiers.
+
+> [!answer]- Check
+> **Song China; Aztec; Inca; feudal Europe or Japan.**
+
+> [!question] 2.
+> Filial piety helped the Song state because
+> a) children paid taxes
+> b) it ended family farms
+> c) people used to obeying fathers also obeyed the emperor
+> d) it made women equal
+
+> [!answer]- Check
+> **c) people used to obeying fathers also obeyed the emperor.** Confucianism sees the state as one big family. Foot binding shows who was at the bottom.
+
+> [!question] 3.
+> Compare how the Aztecs and the Inca ruled conquered people.
+
+> [!answer]- Check
+> Aztecs: **left local rulers there, took tribute**. Inca: **ran things directly**, with officials, roads and labor. So the Inca were better at holding on, and the Aztecs made more enemies.
 === Unit 1 Global Tapestry 1200-1450/Notes 2, What People Believed, and Why It Spread
 > [!question] Warm up
 > A new religion comes to your village. What would make you join?
@@ -449,6 +473,30 @@ In Cambodia, **Angkor Wat** was built as a Hindu temple and became a Buddhist on
 
 > [!answer]- Check
 > Help: a holy ruler is hard to disobey, as with the Inca. Threaten: a faith that says all are equal, or that God's law stands **above the king**, gives people a reason to resist.
+
+## More practice
+
+> [!question] 1.
+> Why did Sufis win so many followers?
+
+> [!answer]- Check
+> They taught by **songs, poems and personal love of God**, and let people keep some old customs.
+
+> [!question] 2.
+> Angkor Wat was built as a Hindu temple and later became Buddhist. It shows that
+> a) Hindus conquered China
+> b) Buddhism began in Cambodia
+> c) Khmer kings had no religion
+> d) beliefs traveled along trade routes and mixed
+
+> [!answer]- Check
+> **d) beliefs traveled along trade routes and mixed.** Both came from India with merchants and monks, not with armies.
+
+> [!question] 3.
+> Give one way that religion *united* people, and one way that it *divided* them, between 1200 and 1450.
+
+> [!answer]- Check
+> United: **Islam** joined traders from Mali to Java. Divided: the **Crusades**, or the tax on non-Muslims in Delhi.
 === Unit 1 Global Tapestry 1200-1450/Must Know Terms
 For each one, know three things: **what** it is, **why it matters**, and **what to compare it with**. They work as flashcards at your study desk.
 
@@ -631,6 +679,30 @@ To trade far away, you must believe that you'll be paid. New ideas helped: the *
 
 > [!answer]- Check
 > "Both spread Islam and connected Asia with the west. **But** the Indian Ocean carried **bulk goods** like timber and cotton, **because** ships hold far more than camels."
+
+## More practice
+
+> [!question] 1.
+> Match the technology to the route: camel saddle, compass, caravanserai.
+
+> [!answer]- Check
+> **Sahara; Indian Ocean; Silk Roads.**
+
+> [!question] 2.
+> Cities such as Malacca grew rich because
+> a) ships had to pass through a narrow strait
+> b) they grew the most rice
+> c) the Mongols built them
+> d) they had gold mines
+
+> [!answer]- Check
+> **a) ships had to pass through a narrow strait.** If you own the narrow place, you can tax everything that goes through.
+
+> [!question] 3.
+> Zheng He's huge fleets went as far as Africa, and then the Ming stopped them. Why stop?
+
+> [!answer]- Check
+> They were **expensive**, Confucian officials looked down on trade, and the **Mongol border** needed the money.
 === Unit 2 Networks 1200-1450/Notes 2, Mongols, Mali and the Plague
 > [!question] Warm up
 > People remember the Mongols as destroyers. Could a destroyer also be good for trade?
@@ -667,6 +739,30 @@ The same roads carried rats, their fleas, and the **plague**. In the 1340s it ki
 
 > [!answer]- Check
 > "**Although** the Mongols destroyed cities such as Baghdad and killed millions, their longest effect was to connect Eurasia, **because** their rule made it safe for goods, ideas, and even diseases to travel from end to end."
+
+## More practice
+
+> [!question] 1.
+> Give one way that the Mongols destroyed, and one way that they connected.
+
+> [!answer]- Check
+> Destroyed: **Baghdad in 1258**. Connected: safe roads, and ideas such as **gunpowder and paper money** going west.
+
+> [!question] 2.
+> In Mali, Timbuktu became known for
+> a) silver mines
+> b) ocean ships
+> c) samurai
+> d) learning, books and trade
+
+> [!answer]- Check
+> **d) learning, books and trade.** Gold and salt paid for it. Islam brought scholars and Arabic writing.
+
+> [!question] 3.
+> How did the Black Death change life for peasants in Western Europe?
+
+> [!answer]- Check
+> So many died that **workers were rare**. They could ask for wages or leave, and serfdom got weaker.
 === Unit 2 Networks 1200-1450/Must Know Terms
 - **Caravanserai:** a walled inn for traders and animals. *Why it matters:* safe stops made long routes possible, and mixed people and ideas.
 - **Bill of exchange:** a paper promise that a banker elsewhere will pay you. *Why it matters:* nobody has to carry gold through bandit country.
@@ -913,6 +1009,30 @@ The Qing let Chinese exam-passers rule beside Manchus. Louis XIV made his nobles
 
 > [!answer]- Check
 > The Taj: the emperor has endless wealth and a deep faith, in the middle of a mostly Hindu land. Versailles: even the nobles are **servants here**.
+
+## More practice
+
+> [!question] 1.
+> Name the three "gunpowder empires", and each one's kind of Islam or its subjects.
+
+> [!answer]- Check
+> **Ottoman** (Sunni), **Safavid** (Shia), **Mughal** (Muslim rulers, mostly Hindu subjects).
+
+> [!question] 2.
+> The Qing were Manchu, not Chinese. To rule, they
+> a) kept the exams, and made men wear a Manchu braid
+> b) banned Chinese writing
+> c) became Christians
+> d) closed all schools
+
+> [!answer]- Check
+> **a) kept the exams, and made men wear a Manchu braid.** Keep what works, and add a sign of who's in charge.
+
+> [!question] 3.
+> Compare how Peter the Great and Louis XIV dealt with nobles.
+
+> [!answer]- Check
+> Both made them **depend on the ruler**: Peter by making them serve the state to keep their rank, Louis by keeping them at Versailles.
 === Unit 3 Land Empires 1450-1750/Notes 2, Religion as Glue, and as Knife
 > [!question] Warm up
 > You're a Muslim emperor. Four out of five of your subjects are Hindu. Do you try to convert them?
@@ -945,6 +1065,30 @@ In Punjab, meanwhile, a new faith grew up between Hinduism and Islam: **Sikhism*
 
 > [!answer]- Check
 > "**Both** the Ottomans and the Safavids used Islam. **But** Ottoman sultans claimed to lead *all* Muslims while letting others keep their faith, **whereas** the Safavids forced conversion to Shi'ism, **because** they needed an identity to set themselves apart from their Sunni neighbors."
+
+## More practice
+
+> [!question] 1.
+> What were two complaints in Luther's 95 Theses, and one political result?
+
+> [!answer]- Check
+> Selling **indulgences**, and the pope's power. Result: German princes **broke away** from the Church and the emperor, and wars followed.
+
+> [!question] 2.
+> Sikhism grew in a place where
+> a) Protestants and Catholics fought
+> b) there were no cities
+> c) Hindus and Muslims lived side by side
+> d) Buddhists ruled
+
+> [!answer]- Check
+> **c) Hindus and Muslims lived side by side.** It teaches one God, and that all are equal, in the Punjab.
+
+> [!question] 3.
+> Shah Abbas used Shia Islam to unite Persia. How did it also cause trouble?
+
+> [!answer]- Check
+> It set the Safavids against the **Sunni Ottomans**, and led to long wars and to pressure on Sunnis at home.
 === Unit 3 Land Empires 1450-1750/Must Know Terms
 Sort these as you learn them. Every one of them answers one of three questions: *Who works for the ruler? Where does the money come from? Why should people obey?*
 
@@ -1146,6 +1290,30 @@ In 1700 Europeans ruled the Americas and some ports. In Asia they were customers
 
 > [!answer]- Check
 > "**Although** the wish to spread Christianity encouraged voyages, rivalry over trade was the main reason, **because** states chartered companies to seize spice ports **and** fought for silver and sugar colonies." (Don't use King Leopold's Congo. That's the 1880s!)
+
+## More practice
+
+> [!question] 1.
+> Explain "God, gold and glory" in one line each.
+
+> [!answer]- Check
+> **Convert people; get rich from trade and metals; be greater than rival kings.**
+
+> [!question] 2.
+> Portugal's empire in the Indian Ocean was mostly
+> a) large farming colonies
+> b) settlers with families
+> c) forts at ports, to control trade
+> d) a land empire in India
+
+> [!answer]- Check
+> **c) forts at ports, to control trade.** It had few people. It didn't need to rule the land, only the narrow places.
+
+> [!question] 3.
+> How was the caravel a mixture of ideas?
+
+> [!answer]- Check
+> **Arab lateen sails, a Chinese compass and rudder**, and European square sails and hulls.
 === Unit 4 Ocean Empires 1450-1750/Notes 2, One World for the First Time
 > [!question] Warm up
 > Italian food without tomatoes. India without chili. Ireland without potatoes. When was that?
@@ -1176,6 +1344,30 @@ In Spain itself, so much silver meant that prices tripled. It paid for wars, and
 
 > [!answer]- Check
 > "**Maize and cassava** gave more food, *which* helped some populations to grow, even while the slave trade was taking people away."
+
+## More practice
+
+> [!question] 1.
+> Name two things that went from the Americas to Afro-Eurasia and two that went back.
+
+> [!answer]- Check
+> Out: **potatoes, maize**, tomatoes, cacao, silver. Back: **horses, wheat**, sugar, and diseases.
+
+> [!question] 2.
+> Mercantilists believed that the world's wealth is
+> a) fixed, so you gain only if others lose
+> b) made mostly of land
+> c) best shared freely
+> d) without limit
+
+> [!answer]- Check
+> **a) fixed, so you gain only if others lose.** So sell more than you buy, and pile up silver. Adam Smith attacked this in 1776.
+
+> [!question] 3.
+> Why did so much silver flow to China? What went wrong later?
+
+> [!answer]- Check
+> The Ming **taxed in silver**, and Europeans wanted silk and tea. When the flow slowed, people couldn't pay, and it helped to bring down the Ming.
 === Unit 4 Ocean Empires 1450-1750/Notes 3, Forced Labor and Resistance
 > [!question] Warm up
 > Sugar needs huge numbers of workers, day and night, in terrible heat. Nobody would do it for the wage that planters offered. What did they do?
@@ -1212,6 +1404,30 @@ Spain ranked everyone by ancestry: the **casta** system. At the top, those *born
 
 > [!answer]- Check
 > "Spain **continued** to demand labor in turns from Andean villages, using the Inca system's name. But it **changed** its purpose from public works, repaid with food, to **deadly silver mining** for Spanish profit."
+
+## More practice
+
+> [!question] 1.
+> Compare chattel slavery in the Americas with slavery in many older societies.
+
+> [!answer]- Check
+> In the Americas it was **by race, for life, and passed to children**, for profit. Elsewhere it was often from war or debt, and children could sometimes be free. Neither was kind.
+
+> [!question] 2.
+> Queen Nzinga is remembered for
+> a) resisting the Portuguese in Angola for decades
+> b) ruling the Mughals
+> c) founding Mali
+> d) selling Kongo to Spain
+
+> [!answer]- Check
+> **a) resisting the Portuguese in Angola for decades.** She made alliances with the Dutch, and took in people who had escaped slavery.
+
+> [!question] 3.
+> How did the slave trade change family life in West Africa?
+
+> [!answer]- Check
+> More **men than women** were taken, so there were more women left to farm and trade, and in some places men took more wives.
 === Unit 4 Ocean Empires 1450-1750/Must Know Terms
 ## Getting there
 
@@ -1486,6 +1702,30 @@ Newton had shown that the stars follow laws, which anyone can discover by reason
 
 > [!answer]- Check
 > "In Haiti, leaders such as **Toussaint Louverture** used the French **Declaration of the Rights of Man**, *arguing that* if all men are born free, slavery was illegal, *which* united enslaved people in a common cause."
+
+## More practice
+
+> [!question] 1.
+> Match the thinker: natural rights; separate the powers; the general will; free markets.
+
+> [!answer]- Check
+> **Locke; Montesquieu; Rousseau; Adam Smith.**
+
+> [!question] 2.
+> The French Revolution began partly because
+> a) Haiti attacked
+> b) France had lost its king
+> c) the government was broke, and the poor paid the taxes
+> d) factories closed
+
+> [!answer]- Check
+> **c) the government was broke, and the poor paid the taxes.** Helping America's revolution cost a fortune. Then came bad harvests, and bread that cost a day's pay.
+
+> [!question] 3.
+> Why did Haiti's success make change *harder* elsewhere?
+
+> [!answer]- Check
+> Slaveholders were **frightened** and tightened control, and France made Haiti pay a huge debt for its freedom.
 === Unit 5 Revolutions 1750-1900/Notes 2, Nations and Rights
 > [!question] Warm up
 > You speak Italian, but you're ruled by Austrians. Your neighbor speaks Italian too. What do you start to want?
@@ -1513,6 +1753,30 @@ The French Revolution had changed what a country *is*: not a king's property, bu
 
 > [!answer]- Check
 > "It helped Bismarck to unite German states into a powerful empire. **But** it weakened the Ottomans, *because* Greeks and Serbs fought for independence."
+
+## More practice
+
+> [!question] 1.
+> What's nationalism? Give one place where it joined people, and one where it pulled an empire apart.
+
+> [!answer]- Check
+> The feeling that people who **share a language and a history should rule themselves**. Joined: Germany or Italy. Apart: the Ottoman Empire.
+
+> [!question] 2.
+> Bismarck united Germany mostly by
+> a) peaceful talks only
+> b) a popular vote
+> c) a religious revival
+> d) wars and clever diplomacy
+
+> [!answer]- Check
+> **d) wars and clever diplomacy.** "Iron and blood". Beating France in 1871 brought the last states in.
+
+> [!question] 3.
+> Latin American independence changed little for most people. Why?
+
+> [!answer]- Check
+> **Creoles kept the land and power**. Native people, Black people and the poor went on working for them.
 === Unit 5 Revolutions 1750-1900/Notes 3, The Industrial Revolution
 > [!question] Warm up
 > In 1750 cloth was made by hand all over the world, and India's was the best. By 1850, Britain clothed the world. Why Britain?
@@ -1556,6 +1820,30 @@ A craftsman had worked at his own speed, at home. Now a bell ruled the day, for 
 
 > [!answer]- Check
 > "In Britain, **private owners** slowly built factories for profit, **while** in Japan the **government** built them quickly, **because** it feared being colonized by the West."
+
+## More practice
+
+> [!question] 1.
+> Why did factories first go up beside rivers, and later anywhere?
+
+> [!answer]- Check
+> Early machines ran on **water wheels**. **Steam engines** burning coal could be put in any town.
+
+> [!question] 2.
+> In a typical factory city of 1840, you'd find
+> a) few people
+> b) an eight-hour day
+> c) crowded housing, dirty water and child workers
+> d) high wages for all
+
+> [!answer]- Check
+> **c) crowded housing, dirty water and child workers.** Later in the century, laws, sewers and unions made it better.
+
+> [!question] 3.
+> Give one group that gained from the Industrial Revolution early on, and one that lost.
+
+> [!answer]- Check
+> Gained: **the middle class**, who owned and managed. Lost: **hand weavers**, whose work machines did for less (some broke the machines: Luddites).
 === Unit 5 Revolutions 1750-1900/Must Know Terms
 ## Ideas
 
@@ -1756,6 +2044,30 @@ At the **Berlin Conference (1884 to 1885)**, Europeans agreed on the rules for d
 
 > [!answer]- Check
 > "Britain **ruled India directly**, with its own officials, **while** China kept its emperor but lost control of its trade and ports, **because** several powers competed there, and none would let another have it all."
+
+## More practice
+
+> [!question] 1.
+> Give a reason for imperialism of each type: economic, political, "scientific".
+
+> [!answer]- Check
+> **Rubber and markets; rivalry and pride**; the false idea that some races were "fitter" (**Social Darwinism**).
+
+> [!question] 2.
+> Leopold II's rule in the Congo is remembered for
+> a) ending slavery at once
+> b) schools and hospitals
+> c) forced labor and mass death, for rubber
+> d) peaceful trade
+
+> [!answer]- Check
+> **c) forced labor and mass death, for rubber.** Millions died. Photographs of it started one of the first worldwide human rights campaigns.
+
+> [!question] 3.
+> Why was Ethiopia able to stay free?
+
+> [!answer]- Check
+> **Menelik II** played European countries against each other, bought modern rifles, and won at **Adwa** in 1896.
 === Unit 6 Effects of Industry 1750-1900/Notes 2, Living Under Empire
 > [!question] Warm up
 > You're a farmer in Egypt. Officials tell you to grow cotton instead of food. Cotton prices are high. What could go wrong?
@@ -1788,6 +2100,30 @@ People resisted everywhere, in different ways.
 
 > [!answer]- Check
 > "When fighting and talking had both failed, religion offered **hope and unity**, *because* a prophet could bring together groups that had never obeyed one leader."
+
+## More practice
+
+> [!question] 1.
+> What's an export economy? What's the danger?
+
+> [!answer]- Check
+> Growing **one or two things to sell** (cotton, cocoa, palm oil). People can't eat cotton: if its price falls or food runs short, there's hunger.
+
+> [!question] 2.
+> The Taiping Rebellion weakened the Qing because it
+> a) brought in the British as rulers
+> b) was over in a week
+> c) killed 20 million or more, and cost huge sums
+> d) ended the exams
+
+> [!answer]- Check
+> **c) killed 20 million or more, and cost huge sums.** A man who thought he was Jesus's brother led it. It shows how desperate people were.
+
+> [!question] 3.
+> Compare two answers to European power: Japan's and China's.
+
+> [!answer]- Check
+> Japan **changed its whole system** (Meiji) and became an empire itself. China tried **Western weapons with old ways** (Self-Strengthening), and lost to Japan in 1895.
 === Unit 6 Effects of Industry 1750-1900/Reading Sources on Empire
 Documents about empire are some of the exam's favorites, because the writer almost always **wants something**.
 
@@ -2085,6 +2421,30 @@ China's Qing (1911), Russia's tsars (1917), Austria-Hungary, the Ottomans. In Ru
 
 > [!answer]- Check
 > "**Although** nationalism lit the fuse in Sarajevo, the **alliance system** was the most important cause, **because** it turned a local quarrel between Austria and Serbia into a war among all the great powers." Any cause can win, if your *because* is good.
+
+## More practice
+
+> [!question] 1.
+> What does MAIN stand for? Give an example of one.
+
+> [!answer]- Check
+> **Militarism, Alliances, Imperialism, Nationalism.** The race between Britain and Germany to build battleships is militarism.
+
+> [!question] 2.
+> Why did so many Indians and Africans fight in Europe's war?
+> a) Europe had invaded them
+> b) the League asked them to
+> c) they were neutral
+> d) they were subjects of empires, and many hoped for more freedom in return
+
+> [!answer]- Check
+> **d) they were subjects of empires, and many hoped for more freedom in return.** Over a million Indians served. When freedom didn't come, the independence movement grew.
+
+> [!question] 3.
+> Name three things that brought down the Tsar in 1917.
+
+> [!answer]- Check
+> **Losing the war, hunger in the cities**, and years of anger at a ruler who wouldn't share power.
 === Unit 7 Global Conflict 1900-Now/Notes 2, Between the Wars, and World War II
 > [!question] Warm up
 > You've lost a war, and must sign a paper that says it was *all your fault* and that you'll pay for decades. How long will you keep the peace?
@@ -2127,6 +2487,30 @@ In this war, civilians weren't only hit by accident. They were the **target**: L
 
 > [!answer]- Check
 > "Mass unemployment made people lose faith in democratic governments, *so* leaders like Hitler, who promised jobs and national pride, gained millions of votes."
+
+## More practice
+
+> [!question] 1.
+> How did the Depression spread from the US to the whole world?
+
+> [!answer]- Check
+> American banks **called back their loans** to Europe, and countries put up **tariffs**, so the value of world trade fell by more than half.
+
+> [!question] 2.
+> Fascism is best described as
+> a) free markets with little government
+> b) extreme nationalism under one leader, with no opposition
+> c) rule by priests
+> d) rule by workers
+
+> [!answer]- Check
+> **b) extreme nationalism under one leader, with no opposition.** The nation is everything, and the person nothing. Mussolini came first, in 1922.
+
+> [!question] 3.
+> Why did Britain and France let Hitler take part of Czechoslovakia in 1938?
+
+> [!answer]- Check
+> **Appeasement**: they remembered 1914 to 1918, weren't ready for war, and hoped he'd stop there. He didn't.
 === Unit 7 Global Conflict 1900-Now/Must Know Terms
 ## World War I
 
@@ -2331,6 +2715,30 @@ The Soviet economy could build rockets, but not enough shoes. Oil prices fell. T
 
 > [!answer]- Check
 > "**Glasnost** allowed open criticism, *so* people learned about past abuses, and the Party lost control in one republic after another."
+
+## More practice
+
+> [!question] 1.
+> Give one example each: an arms race, a proxy war, a military alliance.
+
+> [!answer]- Check
+> **Hydrogen bombs**; **Korea, Vietnam or Angola**; **NATO or the Warsaw Pact**.
+
+> [!question] 2.
+> In the Cuban Missile Crisis, war was avoided when
+> a) China stepped in
+> b) Cuba surrendered
+> c) the UN sent an army
+> d) both sides took missiles away
+
+> [!answer]- Check
+> **d) both sides took missiles away.** The Soviets took theirs from Cuba, and the US quietly took some from Turkey.
+
+> [!question] 3.
+> Compare how Russia and China became communist.
+
+> [!answer]- Check
+> Russia: a quick takeover **in the cities**, led by workers and soldiers. China: a long war **from the countryside**, with peasants.
 === Unit 8 Cold War and Decolonization/Notes 2, The End of Empires
 > [!question] Warm up
 > In 1945 a third of the world's people lived in colonies. Thirty years later, almost none did. Why so fast?
@@ -2364,6 +2772,30 @@ And many people moved to the country that had ruled them: Algerians to France, S
 
 > [!answer]- Check
 > "India's was largely **negotiated** after mass nonviolent protest, **while** Algeria's took an eight-year war, **because** about a million French settlers owned land there and refused to leave."
+
+## More practice
+
+> [!question] 1.
+> Why did so many colonies become free after 1945? Give two reasons.
+
+> [!answer]- Check
+> Europe was **broke and tired**, colonial soldiers had fought for "freedom", and **both superpowers** spoke against old empires.
+
+> [!question] 2.
+> The partition of India in 1947 led to
+> a) a united country
+> b) a return of British rule
+> c) mass migration and violence
+> d) a war with China
+
+> [!answer]- Check
+> **c) mass migration and violence.** Lines were drawn in weeks between Hindus, Muslims and Sikhs who had lived side by side. Kashmir is still disputed.
+
+> [!question] 3.
+> Kwame Nkrumah and Gandhi both used nonviolent mass action. Why might it have worked against Britain and not against Germany's rule in the 1940s?
+
+> [!answer]- Check
+> Britain had **a free press and voters who could be shamed**, and wanted trade afterward. A government that kills its critics isn't moved by them.
 === Unit 8 Cold War and Decolonization/Must Know Terms
 ## Who started it?
 
@@ -2602,6 +3034,30 @@ In the 1960s, India was close to famine. Scientists bred short, strong wheat tha
 
 > [!answer]- Check
 > **Which** advances, where, when, and how? "The **Green Revolution** introduced high-yield wheat to **India** in the 1960s, *which* ended its dependence on imported grain. **However**, small farmers who couldn't afford fertilizer often lost their land."
+
+## More practice
+
+> [!question] 1.
+> Name one medical advance and one way that it changed populations.
+
+> [!answer]- Check
+> **Vaccines or antibiotics**: fewer children die, so populations grew. The **pill**: smaller families, more women at work.
+
+> [!question] 2.
+> The 1918 flu killed around 50 million people. It spread so fast because of
+> a) the Mongol roads
+> b) bad water
+> c) soldiers and ships moving around the world
+> d) the internet
+
+> [!answer]- Check
+> **c) soldiers and ships moving around the world.** Compare the Black Death on the Silk Roads. The faster we travel, the faster it does.
+
+> [!question] 3.
+> Give one way that energy from oil helped, and one way that it harmed.
+
+> [!answer]- Check
+> Helped: **travel, cheap food and goods**. Harmed: **climate change**, and wars over who controls it.
 === Unit 9 Globalization 1900-Now/Notes 2, One Market, Many Voices
 > [!question] Warm up
 > Your phone was designed in California, with cobalt from Congo, chips from Taiwan, and put together in China. Who made it?
@@ -2633,6 +3089,30 @@ K-pop, reggae, Bollywood, the World Cup. You can hear the same song in Lagos and
 
 > [!answer]- Check
 > "Wealthier regions still buy **raw materials** from poorer ones and sell finished goods, as with sugar in 1700 and cobalt or coffee now."
+
+## More practice
+
+> [!question] 1.
+> What do the World Trade Organization and the UN each do?
+
+> [!answer]- Check
+> WTO: **rules for trade**. UN: **peace, health, refugees and human rights**.
+
+> [!question] 2.
+> Which is a *cultural* effect of globalization?
+> a) multinational companies
+> b) lower tariffs
+> c) container ships
+> d) the same songs and sports are followed everywhere
+
+> [!answer]- Check
+> **d) the same songs and sports are followed everywhere.** English, soccer, K-pop. Some people love it, and others fear that small languages will vanish (about 40% are in danger).
+
+> [!question] 3.
+> The Zapatistas rose up in Mexico on the day that NAFTA began. Explain why.
+
+> [!answer]- Check
+> They were mostly **Maya farmers**, who expected cheap American corn to ruin them. They used the internet to tell the world.
 === Unit 9 Globalization 1900-Now/Must Know Terms
 ## Science
 
