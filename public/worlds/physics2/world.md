@@ -158,6 +158,7 @@ Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
 | Source | Best for | Use it when |
 |---|---|---|
+| [**Laufer Physics**, AP Physics 2](https://sites.google.com/view/lauferphysics/ap-physics-2) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
 | [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Careful lessons made for AP | every unit |
 | [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+circuits+magnetism+optics) | Long lists of worked circuits, lenses and fields | you need practice |
 | [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Small steps with exercises | you missed a lesson |
@@ -236,6 +237,10 @@ Ten questions, 20 minutes. Do each on paper, then open it.
 > **They don't.** It only loses energy. (Unit 7)
 
 **Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
+=== The Exam/Picture Credits
+Many of the diagrams in the example notes (30 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.
+
+The other diagrams were drawn for this world.
 === Unit 1 Thermodynamics/Notes 1, Gases and Temperature
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. On the College Board's list, this course is Units 9 to 15. Here it starts at 1.
 
@@ -385,6 +390,58 @@ Energy is the same. There are far more ways to have it spread out than gathered 
 
 > [!answer]- Check
 > The water's does go down, but the heat it gives off raises the *surroundings'* entropy by **more**. The total goes up.
+=== Unit 1 Thermodynamics/Examples, Step by Step
+Two warnings before you start: temperatures go in **kelvins**, and $W$ here is the work done **on** the gas, so it's *negative* when the gas expands.
+
+## 1. Squeeze and heat
+
+![[jl-gas-volume.jpg|Less room, more hits on the walls]]
+
+> A gas at pressure $P$ is squeezed to half its volume, and its temperature is tripled (in kelvins). What's the new pressure?
+
+- $\frac{PV}{T}$ stays the same: half the volume gives $\times2$, three times the temperature gives $\times3$
+- **$6P$**. In molecules: they hit twice as often because there's less room, and harder and more often because they're faster.
+
+## 2. Four ways to change a gas
+
+![[jl-pv-paths.jpg|All four start from the same point]]
+
+| Path | What stays the same | So |
+|---|---|---|
+| Isobaric | $P$ | $W = -P\Delta V$ |
+| Isochoric | $V$ | $W = 0$, and $\Delta U = Q$ |
+| Isothermal | $T$ | $\Delta U = 0$, and $Q = -W$ |
+| Adiabatic | no heat flows | $Q = 0$, and $\Delta U = W$ |
+
+> [!why] Why is the adiabatic curve steeper than the isothermal one?
+> In both, the gas expands and pushes something, which costs energy. On the isothermal path, heat flows in to pay for it, so it stays warm. On the adiabatic path nobody pays, so the gas **cools**, and its pressure falls for *two* reasons.
+
+## 3. Where does the heat go?
+
+> At a steady $2.0 \times 10^5$ Pa, a gas grows from 0.010 to 0.030 m³ while taking in 10,000 J of heat. By how much does its internal energy change?
+
+- $W = -P\Delta V = -(2.0 \times 10^5)(0.020) = -4000$ J
+- $\Delta U = Q + W = 10000 - 4000 =$ **+6000 J**. It gets hotter.
+
+## 4. Mixing
+
+> 0.40 kg of water at 80 °C is poured into 0.60 kg at 30 °C. Where does it settle?
+
+- Heat lost = heat gained: $0.40(80 - T) = 0.60(T - 30)$. The specific heat cancels.
+- $32 + 18 = 1.00T \to$ **50 °C**
+- **Check:** the halfway point is 55. There's more *cold* water, so it's a little under.
+
+## 5. Heat through a window
+
+> A window has an area of 1.5 m² and is 4.0 mm thick, with $k = 0.80$ W/(m·K). One side is 10 °C warmer. How much heat escapes each second?
+
+- $\frac{Q}{t} = \frac{kA\Delta T}{L} = \frac{0.80(1.5)(10)}{0.0040} =$ **3000 W**
+
+> [!question] Your turn
+> Two panes with *air* between them ($k = 0.025$, 1.0 cm) replace it. Ignore the glass. How much now?
+
+> [!answer]- Check
+> $\frac{0.025(1.5)(10)}{0.010} =$ **38 W**, about eighty times less. That's why windows are double.
 === Unit 1 Thermodynamics/Practice
 > [!question] 1.
 > 2.0 mol of gas at 300 K fills 0.050 m³. Find its pressure.
@@ -592,6 +649,54 @@ Two metal plates, close but not touching. A battery pulls electrons off one and 
 
 > [!answer]- Check
 > $V$ stays, $C$ halves, so $Q$ **halves** and the energy **halves**.
+=== Unit 2 Electric Force, Field and Potential/Examples, Step by Step
+For **forces and fields**, draw arrows first, and use the sizes of the charges without signs. For **potential and energy**, no arrows at all, but *keep* the signs.
+
+## 1. Two charges
+
+> $+4.0$ μC and $-2.0$ μC are 0.30 m apart. Find the force on each.
+
+- $F = \frac{(9.0 \times 10^9)(4.0 \times 10^{-6})(2.0 \times 10^{-6})}{(0.30)^2} =$ **0.80 N**, pulling them together
+- It's the **same** on both, though one charge is twice as big. That's the third law.
+
+## 2. Where's the field zero?
+
+> $+4Q$ and $+Q$ are 0.30 m apart. Where is the field zero?
+
+- Between them the two fields point opposite ways, so somewhere they cancel
+- At a distance $x$ from the big one: $\frac{4Q}{x^2} = \frac{Q}{(0.30 - x)^2}$. Take roots: $\frac{2}{x} = \frac{1}{0.30 - x}$
+- **$x = 0.20$ m** from $+4Q$. Nearer to the *weak* one, which makes sense.
+
+![[jl-dipole.png|Lines leave plus and end on minus. Close together means strong.]]
+
+## 3. Reading a voltage map
+
+![[jl-equipotential.jpg|Gray lines: the field. Yellow dashes: places with the same voltage.]]
+
+> The plates are 0.20 m apart. (a) How strong is the field? (b) How much work must you do to move $+2.0$ μC from D to A? (c) And from A to B?
+
+- (a) From 30 V to $-20$ V is 50 V: $E = \frac{50}{0.20} =$ **250 V/m**, downward
+- (b) $W = q\Delta V = (2.0 \times 10^{-6})(20 - (-10)) =$ **$6.0 \times 10^{-5}$ J**
+- (c) A and B are at the same voltage: **0**, however far apart
+
+> [!why] Why is there no work along a yellow line?
+> It's like walking around a hill at the same height. You get tired, but you gain nothing. The field pushes *across* that line, never along it.
+
+## 4. Speeding up an electron
+
+> An electron starts at rest and passes through 200 V. How fast is it?
+
+- $qV = \frac{1}{2}mv^2 \to v = \sqrt{\frac{2(1.6 \times 10^{-19})(200)}{9.11 \times 10^{-31}}} =$ **$8.4 \times 10^6$ m/s**
+
+## 5. A pointed conductor
+
+![[jl-conductor.jpg|Where the metal curves most, the charges crowd]]
+
+> [!question] Your turn
+> (a) What's the field *inside* the metal? (b) Which end has the higher voltage? (c) Where would a spark jump first?
+
+> [!answer]- Check
+> (a) **Zero**. If it weren't, charges would move until it was. (b) **Neither**: the whole conductor is at one voltage. (c) At the **pointed end**. The charges are crowded there, so the field outside is strongest. That's how a lightning rod works.
 === Unit 2 Electric Force, Field and Potential/Practice
 > [!question] 1.
 > A small ball with $-4.0 \times10^{-6} C$ feels 0.020 N to the east. Find the field.
@@ -777,6 +882,58 @@ That's why the time constant is $R \times C$.
 
 > [!answer]- Check
 > Full means it pushes back as hard as the battery: **no** current.
+=== Unit 3 Circuits/Examples, Step by Step
+**In series, the current is the same. In parallel, the voltage is the same.** Nearly every circuit falls apart if you keep asking which one you've got.
+
+## 1. Walk around the loop
+
+![[jl-voltage-walk.jpg|Each label shows the current and the voltage left at that corner]]
+
+> Follow the charge from the battery. Why does it have exactly 0 V left when it's back?
+
+- Total resistance: $6 + 3 + 1 = 10$ Ω, so $I = \frac{30}{10} =$ **3 A everywhere**
+- It loses $3(6) = 18$ V, then $3(3) = 9$ V, then $3(1) = 3$ V
+- $30 - 18 - 9 - 3 = 0$. The battery lifts, the resistors spend, and it must come out even.
+
+> [!mistake] "The current gets used up"
+> No. 3 A goes in and 3 A comes out of each resistor. What's used up is the **voltage**, the energy that each charge carries.
+
+## 2. Collapse it, then expand it
+
+> A 24 V battery feeds 5.0 Ω, followed by 4.0 Ω and 12 Ω in parallel. Find every current.
+
+- **Collapse:** $\frac{4.0(12)}{4.0 + 12} = 3.0$ Ω. In total 8.0 Ω, so the battery gives $\frac{24}{8.0} =$ **3.0 A**
+- **Expand:** the 5.0 Ω uses 15 V, so 9.0 V is left for the pair
+- $\frac{9.0}{4.0} =$ **2.25 A** and $\frac{9.0}{12} =$ **0.75 A**. Together 3.0. Good.
+
+## 3. A real battery
+
+![[jl-real-battery.jpg|A battery has a small resistance of its own inside]]
+
+> A battery reads 9.0 V with nothing connected, and 7.5 V when it delivers 3.0 A. Find its inner resistance, and the resistor outside.
+
+- Lost inside: 1.5 V. $r = \frac{1.5}{3.0} =$ **0.50 Ω**
+- Outside: $R = \frac{7.5}{3.0} =$ **2.5 Ω**
+
+## 4. Two batteries, two loops
+
+![[jl-two-loops.jpg|Guess a direction for each current, and trust the math]]
+
+> Find all three currents.
+
+- **Node:** $I_2 + I_3 = I_1$
+- **Loop 1:** $12 - 2.0I_2 - 4.0I_1 = 0$
+- **Loop 2:** go through the 6 V battery, and *backward* through the middle branch: $6 - 1.0I_3 + 2.0I_2 - 12 = 0$
+- Solve: **$I_1 = 1.7$ A**, **$I_2 = 2.6$ A**, **$I_3 = -0.86$ A**
+
+> [!why] What does a negative current mean?
+> Only that you guessed its direction wrong. It really flows the *other* way, **into** the 6 V battery, and charges it. You don't have to start again. The math has told you.
+
+> [!question] Your turn
+> A bulb is marked 60 W, 120 V. (a) What's its resistance? (b) Two of them are put in *series* on 120 V. How much power does each use?
+
+> [!answer]- Check
+> (a) $R = \frac{V^2}{P} = \frac{14400}{60} =$ **240 Ω**. (b) Each gets only 60 V: $\frac{60^2}{240} =$ **15 W**. Half the voltage is a *quarter* of the power.
 === Unit 3 Circuits/Practice
 > [!question] 1.
 > A 60 W bulb runs on 120 V. Find its current and resistance.
@@ -980,6 +1137,63 @@ What counts is the *change in flux*: how many field lines go through the loop, a
 
 > [!answer]- Check
 > The moving magnet changes the flux in the copper, making currents whose field **pushes back**. Its energy turns into heat.
+=== Unit 4 Magnetism/Examples, Step by Step
+In every problem do the **direction with your hand** first, and the size with a formula after.
+
+![[jl-hand.jpg|Thumb: velocity. Fingers: field. The force comes out of your palm. For a negative charge, turn it around.]]
+
+## 1. A proton in a field
+
+> A proton at $2.0 \times 10^6$ m/s enters a field of 0.050 T at a right angle. Find the force, and the radius of its circle.
+
+- $F = qvB = (1.6 \times 10^{-19})(2.0 \times 10^6)(0.050) =$ **$1.6 \times 10^{-14}$ N**
+- $qvB = \frac{mv^2}{r} \to r = \frac{mv}{qB} = \frac{(1.67 \times 10^{-27})(2.0 \times 10^6)}{(1.6 \times 10^{-19})(0.050)} =$ **0.42 m**
+
+> [!why] Why a circle, and why at a steady speed?
+> The force is always *across* the motion. It turns the proton but never pushes it forward or back, so it does no work, and the speed can't change.
+
+## 2. Between two wires
+
+![[jl-two-wires.jpg|Dots come out of the page, crosses go in]]
+
+> P is 0.10 m from each wire. Find the field there. ($\frac{\mu_0}{2\pi} = 2.0 \times 10^{-7}$)
+
+- Top wire: $\frac{(2.0 \times 10^{-7})(1)}{0.10} = 2.0 \times 10^{-6}$ T, **into** the page below it
+- Bottom wire: $4.0 \times 10^{-6}$ T, also **into** the page above it
+- Same direction, so add: **$6.0 \times 10^{-6}$ T, into the page**
+
+> [!question] Quick change
+> The bottom current is turned around. Now what?
+
+> [!answer]- Check
+> Its field at P now comes *out*: $4.0 - 2.0 =$ **$2.0 \times 10^{-6}$ T, out of the page**
+
+## 3. Wires that push
+
+![[jl-wires-push.jpg|Opposite currents push apart]]
+
+> Two wires 0.050 m apart carry 10 A and 20 A in opposite directions. What's the force on each meter?
+
+- $\frac{F}{L} = \frac{\mu_0I_1I_2}{2\pi d} = \frac{(2.0 \times 10^{-7})(10)(20)}{0.050} =$ **$8.0 \times 10^{-4}$ N**, apart
+- The same on both, although the currents differ
+
+## 4. A changing field
+
+> A coil has 100 turns, an area of 0.020 m² and 8.0 Ω. The field through it grows from 0 to 0.30 T in 0.15 s. Find the current.
+
+- One turn: $\Delta\Phi = 0.30(0.020) = 0.0060$ Wb
+- $\mathcal{E} = 100\left(\frac{0.0060}{0.15}\right) = 4.0$ V, so $I = \frac{4.0}{8.0} =$ **0.50 A**
+
+![[jl-lenz.jpg|Coming closer, the ring pushes back. Leaving, it tries to hold on.]]
+
+> [!why] Why does the ring always fight the change?
+> Suppose it helped. Then a small push would make a current that pulls the magnet in faster, which makes more current, forever: free energy. Nature doesn't do that. *You* have to do work against the ring, and that work becomes the electrical energy.
+
+> [!question] Your turn
+> A 0.50 m rod slides at 4.0 m/s along rails, across a 0.50 T field. The rails are joined by 2.0 Ω. Find the current, and the force you need to keep it moving.
+
+> [!answer]- Check
+> $\mathcal{E} = BLv = 1.0$ V, so **0.50 A**. $F = BIL =$ **0.13 N**. Check the power: you put in $Fv = 0.50$ W, and the resistor uses $I^2R = 0.50$ W.
 === Unit 4 Magnetism/Practice
 > [!question] 1.
 > A 2.0 m wire with 3.0 A lies at a right angle to 0.50 T. Find the force.
@@ -1171,6 +1385,63 @@ A **real** image is a place where light really meets, so you can catch it on pap
 
 > [!answer]- Check
 > You see one in the mirror every morning. You just can't catch it on a **screen**.
+=== Unit 5 Geometric Optics/Examples, Step by Step
+Sketch **two rays** before you calculate. The sketch tells you which side the image is on, and the equation should agree.
+
+## 1. Looking into water
+
+![[jl-cat-fish.jpg|The cat sees the fish along a straight line, but the light bent]]
+
+> Light from the fish hits the surface at $30^\circ$ from the normal. $n_{\text{water}} = 1.33$. At which angle does it leave?
+
+- $1.33 \sin30^\circ = 1.00 \sin\theta \to \sin\theta = 0.665 \to$ **$42^\circ$**
+- It bends *away* from the normal, because it speeds up. So the fish looks **shallower** than it is.
+
+## 2. A converging lens, object far away
+
+![[jl-lens-real.jpg|Object beyond 2f: the image is real, upside down and smaller]]
+
+> $f = 10$ cm, and the object is at 30 cm. Where's the image, and how big?
+
+- $\frac{1}{d_i} = \frac{1}{10} - \frac{1}{30} = \frac{2}{30} \to$ **$d_i = 15$ cm**
+- $M = -\frac{15}{30} =$ **$-0.50$**: upside down, half as big. Between $f$ and $2f$, as in the sketch.
+
+## 3. The same lens as a magnifying glass
+
+![[jl-lens-virtual.jpg|Object inside f: the rays spread, and your eye traces them back]]
+
+> Now the object is at 6.0 cm.
+
+- $\frac{1}{d_i} = \frac{1}{10} - \frac{1}{6.0} = -\frac{1}{15} \to$ **$d_i = -15$ cm**
+- $M = +\frac{15}{6.0} =$ **$+2.5$**: upright and bigger. Negative means it's on the *same* side as the object, so no screen can catch it.
+
+## 4. A diverging lens
+
+![[jl-lens-diverging.jpg|Always the same: virtual, upright, smaller]]
+
+> $f = -12$ cm, object at 24 cm.
+
+- $\frac{1}{d_i} = -\frac{1}{12} - \frac{1}{24} = -\frac{3}{24} \to$ **$d_i = -8.0$ cm**, and $M = \frac{8.0}{24} =$ **$+0.33$**
+
+## 5. A curved mirror
+
+![[jl-mirror-real.jpg|Object between C and f: a real image, larger, upside down]]
+
+> A concave mirror has $f = 20$ cm. Find the image for an object at (a) 30 cm (b) 10 cm.
+
+- (a) $\frac{1}{d_i} = \frac{1}{20} - \frac{1}{30} = \frac{1}{60} \to$ **60 cm**, $M = -2.0$
+- (b) $\frac{1}{d_i} = \frac{1}{20} - \frac{1}{10} = -\frac{1}{20} \to$ **$-20$ cm**, $M = +2.0$
+
+![[jl-mirror-virtual.jpg|Object inside f: behind the mirror, upright and larger. That's a shaving mirror.]]
+
+> [!why] Why does everything change when you cross $f$?
+> From exactly $f$, the light leaves in *parallel* rays that never meet. Farther out, the mirror can still bring them together: a real image. Closer in, they spread too much for it, and only *seem* to come from a point behind.
+
+> [!question] Your turn
+> A lens makes a sharp image on a screen, 3 times as big as the object. The object is 20 cm away. Find $f$.
+
+> [!answer]- Check
+> On a screen means real, so $M = -3$ and $d_i = 60$ cm. $\frac{1}{f} = \frac{1}{20} + \frac{1}{60} = \frac{4}{60} \to$ **$f = 15$ cm**
 === Unit 5 Geometric Optics/Practice
 > [!question] 1.
 > How fast is light in water, with $n = 1.33$?
@@ -1372,6 +1643,67 @@ $\frac{\lambda L}{d} = \frac{(600\times10^{-9})(2)}{2\times10^{-4}} =$ **6.0 mm*
 
 > [!answer]- Check
 > That it's a **transverse** wave. Sound can't be polarized.
+=== Unit 6 Waves and Physical Optics/Examples, Step by Step
+Two facts carry you far: **$v = f\lambda$**, and **the source sets $f$, while the material sets $v$**.
+
+## 1. What a sound looks like
+
+![[jl-sound.jpg|Crowded air is high pressure, a crest on the graph]]
+
+> The numbers are meters, and sound moves at 340 m/s. What's the frequency?
+
+- From crest to crest is 2 m, so $\lambda = 2.0$ m, and $f = \frac{340}{2.0} =$ **170 Hz**
+
+## 2. Strings and pipes
+
+![[jl-harmonics.jpg|A string: both ends stay still]]
+
+![[jl-closed-pipe.jpg|A pipe with one closed end: still there (N), moving most at the open end (A)]]
+
+> A pipe 0.25 m long is closed at one end. Find its two lowest notes. And if you open the other end? ($v = 340$ m/s)
+
+- Closed: a quarter wave fits, so $\lambda = 1.0$ m: **340 Hz**. Next comes three quarters: **1020 Hz**. There's no 680.
+- Open: half a wave fits, so $\lambda = 0.50$ m: **680 Hz**, an octave higher
+
+> [!why] Why does a closed pipe skip every second note?
+> It must be still at one end and moving at the other. A quarter wave does that, and so does three quarters. *Half* a wave would be still at both ends or moving at both, which doesn't fit.
+
+## 3. An ambulance
+
+![[jl-doppler.jpg|The waves are squeezed ahead and stretched behind]]
+
+> [!question] Think
+> The siren's own note never changes. What do you hear as it passes, and does it get higher and higher as it comes closer?
+
+> [!answer]- Check
+> **High** as it comes, then **low** as it leaves. While it comes at a steady speed the note is higher but *steady*. What grows is the loudness.
+
+## 4. Two slits
+
+![[jl-path-one.jpg|One whole wavelength extra: in step, bright]]
+
+![[jl-path-half.jpg|Half a wavelength extra: they cancel, dark]]
+
+> Two slits 0.20 mm apart are lit with 600 nm light. The screen is 2.0 m away. How far apart are the bright lines?
+
+- $\Delta y = \frac{\lambda L}{d} = \frac{(600 \times 10^{-9})(2.0)}{2.0 \times 10^{-4}} =$ **6.0 mm**
+- The first *dark* line is halfway: 3.0 mm from the center
+
+## 5. A thin film
+
+![[jl-thin-film.jpg|One ray bounces off the top, the other off the bottom, and they meet again]]
+
+> A film with $n = 1.25$ lies on glass with $n = 1.50$. How thin can it be so that 500 nm light *isn't* reflected?
+
+- **Count the flips.** Air to film is into higher $n$: flip. Film to glass: also a flip. Two flips cancel out.
+- So for darkness, the extra path must be half a wave *in the film*: $2nt = \frac{\lambda}{2}$
+- $t = \frac{500}{4(1.25)} =$ **100 nm**
+
+> [!question] Your turn
+> The same film on *water* ($n = 1.33$)? And a soap film ($n = 1.33$) in air: which thickness reflects 500 nm *best*?
+
+> [!answer]- Check
+> On water, still two flips (1.33 is more than 1.25): **the same, 100 nm**. The soap film has only *one* flip, at the front, so $2nt = \frac{\lambda}{2}$ now means **bright**: $\frac{500}{4(1.33)} =$ **94 nm**.
 === Unit 6 Waves and Physical Optics/Practice
 > [!question] 1.
 > A radio station sends at 100 MHz. Find the wavelength.
@@ -1581,6 +1913,71 @@ $238 - 4 = 234$ and $92 - 2 = 90$: **thorium-234**
 
 > [!answer]- Check
 > Its clock runs **slow**, and it's **shorter** along its motion. They say the same about you.
+=== Unit 7 Modern Physics/Examples, Step by Step
+One shortcut saves you most of the arithmetic: **$hc = 1240$ eV·nm**. So a photon's energy in eV is 1240 divided by its wavelength in nm.
+
+## 1. Knocking electrons out
+
+> Light of 300 nm shines on a metal with a work function of 2.3 eV. (a) How fast, in eV, are the quickest electrons? (b) Which voltage stops them? (c) What's the longest wavelength that works at all?
+
+- (a) Each photon brings $\frac{1240}{300} = 4.1$ eV. It pays 2.3 to get out: **1.8 eV** is left.
+- (b) **1.8 V**
+- (c) A photon with just enough: $\frac{1240}{2.3} =$ **540 nm**, green
+
+> [!why] Why doesn't brighter red light work?
+> Light arrives in packets, and an electron takes *one*. More red light is more packets, but each is still too small. It's like a machine that only takes dollar coins: a sack of dimes won't help.
+
+## 2. Hydrogen's colors
+
+![[jl-hydrogen.jpg|The steps get closer together near the top]]
+
+> An electron falls from $n = 4$ to $n = 2$. What light comes out?
+
+- $-0.85 - (-3.40) = 2.55$ eV
+- $\frac{1240}{2.55} =$ **486 nm**, blue-green
+
+> [!question] And the other way?
+> Can a 2.0 eV photon lift an electron from $n = 2$ to $n = 3$?
+
+> [!answer]- Check
+> The gap is $-1.51 + 3.40 = 1.89$ eV. 2.0 isn't 1.89, so **no**. It has to fit *exactly*, unless it's enough to free the electron altogether.
+
+## 3. Beta decay
+
+![[jl-beta-minus.jpg|A neutron turns into a proton, and an electron flies out]]
+
+![[jl-beta-plus.jpg|A proton turns into a neutron, and a positron flies out]]
+
+> Iodine-131 has 53 protons and decays by beta minus. What does it become?
+
+- The total number of particles in the nucleus stays 131. One more proton: 54, which is **xenon-131**
+- Check the charge: $53 = 54 + (-1)$
+
+## 4. Half-lives
+
+> A sample of 160 g has a half-life of 8.0 days. How much is left after 32 days?
+
+- $\frac{32}{8.0} = 4$ half-lives: 80, 40, 20, **10 g**
+
+## 5. Where the energy comes from
+
+![[jl-binding.png|The higher a nucleus sits, the more tightly it's held]]
+
+> A helium-4 nucleus has a mass of 4.00151 u. Two protons (1.00728 u each) and two neutrons (1.00866 u each) weigh more. How much energy holds it together, for each particle? (1 u = 931.5 MeV)
+
+- The parts: $2(1.00728) + 2(1.00866) = 4.03188$ u. Missing: 0.03037 u
+- $0.03037(931.5) = 28.3$ MeV, and divided by 4, **7.1 MeV each**. Find it on the graph.
+
+> [!why] Why do both splitting and joining give energy?
+> Everything rolls toward the top of that curve, near iron. Uranium gets there by splitting, hydrogen by joining. Whenever the pieces end up *more* tightly bound, the difference is set free.
+
+![[jl-radiation.jpg|What it takes to stop each kind]]
+
+> [!question] Your turn
+> An electron is sped up through 150 V. Its wavelength is about $\frac{1.23}{\sqrt{V}}$ nm. Could you use it to look at atoms, 0.1 nm wide?
+
+> [!answer]- Check
+> $\frac{1.23}{\sqrt{150}} =$ **0.10 nm**: yes, just the right size. That's how electron microscopes and diffraction work.
 === Unit 7 Modern Physics/Practice
 > [!question] 1.
 > Find the energy of a 500 nm photon, in eV.
