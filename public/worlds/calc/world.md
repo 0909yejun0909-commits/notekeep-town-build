@@ -788,6 +788,94 @@ One function, two horizontal asymptotes.
 > 1 point for **$y = 4$**, 1 point for **$y = -4$**
 
 **13 to 15:** on to Unit 2. **10 to 12:** redo what you missed tomorrow. **Under 10:** go back to the Examples and cover the answers.
+=== Unit 1 Limits and Continuity/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\lim_{x\to3}\frac{x^2 - 9}{x - 3} =$
+   a) does not exist
+   b) $3$
+   c) $6$
+   d) $0$
+
+2. $\lim_{x\to0}\frac{\sin5x}{2x} =$
+   a) $\frac{2}{5}$
+   b) $\frac{5}{2}$
+   c) $1$
+   d) $0$
+
+3. $\lim_{x\to\infty}\frac{4x^2 - x}{7 - 2x^2} =$
+   a) $2$
+   b) $-2$
+   c) $\infty$
+   d) $\frac{4}{7}$
+
+4. $\lim_{x\to2^-}\frac{1}{x - 2} =$
+   a) $0$
+   b) $-\infty$
+   c) $\infty$
+   d) $\frac{1}{2}$
+
+5. $f(x) = \frac{x^2 - x - 6}{x - 3}$ for $x \ne 3$. Which value of $f(3)$ makes it continuous?
+   a) $0$
+   b) $3$
+   c) $5$
+   d) none
+
+6. $f$ is continuous on $[1, 4]$, $f(1) = -3$ and $f(4) = 5$. Which must be true?
+   a) $f(c) = 0$ for some $c$ in $(1, 4)$
+   b) $f$ is increasing
+   c) $f(2.5) = 1$
+   d) $f'(c) = 0$ for some $c$
+
+7. $\lim_{h\to0}\frac{\sqrt{9 + h} - 3}{h} =$
+   a) $\frac{1}{3}$
+   b) $0$
+   c) $\frac{1}{6}$
+   d) does not exist
+
+8. $f(x) = 2x + k$ for $x < 1$ and $x^2 + 4$ for $x \ge 1$. For $f$ to be continuous, $k =$
+   a) $1$
+   b) $3$
+   c) $4$
+   d) $5$
+
+9. Which has a *removable* break at $x = 1$?
+   a) $\frac{x^2 - 1}{x - 1}$
+   b) $\frac{1}{x - 1}$
+   c) $\frac{|x - 1|}{x - 1}$
+   d) $\ln(x - 1)$
+
+10. $\lim_{x\to\infty}\frac{\sin x}{x} =$
+   a) $0$
+   b) $1$
+   c) does not exist
+   d) $\infty$
+
+## Free response, 9 points
+
+Let $f(x) = \frac{x^2 - 4}{x^2 - x - 2}$. (a) Find all $x$ where $f$ isn't continuous. (b) For each, find the limit or explain why there isn't one. Name the kind of break. (c) Find the horizontal asymptote, with a limit. (d) Is there a number $c$ in $(0, 1)$ with $f(c) = 1.8$? Justify.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) $6$.** Cancel $(x - 3)$, and $x + 3$ is left.
+> 2. **b) $\frac{5}{2}$.** Near 0, $\sin5x$ behaves like $5x$.
+> 3. **b) $-2$.** Same power, so compare the leading numbers, with their signs.
+> 4. **b) $-\infty$.** Just below 2 the bottom is a tiny *negative* number.
+> 5. **c) $5$.** It's $x + 2$ everywhere else.
+> 6. **a) $f(c) = 0$ for some $c$ in $(1, 4)$.** The IVT: 0 lies between $-3$ and 5.
+> 7. **c) $\frac{1}{6}$.** Multiply by $\sqrt{9 + h} + 3$, or see the derivative of $\sqrt{x}$ at 9.
+> 8. **b) $3$.** $2 + k = 5$.
+> 9. **a) $\frac{x^2 - 1}{x - 1}$.** The limit exists there. It's just a hole.
+> 10. **a) $0$.** It's squeezed between $-\frac{1}{x}$ and $\frac{1}{x}$. (The 1 is for $x \to 0$.)
+
+> [!answer]- Free response, scored
+> **(a)** Bottom: $(x - 2)(x + 1) = 0$, so **$x = 2$ and $x = -1$** **[1]**
+> **(b)** At 2: $\frac{(x-2)(x+2)}{(x-2)(x+1)} = \frac{x+2}{x+1}$ **[1]** $\to \frac{4}{3}$ **[1]**, a **removable** break **[1]**. At $-1$: in the simplified $\frac{x+2}{x+1}$, the top goes to 1 and the bottom to 0, so the two sides run to $\pm\infty$: no limit, a **vertical asymptote** **[1]**
+> **(c)** $\lim_{x\to\infty}f = 1$, so **$y = 1$** **[1]**
+> **(d)** $f$ is continuous on $[0, 1]$ **[1]**, $f(0) = 2$ and $f(1) = \frac{3}{2}$ **[1]**. 1.8 lies between them, so **yes**, by the IVT **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Derivatives/Notes 1, Derivatives and Differentiability
 **How to use these notes.** Where there's a gap, fill it in on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours.
 
@@ -1595,6 +1683,95 @@ $\left(\frac{f}{g}\right)$′ $=$ **$\frac{f' \cdot g - f \cdot g'}{g^{2}}$** ("
 > $f'g$ + fg′ $= 5(-1) + 2(4) =$ **$3$**
 
 These come up every year. Write the rule first, then the numbers.
+=== Unit 2 Derivatives/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\frac{d}{dx}(3x^4 - 2\sqrt{x}) =$
+   a) $12x^3 - \frac{2}{\sqrt{x}}$
+   b) $12x^3 - \sqrt{x}$
+   c) $12x^3 - \frac{1}{\sqrt{x}}$
+   d) $7x^3 - \frac{1}{\sqrt{x}}$
+
+2. $\frac{d}{dx}(x^2\sin x) =$
+   a) $2x\sin x + x^2\cos x$
+   b) $2x\cos x$
+   c) $x^2\cos x$
+   d) $2x\sin x - x^2\cos x$
+
+3. $f(2) = 3$, $f'(2) = 5$, $g(2) = 4$, $g'(2) = -1$. $(fg)'(2) =$
+   a) $-5$
+   b) $12$
+   c) $17$
+   d) $23$
+
+4. With the same numbers, $\left(\frac{f}{g}\right)'(2) =$
+   a) $\frac{17}{16}$
+   b) $\frac{23}{4}$
+   c) $-5$
+   d) $\frac{23}{16}$
+
+5. $\frac{d}{dx}\tan x =$
+   a) $\sec^2x$
+   b) $-\sec^2x$
+   c) $\cot x$
+   d) $\sec x\tan x$
+
+6. $\lim_{h\to0}\frac{\cos(\pi + h) - \cos\pi}{h} =$
+   a) $-1$
+   b) does not exist
+   c) $0$
+   d) $1$
+
+7. The tangent to $y = e^x$ at $x = 0$ is
+   a) $y = x - 1$
+   b) $y = x + 1$
+   c) $y = x$
+   d) $y = ex$
+
+8. $f(x) = |x - 2|$ at $x = 2$ is
+   a) continuous, but not differentiable
+   b) differentiable
+   c) differentiable, but not continuous
+   d) neither
+
+9. $f$ is differentiable at $a$. Which must be true?
+   a) $f'(a) = 0$
+   b) $f$ is continuous at $a$
+   c) $f'$ is continuous at $a$
+   d) $f$ has a maximum or minimum at $a$
+
+10. A table gives $f(3) = 10$ and $f(5) = 16$. The best estimate of $f'(4)$ is
+   a) $13$
+   b) $3$
+   c) $6$
+   d) $\frac{1}{3}$
+
+## Free response, 9 points
+
+Let $f(x) = x^3 - 3x^2 + 2$. (a) Find $f'(1)$ from the *definition* of the derivative. (b) Find the tangent line at $x = 1$. (c) Where is the tangent horizontal? (d) Let $g(x) = e^xf(x)$. Find $g'(0)$. (e) Is there a tangent to $f$ with slope $-4$? Justify.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) $12x^3 - \frac{1}{\sqrt{x}}$.** $2x^{1/2}$ gives $x^{-1/2}$.
+> 2. **a) $2x\sin x + x^2\cos x$.** The product rule.
+> 3. **c) $17$.** $5(4) + 3(-1)$.
+> 4. **d) $\frac{23}{16}$.** $\frac{5(4) - 3(-1)}{16}$.
+> 5. **a) $\sec^2x$.** From the quotient rule on $\frac{\sin x}{\cos x}$.
+> 6. **c) $0$.** It's the derivative of cosine at $\pi$: $-\sin\pi$.
+> 7. **b) $y = x + 1$.** Height 1, slope 1.
+> 8. **a) continuous, but not differentiable.** It has a corner.
+> 9. **b) $f$ is continuous at $a$.** Differentiable always means continuous, but not the other way round.
+> 10. **b) $3$.** The slope between the nearest points.
+
+> [!answer]- Free response, scored
+> **(a)** $\lim_{h\to0}\frac{(1+h)^3 - 3(1+h)^2 + 2 - 0}{h}$ **[1]** $= \lim\frac{-3h + h^3}{h}$ **[1]** $= -3$ **[1]**
+> **(b)** $f(1) = 0$: $y = -3(x - 1)$ **[1]**
+> **(c)** $3x^2 - 6x = 0$ **[1]** at $x = 0$ and $x = 2$ **[1]**
+> **(d)** $g' = e^xf + e^xf'$ **[1]**, so $g'(0) = 2 + 0 =$ **2** **[1]**
+> **(e)** $3x^2 - 6x + 4 = 0$ has $36 - 48 < 0$, so **no**. The smallest slope is $-3$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Chain, Inverse and Implicit/Notes 1, The Chain Rule
 > [!question] Warm up
 > Multiply out $(3x + 1)^{2}$ and differentiate it.
@@ -1967,6 +2144,94 @@ In $x^{2} + y^{2} = 25$, $y$ depends on $x$ even though nobody solved for it. So
 > 1 point: $\frac{f'(x)}{2\sqrt{f(x)}}$. 1 point: $\frac{12}{2 \cdot3} =$ **$2$**.
 
 **14 to 16:** on to Unit 4. **10 to 13:** redo what you missed tomorrow. **Under 10:** Notes 1 again, with the answers covered.
+=== Unit 3 Chain, Inverse and Implicit/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\frac{d}{dx}(x^2 + 1)^5 =$
+   a) $10x(x^2 + 1)^5$
+   b) $5(2x)^4$
+   c) $10x(x^2 + 1)^4$
+   d) $5(x^2 + 1)^4$
+
+2. $\frac{d}{dx}\ln(\cos x) =$
+   a) $-\cot x$
+   b) $\frac{1}{\cos x}$
+   c) $\tan x$
+   d) $-\tan x$
+
+3. $h(x) = f(g(x))$, $g(1) = 3$, $g'(1) = 2$, $f'(1) = 7$, $f'(3) = 4$. $h'(1) =$
+   a) $6$
+   b) $8$
+   c) $14$
+   d) $28$
+
+4. $x^2 + y^2 = 25$. At $(3, 4)$, $\frac{dy}{dx} =$
+   a) $-\frac{3}{4}$
+   b) $\frac{3}{4}$
+   c) $-\frac{4}{3}$
+   d) $\frac{4}{3}$
+
+5. $f(2) = 5$ and $f'(2) = 3$. $(f^{-1})'(5) =$
+   a) $-\frac{1}{3}$
+   b) $\frac{1}{3}$
+   c) $3$
+   d) $\frac{1}{5}$
+
+6. $\frac{d}{dx}\arctan(3x) =$
+   a) $\frac{1}{1 + 9x^2}$
+   b) $\frac{3}{1 + 9x^2}$
+   c) $\frac{3}{\sqrt{1 - 9x^2}}$
+   d) $\frac{3}{1 + 3x^2}$
+
+7. $\frac{d}{dx}e^{x^2} =$
+   a) $e^{x^2}$
+   b) $e^{2x}$
+   c) $2xe^{x^2}$
+   d) $x^2e^{x^2 - 1}$
+
+8. $y = \sin^2(3x)$. $y' =$
+   a) $6\cos^2(3x)$
+   b) $2\sin(3x)\cos(3x)$
+   c) $2\cos(3x)$
+   d) $6\sin(3x)\cos(3x)$
+
+9. $xy = 6$. $\frac{d^2y}{dx^2}$ at $(2, 3)$ is
+   a) $3$
+   b) $\frac{3}{4}$
+   c) $-\frac{3}{2}$
+   d) $\frac{3}{2}$
+
+10. $\frac{d}{dx}2^x =$
+   a) $2^x\ln2$
+   b) $\frac{2^x}{\ln2}$
+   c) $x2^{x-1}$
+   d) $2^x$
+
+## Free response, 9 points
+
+The curve is $x^2 + xy + y^2 = 7$. (a) Show that $\frac{dy}{dx} = -\frac{2x + y}{x + 2y}$. (b) Find the tangent line at $(1, 2)$. (c) Find every point where the tangent is horizontal. (d) Find $\frac{d^2y}{dx^2}$ at $(1, 2)$.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) $10x(x^2 + 1)^4$.** Outside first, then times the inside's derivative.
+> 2. **d) $-\tan x$.** $\frac{-\sin x}{\cos x}$.
+> 3. **b) $8$.** $f'(g(1)) \cdot g'(1) = 4(2)$.
+> 4. **a) $-\frac{3}{4}$.** $2x + 2yy' = 0$.
+> 5. **b) $\frac{1}{3}$.** One over the slope at the *matching* point.
+> 6. **b) $\frac{3}{1 + 9x^2}$.** Don't forget the inside 3, or its square.
+> 7. **c) $2xe^{x^2}$.** The chain rule. The power rule is only for a number in the exponent.
+> 8. **d) $6\sin(3x)\cos(3x)$.** Three layers: square, sine, $3x$.
+> 9. **d) $\frac{3}{2}$.** $y = \frac{6}{x}$, so $y'' = \frac{12}{x^3}$.
+> 10. **a) $2^x\ln2$.** $2^x = e^{x\ln2}$.
+
+> [!answer]- Free response, scored
+> **(a)** $2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0$ **[1]** for the product, **[1]** for the rest; then solve
+> **(b)** Slope $-\frac{4}{5}$ **[1]**: $y - 2 = -\frac{4}{5}(x - 1)$ **[1]**
+> **(c)** $y = -2x$ **[1]**, so $x^2 - 2x^2 + 4x^2 = 7$, $x = \pm\sqrt{\frac{7}{3}}$ **[1]**, with $y = \mp2\sqrt{\frac{7}{3}}$ **[1]**
+> **(d)** $-\frac{(2 + y')(x + 2y) - (2x + y)(1 + 2y')}{(x + 2y)^2}$ **[1]** $= -\frac{(1.2)(5) - 4(-0.6)}{25} = -\frac{8.4}{25} =$ **$-0.336$** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 Using Derivatives/Notes 1, Related Rates
 > [!question] Warm up
 > $x$ and $y$ both depend on $t$. Differentiate $x^{2} + y^{2} = 100$ with respect to $t$.
@@ -2499,6 +2764,94 @@ Write a full reason wherever it says "why".
 > (c) 1 point: top and bottom both go to 0, so L'Hospital's applies. 1 point: $\frac{f'(3)}{2 \cdot3} =$ **$\frac{1}{3}$**
 
 **16 to 18:** on to Unit 5. **12 to 15:** redo what you missed tomorrow. **Under 12:** find which Notes page each miss came from, and start there.
+=== Unit 4 Using Derivatives/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A circle's radius grows at 2 cm/s. How fast does its *area* grow when $r = 5$ cm?
+   a) $4\pi$ cm²/s
+   b) $10\pi$ cm²/s
+   c) $20\pi$ cm²/s
+   d) $25\pi$ cm²/s
+
+2. $f(x) = x^3 - 12x$ has a relative *maximum* at
+   a) $x = \pm2$
+   b) $x = 0$
+   c) $x = -2$
+   d) $x = 2$
+
+3. $f'' > 0$ on an interval. There, $f$ is
+   a) decreasing
+   b) increasing
+   c) concave up
+   d) positive
+
+4. $f(0) = 2$ and $f(4) = 10$, and $f$ is differentiable. The Mean Value Theorem promises a $c$ with
+   a) $f'(c) = 0$
+   b) $f'(c) = 8$
+   c) $f'(c) = 2$
+   d) $f(c) = 6$
+
+5. The absolute maximum of $f(x) = x^3 - 3x$ on $[0, 3]$ is
+   a) $-2$
+   b) $0$
+   c) $2$
+   d) $18$
+
+6. $v(t) = t^2 - 6t + 8$. When is the particle speeding up?
+   a) $2 < t < 3$ and $t > 4$
+   b) $t < 2$
+   c) $t > 4$ only
+   d) $t > 3$
+
+7. $\lim_{x\to0}\frac{e^x - 1 - x}{x^2} =$
+   a) $\frac{1}{2}$
+   b) $1$
+   c) $0$
+   d) $\infty$
+
+8. The linearization of $\sqrt{x}$ at 25 gives $\sqrt{26} \approx$
+   a) $5.01$
+   b) $5.1$
+   c) $5.2$
+   d) $5.5$
+
+9. $f'$ changes from *increasing* to *decreasing* at $x = 1$. There, $f$ has
+   a) a corner
+   b) a point of inflection
+   c) a minimum
+   d) a maximum
+
+10. Two numbers add up to 20. Their product is greatest when they're
+   a) 5 and 15
+   b) 8 and 12
+   c) 10 and 10
+   d) 1 and 19
+
+## Free response, 9 points
+
+$f'(x) = (x - 1)(x - 4)$ for all $x$, and $f(0) = 3$. (a) Where is $f$ increasing? Justify. (b) Where does $f$ have relative extremes? Say which, and why. (c) Where is $f$ concave down? (d) A ladder 5 m long slides down a wall. Its foot moves away at 0.6 m/s. How fast does its top fall when the foot is 3 m out?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) $20\pi$ cm²/s.** $\frac{dA}{dt} = 2\pi r\frac{dr}{dt}$.
+> 2. **c) $x = -2$.** $f' = 3x^2 - 12$ goes from $+$ to $-$ there.
+> 3. **c) concave up.** It says nothing about up or down.
+> 4. **c) $f'(c) = 2$.** $\frac{10 - 2}{4}$.
+> 5. **d) $18$.** Check the ends! $f(3) = 27 - 9$.
+> 6. **a) $2 < t < 3$ and $t > 4$.** $v$ and $a = 2t - 6$ must have the same sign.
+> 7. **a) $\frac{1}{2}$.** L'Hospital twice.
+> 8. **b) $5.1$.** $5 + \frac{1}{10}(1)$. It's a little too big, since the curve bends down.
+> 9. **b) a point of inflection.** $f''$ changes sign.
+> 10. **c) 10 and 10.** $x(20 - x)$ peaks at 10.
+
+> [!answer]- Free response, scored
+> **(a)** On $x < 1$ and $x > 4$ **[1]**, because $f' > 0$ there **[1]**
+> **(b)** Maximum at $x = 1$: $f'$ goes from $+$ to $-$ **[1]**. Minimum at $x = 4$: from $-$ to $+$ **[1]**
+> **(c)** $f'' = 2x - 5 < 0$ **[1]** for $x < \frac{5}{2}$ **[1]**
+> **(d)** $x^2 + y^2 = 25$ **[1]**, $2xx' + 2yy' = 0$ **[1]**, with $y = 4$: $y' = -\frac{3(0.6)}{4} =$ **$-0.45$ m/s** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 5 Integration/Notes 1, Riemann Sums
 > [!question] Warm up
 > You drive at 60 km/h for 2 hours, then at 80 km/h for half an hour. How far did you go?
@@ -3156,6 +3509,94 @@ Name the method *before* you start: power rule, $u$-sub, parts or partial fracti
 > (c) 1 point for writing it as a **limit**, 1 point for **$1$**
 
 **18 to 20:** on to Unit 6. **14 to 17:** redo what you missed tomorrow. **Under 14:** do ten integrals a day this week. This is the unit where practice pays off most.
+=== Unit 5 Integration/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\int(6x^2 - 4)\,dx =$
+   a) $2x^3 + C$
+   b) $12x + C$
+   c) $3x^3 - 4x + C$
+   d) $2x^3 - 4x + C$
+
+2. $\int_1^e\frac{3}{x}\,dx =$
+   a) $e$
+   b) $3$
+   c) $1$
+   d) $3e - 3$
+
+3. $\int_0^2f = 5$ and $\int_2^6f = -3$. $\int_0^6 2f =$
+   a) $-15$
+   b) $2$
+   c) $4$
+   d) $16$
+
+4. $\frac{d}{dx}\int_1^{x^2}\cos t\,dt =$
+   a) $\cos(x^2)$
+   b) $-2x\sin(x^2)$
+   c) $\sin(x^2)$
+   d) $2x\cos(x^2)$
+
+5. $\int x\sqrt{x^2 + 1}\,dx =$
+   a) $(x^2 + 1)^{3/2} + C$
+   b) $\frac{2}{3}(x^2 + 1)^{3/2} + C$
+   c) $\frac{1}{2}(x^2 + 1)^{1/2} + C$
+   d) $\frac{1}{3}(x^2 + 1)^{3/2} + C$
+
+6. A left Riemann sum for a *decreasing* function is
+   a) impossible to judge
+   b) too small
+   c) exact
+   d) too big
+
+7. The average value of $3x^2$ on $[0, 2]$ is
+   a) $4$
+   b) $6$
+   c) $8$
+   d) $12$
+
+8. $v(t) = 6 - 2t$. The *distance* from $t = 0$ to $t = 5$ is
+   a) $4$
+   b) $5$
+   c) $9$
+   d) $13$
+
+9. $\int_0^1xe^{x^2}dx =$
+   a) $e - 1$
+   b) $\frac{e}{2}$
+   c) $\frac{e - 1}{2}$
+   d) $\frac{1}{2}$
+
+10. (BC) $\int xe^x\,dx =$
+   a) $xe^x - e^x + C$
+   b) $xe^x + C$
+   c) $xe^x + e^x + C$
+   d) $\frac{x^2}{2}e^x + C$
+
+## Free response, 9 points
+
+Water flows into a tank at $R(t)$ liters a minute. $R(0) = 10$, $R(2) = 16$, $R(5) = 22$, $R(8) = 25$, and $R$ is differentiable. (a) Estimate $R'(3.5)$, with units. (b) Estimate $\int_0^8R\,dt$ with a trapezoidal sum of three pieces. What does it mean? (c) Must there be a time when $R = 20$? Justify. (d) Let $g(x) = \int_0^{2x}R(t)\,dt$. Find $g'(1)$.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) $2x^3 - 4x + C$.** Check by differentiating.
+> 2. **b) $3$.** $3\ln e - 3\ln1$.
+> 3. **c) $4$.** $2(5 - 3)$.
+> 4. **d) $2x\cos(x^2)$.** Put in the top, times its derivative.
+> 5. **d) $\frac{1}{3}(x^2 + 1)^{3/2} + C$.** $u = x^2 + 1$, so $\frac{1}{2}\int u^{1/2}du$.
+> 6. **d) too big.** Each rectangle has the height of its higher end.
+> 7. **a) $4$.** $\frac{1}{2}\int_0^2 3x^2dx$.
+> 8. **d) $13$.** $9$ forward until $t = 3$, then $4$ back.
+> 9. **c) $\frac{e - 1}{2}$.** $u = x^2$ from 0 to 1.
+> 10. **a) $xe^x - e^x + C$.** By parts, with $u = x$.
+
+> [!answer]- Free response, scored
+> **(a)** $\frac{22 - 16}{3} =$ **2** **[1]** liters per minute *per minute* **[1]**
+> **(b)** $\frac{10 + 16}{2}(2) + \frac{16 + 22}{2}(3) + \frac{22 + 25}{2}(3)$ **[1]** $= 26 + 57 + 70.5 =$ **153.5** **[1]**: the liters that flow in during the 8 minutes **[1]**
+> **(c)** **Yes**: $R$ is differentiable, so continuous **[1]**, and 20 lies between 16 and 22: IVT **[1]**
+> **(d)** $g'(x) = 2R(2x)$ **[1]**, so $2R(2) =$ **32** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 6 Using Integrals/Notes 1, Area and Arc Length
 > [!question] Warm up
 > Where do $y = x^{2}$ and $y = x + 6$ cross?
@@ -3501,6 +3942,95 @@ $R$ is the region between $y = 6x - x^{2}$ and $y = 2x$.
 > 1 point: **29 tons at $t = 4$ hours**
 
 **14 to 16:** on to Unit 7. **11 to 13:** redo what you missed tomorrow. **Under 11:** draw ten regions and just *set up* the integrals. The setup is where the points are.
+=== Unit 6 Using Integrals/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. The area between $y = x$ and $y = x^2$ is
+   a) $\frac{1}{3}$
+   b) $\frac{1}{6}$
+   c) $\frac{5}{6}$
+   d) $\frac{1}{2}$
+
+2. The region under $y = \sqrt{x}$ from 0 to 4 is spun around the $x$-axis. The volume is
+   a) $4\pi$
+   b) $16\pi$
+   c) $\frac{16\pi}{3}$
+   d) $8\pi$
+
+3. A solid has square slices at right angles to the $x$-axis, with side $2 - x$, from 0 to 2. Its volume is
+   a) $2$
+   b) $4$
+   c) $\frac{8}{3}$
+   d) $\frac{8\pi}{3}$
+
+4. A washer has outer radius $R$ and inner radius $r$. Its area is
+   a) $\pi(R - r)^2$
+   b) $\pi(R^2 - r^2)$
+   c) $\pi R^2 - r^2$
+   d) $2\pi(R - r)$
+
+5. The region between $y = x^2$ and $y = 4$ is spun around the line $y = 4$. The volume is
+   a) $\pi\int_0^4y\,dy$
+   b) $\pi\int_{-2}^2(16 - x^4)dx$
+   c) $\pi\int_{-2}^2x^4dx$
+   d) $\pi\int_{-2}^2(4 - x^2)^2dx$
+
+6. Water enters at $E(t)$ and leaves at $L(t)$. The amount is greatest where
+   a) $L(t) = 0$
+   b) $E'(t) = 0$
+   c) $E(t)$ is greatest
+   d) $E(t) = L(t)$ and it goes from filling to emptying, or at an end
+
+7. A tank has 50 liters at $t = 0$ and a net rate of $6t - 4$. At $t = 3$ it has
+   a) $15$
+   b) $64$
+   c) $65$
+   d) $77$
+
+8. $\int_a^b|v(t)|\,dt$ is
+   a) the displacement
+   b) the total distance
+   c) the final position
+   d) the average speed
+
+9. (BC) The length of $y = \frac{2}{3}x^{3/2}$ from 0 to 3 is
+   a) $2\sqrt{3}$
+   b) $3$
+   c) $\frac{16}{3}$
+   d) $\frac{14}{3}$
+
+10. The area between $x = y^2$ and $x = 4$ is most easily written as
+   a) $\int_{-2}^2y^2\,dy$
+   b) $\int_{-2}^2(4 - y^2)\,dy$
+   c) $\int_0^4\sqrt{x}\,dx$
+   d) $\int_0^4(4 - x^2)\,dx$
+
+## Free response, 9 points
+
+Region $R$ lies between $y = 4x - x^2$ and $y = x$. (a) Find its area. (b) Write, but don't evaluate, the volume when $R$ is spun around the $x$-axis. (c) Write the volume when it's spun around $y = -1$. (d) $R$ is the base of a solid whose slices at right angles to the $x$-axis are *semicircles*. Write its volume.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) $\frac{1}{6}$.** $\int_0^1(x - x^2)dx$.
+> 2. **d) $8\pi$.** $\pi\int_0^4x\,dx$.
+> 3. **c) $\frac{8}{3}$.** $\int_0^2(2 - x)^2dx$. No $\pi$: nothing is spun.
+> 4. **b) $\pi(R^2 - r^2)$.** Square first, then subtract.
+> 5. **d) $\pi\int_{-2}^2(4 - x^2)^2dx$.** The radius is the distance from the *line* to the curve.
+> 6. **d) $E(t) = L(t)$ and it goes from filling to emptying, or at an end.** The amount's derivative is $E - L$.
+> 7. **c) $65$.** $50 + [3t^2 - 4t]_0^3$.
+> 8. **b) the total distance.** Without the bars, it would be the displacement.
+> 9. **d) $\frac{14}{3}$.** $\int_0^3\sqrt{1 + x}\,dx = \frac{2}{3}(8 - 1)$.
+> 10. **b) $\int_{-2}^2(4 - y^2)\,dy$.** Right minus left.
+
+> [!answer]- Free response, scored
+> They meet at $x = 0$ and $x = 3$ **[1]**
+> **(a)** $\int_0^3(3x - x^2)dx$ **[1]** $= \frac{27}{2} - 9 =$ **$\frac{9}{2}$** **[1]**
+> **(b)** $\pi\int_0^3\left[(4x - x^2)^2 - x^2\right]dx$ **[1]** for the squares, **[1]** for the rest
+> **(c)** $\pi\int_0^3\left[(4x - x^2 + 1)^2 - (x + 1)^2\right]dx$ **[2]**
+> **(d)** The diameter is $3x - x^2$ **[1]**: $\int_0^3\frac{\pi}{8}(3x - x^2)^2dx$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 7 Differential Equations/Notes 1, Slope Fields and Euler's Method
 > [!question] Warm up
 > $\frac{dy}{dx} = x + y$. What's the slope at the point $(1,\, 2)$?
@@ -3795,6 +4325,93 @@ Nothing doubles forever. As a pond fills up, each fish finds less food. The fact
 > (d) 1 point: **too small, because $P$ is below 20, so it's concave up and the tangent line lies below it**
 
 **13 to 15:** on to Unit 8. **9 to 12:** redo what you missed tomorrow. **Under 9:** do five separable equations in a row, writing all five steps every time.
+=== Unit 7 Differential Equations/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Which is a solution of $\frac{dy}{dx} = 3y$?
+   a) $y = e^x + 3$
+   b) $y = 5e^{3x}$
+   c) $y = 3e^x$
+   d) $y = \frac{3}{2}y^2$
+
+2. $\frac{dy}{dx} = \frac{x}{y}$ and $y(0) = 2$. Then
+   a) $y = x + 2$
+   b) $y = \sqrt{x^2 + 4}$
+   c) $y = \sqrt{x^2 + 2}$
+   d) $y = 2e^{x^2/2}$
+
+3. On the slope field of $\frac{dy}{dx} = x - y$, the slopes are 0 along
+   a) the $y$-axis
+   b) the $x$-axis
+   c) the line $y = -x$
+   d) the line $y = x$
+
+4. Something grows at a rate proportional to its amount, and doubles in 5 years. $k =$
+   a) $\frac{\ln5}{2}$
+   b) $\frac{2}{5}$
+   c) $\frac{\ln2}{5}$
+   d) $5\ln2$
+
+5. Coffee cools in a 20° room. The equation is
+   a) $\frac{dT}{dt} = -k(20 - T)$
+   b) $\frac{dT}{dt} = -k(T - 20)$
+   c) $\frac{dT}{dt} = -kT$
+   d) $\frac{dT}{dt} = k(T - 20)$
+
+6. $\frac{dy}{dx} = 2xy$. At the point $(1, 3)$, $\frac{d^2y}{dx^2} =$
+   a) $6$
+   b) $8$
+   c) $12$
+   d) $18$
+
+7. (BC) $\frac{dP}{dt} = 0.2P\left(1 - \frac{P}{600}\right)$. $P$ grows fastest at
+   a) $0$
+   b) $120$
+   c) $300$
+   d) $600$
+
+8. (BC) Euler's method with step 0.5: $\frac{dy}{dx} = x + y$, $y(0) = 1$. $y(1) \approx$
+   a) $1.5$
+   b) $2$
+   c) $2.5$
+   d) $3$
+
+9. When you separate the variables, the $+C$ belongs
+   a) at the very end
+   b) at the moment you integrate
+   c) only if there's no starting point
+   d) nowhere
+
+10. $\frac{dy}{dx} = y^2$ and $y(0) = 1$. $y =$
+   a) $\frac{x^3}{3} + 1$
+   b) $e^x$
+   c) $\frac{1}{1 - x}$
+   d) $\frac{1}{1 + x}$
+
+## Free response, 9 points
+
+$\frac{dy}{dx} = \frac{2x}{y}$, with $y(1) = 3$. (a) Write the tangent line at $(1, 3)$, and use it to estimate $y(1.1)$. (b) Find $\frac{d^2y}{dx^2}$ in terms of $x$ and $y$. Is your estimate too big or too small? (c) Find the solution $y = f(x)$.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) $y = 5e^{3x}$.** Put it in: $15e^{3x} = 3(5e^{3x})$.
+> 2. **b) $y = \sqrt{x^2 + 4}$.** $y^2 = x^2 + C$, with $C = 4$.
+> 3. **d) the line $y = x$.** Where $x - y = 0$.
+> 4. **c) $\frac{\ln2}{5}$.** $2 = e^{5k}$.
+> 5. **b) $\frac{dT}{dt} = -k(T - 20)$.** Proportional to the *difference*, and falling when $T > 20$ $(k > 0)$.
+> 6. **d) $18$.** $2y + 2xy' = 6 + 2(6)$.
+> 7. **c) $300$.** Half of the limit.
+> 8. **c) $2.5$.** $1 + 0.5(1) = 1.5$, then $1.5 + 0.5(2)$.
+> 9. **b) at the moment you integrate.** Add it late, and the exam gives you almost nothing for the rest.
+> 10. **c) $\frac{1}{1 - x}$.** $-\frac{1}{y} = x - 1$.
+
+> [!answer]- Free response, scored
+> **(a)** Slope $\frac{2}{3}$ **[1]**, $y(1.1) \approx 3 + \frac{2}{3}(0.1) =$ **3.067** **[1]**
+> **(b)** $\frac{2y - 2xy'}{y^2}$ **[1]** $= \frac{2y^2 - 4x^2}{y^3}$ **[1]**. At $(1, 3)$ it's $\frac{14}{27} > 0$, so the curve bends up, and the estimate is **too small** **[1]**
+> **(c)** $\int y\,dy = \int2x\,dx$ **[1]** $\to \frac{y^2}{2} = x^2 + C$ **[1]**, $C = \frac{7}{2}$ **[1]**, $y = \sqrt{2x^2 + 7}$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 8 Infinite Series (BC)/Notes 1, Sequences and Geometric Series
 Can you add up infinitely many numbers and get a normal answer? Walk halfway to a wall, then half of what's left, then half again...
 
@@ -4385,6 +5002,93 @@ For 1 to 8, decide whether it converges, and **name the test**.
 > (d) 1 point for integrating term by term. 1 point: **$x - \frac{2}{3}x^{3} + \frac{2}{15}x^{5}$**
 
 **16 to 18:** on to Unit 9. **12 to 15:** redo what you missed tomorrow. **Under 12:** make a card for each test: what it needs, and what it tells you. This unit is mostly about *choosing*.
+=== Unit 8 Infinite Series (BC)/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\sum_{n=0}^\infty3\left(\frac{1}{4}\right)^n =$
+   a) $4$
+   b) it diverges
+   c) $12$
+   d) $3$
+
+2. Which series diverges?
+   a) $\sum\frac{(-1)^n}{n}$
+   b) $\sum\frac{1}{n^2}$
+   c) $\sum\left(\frac{2}{3}\right)^n$
+   d) $\sum\frac{1}{\sqrt{n}}$
+
+3. The terms of a series go to 0. The series
+   a) converges
+   b) adds up to 0
+   c) diverges
+   d) may converge or diverge
+
+4. For $\sum\frac{n}{n + 1}$, the quickest reason that it diverges is
+   a) its terms don't go to 0
+   b) the integral test
+   c) it's a $p$-series
+   d) the ratio test
+
+5. $\sum\frac{(-1)^n}{\sqrt{n}}$
+   a) converges absolutely
+   b) converges to 0
+   c) diverges
+   d) converges conditionally
+
+6. The ratio test for $\sum\frac{2^n}{n!}$ gives a limit of
+   a) $2$, so it diverges
+   b) $\infty$, so it diverges
+   c) $1$, so it doesn't decide
+   d) $0$, so it converges
+
+7. The radius of convergence of $\sum\frac{(x - 1)^n}{3^n}$ is
+   a) $1$
+   b) $\frac{1}{3}$
+   c) $3$
+   d) $\infty$
+
+8. The coefficient of $x^3$ in the Maclaurin series of $e^{2x}$ is
+   a) $\frac{2}{3}$
+   b) $8$
+   c) $\frac{4}{3}$
+   d) $\frac{1}{6}$
+
+9. $f(0) = 1$, $f'(0) = 2$, $f''(0) = 6$. The second-degree Taylor polynomial at 0 is
+   a) $6 + 2x + x^2$
+   b) $1 + 2x + 6x^2$
+   c) $1 + 2x + 3x^2$
+   d) $1 + 2x + 12x^2$
+
+10. $\sin(0.1)$ is estimated with $0.1 - \frac{0.1^3}{6}$. The error is at most
+   a) $\frac{0.1^3}{6}$
+   b) $0.1^5$
+   c) $\frac{0.1^4}{24}$
+   d) $\frac{0.1^5}{120}$
+
+## Free response, 9 points
+
+$f(x) = \sum_{n=1}^\infty\frac{(x - 2)^n}{n4^n}$. (a) Find the interval of convergence. (b) Write the first three nonzero terms of $f'(x)$. (c) $f'(x)$ is a geometric series. Find a simple formula for it.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) $4$.** $\frac{3}{1 - 1/4}$.
+> 2. **d) $\sum\frac{1}{\sqrt{n}}$.** A $p$-series with $p = \frac{1}{2}$.
+> 3. **d) may converge or diverge.** $\sum\frac{1}{n}$ is the warning.
+> 4. **a) its terms don't go to 0.** They go to 1.
+> 5. **d) converges conditionally.** It alternates and shrinks to 0, but without the signs it diverges.
+> 6. **d) $0$, so it converges.** $\frac{2}{n + 1} \to 0$.
+> 7. **c) $3$.** $\left|\frac{x - 1}{3}\right| < 1$.
+> 8. **c) $\frac{4}{3}$.** $\frac{2^3}{3!}$.
+> 9. **c) $1 + 2x + 3x^2$.** $\frac{6}{2!} = 3$.
+> 10. **d) $\frac{0.1^5}{120}$.** An alternating series: the first term you left out.
+
+> [!answer]- Free response, scored
+> **(a)** Ratio: $\left|\frac{x - 2}{4}\cdot\frac{n}{n + 1}\right|$ **[1]** $\to \frac{|x - 2|}{4} < 1$ **[1]**, so $-2 < x < 6$ **[1]**. At $x = 6$: $\sum\frac{1}{n}$ diverges **[1]**. At $x = -2$: $\sum\frac{(-1)^n}{n}$ converges **[1]**. So **$[-2, 6)$**
+> **(b)** $\frac{1}{4} + \frac{x - 2}{16} + \frac{(x - 2)^2}{64}$ **[1]** **[1]**
+> **(c)** First term $\frac{1}{4}$, ratio $\frac{x - 2}{4}$ **[1]**: $\frac{1/4}{1 - (x - 2)/4} =$ **$\frac{1}{6 - x}$** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 9 Parametric, Polar, Vectors (BC)/Notes 1, Parametric Curves
 > [!question] Warm up
 > An ant is at $x = t^{2}$ and $y = 2t$ after $t$ seconds. Where is it at $t = 0$, 1, 2 and 3?
@@ -4664,3 +5368,92 @@ Here you don't cut into strips but into thin **pizza slices**, because $\theta$ 
 > (c) 1 point: crossing where $\sin\theta= 0$, so 0 and $\pi$. 1 point: **$\frac{1}{2} \int_{0}^{\pi} [(2 + 2 \sin\theta)^{2} - 4]\,d\theta$**
 
 **14 to 16:** you've finished the course. Go to the exam review. **11 to 13:** redo what you missed tomorrow. **Under 11:** go over the formulas in the three green boxes on each page, then try again.
+=== Unit 9 Parametric, Polar, Vectors (BC)/Unit Test, 10 Questions
+**10 multiple choice and a free response, 37 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $x = t^2$ and $y = t^3$. $\frac{dy}{dx}$ at $t = 2$ is
+   a) $12$
+   b) $\frac{1}{3}$
+   c) $3$
+   d) $4$
+
+2. For the same curve, $\frac{d^2y}{dx^2} =$
+   a) $\frac{3}{4t}$
+   b) $\frac{6t}{2}$
+   c) $\frac{3}{2}$
+   d) $\frac{3t}{2}$
+
+3. A particle has $\vec{v} = \langle3, 4t\rangle$. Its speed at $t = 1$ is
+   a) $4$
+   b) $5$
+   c) $7$
+   d) $25$
+
+4. A curve $x = f(t)$, $y = g(t)$ has a *vertical* tangent where
+   a) $\frac{dy}{dt} = 0$ and $\frac{dx}{dt} \ne 0$
+   b) both are 0
+   c) $t = 0$
+   d) $\frac{dx}{dt} = 0$ and $\frac{dy}{dt} \ne 0$
+
+5. The length of a parametric curve is
+   a) $\int\sqrt{x^2 + y^2}\,dt$
+   b) $\int(x' + y')\,dt$
+   c) $\int\sqrt{(x')^2 + (y')^2}\,dt$
+   d) $\int\sqrt{1 + (y')^2}\,dt$
+
+6. The area inside $r = 4$ (polar) from $\theta = 0$ to $\theta = \pi$ is
+   a) $2\pi$
+   b) $4\pi$
+   c) $8\pi$
+   d) $16\pi$
+
+7. $r = 2\cos\theta$ is
+   a) a rose with 2 petals
+   b) a circle through the origin
+   c) a circle around the origin
+   d) a line
+
+8. The polar point $\left(2, \frac{\pi}{3}\right)$ has $x$ and $y$ of
+   a) $1$ and $2$
+   b) $2$ and $\frac{\pi}{3}$
+   c) $\sqrt{3}$ and $1$
+   d) $1$ and $\sqrt{3}$
+
+9. The area between $r = 3$ (outer) and $r = 1 + \cos\theta$ (inner), all the way around, is
+   a) $\int_0^{2\pi}(2 - \cos\theta)\,d\theta$
+   b) $\pi\int_0^{2\pi}(9 - \cos^2\theta)\,d\theta$
+   c) $\frac{1}{2}\int_0^{2\pi}(2 - \cos\theta)^2d\theta$
+   d) $\frac{1}{2}\int_0^{2\pi}\left[9 - (1 + \cos\theta)^2\right]d\theta$
+
+10. A particle starts at $(1, 2)$ with $x'(t) = 2t$. Its $x$ at $t = 3$ is
+   a) $6$
+   b) $7$
+   c) $9$
+   d) $10$
+
+## Free response, 9 points
+
+A particle moves with $x'(t) = 2t - 4$ and $y'(t) = 3t^2$, and is at $(5, 1)$ when $t = 0$. (a) Find its speed and acceleration vector at $t = 1$. (b) Find its position at $t = 2$. (c) When is the tangent to its path vertical? (d) Write, but don't evaluate, the distance it travels from $t = 0$ to $t = 3$. (e) Find the slope of the path at $t = 3$.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) $3$.** $\frac{3t^2}{2t}$.
+> 2. **a) $\frac{3}{4t}$.** $\frac{d}{dt}\left(\frac{3t}{2}\right)$ divided by $2t$.
+> 3. **b) $5$.** $\sqrt{9 + 16}$.
+> 4. **d) $\frac{dx}{dt} = 0$ and $\frac{dy}{dt} \ne 0$.** It's moving only up or down.
+> 5. **c) $\int\sqrt{(x')^2 + (y')^2}\,dt$.** It's the speed, added up.
+> 6. **c) $8\pi$.** $\frac{1}{2}\int_0^\pi16\,d\theta$: half a circle.
+> 7. **b) a circle through the origin.** $x^2 + y^2 = 2x$.
+> 8. **d) $1$ and $\sqrt{3}$.** $2\cos\frac{\pi}{3}$ and $2\sin\frac{\pi}{3}$.
+> 9. **d) $\frac{1}{2}\int_0^{2\pi}\left[9 - (1 + \cos\theta)^2\right]d\theta$.** Square each one, and then subtract.
+> 10. **d) $10$.** $1 + \int_0^32t\,dt$. Don't forget the start.
+
+> [!answer]- Free response, scored
+> **(a)** $\sqrt{(-2)^2 + 3^2} =$ **$\sqrt{13}$** **[1]**; $\langle2, 6t\rangle =$ **$\langle2, 6\rangle$** **[1]**
+> **(b)** $x = 5 + [t^2 - 4t]_0^2$ **[1]** $=$ **1** **[1]**, $y = 1 + 8 =$ **9** **[1]**
+> **(c)** $x' = 0$ at **$t = 2$**, where $y' = 12 \ne 0$ **[1]**
+> **(d)** $\int_0^3\sqrt{(2t - 4)^2 + 9t^4}\,dt$ **[1]** **[1]**
+> **(e)** $\frac{27}{2}$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.

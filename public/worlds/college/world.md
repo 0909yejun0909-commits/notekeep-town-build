@@ -382,7 +382,7 @@ Group similar questions across colleges and write one strong version of each. **
 
 **Tonight:** 20 minutes on "a small thing that makes me angry". Don't stop, and don't reread until tomorrow.
 === Unit 4 Real Essays, Identity/What the Book's Introduction Says
-The notes in the next three houses are lessons on eighteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
+The notes in this house and the next two are lessons on eighteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
 
 **These notes don't contain the essays.** They explain, in our own words, what each essay does and what the editors said about it. Get the book from a library or a bookstore, and read each essay *next to* its note.
 

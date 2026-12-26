@@ -585,6 +585,94 @@ The strands run in opposite directions (**antiparallel**), like two lanes of tra
 > 1 point: the glucoses are joined differently. 1 point: that gives the bonds a different shape. 1 point: your enzyme's active site only fits starch's
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice the chain "electrons → charges → attraction → shape → job" on five examples.
+=== Unit 1 Chemistry of Life/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A paper clip can float on still water, but sinks as soon as you add soap. What did the soap do?
+   a) Raised the pH until the metal dissolved
+   b) Made the paper clip heavier
+   c) Got between water molecules and broke up hydrogen bonds at the surface
+   d) Broke the covalent bonds inside each water molecule
+
+2. A lake's temperature changes much less over a day than the sand on its shore. Why?
+   a) Water has no molecules that can move
+   b) Water reflects all the sunlight
+   c) Much of the heat goes into breaking hydrogen bonds, before the molecules speed up
+   d) Sand makes its own heat
+
+3. A polypeptide of 150 amino acids is built from free amino acids. How many water molecules are released?
+   a) 75
+   b) 149
+   c) 150
+   d) 151
+
+4. A lab finds carbon, hydrogen, oxygen, nitrogen and phosphorus in a sample, but no sulfur. It's most likely
+   a) Starch
+   b) A protein rich in cysteine
+   c) DNA
+   d) A triglyceride
+
+5. Butter is solid at room temperature and olive oil is liquid. The best explanation is that olive oil has
+   a) More hydrogen on its tails
+   b) Longer proteins in it
+   c) More double bonds, which bend its tails so they can't pack closely
+   d) Stronger covalent bonds in its glycerol
+
+6. Humans can digest starch but not cellulose, though both are chains of glucose. Why?
+   a) Cellulose is made of a different sugar
+   b) The bonds between glucoses are arranged differently, and our enzymes fit only one arrangement
+   c) Starch isn't a polymer
+   d) Cellulose has no energy in it
+
+7. A mutation swaps a hydrophobic amino acid deep inside a protein for a charged one. The most likely result is that
+   a) The primary structure stays the same
+   b) The protein turns into a carbohydrate
+   c) Nothing changes, because only the ends matter
+   d) The protein folds differently, because the charged one is pulled toward water
+
+8. Heating an egg white makes it solid and white. Which level of structure is **not** broken?
+   a) Quaternary
+   b) Tertiary
+   c) Secondary
+   d) Primary
+
+9. One strand of DNA reads 5'-ATTGCA-3'. The matching strand, also written 5' to 3', is
+   a) 5'-TAACGT-3'
+   b) 5'-ACGTTA-3'
+   c) 5'-UGCAAU-3'
+   d) 5'-TGCAAT-3'
+
+10. Double-stranded DNA is 22% A. What percent is C?
+   a) 22%
+   b) 28%
+   c) 44%
+   d) 56%
+
+## Free response, 4 points
+
+A protein works at pH 7 and stops working at pH 2. (a) Which kinds of attraction are most affected by the change in pH? (b) Explain how that stops the protein working. (c) The pH is brought back to 7 and it works again. What does this show about its primary structure? (d) Predict what would happen if the acid had instead cut the peptide bonds.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) Got between water molecules and broke up hydrogen bonds at the surface.** Surface tension *is* water molecules holding on to each other. Soap interrupts that. The O-H bonds inside each molecule are far too strong for soap to touch.
+> 2. **c) Much of the heat goes into breaking hydrogen bonds, before the molecules speed up.** Temperature measures how fast molecules move. In water, some of the energy is spent on loosening hydrogen bonds first, so the same heat raises the temperature less.
+> 3. **b) 149.** Each bond joins two neighbors and releases one water. In a line of 150 there are 149 joins, like the gaps between fence posts.
+> 4. **c) DNA.** Phosphorus and nitrogen together point to nucleic acids. Fats and starch have no nitrogen, and cysteine contains sulfur.
+> 5. **c) More double bonds, which bend its tails so they can't pack closely.** A double bond puts a kink in the tail. Bent tails can't line up, so the attractions between them are weaker, and it melts at a lower temperature.
+> 6. **b) The bonds between glucoses are arranged differently, and our enzymes fit only one arrangement.** Same bricks, different joint. An enzyme's active site matches a shape, and ours don't match cellulose's.
+> 7. **d) The protein folds differently, because the charged one is pulled toward water.** Folding is partly driven by hydrophobic parts hiding from water. Put something in there that *wants* water, and the inside can't stay the inside.
+> 8. **d) Primary.** Heat shakes apart weak attractions such as hydrogen bonds. The peptide bonds holding the chain together are covalent, and survive.
+> 9. **d) 5'-TGCAAT-3'.** Pairs give TAACGT, but that runs 3' to 5', because the strands point opposite ways. Turn it around: TGCAAT.
+> 10. **b) 28%.** A = T, so A and T together are 44%. That leaves 56% for G and C, split evenly: 28% each.
+
+> [!answer]- Free response, scored
+> **(a)** Ionic bonds and hydrogen bonds between R groups, because extra H⁺ changes their charges **[1]**
+> **(b)** The protein loses its tertiary shape, so the part that does the job no longer fits its target **[1]**
+> **(c)** It was never changed. The order of amino acids holds the information needed to fold again **[1]**
+> **(d)** It couldn't recover: the chain is in pieces, and the order is lost **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Cells/Notes 1, A Tour With a Purpose
 > [!question] Warm up
 > Your kitchen, bathroom and bedroom are separate rooms. What would go wrong if they were one?
@@ -853,6 +941,94 @@ Everything a cell needs comes in through its **surface**. Everything it does hap
 > 1 point: the middle of the membrane is nonpolar. 1 point: O₂ is nonpolar, so it mixes with it. 1 point: Na⁺ is charged, and held by water. 1 point: a **pump** protein, using ATP
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** for each substance ask two questions out loud: can it get through the oil? Is it going downhill?
+=== Unit 2 Cells/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A cell that makes and exports lots of protein would have an unusually large amount of
+   a) Smooth ER and no ribosomes
+   b) Cell wall
+   c) Chloroplasts
+   d) Rough ER and Golgi
+
+2. A drug stops lysosomes from holding a low pH inside. What happens first?
+   a) The cell wall dissolves
+   b) The cell can't make ATP
+   c) DNA stops being copied
+   d) Worn-out cell parts pile up undigested
+
+3. Which of these gets across a membrane fastest with no protein to help?
+   a) Na⁺
+   b) Glucose
+   c) O₂
+   d) A protein
+
+4. A cell keeps taking in a sugar even when there's more of it inside than outside. When its ATP is blocked, that stops. This is
+   a) Osmosis
+   b) Simple diffusion
+   c) Facilitated diffusion
+   d) Active transport
+
+5. Plant cells are placed in a strong salt solution. Under a microscope you'd see
+   a) The cells swell and press on each other
+   b) The cell walls dissolve
+   c) The membrane pulled away from the cell wall
+   d) The cells burst
+
+6. A solution at 27 °C (300 K) has 0.2 M sucrose and is open to the air. $\Psi_s = -iCRT$ and $R = 0.0831$. Its water potential is about
+   a) −10 bars
+   b) −5.0 bars
+   c) −0.45 bars
+   d) 5.0 bars
+
+7. A cube-shaped cell has sides of 2 µm. If its sides grow to 4 µm, its surface area to volume ratio goes from
+   a) 6 to 3
+   b) 24 to 96
+   c) 3 to 6
+   d) 3 to 1.5
+
+8. Which is the best evidence that mitochondria were once free-living bacteria?
+   a) They have their own circular DNA and their own ribosomes
+   b) They make ATP
+   c) They're surrounded by cytoplasm
+   d) They're found in animals
+
+9. The small intestine is lined with tiny finger-like folds. They help mainly by
+   a) Making their own food
+   b) Lowering the pH
+   c) Making the cells heavier
+   d) Adding surface area without adding much volume
+
+10. A red blood cell and a plant cell are both put in pure water. The red blood cell bursts and the plant cell doesn't, because
+   a) Plant cells have no water inside
+   b) The plant's wall pushes back until water stops going in
+   c) The red blood cell uses ATP to take in water
+   d) Water can't cross a plant cell's membrane
+
+## Free response, 5 points
+
+Bags of dialysis tubing hold sucrose solutions of 0.0, 0.2, 0.4, 0.6 and 0.8 M. Each sits in a beaker of 0.4 M sucrose for an hour. (a) Predict which gain mass, lose mass, and stay the same. (b) Explain the 0.8 M result with water potential. (c) Why is percent change in mass better than change in grams? (d) The 0.4 M bag gained 0.3%. Does this disprove your prediction?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) Rough ER and Golgi.** Proteins for export are made on ribosomes attached to the ER, and packed and addressed in the Golgi.
+> 2. **d) Worn-out cell parts pile up undigested.** Lysosome enzymes need acid to work. Without it, whatever they were supposed to break down stays there.
+> 3. **c) O₂.** It's small and nonpolar, so the oily middle of the membrane isn't a barrier. Charge stops sodium, and size and polarity stop glucose.
+> 4. **d) Active transport.** Moving *up* a gradient costs energy, and needing ATP is the evidence.
+> 5. **c) The membrane pulled away from the cell wall.** The water potential is lower outside, so water leaves. The wall keeps its shape while the shrinking cell pulls away from it.
+> 6. **b) −5.0 bars.** $\Psi_s = -(1)(0.2)(0.0831)(300) = -5.0$, and an open container has no pressure potential. Sucrose doesn't split up, so $i = 1$.
+> 7. **d) 3 to 1.5.** It's $6/s$: $6/2 = 3$ and $6/4 = 1.5$. Double the side, and each bit of the inside has half as much membrane to serve it.
+> 8. **a) They have their own circular DNA and their own ribosomes.** Making ATP is only a job. Having your own bacteria-like DNA and ribosomes is a sign of where you came from.
+> 9. **d) Adding surface area without adding much volume.** Absorbing happens at the surface. Folding is how you get more surface into the same space.
+> 10. **b) The plant's wall pushes back until water stops going in.** Water enters both. In the plant, the wall raises the pressure potential until the total water potential is the same on both sides.
+
+> [!answer]- Free response, scored
+> **(a)** 0.0 and 0.2 lose, 0.4 stays about the same, 0.6 and 0.8 gain **[1]**
+> **(b)** Inside the 0.8 M bag the water potential is lower than outside **[1]**, so water moves in, from high to low **[1]**
+> **(c)** The bags don't all start with the same mass, and percent makes them fair to compare **[1]**
+> **(d)** No. Such a small change is within normal measuring error, such as water left on the outside. Repeating it would show whether it's real **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Energy/Notes 1, Enzymes
 > [!question] Warm up
 > Sugar in a bowl doesn't turn into CO₂ and water, though that would release energy. Your cells do it in seconds. What do they have?
@@ -1108,6 +1284,94 @@ The chain is jammed, so NADH can't unload, and soon there's no empty NAD⁺. Eve
 > (a) 1 point: **near zero**. (b) 1 point: its weak bonds break, so it denatures. 1 point: the active site no longer fits the substrate. (c) 1 point: more or stronger bonds between its R groups
 
 **13 or 14:** go on. **10 to 12:** redo what you missed tomorrow. **Under 10:** tell the story of one electron, from water to sugar, and then from sugar to water.
+=== Unit 3 Energy/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. An enzyme speeds up a reaction by
+   a) Raising the temperature
+   b) Making ΔG more negative
+   c) Adding energy to the products
+   d) Lowering the activation energy
+
+2. Adding far more substrate brings an enzyme back to full speed, even with an inhibitor there. The inhibitor is
+   a) A coenzyme
+   b) Permanent
+   c) Competitive
+   d) Noncompetitive
+
+3. An enzyme from a hot-spring bacterium is tested at human body temperature. It'll probably be
+   a) Slow, because it's far below its best temperature
+   b) Used up in the reaction
+   c) Fastest of all
+   d) Denatured, because it's too cold
+
+4. In the light reactions, the electrons lost by photosystem II are replaced from
+   a) NADPH
+   b) Glucose
+   c) Water
+   d) CO₂
+
+5. A plant is given water made with heavy oxygen, ¹⁸O. Where does the ¹⁸O show up first?
+   a) In CO₂
+   b) In ATP
+   c) In the O₂ given off
+   d) In glucose
+
+6. A chemical lets H⁺ leak freely across the thylakoid membrane. What drops?
+   a) The amount of chlorophyll
+   b) The absorption of light
+   c) The splitting of water
+   d) ATP production
+
+7. Most of the ATP from one glucose is made in
+   a) Fermentation
+   b) The Krebs cycle
+   c) Glycolysis
+   d) Oxidative phosphorylation
+
+8. Yeast in a sealed bottle of juice run out of oxygen. They go on making some ATP because fermentation
+   a) Replaces the electron transport chain's oxygen with CO₂
+   b) Gives NAD⁺ back, so glycolysis can go on
+   c) Makes oxygen
+   d) Makes far more ATP than respiration
+
+9. Cyanide stops the last step of the electron transport chain. Why does the Krebs cycle stop soon after?
+   a) ATP synthase runs backward
+   b) NADH can't unload, so there's no NAD⁺ left for it
+   c) There's too much oxygen
+   d) Cyanide destroys glucose
+
+10. Germinating seeds take in 12 mL of O₂ an hour at 20 °C and 5 mL at 10 °C. The best explanation is
+   a) Cold seeds have no mitochondria
+   b) Molecules move more slowly in the cold, so enzymes and substrates meet less often
+   c) Their enzymes denatured at 10 °C
+   d) Cold seeds photosynthesize instead
+
+## Free response, 5 points
+
+Leaf disks sink in a solution with bicarbonate, and rise as O₂ builds up inside them. In bright light, 10 of 10 float after 8 minutes. In dim light, 4 of 10. In the dark, 0. (a) Name the independent and dependent variables. (b) Why is bicarbonate added? (c) Explain the dim-light result. (d) Ten floating disks are put in the dark, and they sink. Why?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) Lowering the activation energy.** The start and finish stay at the same heights, so ΔG doesn't change. The enzyme only lowers the hill between them.
+> 2. **c) Competitive.** They're competing for the same seat. With enough substrate, it nearly always gets there first. A noncompetitive one sits somewhere else, so crowding doesn't help.
+> 3. **a) Slow, because it's far below its best temperature.** Cold slows molecules, but it doesn't unfold proteins the way heat does. Warm it again, and it speeds up.
+> 4. **c) Water.** Splitting water supplies electrons and H⁺, and leaves O₂ behind. That's where the oxygen you breathe comes from.
+> 5. **c) In the O₂ given off.** The oxygen in O₂ comes from water. The oxygen in sugar comes from CO₂.
+> 6. **d) ATP production.** ATP synthase runs on H⁺ rushing through it, like a dam's turbine. If the dam leaks, nothing goes through the turbine.
+> 7. **d) Oxidative phosphorylation.** Glycolysis and the Krebs cycle make about 2 each. Their main product is loaded electron carriers, which pay off at the electron transport chain.
+> 8. **b) Gives NAD⁺ back, so glycolysis can go on.** Glycolysis needs NAD⁺ to drop electrons on. Fermentation itself makes no ATP: it only empties the carriers.
+> 9. **b) NADH can't unload, so there's no NAD⁺ left for it.** The chain is where carriers are emptied. A traffic jam at the end stops everything behind it.
+> 10. **b) Molecules move more slowly in the cold, so enzymes and substrates meet less often.** It slowed down and didn't stop. Fewer collisions a second means less respiration.
+
+> [!answer]- Free response, scored
+> **(a)** Light level; number of disks floating (or time to float) **[1]**
+> **(b)** It supplies CO₂, so carbon doesn't limit the rate **[1]**
+> **(c)** Less light means less ATP and NADPH **[1]**, and less water split, so O₂ builds up more slowly **[1]**
+> **(d)** Photosynthesis stops, but respiration goes on and uses up the O₂ in the spaces **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 Signals and Cell Division/Notes 1, Cell Signaling
 > [!question] Warm up
 > A dog barks at you, and your heart races. No part of the dog touched your heart. How did the message get there?
@@ -1311,6 +1575,94 @@ At three points the cell stops until things are right. In **G1**: am I big enoug
 > 1 point: **positive**. 1 point: each platelet that sticks releases signals that bring more. 1 point: otherwise clots would block healthy vessels
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** draw one pathway and break a different part each day. Ask what changes *after* it.
+=== Unit 4 Signals and Cell Division/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A signal molecule is a steroid. Its receptor is probably
+   a) In the cell wall
+   b) In the blood
+   c) Inside the cell
+   d) On the outside of the membrane
+
+2. One hormone molecule leads to thousands of glucose molecules being released. That's possible because
+   a) Each enzyme in the chain switches on many of the next
+   b) The hormone turns into glucose
+   c) Receptors multiply by mitosis
+   d) One hormone enters thousands of cells
+
+3. Two cells get the same hormone. One starts dividing and the other releases sugar. Why?
+   a) One has no membrane
+   b) They have different DNA
+   c) The hormone changes shape in each
+   d) They have different proteins inside to pass on the signal
+
+4. A receptor is stuck in its "on" shape. The cell will
+   a) Destroy the signal molecule
+   b) Need more signal
+   c) Never respond
+   d) Respond even with no signal there
+
+5. During childbirth, stretching releases oxytocin, which causes contractions, which cause more stretching. This is
+   a) Positive feedback
+   b) Homeostasis
+   c) Negative feedback
+   d) Apoptosis
+
+6. After a meal, blood sugar goes up, insulin is released, and blood sugar comes down. Then insulin falls. What makes it fall?
+   a) The cell runs out of insulin genes
+   b) The drop in blood sugar, which was the signal for it
+   c) Glucagon destroys the pancreas
+   d) Insulin is a positive feedback signal
+
+7. A cell has 12 chromosomes at the start of G₁. How many **chromatids** are there in total at metaphase?
+   a) 6
+   b) 12
+   c) 24
+   d) 48
+
+8. A drug keeps spindle fibers from forming. Treated cells will get stuck in
+   a) Mitosis, with the chromosomes not separated
+   b) G₁
+   c) Cytokinesis
+   d) S phase
+
+9. The protein p53 stops the cell cycle when DNA is damaged. Cells with no working p53
+   a) Skip mitosis
+   b) Repair DNA faster
+   c) Go on dividing with damaged DNA
+   d) Can't divide at all
+
+10. In a root tip, 180 of 200 cells are in interphase. If the whole cycle takes 20 hours, mitosis takes about
+   a) 10 hours
+   b) 2 hours
+   c) 18 hours
+   d) 1 hour
+
+## Free response, 4 points
+
+In one signaling pathway, a ligand binds a receptor, which switches on protein A, which switches on protein B, which turns on a gene for cell division. (a) Predict the effect of a mutation that keeps the ligand from binding. (b) Predict the effect of a mutation that keeps protein B on all the time. (c) A drug that blocks the *receptor* is given to a patient with the mutation in (b). Will it help? Explain. (d) Name a better target.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) Inside the cell.** Steroids are nonpolar, so they pass through the membrane. Molecules that can't get in need a receptor sticking out.
+> 2. **a) Each enzyme in the chain switches on many of the next.** It's amplification. If each step switches on 10 more, four steps make 10,000.
+> 3. **d) They have different proteins inside to pass on the signal.** Same doorbell, different houses. What happens next depends on who's home.
+> 4. **d) Respond even with no signal there.** The message is normally "a signal has arrived". Now that message is sent all the time, which is how some cancers begin.
+> 5. **a) Positive feedback.** The result makes *more* of what started it, until something ends the loop. Here it's the birth.
+> 6. **b) The drop in blood sugar, which was the signal for it.** In negative feedback, the response removes its own cause, so it shuts itself down.
+> 7. **c) 24.** S phase copies each chromosome, so each one of the 12 now has two chromatids. We still count 12 chromosomes until they separate.
+> 8. **a) Mitosis, with the chromosomes not separated.** Everything up to there works. With nothing to pull the chromatids, the checkpoint in metaphase never gives the go-ahead.
+> 9. **c) Go on dividing with damaged DNA.** It's a brake, not an engine. Lose the brakes, and mistakes get copied.
+> 10. **b) 2 hours.** 20 of 200 cells, or 10%, were caught dividing. So it takes about 10% of the time: 2 hours.
+
+> [!answer]- Free response, scored
+> **(a)** No signal goes through, so the gene stays off, and the cell doesn't divide in response **[1]**
+> **(b)** The gene stays on with or without the ligand, so the cell divides without control **[1]**
+> **(c)** No. B comes *after* the receptor, and is on whatever the receptor does **[1]**
+> **(d)** B itself, or something after it, such as the gene's transcription **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 5 Heredity/Notes 1, Meiosis
 > [!question] Warm up
 > You have 46 chromosomes. If egg and sperm each had 46 too, how many would a baby have? And its children?
@@ -1590,6 +1942,94 @@ Results never match the prediction exactly, because chance is always there. So a
 > (c) 1 point: df = 3, critical 7.81. 1 point: **fail to reject**
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** act out meiosis with four pairs of socks. Really.
+=== Unit 5 Heredity/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. An animal has $2n = 16$. Its egg cells have
+   a) 4 chromosomes
+   b) 8 chromosomes
+   c) 16 chromosomes
+   d) 32 chromosomes
+
+2. Homologous chromosomes separate during
+   a) Telophase II
+   b) Anaphase II
+   c) Prophase I
+   d) Anaphase I
+
+3. Crossing over makes
+   a) Cells with extra chromosomes
+   b) Chromosomes that carry a mix of alleles from both grandparents
+   c) New genes that never existed
+   d) Exact copies of the parent
+
+4. A person has an extra chromosome 21. The most likely cause is
+   a) Crossing over
+   b) Nondisjunction in meiosis
+   c) A point mutation
+   d) Independent assortment
+
+5. In a cross of AaBb × AaBb with unlinked genes, what fraction of offspring are aaB_?
+   a) 1/4
+   b) 9/16
+   c) 3/16
+   d) 1/16
+
+6. Two parents without a condition have a child with it. Neither the parents nor the gene are unusual in any other way. The condition is most likely
+   a) Mitochondrial
+   b) Autosomal dominant
+   c) Impossible to inherit
+   d) Autosomal recessive
+
+7. A color-blind man (X-linked recessive) and a woman with no such allele have children. Which is true?
+   a) All the daughters are carriers, and no sons are affected
+   b) All the sons are carriers
+   c) Half the daughters are affected
+   d) All the sons are affected
+
+8. Red flowers crossed with white ones give all pink. Pink × pink gives
+   a) 1 red : 2 pink : 1 white
+   b) 3 red : 1 white
+   c) 1 red : 1 white
+   d) All pink
+
+9. A test cross of AaBb with aabb gives 42 AaBb, 40 aabb, 9 Aabb and 9 aaBb. The genes are
+   a) Linked, 82 map units apart
+   b) Linked, 18 map units apart
+   c) On different chromosomes
+   d) Unlinked
+
+10. You expect a 3:1 ratio in 80 plants and get 66 to 14. $\chi^2$ is
+   a) 0.6
+   b) 2.4
+   c) 6.0
+   d) 36
+
+## Free response, 5 points
+
+Two genes in flies are tested. AaBb flies are crossed with aabb. Out of 200: 55 AaBb, 48 aabb, 51 Aabb, 46 aaBb. (a) What ratio do you expect if the genes are unlinked? (b) Calculate $\chi^2$. (c) The critical value for 3 degrees of freedom at 0.05 is 7.81. What do you conclude? (d) What would the data have looked like if the genes were very close together?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) 8 chromosomes.** Meiosis halves the number, so that fertilization can bring it back: 8 + 8 = 16.
+> 2. **d) Anaphase I.** Pairs come apart in the first division, and sister chromatids in the second.
+> 3. **b) Chromosomes that carry a mix of alleles from both grandparents.** Homologs swap matching pieces, so the alleles are put in new combinations.
+> 4. **b) Nondisjunction in meiosis.** A pair failed to separate, so one gamete got two copies. Add the normal one from the other parent, and you have three.
+> 5. **c) 3/16.** Take one gene at a time: aa is 1/4, and B_ is 3/4. Multiply: 3/16.
+> 6. **d) Autosomal recessive.** If it were dominant, a parent with the allele would show it. Both must be carriers.
+> 7. **a) All the daughters are carriers, and no sons are affected.** He gives his X to every daughter and his Y to every son. So sons can't get it from him.
+> 8. **a) 1 red : 2 pink : 1 white.** Incomplete dominance: the heterozygote looks different, so the 1:2:1 of genotypes can be seen directly.
+> 9. **b) Linked, 18 map units apart.** Unlinked genes would give four equal groups. The rare types are recombinants: 18 of 100, so 18 map units.
+> 10. **b) 2.4.** Expected: 60 and 20. $\frac{6^2}{60} + \frac{6^2}{20} = 0.6 + 1.8 = 2.4$. That's below 3.84, so 3:1 is still reasonable.
+
+> [!answer]- Free response, scored
+> **(a)** 1:1:1:1, or 50 each **[1]**
+> **(b)** $\frac{5^2 + 2^2 + 1^2 + 4^2}{50} = \frac{46}{50} =$ **0.92** **[1]**
+> **(c)** 0.92 < 7.81, so we **fail to reject** the hypothesis **[1]**. The difference could easily be chance, so the data fit unlinked genes **[1]**
+> **(d)** Nearly all offspring would look like the parents (AaBb and aabb), with very few of the other two **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 6 Genes/Notes 1, Copying DNA
 > [!question] Warm up
 > A zipper is open, and one side is lost. Could you make a new one that fits?
@@ -1822,6 +2262,94 @@ Packing marks can be passed on when a cell divides, though no letter has changed
 > 1 point each for two: tightly packed or methylated DNA; missing transcription factors. 2 points: RNA polymerase can't reach the promoter, so no mRNA, and no protein
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** take one gene and follow it from DNA to working protein, saying what could go wrong at each step.
+=== Unit 6 Genes/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. After two rounds of copying in light nitrogen, DNA that started out fully heavy is
+   a) All heavy
+   b) Half medium weight, half light
+   c) Half heavy, half light
+   d) All medium weight
+
+2. The lagging strand is made in pieces because
+   a) DNA polymerase can add only to a 3' end, and the strand opens the other way
+   b) It has no primer
+   c) It's longer
+   d) Ligase is slow
+
+3. The mRNA codon is 5'-AUG-3'. The tRNA's anticodon, read 3' to 5', is
+   a) AUG
+   b) UAC
+   c) TAC
+   d) GUA
+
+4. A gene has 900 base pairs of coding sequence, including the stop codon. The protein has
+   a) 299 amino acids
+   b) 300 amino acids
+   c) 900 amino acids
+   d) 2,700 amino acids
+
+5. Which mutation is likely to do the most damage?
+   a) Deleting three bases near the end
+   b) Swapping one base in an intron's middle
+   c) Deleting one base near the start of the gene
+   d) Swapping the third base of one codon
+
+6. A human gene is put into bacteria, but the protein comes out much too long and doesn't work. The likely reason is that
+   a) The gene was too short
+   b) Bacteria don't cut out introns
+   c) Bacteria use a different genetic code
+   d) Bacteria have no ribosomes
+
+7. In the *lac* operon, with no lactose there,
+   a) The repressor can't bind
+   b) RNA polymerase is destroyed
+   c) The genes are deleted
+   d) The repressor sits on the operator and blocks transcription
+
+8. A skin cell and a nerve cell of one person are different because
+   a) One has more chromosomes
+   b) They have different genes
+   c) They express different genes
+   d) Mutations made one of them a nerve cell
+
+9. Tight packing of DNA around histones, helped by methyl groups, usually
+   a) Turns genes on
+   b) Causes mutations
+   c) Copies the DNA
+   d) Turns genes off
+
+10. On a gel, a DNA fragment that traveled farthest is
+   a) The one with most genes
+   b) The most positive
+   c) The largest
+   d) The smallest
+
+## Free response, 5 points
+
+Bacteria are mixed with a plasmid carrying a gene for ampicillin resistance and one for green glow (GFP), which is switched on by arabinose. Four plates: **1** no plasmid, plain food: a lawn. **2** no plasmid, ampicillin: nothing. **3** plasmid, ampicillin: 40 white colonies. **4** plasmid, ampicillin and arabinose: 40 green colonies. (a) What does plate 2 show? (b) Why only 40 colonies on plate 3? (c) Why don't the colonies on plate 3 glow? (d) What was plate 1 for?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Half medium weight, half light.** Each old strand is kept and paired with a new one. Two old strands end up in 2 of the 4 molecules, and the other 2 are all new.
+> 2. **a) DNA polymerase can add only to a 3' end, and the strand opens the other way.** The enzyme builds in one direction. On that side it has to keep starting again as more is opened.
+> 3. **b) UAC.** It pairs: A with U, U with A, G with C. RNA has no T.
+> 4. **a) 299 amino acids.** 900 ÷ 3 = 300 codons, and the stop codon doesn't add an amino acid.
+> 5. **c) Deleting one base near the start of the gene.** One lost base shifts every codon after it. Three lost bases cost one amino acid and leave the rest in step.
+> 6. **b) Bacteria don't cut out introns.** The code is shared. Splicing isn't. That's why labs use cDNA, made from mRNA that's already been spliced.
+> 7. **d) The repressor sits on the operator and blocks transcription.** Why build tools for a sugar that isn't there? Lactose (as allolactose) pulls the repressor off.
+> 8. **c) They express different genes.** Same cookbook, different recipes in use, chosen by transcription factors and how tightly the DNA is packed.
+> 9. **d) Turns genes off.** If RNA polymerase can't get to a gene, it can't read it.
+> 10. **d) The smallest.** All DNA is negative and moves to the positive end. Smaller pieces slip through the gel more easily.
+
+> [!answer]- Free response, scored
+> **(a)** Ordinary bacteria are killed by ampicillin, so anything that grows on plate 3 or 4 must have the plasmid **[1]**
+> **(b)** Only a few cells took up the plasmid, and each one grew into a colony **[1]**
+> **(c)** They have the GFP gene but it isn't transcribed **[1]**, because there's no arabinose to switch it on **[1]**
+> **(d)** To show the bacteria were alive and healthy after the treatment, so that nothing growing on plate 2 is due to the ampicillin **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 7 Evolution/Notes 1, Natural Selection
 > [!question] Warm up
 > A field is sprayed with poison and nearly all the insects die. Five years later, the poison hardly works. Did the insects *learn* to survive it?
@@ -2065,6 +2593,94 @@ Early Earth had no free oxygen, but plenty of energy. Experiments show that amin
 > 1 point: the road stops gene flow. 1 point: each side has different mutations or drift. 1 point: and different selection. 1 point: in time, they can no longer have fertile young together
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** rewrite question 1 for three other animals. Four steps, every time.
+=== Unit 7 Evolution/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A field is sprayed, and 2% of insects survive. Ten years later, the spray hardly works. What happened?
+   a) The spray gave insects resistance
+   b) Insects that already had resistance survived, and left more offspring
+   c) Insects learned to avoid it
+   d) Each insect slowly got tougher
+
+2. Babies that are very small or very large survive less often than average ones. This is
+   a) Directional selection
+   b) Stabilizing selection
+   c) Genetic drift
+   d) Disruptive selection
+
+3. A storm kills 95% of an island's lizards at random. The survivors happen to have more long-tail alleles. This is
+   a) Genetic drift, by a bottleneck
+   b) Natural selection
+   c) Mutation
+   d) Gene flow
+
+4. In a population in Hardy-Weinberg equilibrium, 9% show the recessive trait. What percent are heterozygous?
+   a) 9%
+   b) 42%
+   c) 49%
+   d) 91%
+
+5. Which would **break** Hardy-Weinberg equilibrium?
+   a) The population is very large
+   b) No one moves in or out
+   c) Birds choose mates by the color of their tails
+   d) There are no new mutations
+
+6. The bones in a bat's wing, a whale's flipper and your arm match one another. The best explanation is
+   a) They come from a shared ancestor's limb
+   b) It's a coincidence
+   c) They live in similar places
+   d) They all do the same job
+
+7. Dolphins and sharks have a similar shape. DNA shows they aren't closely related. This is an example of
+   a) Homologous structures
+   b) Convergent evolution
+   c) Divergent evolution
+   d) A bottleneck
+
+8. Species A and B differ by 4 amino acids in a protein, A and C by 11, and B and C by 12. Which two share the most recent ancestor?
+   a) It can't be told
+   b) A and C
+   c) A and B
+   d) B and C
+
+9. Two frog populations live in the same pond, but one breeds in March and the other in June. This barrier is
+   a) Postzygotic
+   b) Prezygotic
+   c) Not a barrier
+   d) Geographic
+
+10. Why does having lots of genetic variation make a population more likely to survive a new disease?
+   a) Varied populations are larger
+   b) Variation speeds up mutation
+   c) Everybody shares resistance genes
+   d) It's more likely that some members already resist it
+
+## Free response, 5 points
+
+On dark lava, 80% of mice are dark. On pale sand 5 km away, 10% are. Dark (D) is dominant to pale (d). (a) Assuming equilibrium on the sand, find the frequency of d there. (b) Explain, with natural selection, why dark mice are common on lava. (c) Some pale mice still live on the lava. Give **two** reasons. (d) What would happen to the difference if many mice moved back and forth?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Insects that already had resistance survived, and left more offspring.** The variation was there first. The spray only chose. Individuals don't evolve; populations do.
+> 2. **b) Stabilizing selection.** Both ends lose, so the middle gets more common and the range gets narrower.
+> 3. **a) Genetic drift, by a bottleneck.** "At random" is the clue. Long tails didn't help anyone survive. Luck did it, and luck matters most in small populations.
+> 4. **b) 42%.** $q^2 = 0.09$, so $q = 0.3$ and $p = 0.7$. $2pq = 0.42$.
+> 5. **c) Birds choose mates by the color of their tails.** Choosing mates isn't random, so some alleles get passed on more. The other three are what equilibrium asks for.
+> 6. **a) They come from a shared ancestor's limb.** They do *different* jobs with the same bones, which only makes sense if they were changed from one original.
+> 7. **b) Convergent evolution.** The same problem (moving fast in water) led to the same answer twice.
+> 8. **c) A and B.** Differences build up with time apart. Fewer differences means a more recent split.
+> 9. **b) Prezygotic.** They never mate, so no zygote forms. A sterile hybrid would be a postzygotic barrier.
+> 10. **d) It's more likely that some members already resist it.** If all are alike, what kills one kills all. Cheetahs and bananas have this problem.
+
+> [!answer]- Free response, scored
+> **(a)** Pale is dd: $q^2 = 0.90$, so $q \approx$ **0.95** **[1]**
+> **(b)** Mice vary in color, and it's inherited. On lava, predators see pale mice more easily **[1]**, so dark ones survive to have more young, and D becomes more common **[1]**
+> **(c)** Any two **[1]**: d hides in Dd mice, which are dark; mice arrive from the sand; new mutations; selection isn't perfect
+> **(d)** Gene flow would make the two populations more alike **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 8 Ecology/Notes 1, Energy and Matter
 > [!question] Warm up
 > Why are there thousands of rabbits in a valley, but only a few eagles?
@@ -2301,3 +2917,92 @@ Behavior is shaped by selection too: what helped leave more young got passed on.
 > 1 point: fertilizer, bloom, algae die, bacteria multiply, fish die. 1 point: bacteria respire. 1 point: which uses up the oxygen in the water
 
 **11 or 12:** you've finished the course. Take the mixed test in the exam house. **8 to 10:** redo what you missed tomorrow. **Under 8:** write five chains of the form "this → so this → so this". Ecology is all chains.
+=== Unit 8 Ecology/Unit Test, 10 Questions
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Grass holds 20,000 kJ. About how much reaches a hawk that eats snakes that eat mice that eat grass?
+   a) 2 kJ
+   b) 20 kJ
+   c) 200 kJ
+   d) 2,000 kJ
+
+2. Why are there so few top predators?
+   a) They're eaten by decomposers
+   b) They have no food
+   c) They need less energy than others
+   d) Most energy is lost as heat at every step, so little is left
+
+3. A population of 500 has $r = 0.2$ and a carrying capacity of 1,000. With $\frac{dN}{dt} = rN\frac{K - N}{K}$, its growth is
+   a) 0 a year
+   b) 50 a year
+   c) 100 a year
+   d) 200 a year
+
+4. Which factor depends on how crowded a population is?
+   a) A disease spread by touch
+   b) A hard frost
+   c) A volcanic eruption
+   d) A flood
+
+5. Sea otters eat urchins, and urchins eat kelp. The otters vanish. What happens?
+   a) Urchins increase, and kelp declines
+   b) Nothing, because there are few otters
+   c) Kelp increases
+   d) Urchins decline
+
+6. Two bird species eat the same insects, but one feeds high in the trees and the other low. This is
+   a) Resource partitioning
+   b) Parasitism
+   c) Commensalism
+   d) Competitive exclusion
+
+7. Clownfish live safely among an anemone's stinging arms, and drive away fish that eat it. This is
+   a) Predation
+   b) Parasitism
+   c) Mutualism
+   d) Commensalism
+
+8. Community 1 has 25 each of four species. Community 2 has 97 of one species and 1 each of three others. Which is more diverse?
+   a) It can't be compared
+   b) Community 1, because it's more even
+   c) Community 2, because it has more plants
+   d) Both are the same, with four species
+
+9. Fertilizer washes into a lake, and weeks later the fish die. The direct cause is that
+   a) Fertilizer is poison to fish
+   b) Algae ate the fish
+   c) The water got too cold
+   d) Decomposers eating dead algae used up the oxygen
+
+10. A bird gives an alarm call that draws a hawk's attention, but saves its brothers and sisters. This can evolve because
+   a) Hawks don't hunt birds that call
+   b) It's learned, so evolution doesn't matter
+   c) It's braver than others
+   d) Its relatives share many of its genes
+
+## Free response, 5 points
+
+Deer were brought to an island in 1950. Numbers: 1950, 25. 1960, 200. 1970, 1,600. 1980, 700. 1990, 720. (a) Describe the growth from 1950 to 1970, and name the kind. (b) Estimate the carrying capacity after 1980, with a reason. (c) Explain the crash. (d) Why might the carrying capacity now be *lower* than it was in 1950? (e) Predict the effect of bringing in wolves on the island's plants.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) 20 kJ.** Three steps at about 10% each: mice 2,000, snakes 200, hawk 20.
+> 2. **d) Most energy is lost as heat at every step, so little is left.** Only about a tenth of the energy moves up. After a few steps there's not enough for many large animals.
+> 3. **b) 50 a year.** $0.2(500)\frac{500}{1000} = 50$. Half of the room is already taken, so growth is half of what it could be.
+> 4. **a) A disease spread by touch.** The more crowded it is, the faster it spreads. A frost doesn't care how many plants there are.
+> 5. **a) Urchins increase, and kelp declines.** It's a trophic cascade. The otter is a keystone species: its effect is much larger than its numbers.
+> 6. **a) Resource partitioning.** They split up the resource, so neither pushes the other out.
+> 7. **c) Mutualism.** Both gain. In commensalism only one would, and the other wouldn't notice.
+> 8. **b) Community 1, because it's more even.** Diversity counts how *many* kinds there are and how *evenly* they're spread. Simpson's index for 1 is 0.75, and for 2 is about 0.06.
+> 9. **d) Decomposers eating dead algae used up the oxygen.** Algae bloom, block the light, and die. Then bacteria feast on them, and *their* respiration takes the oxygen.
+> 10. **d) Its relatives share many of its genes.** It's kin selection. An allele for calling is passed on by the relatives it saved.
+
+> [!answer]- Free response, scored
+> **(a)** Exponential: it grew 8 times in each decade **[1]**
+> **(b)** About 700, since numbers have stayed there **[1]**
+> **(c)** They went past what the island could feed, and starvation and disease raised deaths above births **[1]**
+> **(d)** The hungry deer damaged plants and soil that haven't grown back **[1]**
+> **(e)** Plants would increase, because wolves would lower the number of deer (or keep them moving) **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
