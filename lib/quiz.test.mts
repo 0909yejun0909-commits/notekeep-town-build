@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildQuiz, isRight, normalizeAnswer, passed, shuffle, QUIZ_LENGTH } from './quiz.ts';
+import { buildQuiz, isRight, normalizeAnswer, passed, shuffle, QUIZ_LENGTH , type Question } from './quiz.ts';
 import type { Card } from './flashcards.ts';
 
 let n = 0;
@@ -72,4 +72,10 @@ test('passing needs at least 70%', () => {
   assert.equal(passed(6, 10), false);
   assert.equal(passed(3, 4), true);
   assert.equal(passed(0, 0), false);
+});
+
+test('an answer made of symbols is only right as itself', () => {
+  const q = { kind: 'type', prompt: 'plus', answer: '+', card: {} } as unknown as Question;
+  assert.equal(isRight(q, ' + '), true);
+  assert.equal(isRight(q, '-'), false);
 });

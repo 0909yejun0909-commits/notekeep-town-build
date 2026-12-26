@@ -51,7 +51,10 @@ export function buildQuiz(cards: Card[], rng: () => number = Math.random, n = QU
 
 export function isRight(q: Question, given: number | string): boolean {
   if (q.kind === 'choice') return given === q.answer;
-  return typeof given === 'string' && normalizeAnswer(given) === normalizeAnswer(q.answer);
+  if (typeof given !== 'string') return false;
+  // An answer that's all symbols ("+") is nothing once those are ignored, and so is any other.
+  const want = normalizeAnswer(q.answer);
+  return want ? normalizeAnswer(given) === want : given.trim() === q.answer.trim();
 }
 
 export function passed(correct: number, total: number): boolean {
