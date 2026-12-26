@@ -224,7 +224,7 @@ export function forgetWorld(code: string) {
 // tunnel closes, the town opens behind it, and the player is set down. False if it couldn't be.
 export async function enterTown(code: string, onVault: (v: VaultHandle) => void, { restart = false, sealed = false } = {}): Promise<void> {
   const town = townWithCode(code);
-  if (!town) return;
+  if (!town) throw new Error(`There's no world called "${code.slice(0, 24)}". Open Travel in your town to see the ones there are.`);
   await enterTunnel(`Travelling to ${town.name}`, sealed);
   try {
     const vault = await town.open(restart);

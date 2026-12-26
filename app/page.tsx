@@ -91,6 +91,16 @@ function Game() {
     setInvite(found);
   }, []);
 
+  // An invite or a world's link opened in a tab with the game already in it only changes the part after the
+  // #, which on its own loads nothing.
+  useEffect(() => {
+    const onHash = () => {
+      if (/[#&](join|world)=/.test(window.location.hash)) window.location.reload();
+    };
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
   useEffect(() => {
     const onOpenNote = ({ note }: { note: NoteRef }) => setOpenNote(note);
     const onCloseNote = () => setOpenNote(null);

@@ -39,6 +39,8 @@ type Props = {
   spineGap: number;
   // 'book': the book's two-page spreads. 'scroll': one long page in a [data-scroll] parent.
   layout?: 'book' | 'scroll';
+  // The spread that was being read: a long note opens for editing there, not at its end.
+  startPage?: number;
   // Renames the note from its title (lib/noteRename.ts); without it the title is fixed.
   onTitle?: (title: string) => Promise<boolean>;
 };
@@ -118,9 +120,13 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
     const fit = requestAnimationFrame(() => fitPage(root));
     const unwatch = watchChoices(root);
     (root as HTMLDivElement & { __noteEditor?: NoteEditor }).__noteEditor = editor;
-    if (live.current.canWrite) {
+    // In the notebook a note opens at its top, to be read; one with nothing in it yet is ready to write in.
+    const reading = live.current.layout === 'scroll' && live.current.markdown.trim() !== '';
+    if (reading) root.closest('[data-scroll]')?.scrollTo(0, 0);
+    else if (live.current.canWrite) {
       root.focus({ preventScroll: true });
-      editor.focusEnd();
+      if (live.current.layout !== 'scroll' && editor.pageCount() > 1) editor.turnPage(live.current.startPage ?? 0);
+      else editor.focusEnd();
     }
     return () => {
       cancelAnimationFrame(fit);

@@ -686,6 +686,10 @@ export class NoteEditor {
     return Math.max(1, Math.ceil((this.root.scrollWidth - 1) / this.stride()));
   }
 
+  pageCount() {
+    return this.pages();
+  }
+
   private showPage(page: number) {
     if (this.hooks.paged === false) return;
     this.page = Math.min(this.pages() - 1, Math.max(0, page));

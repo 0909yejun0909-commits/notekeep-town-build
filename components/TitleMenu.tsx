@@ -164,6 +164,11 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
     return () => window.removeEventListener('keydown', onKey);
   }, [view]);
 
+  // With many worlds the list scrolls: the one the cursor is on stays in sight.
+  useEffect(() => {
+    if (view === 'worlds') document.querySelectorAll('[role="menuitem"]')[cursor]?.scrollIntoView({ block: 'nearest' });
+  }, [view, cursor]);
+
   useEffect(() => {
     if (view !== 'menu' && view !== 'worlds') return;
     const onKey = (e: KeyboardEvent) => {

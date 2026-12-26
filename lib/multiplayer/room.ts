@@ -45,6 +45,8 @@ function reasonFor(code: number): EndReason {
   return 'connection-lost';
 }
 
+const CONNECT_MS = 12_000;
+
 function connect(relayUrl: string, room: string, id?: string): Promise<{ ws: WebSocket; welcome: Welcome }> {
   return new Promise((resolve, reject) => {
     let ws: WebSocket;
@@ -61,6 +63,18 @@ function connect(relayUrl: string, room: string, id?: string): Promise<{ ws: Web
     ws.onopen = () => {
       opened = true;
     };
+    // A relay that never answers mustn't leave a player looking at the tunnel forever.
+    const slow = setTimeout(() => {
+      ws.onclose = null;
+      ws.close();
+      reject(new RoomError('relay-unreachable'));
+    }, CONNECT_MS);
+    // Not every WebSocket closes after failing to open.
+    ws.onerror = () => {
+      if (opened) return;
+      clearTimeout(slow);
+      reject(new RoomError('relay-unreachable'));
+    };
     ws.onmessage = (ev) => {
       let msg: { type?: string } & Partial<Welcome>;
       try {
@@ -69,11 +83,16 @@ function connect(relayUrl: string, room: string, id?: string): Promise<{ ws: Web
         return;
       }
       if (msg.type !== 'welcome') return;
+      clearTimeout(slow);
       ws.onmessage = null;
       ws.onclose = null;
+      ws.onerror = null;
       resolve({ ws, welcome: msg as Welcome });
     };
-    ws.onclose = (ev) => reject(new RoomError(opened ? reasonFor(ev.code) : 'relay-unreachable'));
+    ws.onclose = (ev) => {
+      clearTimeout(slow);
+      reject(new RoomError(opened ? reasonFor(ev.code) : 'relay-unreachable'));
+    };
   });
 }
 

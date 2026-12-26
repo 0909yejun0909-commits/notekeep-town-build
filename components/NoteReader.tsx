@@ -534,8 +534,10 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   const lastColorRef = useRef<HighlightId>('yellow');
 
   const canWrite = !!vault?.writeNote;
-  const previewMap = useMemo(() => linkWikilinks(draft), [draft]);
-  const editorLayout = useMemo(() => layoutOf(draft), [draft]);
+  // Only the Markdown editor has these; working them out on every key made typing on the page drag.
+  const source = editing && editorMode === 'markdown' ? draft : '';
+  const previewMap = useMemo(() => linkWikilinks(source), [source]);
+  const editorLayout = useMemo(() => layoutOf(source), [source]);
   const editorRuns = useMemo(() => runsOf(editorLayout), [editorLayout]);
   const slashMenuRef = useRef<HTMLDivElement>(null);
 
@@ -1193,6 +1195,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                 ref={richRef}
                 markdown={draft}
                 title={note.title}
+                startPage={page}
                 canWrite={canWrite}
                 onChange={(md) => {
                   draftRef.current = md;
