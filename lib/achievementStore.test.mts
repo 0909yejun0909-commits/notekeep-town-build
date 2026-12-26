@@ -10,6 +10,10 @@ const mem = new Map<string, string>();
   getItem: (k: string) => mem.get(k) ?? null,
   setItem: (k: string, v: string) => void mem.set(k, v),
   removeItem: (k: string) => void mem.delete(k),
+  key: (i: number) => [...mem.keys()][i] ?? null,
+  get length() {
+    return mem.size;
+  },
 };
 
 beforeEach(() => {
@@ -32,7 +36,7 @@ test('unlocking queues a toast and makes the reward available', () => {
   assert.equal(getView().toasts.length, 0);
 });
 
-test('progress persists per vault and reloads', () => {
+test('progress persists per vault, and what it earned is the hero\'s in every one', () => {
   startAchievements('v', true);
   trackDistinct('notesRead', 'a.md');
   stopAchievements();
@@ -40,7 +44,9 @@ test('progress persists per vault and reloads', () => {
   assert.equal(isUnlocked('pet', 'cat'), true);
   stopAchievements();
   startAchievements('other', true);
-  assert.equal(isUnlocked('pet', 'cat'), false);
+  assert.deepEqual(getView().state.unlocked, {});
+  assert.equal(isUnlocked('pet', 'cat'), true);
+  assert.equal(isUnlocked('pet', 'frog'), false);
 });
 
 test('the demo town (persist=false) writes nothing', () => {

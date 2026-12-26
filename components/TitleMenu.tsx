@@ -190,7 +190,7 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
             ? 'Enter or Esc to go back'
             : view === 'name'
             ? 'Type a name, then Enter'
-            : 'Up/Down picks a row, Left/Right changes it, Enter when done'
+            : 'Enter when done'
       }
     >
       {view === 'menu' || view === 'worlds' ? (
@@ -278,7 +278,7 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
           </button>
         </div>
       ) : (
-        <CharacterCreator onDone={closeHero} />
+        <CharacterCreator onDone={closeHero} tip="You can also change your hero at a wardrobe, in any house. Get one with Customize." />
       )}
       {firstVisit && view === 'menu' && !busy && (
         <Spotlight

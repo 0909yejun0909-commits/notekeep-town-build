@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import styles from './CharacterCreator.module.css';
 import pixel from './pixelUi.module.css';
 import { CLOTH_COLORS, HAIR_COLORS, HAIR_STYLES } from '@/lib/characterCatalog';
@@ -9,11 +9,12 @@ import type { Appearance, ClothColor, HairColor } from '@/lib/types';
 import { SKINS, PETS, SKIN_CLASS_LABEL } from '@/lib/rewards';
 import { outfitLayerUrls } from '@/lib/outfitLayers';
 import { achievementFor } from '@/lib/achievements';
-import { equip, getEquipped, isUnlocked, type Equipped } from '@/lib/achievementStore';
+import { equip, getEquipped, type Equipped } from '@/lib/achievementStore';
 import { useAchievements } from '@/lib/useAchievements';
 import Coin from './Coin';
 import { unlockId } from '@/lib/wallet';
-import { unlockAll, unlockCost, useWallet } from '@/lib/walletStore';
+import { inTutorialPurse, useWallet } from '@/lib/walletStore';
+import { buyForHero, heroClothes, heroCoins, heroCost } from '@/lib/heroShop';
 
 const HAIR_SWATCH: Record<HairColor, string> = {
   black: '#2b2320',
@@ -86,76 +87,81 @@ function Figure({ layers, crop: [x, y, w, h], scale, idle }: {
   );
 }
 
-export default function CharacterCreator({ onDone, rewards = false }: { onDone: () => void; rewards?: boolean }) {
+// The hero page, on the title screen and at wardrobes. What's owned is worn as it's picked; anything still
+// to buy is tried on, and paid for with Done. `tip` pops up the first time something is picked.
+export default function CharacterCreator({ onDone, tip }: { onDone: () => void; tip?: string }) {
   const [appearance, setAppearance] = useState<Appearance | null>(null);
   // What the hero wore when this opened: always free to keep.
   const [worn, setWorn] = useState<Appearance | null>(null);
   const [row, setRow] = useState(0);
   const [equipped, setEquipped] = useState<Equipped>({ skin: null, pet: null });
-  const [lockHint, setLockHint] = useState<string | null>(null);
-  useAchievements();
-  const rewardRows = rewards ? REWARD_ROWS : [];
-  const doneRow = ROWS.length + rewardRows.length;
-
-  useEffect(() => {
-    setEquipped(getEquipped());
-  }, []);
-
-  function choose(kind: RewardKind, id: string | null) {
-    if (id !== null && !isUnlocked(kind, id)) {
-      const a = achievementFor(kind, id);
-      setLockHint(a ? (a.secret ? 'Unlocked by a secret achievement.' : `Locked. ${a.name}: ${a.description}`) : 'Locked.');
-      return;
-    }
-    setLockHint(null);
-    equip({ [kind]: id } as Partial<Equipped>);
-    setEquipped(getEquipped());
-  }
-
-  function cycle(kind: RewardKind, dir: 1 | -1) {
-    const ids = [null, ...(kind === 'skin' ? SKINS : PETS).map((e) => e.id).filter((id) => isUnlocked(kind, id))];
-    const i = ids.indexOf(equipped[kind] as never);
-    choose(kind, ids[(i + dir + ids.length) % ids.length] as string | null);
-  }
   const [note, setNote] = useState<string | null>(null);
+  const [tipped, setTipped] = useState(false);
+  const earned = useAchievements();
   const wallet = useWallet();
+  const doneRow = ROWS.length + REWARD_ROWS.length;
 
   useEffect(() => {
     const a = loadAppearance();
     setAppearance(a);
     setWorn(a);
+    setEquipped(getEquipped());
   }, []);
 
-  // Pieces beyond the starting outfit are bought once with coins, then free for good.
+  const [bought, setBought] = useState(0);
+  const owned = useMemo(() => heroClothes(), [wallet, bought]);
+  const coins = useMemo(() => heroCoins(), [wallet, bought]);
+  // Looked up once: each means reading every world's achievements.
+  const characterCost = useMemo(
+    () => new Map([...SKINS.map((e) => `skin:${e.id}`), ...PETS.map((e) => `pet:${e.id}`)].map((id) => [id, heroCost(id)])),
+    [wallet, earned, bought],
+  );
+
+  // Pieces beyond the starting outfit are bought once with coins, then free for good, in every world.
   function costOf(key: keyof Appearance, value: string | number): number {
-    return worn && worn[key] === value ? 0 : unlockCost(wallet, unlockId(key, value));
+    return worn && worn[key] === value ? 0 : heroCost(unlockId(key, value), owned);
   }
-  function locked(a: Appearance): string[] {
-    return ROWS.filter(({ key }) => costOf(key, a[key]) > 0).map(({ key }) => unlockId(key, a[key]));
+  const costOfCharacter = (kind: RewardKind, id: string | null) => (id === null ? 0 : (characterCost.get(`${kind}:${id}`) ?? 0));
+  const toBuy = (a: Appearance, e: Equipped): string[] => [
+    ...ROWS.filter(({ key }) => costOf(key, a[key]) > 0).map(({ key }) => unlockId(key, a[key])),
+    ...REWARD_ROWS.filter(({ kind }) => costOfCharacter(kind, e[kind]) > 0).map(({ kind }) => `${kind}:${e[kind]}`),
+  ];
+  const clothesCost = (a: Appearance) => ROWS.reduce((n, { key }) => n + costOf(key, a[key]), 0);
+  const total = appearance ? clothesCost(appearance) + REWARD_ROWS.reduce((n, { kind }) => n + costOfCharacter(kind, equipped[kind]), 0) : 0;
+
+  function choose(kind: RewardKind, id: string | null) {
+    setTipped(true);
+    const price = costOfCharacter(kind, id);
+    const a = id !== null && price > 0 ? achievementFor(kind, id) : undefined;
+    const name = (kind === 'skin' ? SKINS : PETS).find((e) => e.id === id)?.name;
+    setNote(price > 0 ? `${name}: ${price} coins${a ? (a.secret ? ', or free for a secret achievement.' : `, or free for "${a.name}": ${a.description}`) : '.'}` : null);
+    if (price === 0) equip({ [kind]: id } as Partial<Equipped>);
+    setEquipped((e) => ({ ...e, [kind]: id }) as Equipped);
   }
-  function totalOf(a: Appearance): number {
-    return ROWS.reduce((n, { key }) => n + costOf(key, a[key]), 0);
+
+  function cycle(kind: RewardKind, dir: 1 | -1) {
+    const ids = [null, ...(kind === 'skin' ? SKINS : PETS).map((e) => e.id)];
+    choose(kind, ids[(ids.indexOf(equipped[kind] as never) + dir + ids.length) % ids.length] as string | null);
   }
 
   // Only a look you own is saved; one with pieces still to buy is a preview until Done.
   function update(patch: Partial<Appearance>) {
+    setTipped(true);
     const next = { ...appearance!, ...patch };
-    if (!wallet.active && totalOf(next) > 0) {
-      setNote('Unlock new looks with coins at the wardrobe, inside any house.');
-      return;
-    }
     setNote(null);
-    if (totalOf(next) === 0) saveAppearance(next);
+    if (clothesCost(next) === 0) saveAppearance(next);
     setAppearance(next);
   }
 
   function finish() {
-    const total = totalOf(appearance!);
-    if (total > 0 && !unlockAll(locked(appearance!))) {
-      setNote(`This look costs ${total} coins and you have ${wallet.balance}. Write notes to earn more!`);
-      return;
+    if (total > 0) {
+      // The tutorial's coins are pretend, and a character is for keeps.
+      if (inTutorialPurse() && REWARD_ROWS.some(({ kind }) => costOfCharacter(kind, equipped[kind]) > 0)) return setNote('Characters and pets are for sale once the tutorial is over.');
+      if (!buyForHero(toBuy(appearance!, equipped))) return setNote(`This look costs ${total} coins and you have ${coins}. Write notes to earn more!`);
+      setBought((n) => n + 1);
+      saveAppearance(appearance!);
+      equip(equipped);
     }
-    if (total > 0) saveAppearance(appearance!);
     onDone();
   }
 
@@ -169,12 +175,10 @@ export default function CharacterCreator({ onDone, rewards = false }: { onDone: 
       else if (k === 'ArrowDown' || k === 's' || k === 'S') setRow((r) => (r + 1) % (doneRow + 1));
       else if ((left || right) && row < ROWS.length) {
         const { key, options } = ROWS[row];
-        // Without coins to spend, step over pieces that would have to be bought.
-        const open = wallet.active ? options : options.filter((o) => costOf(key, o) === 0);
-        const i = open.indexOf(appearance[key]);
-        update({ [key]: open[(i + (left ? -1 : 1) + open.length) % open.length] } as Partial<Appearance>);
+        const i = options.indexOf(appearance[key]);
+        update({ [key]: options[(i + (left ? -1 : 1) + options.length) % options.length] } as Partial<Appearance>);
       } else if ((left || right) && row < doneRow) {
-        cycle(rewardRows[row - ROWS.length].kind, left ? -1 : 1);
+        cycle(REWARD_ROWS[row - ROWS.length].kind, left ? -1 : 1);
       } else if (k === 'Enter' || k === ' ') {
         if (!e.repeat) finish();
       } else if (k === 'Escape') {
@@ -202,7 +206,15 @@ export default function CharacterCreator({ onDone, rewards = false }: { onDone: 
 
   return (
     <div className={`${pixel.parchment} ${styles.panel}`}>
+      {tip && tipped && (
+        <p className={styles.tip} role="status">
+          <b>Tip:</b> {tip}
+        </p>
+      )}
       <h2 className={styles.heading}>Your hero</h2>
+      <span className={styles.coins} title="Coins in all your worlds">
+        <Coin size={16} /> {coins}
+      </span>
       <div className={styles.body}>
         <div className={styles.stage}>
           <Figure
@@ -263,8 +275,10 @@ export default function CharacterCreator({ onDone, rewards = false }: { onDone: 
               </div>
             </div>
           ))}
+        </div>
 
-          {rewardRows.map(({ kind, label }, i) => {
+        <div className={`${styles.rows} ${styles.characters}`}>
+          {REWARD_ROWS.map(({ kind, label }, i) => {
             const index = ROWS.length + i;
             const entries = kind === 'skin' ? SKINS : PETS;
             return (
@@ -282,22 +296,26 @@ export default function CharacterCreator({ onDone, rewards = false }: { onDone: 
                     -
                   </button>
                   {entries.map((e) => {
-                    const open = isUnlocked(kind, e.id);
+                    const price = costOfCharacter(kind, e.id);
+                    const open = price === 0 || equipped[kind] === e.id;
                     const title = 'cls' in e ? `${SKIN_CLASS_LABEL[e.cls]}: ${e.name}` : e.name;
                     return (
                       <button
                         key={e.id}
-                        className={`${styles.slot} ${equipped[kind] === e.id ? styles.selected : ''} ${open ? '' : styles.locked}`}
-                        aria-label={open ? title : `${title} (locked)`}
-                        title={open ? title : `${title} (locked)`}
+                        className={`${styles.slot} ${equipped[kind] === e.id ? styles.selected : ''}`}
+                        aria-label={price ? `${title}, ${price} coins` : title}
+                        title={price ? `${title}: ${price} coins` : title}
                         onMouseDown={(ev) => ev.preventDefault()}
                         onClick={() => choose(kind, e.id)}
                       >
-                        {'layers' in e ? (
-                          <Figure layers={['/assets/character/base.png', ...outfitLayerUrls(e.id, appearance)]} crop={OUTFIT_SLOT} scale={2} />
-                        ) : (
-                          <Portrait src={`/assets/pets/${e.id}.png`} scale={2} />
-                        )}
+                        {price > 0 && <span className={styles.lock}><Coin size={12} /></span>}
+                        <span className={open ? '' : styles.locked}>
+                          {'layers' in e ? (
+                            <Figure layers={['/assets/character/base.png', ...outfitLayerUrls(e.id, appearance)]} crop={OUTFIT_SLOT} scale={2} />
+                          ) : (
+                            <Portrait src={`/assets/pets/${e.id}.png`} scale={2} />
+                          )}
+                        </span>
                       </button>
                     );
                   })}
@@ -305,22 +323,23 @@ export default function CharacterCreator({ onDone, rewards = false }: { onDone: 
               </div>
             );
           })}
-          {lockHint && <p className={styles.lockHint}>{lockHint}</p>}
+        </div>
+      </div>
 
-          <div className={styles.row} onMouseEnter={() => setRow(doneRow)}>
+      <div className={styles.foot}>
+          <div className={styles.finish} onMouseEnter={() => setRow(doneRow)}>
             <span className={cursor(doneRow)} />
             <button className={styles.done} onMouseDown={(e) => e.preventDefault()} onClick={finish}>
-              {totalOf(appearance) > 0 ? 'Buy and done' : 'Done'}
+              {total > 0 ? 'Buy and done' : 'Done'}
             </button>
-            {totalOf(appearance) > 0 && (
+            {total > 0 && (
               <span className={styles.price}>
                 <Coin size={14} />
-                {totalOf(appearance)}
+                {total}
               </span>
             )}
           </div>
-          {note && <p className={styles.note}>{note}</p>}
-        </div>
+        <p className={styles.note}>{note}</p>
       </div>
     </div>
   );

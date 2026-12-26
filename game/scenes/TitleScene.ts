@@ -13,6 +13,8 @@ import {
   houseTextureKey,
 } from '@/lib/houseCatalog';
 import { loadAppearance } from '@/lib/appearance';
+import { getEquipped } from '@/lib/achievementStore';
+import { spawnPet } from '@/game/pet';
 import { dressPlayer } from '@/game/playerSprite';
 import { bus } from '@/game/bus';
 import { setPlace } from '@/game/audio/music';
@@ -130,7 +132,9 @@ export default class TitleScene extends Phaser.Scene {
     const feetY = roadTop + TILE + 6;
     const hero = this.add.sprite(centre * TILE - 3 * TILE, feetY, 'player');
     hero.setOrigin(0.5, 0.64).setDepth(feetY);
-    dressPlayer(this, hero, loadAppearance());
+    const equipped = getEquipped();
+    dressPlayer(this, hero, loadAppearance(), equipped.skin);
+    spawnPet(this, hero, equipped.pet, (y) => y);
     hero.play('idle-down');
     this.time.delayedCall(1200, () => this.stroll(hero));
     if (biome === 'snow') startSnowfall(this);

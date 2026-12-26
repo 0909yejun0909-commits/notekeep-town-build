@@ -432,7 +432,7 @@ const STEPS: Step[] = [
   },
   {
     id: 'more',
-    text: <p>Down here, coins also unlock new town biomes. New outfits are at the wardrobe inside houses.</p>,
+    text: <p>Down here, coins also unlock new town biomes. New clothes, characters and pets are under Your hero on the title screen, or at a wardrobe in any house.</p>,
     target: () => rectOf('[aria-label="Town biome"]'),
   },
   {

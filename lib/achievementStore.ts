@@ -3,6 +3,7 @@ import {
   bump, bumpDistinct, bumpMax, emptyState, parseState, waiting,
   type Achievement, type AchievementState, type Change, type StatKey,
 } from './achievementState';
+import { heroOwned, savedUnder } from './heroOwned';
 import { PETS, SKINS, type PetId, type SkinId } from './rewards';
 
 export type Equipped = { skin: SkinId | null; pet: PetId | null };
@@ -127,12 +128,14 @@ function unlockAll(): boolean {
   }
 }
 
+// A character or pet is the hero's wherever they are: earned in any of the player's worlds, or bought
+// (lib/heroShop.ts).
 export function isUnlocked(kind: 'skin' | 'pet', id: string): boolean {
-  if (unlockAll()) return true;
-  if (!session) return false;
-  return ACHIEVEMENTS.some(
-    (a) => a.reward.kind === kind && a.reward.id === id && session!.state.unlocked[a.id] !== undefined,
-  );
+  if (unlockAll() || heroOwned().has(`${kind}:${id}`)) return true;
+  const a = ACHIEVEMENTS.find((x) => x.reward.kind === kind && x.reward.id === id);
+  if (!a) return false;
+  if (session?.state.unlocked[a.id] !== undefined) return true;
+  return (savedUnder('achievements:') as { unlocked?: Record<string, unknown> }[]).some((s) => s?.unlocked && typeof s.unlocked === 'object' && !Array.isArray(s.unlocked) && s.unlocked[a.id] !== undefined);
 }
 
 function loadEquipped(): Equipped {

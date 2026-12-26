@@ -434,6 +434,9 @@ function purses(towns: string[]): string[] {
 }
 const isOpen = (key: string) => session?.key === key && session.mode !== 'host';
 
+// The tutorial town's purse is open: its coins aren't kept, and buy only what's in the tutorial.
+export const inTutorialPurse = () => session?.mode === 'own' && session.key === null;
+
 export function coinsAcross(towns: string[]): number {
   return purses(towns).reduce((n, key) => n + (isOpen(key) ? session!.data.balance : (load(key)?.balance ?? 0)), 0);
 }
