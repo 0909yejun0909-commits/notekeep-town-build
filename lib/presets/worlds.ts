@@ -64,8 +64,8 @@ export const PRESETS: Preset[] = [
   },
   {
     id: 'college', code: 'COLLEGE', name: 'College Apps', group: 'activity', biome: 'snow', style: 'village',
-    blurb: 'Your list, activities, essays, tests, interviews, paying for it and choosing.',
-    rooms: ['lounge', 'clubroom', 'library', 'study', 'cafe', 'bank', 'lounge'],
+    blurb: 'Your list, activities, essays, eighteen real ones explained, tests, interviews, paying for it and choosing.',
+    rooms: ['lounge', 'clubroom', 'library', 'museum', 'library', 'theater', 'study', 'cafe', 'bank'],
   },
   {
     id: 'calc', code: 'AP-CALC', name: 'AP Calculus', group: 'course', biome: 'desert', style: 'campus',
@@ -147,7 +147,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
 // (lib/vault/open.ts), keeping any the player changed or added.
-export const WORLDS_VERSION = 27;
+export const WORLDS_VERSION = 28;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 

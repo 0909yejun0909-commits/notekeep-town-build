@@ -381,7 +381,702 @@ Group similar questions across colleges and write one strong version of each. **
 > "I'd like to find the 1890 map of my own town in your map library, because our street isn't on ours. Then I'd take it to the class on borders, and ask who decided."
 
 **Tonight:** 20 minutes on "a small thing that makes me angry". Don't stop, and don't reread until tomorrow.
-=== Unit 4 Tests/SAT or ACT
+=== Unit 4 Real Essays, Identity/What the Book's Introduction Says
+The notes in the next three houses are lessons on eighteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
+
+**These notes don't contain the essays.** They explain, in our own words, what each essay does and what the editors said about it. Get the book from a library or a bookstore, and read each essay *next to* its note.
+
+## The introduction in five points
+
+1. **The essay counts for more than it used to.** When colleges stopped asking for test scores during the pandemic, everything else on the application got heavier, and more people applied. *(Some colleges, Harvard included, have asked for scores again since. Check each one this year.)*
+2. **You have 650 words and seven prompts.** So use none of them to repeat what's in your grades, activities or letters.
+3. **Pick something that matters to you and doesn't show anywhere else.**
+4. **Tell a story that proves something about you.** The best essays nearly always have one real moment in them.
+5. **Give it a story anchor.**
+
+## What's a story anchor?
+
+One thing that keeps coming back through the essay: an object, a habit, a word, a person, a memory. The editors say the best anchors are often tied to a **relationship**.
+
+> [!why] Why does an anchor help so much?
+> A reader gets through your essay in a few minutes. If a haircut, a bagel or an alarm clock comes back at the end, the reader feels that the essay was *one* thing, and has a handle to remember it by. "The alarm clock one" gets talked about. "The one about hard work" doesn't.
+
+## Questions to start with
+
+The book gives a page of them. These are the ones they come down to:
+
+- What should a stranger know about you, and **how did you get that way?**
+- Who do you see every day, and what does each one bring out in you?
+- What makes you nervous, and what do you do about it?
+- What did you learn lately that you couldn't stop thinking about? What does that say about you?
+
+> [!question] Try it: name three possible anchors from your own week.
+
+> [!answer]- What good ones look like
+> They're *things*, not ideas. "My bus pass", "the word my aunt always gets wrong" and "the chair nobody sits in" all work. "Perseverance" doesn't, because nobody can see it.
+=== Unit 4 Real Essays, Identity/The Opinions Editor With No Opinion
+**Chapter in the book:** Identity and Self-Reflection
+
+## What it's about
+
+A student becomes Opinions Editor of the school paper, the only junior to get an editor's job, and then can't think of a single opinion to write. In the end the student writes about the thing they'd been avoiding: how few people in their suburb look like them.
+
+## How it's built
+
+1. **Opens on a line someone said**, telling the writer to throw bombs. It takes a second to see it means words
+2. **Embarrassing problem:** the outspoken one has nothing to say
+3. **Step back:** a year of safe, ordinary articles
+4. **The brave choice:** heritage, jokes, being the only one in class
+5. **The bombs come back** at the end, and now they mean courage
+
+## What the editors said
+
+- **Works well:** two themes, *writer* and *identity*, are tied into one story. It takes on racism without letting it drown out who the writer is
+- **Could be better:** the fourth paragraph jumps back in time and slows things down. It could be shorter
+- **Why it's remembered:** the opening line, and the fact that it returns
+
+> [!why] Why admit you had nothing to say?
+> Because now there's a gap between the title on the door and the person behind it, and the reader wants to see it close. If the essay began "I've always been outspoken", there'd be nowhere to go.
+
+## Steal this move
+
+**Bookend.** Take a line from your first paragraph and use it again in your last, meaning something new.
+
+> [!question] Your first line is a coach shouting "Again!" How could it come back?
+
+> [!answer]- One way
+> At the end you're teaching your little brother to ride a bike. He falls, looks up, and you hear yourself say it. The first time it was an order. Now it's kind.
+=== Unit 4 Real Essays, Identity/The Name That Meant One
+**Chapter in the book:** Identity and Self-Reflection
+
+## What it's about
+
+The writer's name means "one", and as a small child she wrote it on everything, a school piano included. Piano lessons were misery. Then, at a music camp, she watched older students play *together*, and stopped wanting to be the only one.
+
+## How it's built
+
+1. **A name** she's proud of
+2. **Trouble:** the name scratched into the piano
+3. **Failure:** legs shaking on stage, already planning how to get out
+4. **The turn:** she stays and listens, and sees players breathing at the same moment
+5. **Years later:** broken keys, subway stations, famous halls, all told in one quick list
+6. **The name again:** in chamber music, you give it up
+
+## What the editors said
+
+- **Works well:** it joins her name to her music, with a clear voice and lively details
+- **Could be better:** it opens with an unattractive trait and stories from when she was tiny. The ending repairs that, but if you go that far back, make sure we also meet you **now**
+- **Why it's remembered:** lots of people write about piano. Only one came in through her own name
+
+> [!why] Why is a flaw useful here?
+> The essay is about going from *me* to *us*. That only means something if the "me" was real. A child carving her name into a piano shows it in one picture, and you smile while you're being shown.
+
+## Steal this move
+
+**The side door.** Don't begin with the activity. Begin with something odd that leads to it.
+
+> [!question] Someone wants to write about swimming. Find two side doors.
+
+> [!answer]- Two ideas
+> The green tint in their hair every summer, and what people ask about it. Or the fact that they count everything in 25s, even stairs. Both get to the pool, and neither starts with "I've been swimming since I was six".
+=== Unit 4 Real Essays, Identity/A First Haircut at Seventeen
+**Chapter in the book:** Identity and Self-Reflection
+
+## What it's about
+
+A Sikh student who has stopped believing still keeps the uncut hair that his faith asks for. Why? He works out that the honest answer is fear of what people will say. He cuts it, flies to see his grandparents, and finds that strangers at the airport now treat him differently. His grandparents just hug him.
+
+## How it's built
+
+1. **A date**, like a birthday, for the new version of himself
+2. **Back:** questions about religion that nobody answered well
+3. **A mirror, and one hard question** he answers honestly
+4. **The change, and two surprises:** airport staff stop staring, and his family isn't angry
+5. **Wider:** if a haircut changes how you're treated, what about people who can't change what they're judged for?
+
+## What the editors said
+
+- **Works well:** one physical thing, his hair, lets him talk about belief, family, prejudice and medicine
+- **Could be better:** it tries to cover a lot, and the jump to unfairness in health care feels sudden and rushed. More on the hair story, less on everything else
+- **Why it's remembered:** something as ordinary as hair is made to carry something as big as identity
+
+> [!why] Why is the airport scene the strongest part?
+> He doesn't say "people are prejudiced". He notices something *missing*: the eyes that used to follow him. You work out the rest, so you believe it.
+
+## Steal this move
+
+**One object, many doors.** Take one physical thing and list everything it touches.
+
+> [!question] Your thing is a front-door key. What could it open, besides a door?
+
+> [!answer]- A few
+> Being home alone at nine. The neighbor who has the spare. The old key you never gave back after moving. Now **pick one**. The editors' advice here was that three is too many.
+=== Unit 4 Real Essays, Identity/The Loaded Question
+**Chapter in the book:** Identity and Self-Reflection
+
+## What it's about
+
+People keep asking the writer whether he's Muslim. The answer is yes, and it's never enough. What do they want to hear? How much should he explain? He's one of very few at his school, his own branch does some things differently from most, and he's tired of standing for everyone. By the end he's also a baker, a traveler who collects hotel key cards, and an ordinary teenager.
+
+## How it's built
+
+1. **The question itself**, as someone says it out loud
+2. **The thoughts** that race past before he answers
+3. **The weight:** speaking up even when it's uncomfortable
+4. **The list:** small, warm, funny facts that have nothing to do with the question
+5. **The question again**, and an easy answer, with his name
+
+## What the editors said
+
+- **Works well:** a hook that pulls you in, and the paragraph near the end that makes him a whole person
+- **Could be better:** one *particular* conversation with a friend would show what "having to explain" is like. At the moment he mostly tells us about it
+- **Why it's remembered:** he treats a serious subject like an adult, without turning bitter
+
+> [!why] Why do the key cards and the baking matter?
+> The essay's argument is "I'm more than this one word". You can't prove that by saying it. You prove it by *being* more, right there on the page.
+
+## Steal this move
+
+**Answer a question people always ask you.** Open with it, show what you think before you reply, and end with the answer you'd like to give.
+
+> [!question] What are you always asked? ("Are you two twins?" "Where are you really from?" "Why don't you talk much?")
+
+> [!answer]- Take it further
+> Write the **exact words**, who said them last, and where you were standing. That's the detail the editors were asking for.
+=== Unit 4 Real Essays, Identity/When Gymnastics Ended
+**Chapter in the book:** Turning Adversity into Opportunity
+
+## What it's about
+
+From the age of two, gymnastics was the writer's whole life: state titles, 14 hours a week, and parties missed for practice. Then came a stress fracture in her back, right after her bat mitzvah. While she healed, the Hebrew lessons she had once squeezed in became the thing she loved. Later she changed schools, and moved away from home, to go deeper.
+
+## How it's built
+
+1. **A surprising comparison:** she could do a backflip before she could do algebra
+2. **The cycle:** fall, perfect it, ask for the next one
+3. **The break**, twice
+4. **Something else grows** in the space
+5. **A new school**, new independence, new responsibility
+
+## What the editors said
+
+- **Works well:** a lively first line, and an order that's easy to follow: love, loss, something new
+- **Could be better:** the second half is flatter. It tells us about her *school* more than about *her*, and the good storytelling fades
+- **Why it's remembered:** it isn't only "I got over it". She takes what gymnastics taught her into a completely different part of life
+
+> [!why] Why do second halves go flat?
+> The hard part has a body in it: a beam, a brace, a doctor. The good part afterward often turns into a list of what you joined. Give the ending **a scene of its own**, as clear as the fall.
+
+## Steal this move
+
+**Ability against age.** "I could ___ before I could ___."
+
+> [!question] Fill it in for yourself, twice.
+
+> [!answer]- Two made-up ones
+> "I could order in three languages before I could tie my shoes." "I could find the fuse box before I could reach it." Each one is a whole childhood in a line.
+=== Unit 4 Real Essays, Identity/Flowers by the Highway
+**Chapter in the book:** Turning Adversity into Opportunity
+
+*This one is about losing a parent. Skip it if today isn't the day.*
+
+## What it's about
+
+The writer's mother is suddenly in the hospital, and doesn't live. He drives hours to be with her, and tries so hard to look strong that it wears everything else away. What helps in the end is letting people in. Yellow wildflowers along the road, and later in his neighbors' yards, hold it together.
+
+## How it's built
+
+1. **A phone call**, and a calm voice that isn't really calm
+2. **The drive**, with flowers beside the road: first a few, then thousands
+3. **Being "strong"**, and what it cost him
+4. **Going back** to school and work, and finding that people were there
+5. **The flowers again**, growing toward the sun
+
+## What the editors said
+
+- **Works well:** grief is very hard to write about. He does it through one small thing you can see
+- **Could be better:** it moves back and forth between what happened and what he felt, so the order is sometimes hard to follow
+- **Why it's remembered:** the flowers. They let you see how he thinks
+
+**The editors add something important:** you do *not* need a tragedy to write a good essay. Many students believe they do. It's one kind of topic, and only worth choosing if you want to write it.
+
+> [!why] Why flowers, and not the feelings themselves?
+> "I was devastated" is true, but every reader has seen it. A driver who suddenly notices thousands of flowers, on the worst day of his life, is one particular person.
+
+## Steal this move
+
+**Let something ordinary stand next to something big.** What was on the table? What was on the radio?
+
+> [!question] Think of an important day. What small thing do you remember that had nothing to do with it?
+
+> [!answer]- What to do with it
+> Put it in the first paragraph, *without explaining it*. Bring it back at the end. If you need a sentence to say what it means, try cutting that sentence.
+=== Unit 5 Real Essays, Curiosity/The Plain Bagel Girl
+**Chapter in the book:** Turning Adversity into Opportunity
+
+*This note looks at the opening only.*
+
+## What it's about
+
+After church, a family races to the bagel shop, hungry, and by the time they get to the front the plain ones are often gone. Take another kind, or wait 20 more minutes? The writer always waits. She has a theory that your bagel tells people who you are, and hers says she knows exactly what she wants.
+
+## How the opening works
+
+1. **A family habit**, with a time and a place
+2. **A tiny problem** that comes up every week
+3. **A playful theory** that sorts everyone in line into types
+4. **Her own type**, said proudly: patient, certain, plain
+
+You can already guess where this may go: what happens when someone so sure of what she wants can't have it?
+
+> [!why] Why would an admissions reader enjoy a bagel?
+> It's low pressure and very exact. In a few lines you have a family, a faith, a sister, a neighborhood and a sense of humor, and she hasn't *told* you about any of them.
+
+## Steal this move
+
+**A silly theory of people.** Sort everyone you know by one small choice, then put yourself in it honestly.
+
+> [!question] Finish this: "You can tell everything about a person by how they ___."
+
+> [!answer]- Ideas
+> "...load a dishwasher." "...leave a group chat." "...pick a seat on an empty bus." Now write three sentences: two about other types, and one that admits which you are.
+
+> [!mistake] Careful
+> A theory is an *opening*, not an essay. By the middle, something real has to test it.
+=== Unit 5 Real Essays, Curiosity/A Train Ride for One Book
+**Chapter in the book:** Intellectual Desires
+
+## What it's about
+
+A science and math student who never liked reading is handed *The Catcher in the Rye*. Bored at first, she starts to need to know *why* its narrator acts as he does. She learns of an unpublished story connected to it, kept in a library at Princeton, writes to them, and takes her first long train trip alone to read it. She comes home wanting to study people.
+
+## How it's built
+
+1. **A weakness:** not a reader
+2. **A slow change:** no lightning, just one page after another
+3. **The absurd step:** emails, a ticket, four hours of asking herself what she's doing
+4. **What it opened up:** people are harder to predict than rockets
+5. **Why this college:** classes and groups that would let her do both
+
+## What the editors said
+
+- **Works well:** she begins with something she's *not* good at, and shows a side that her science-heavy application would have hidden. The details feel real
+- **Could be better:** the last paragraph is all about Harvard and feels glued on. The end is what stays with a reader, so spend it on yourself
+- **Why it's remembered:** not many people would get on a train for a story
+
+> [!why] Why is the train better than "I'm very curious"?
+> Anybody can *say* they're curious. Four hours on a train cost her something. **Look for what your curiosity has cost you**: a Saturday, some money, a bit of dignity.
+
+## Steal this move
+
+**Go one step too far.** What did you once do for an answer that nobody asked you to find?
+
+> [!question] The last paragraph could only be sent to one college. How would you fix that?
+
+> [!answer]- One way
+> Move the college part to that college's "Why us?" answer. Then end on the train home, or on telling the teacher what you read.
+=== Unit 5 Real Essays, Curiosity/The 3-30 Alarm
+**Chapter in the book:** Intellectual Desires
+
+## What it's about
+
+On a dark plane, an alarm goes off: the theme song from a TV show, at an hour when everybody's asleep. The writer has been getting up at 3:30 a.m. since sixth grade, first for the quiet, then to teach himself Spanish. The habit turns into the way he works at science, which he loves and finds hard, while writing comes easily.
+
+## How it's built
+
+1. **A funny scene** with angry passengers
+2. **"Why would anyone do this?"** He asks before you can
+3. **The real conflict:** *Mom's goals, Dad's talents*
+4. **Heroes:** scientists who look like him, and letters to one of them
+5. **It pays off:** courses, a prize, and peace with being good at both
+6. **A joke** for his future roommates
+
+## What the editors said
+
+- **Works well:** you meet a whole person, and a love of learning, through one odd habit
+- **Could be better:** small spelling slips. The last part lists achievements that are already elsewhere in the application. And it's **over the word limit**
+- **Why it's remembered:** everyone has loved something they weren't good at. And the joke at the end
+
+> [!why] Why does "Mom's goals, Dad's talents" work?
+> A big, vague worry ("am I a science person?") becomes two people at one dinner table. You understand it at once, and you like all three of them.
+
+## Steal this move
+
+**Split yourself in two.** "I have my ___'s ___ and my ___'s ___."
+
+> [!question] Which of these belong in the essay? **A.** A prize already in your activities list. **B.** What you do in the first ten minutes after the alarm. **C.** The name of a summer program.
+
+> [!answer]- Check
+> **B.** The other two are already on another page of your application. If a prize matters to the *story*, give it half a sentence.
+=== Unit 5 Real Essays, Curiosity/The Bookstore Pilgrimage
+**Chapter in the book:** Intellectual Desires
+
+*This note looks at the opening and at the editors' comments.*
+
+## What it's about
+
+Every weekend a father and two children go to the same big chain bookstore, and the writer describes it like a holy place: the doors, the coffee, the smell of new paper, the voice on the loudspeaker. Other families meet around dinner. This one meets around books.
+
+## How the opening works
+
+1. **A grand entrance**, as if it were a temple
+2. **All the senses:** you can smell it and hear it
+3. **A quotation about dining well**, which is then turned around: this family lives on knowledge
+
+## What the editors said
+
+- **Works well:** all the different books show how many things the writer is curious about. Then the store visits lead to a wider point about education and family, so it gets more personal
+- **Could be better:** some of the words are very unusual, and they pull your attention away from the rest
+- **Why it's remembered:** a strong attachment to a *shop* tells you a lot about a mind
+
+> [!why] Why can big words hurt an essay?
+> When you meet a word nobody says, you look at the *word*, and stop seeing the room. A few are fine, if you'd really say them. The test: read it aloud to a friend. Did you feel silly?
+
+## Steal this move
+
+**Treat an ordinary place as if it were sacred.** Be a little bit serious about it, and a little bit funny.
+
+> [!question] Rewrite this plainly: "I ambulated through the emporium, beholding a plethora of comestibles."
+
+> [!answer]- One way
+> "I walked the aisles with my grandmother's list, and she had spelled everything the way she says it." It's shorter, and now there's someone in it.
+=== Unit 5 Real Essays, Curiosity/The Library of Every Book
+**Chapter in the book:** Intellectual Desires
+
+## What it's about
+
+In 1941 the writer Jorge Luis Borges imagined a library holding every book that could possibly exist. In 2015 a programmer built a version online. If every sentence is already in there, the student asks, can anyone have a *new* thought? Is there any point in learning? The answer: yes, because the joy is in the looking.
+
+## How it's built
+
+1. **A strange, true fact**
+2. **A bigger question** it leads to
+3. **The gloomy answer**, taken seriously
+4. **Her own answer:** we're made to wonder
+5. **What she hopes for** from college
+
+## What the editors said
+
+- **Works well:** it makes you think. The writing is skillful, and you can imagine her in a seminar
+- **Could be better:** there's far more about the library than about **her**. She only comes in near the end. Real examples of how she learns would back up the idea
+- **Why it's remembered:** a rare, clever starting point, and a conclusion that brings it back to the student she'd be
+
+> [!why] Why isn't a great idea enough?
+> The college isn't admitting the idea. If your essay would work just as well as a magazine article, then a reader learns what you *know* and not what you're *like*. Put yourself in the room by the third paragraph.
+
+## Steal this move
+
+**Idea, then me.** Two sentences on the thing that amazes you, then one on the day you found it.
+
+> [!question] Add the person: "There are more possible chess games than atoms in the universe."
+
+> [!answer]- One way
+> "There are more possible chess games than atoms in the universe, and I've lost the same eleven-move one to my uncle since I was seven." Now we want to know about you *and* your uncle.
+=== Unit 5 Real Essays, Curiosity/Potions, Mud and Cake
+**Chapter in the book:** Intellectual Desires
+
+## What it's about
+
+At four, the writer mixed shampoo and toilet paper into potions behind a closed bathroom door. Then it was mud in the yard, then a mud restaurant at school, and then real baking. She ends by seeing the same wish in all of it: to make something with her hands, whether in a kitchen, in a lab or with a pile of wood.
+
+## How it's built
+
+A ladder. Each step is **the same wish with a better material**:
+
+| Age | Material | What it cost |
+|---|---|---|
+| 4 | Bathroom bottles | Mom's shampoo |
+| Elementary | Mud | Mom's towels |
+| Middle school on | Eggs, sugar | Nothing: everyone gets cake |
+
+## What the editors said
+
+- **Works well:** pictures you can feel, and smooth steps from one age to the next. She finds something lovely in ordinary mess
+- **Could be better:** say more about what she makes *now*, and how it's different. Break up the long paragraphs. Fix the grammar: careful proofreading is a must
+- **Why it's remembered:** the odd journey from bathroom to bakery
+
+> [!why] Why can this one start at age four when others shouldn't?
+> Because it doesn't *stay* there. Every step brings her closer to today. An early memory is a problem when it's all we get.
+
+## Steal this move
+
+**Find the ladder.** What have you always done, in different forms?
+
+> [!question] Someone lined up toy cars at 3, sorted Halloween candy at 8, and runs the club's spreadsheets at 16. What's the wish?
+
+> [!answer]- One answer
+> Making things findable, or perhaps calm. So the essay isn't about spreadsheets. Start with the candy, and ask **why** a mess bothers them so much. The best rung is the newest one, so give it the most space.
+=== Unit 5 Real Essays, Curiosity/Learning a New Town's Language
+**Chapter in the book:** Intellectual Desires
+
+*This note looks at the opening only.*
+
+## What it's about
+
+A student at an international boarding school in Armenia is bothered by feeling, because of the school, a little above the town around it. There's a theory that the language you speak shapes how you see the world. So the writer picks up a textbook, walks out of the bubble, and starts to talk with older people in the streets of Dilijan. For months it's mostly nodding. Then the nods turn into words.
+
+## How the opening works
+
+1. **A feeling, stated plainly:** something's wrong here
+2. **An idea** that explains what might fix it
+3. **An action**, that same page: the book, the street, the first conversations
+4. **People:** neighbors with long stories
+
+> [!why] Why is it good to understand nothing at first?
+> It shows someone who went out to *listen*. Essays about other countries often go wrong when the writer arrives as the helper or the expert. Here the writer is the one who doesn't know, and the older people are the teachers.
+
+## Steal this move
+
+**Notice something wrong that you're part of**, and tell us the first small thing you did.
+
+> [!question] Which is stronger? **A.** "I learned to respect other cultures." **B.** "For four months I nodded."
+
+> [!answer]- Check
+> **B.** It's honest, a little funny, and it shows time and effort. A is what the reader should end up thinking, so let them get there.
+
+> [!mistake] Careful with theories
+> One line about an idea from class is plenty. If the reader needs a footnote, the people in your story are waiting outside.
+=== Unit 6 Real Essays, People and Passions/A Grandfather and a Basketball Poem
+**Chapter in the book:** Influential Figures
+
+## What it's about
+
+The writer hardly knew her grandfather in Beijing. She remembers one front tooth, a basketball game on TV, and words she didn't listen to. Years later he reads her a poem down a crackling phone line, and soon after that he's gone. Then a school poetry contest leads her to a poem about old men playing basketball, and when she recites it, she finds him again.
+
+## How it's built
+
+1. **Very close up:** a tooth, moving lips, no sound
+2. **An ocean and years** pass in a few lines
+3. **The phone call**, which she only half understands
+4. **Someone else's poem** gives her the words
+5. **On a stage in the cafeteria**, the voice is now her own
+
+## What the editors said
+
+- **Works well:** it's about him, but you learn about *her*: careful, warm, an artist. That's what an essay about another person has to do
+- **Could be better:** cut some description and add real examples. What *has* she written or spoken since? A few adverbs add length and nothing else
+- **Why it's remembered:** the images are so personal that it can't be a cliché
+
+> [!why] Why start with a tooth?
+> A bored child doesn't notice "wisdom". She notices a tooth. The odd detail is honest about how little she knew him, and that's exactly what the essay is about.
+
+## Steal this move
+
+**The "about someone else" test.** Underline every sentence that tells us about *you*.
+
+> [!question] In an essay about your aunt, 9 sentences out of 12 are about her. What do you do?
+
+> [!answer]- Check
+> Keep her best moment (3 or 4 sentences). Then turn: what do *you* do differently because of her? By the end it should be about half you or more, and in the last paragraph, mostly you.
+=== Unit 6 Real Essays, People and Passions/Raised on Musicals
+**Chapter in the book:** Influential Figures
+
+## What it's about
+
+As a child, the writer played *Sweeney Todd* at recess, meat pies and all. In her family, Stephen Sondheim's musicals are close to a religion. As she grows up, the shows she loved for the jokes and dances start to say something: about poverty, about violence, about who a country listens to. They led her to politics.
+
+## How it's built
+
+1. **Very funny, slightly alarming opening:** nine-year-olds, murder, a school playground
+2. **The family "religion"**
+3. **First viewing against second:** she loved the dancing, then saw the point
+4. **From stage to street:** the issues she works on now
+5. **What she carries:** learning to feel for people who aren't simple
+
+## What the editors said
+
+- **Works well:** a sharp, funny voice from the first line, and a clear picture of her family
+- **Could be better:** the bridge from musicals to politics feels a little forced, mainly because her **voice changes**. The jokes stop, and a different person seems to take over
+- **Why it's remembered:** nobody else has this subject *and* this sense of humor
+
+> [!why] Why is a change of voice a problem, if the subject is serious?
+> You don't have to joke about injustice. But the same person should still be talking. Keep the short sentences, the honesty and the odd comparisons, and just turn the jokes down.
+
+## Steal this move
+
+**First time, second time.** Something you loved as a child, and what you see in it now.
+
+> [!question] Do it with a film, a song or a game from when you were eight.
+
+> [!answer]- A made-up one
+> "At eight, I thought the board game was about getting rich. At sixteen, I noticed that my cousin, who always went last, had never once won it." You could go straight from there to an interest in economics, and nobody would feel a bump.
+=== Unit 6 Real Essays, People and Passions/Dancing on Paper
+**Chapter in the book:** Passions
+
+## What it's about
+
+A little girl adores a storybook mouse who does ballet, and wants to tell stories the way dancers do. She tries to dance with her friends, then piano, then art, then the recorder. All go wrong. A poetry contest in fourth grade changes everything: on the page, she can move however she likes.
+
+## How it's built
+
+1. **A dream**, told in ballet words
+2. **Trying.** Only here, in passing, do we learn that she uses a wheelchair
+3. **Three more failures**, all funny
+4. **The contest**, and a sleepless night full of ideas
+5. **Now:** poems about space, grief and cancer cells, still written in the language of dance
+6. **The dream again**, slightly changed, and true
+
+## What the editors said
+
+- **Works well:** the dance language runs all the way through, so the voice is strong. The failures make her human, and she doesn't dwell on them. And a well-written essay *about* writing proves itself
+- **Could be better:** it has a title that's repeated as the last line. Clever, but essays are usually stronger with no title and a good first sentence
+- **Why it's remembered:** the playful language and the warmth
+
+> [!why] Why mention the wheelchair so quietly?
+> Because she decides what the essay is about, and it's about *stories*. A reader who learns it halfway through a joke already knows her as funny and stubborn. That comes first, as she wanted.
+
+## Steal this move
+
+**Borrow a vocabulary.** Describe one thing you love in the words of another.
+
+> [!question] Describe doing math in the language of cooking.
+
+> [!answer]- One way
+> "I let the problem simmer. I taste it at midnight: too much algebra. By morning it has boiled down to one line, and I scrape the pan." Once is fun. All the way through takes care: stop when it gets in the way.
+=== Unit 6 Real Essays, People and Passions/Cookies That Never Match
+**Chapter in the book:** Passions
+
+## What it's about
+
+The first batch, made on a snowy day, was perfect. The writer has never managed to make it again. Same recipe, different cookies. She tries to solve it like a chemist, with a scale and a notebook, and then like a pianist, listening for how the parts fit. The cookies still win, and she's glad to try again next week.
+
+## How it's built
+
+1. **A small puzzle** in one plain sentence: they never come out the same
+2. **One lucky success**
+3. **Experiment one:** science
+4. **Experiment two:** music
+5. **No solution**, and that's the point: a dull task isn't dull if you keep asking
+
+## What the editors said
+
+- **Works well:** you can taste it. The rhythm of the sentences is like the rhythm of baking, over and over with small changes. Chemistry and piano come in naturally
+- **Could be better:** some punctuation and word choices feel overdone, and the final message is a bit unclear. What should we learn about *her*: how she studies, what she's like, what she wants?
+- **Why it's remembered:** an everyday chore turned into something you want to read about
+
+> [!why] Why is it better that she never solves it?
+> If the last batch were perfect, the essay would be about cookies. Because it isn't, the essay is about someone who enjoys *not knowing yet*. That's a good person to have in a lab.
+
+## Steal this move
+
+**Bring in your other interests as tools.** Don't list them. Use each one on the same problem.
+
+> [!question] Your problem is a squeaky door. You run track and you speak Korean. Go.
+
+> [!answer]- One way
+> First you time it, like a race: when does it squeak, and for how long? Then you learn that Korean has different words for different squeaks, and realize there are *two* of them. We now know three things about you, and it's still about a door.
+=== Unit 6 Real Essays, People and Passions/The Storyteller Who Made Lists
+**Chapter in the book:** Passions
+
+*This note looks at the opening only.*
+
+## What it's about
+
+The writer claims to be a lifelong storyteller, and also, since the age of five, a suspected fish killer: a head full of stories may have left the class pet unfed. A whole pencil got daydreamed into dust. And there were lists of everything: toy animals, cities, packing lists for stuffed bears, a family tree for people who never existed.
+
+## How the opening works
+
+1. **One serious claim, one ridiculous one**, side by side
+2. **Two quick disasters** that prove it
+3. **A list about lists**, each item stranger than the last
+
+> [!why] Why do these examples work so well?
+> Each is **exact**. Not "I was imaginative" but a pencil sharpened down to nothing. Not "I liked history" but a made-up family in one particular century. Exact things are funny, and they're also hard to invent, so we trust the writer.
+
+## Steal this move
+
+**Pair a boast with a confession.** "I've always been ___, but I've only been ___ since ___."
+
+> [!question] Make this exact: "I was a very organized child."
+
+> [!answer]- One way
+> "At six I charged my brother a late fee on his own books." One line, and you can see the desk, the stamp and the brother.
+
+> [!question] What should come next in an essay like this?
+
+> [!answer]- One idea
+> **The turn.** When did lists stop being enough? A good second half would show the day that only a *story* would do, or what the writer makes now.
+=== Unit 6 Real Essays, People and Passions/Patterns in All Eighteen
+Read a few reviews, and you see that the editors keep saying the same things.
+
+## What they praised
+
+| What | Where you saw it |
+|---|---|
+| A first line that makes you ask something | [[The Opinions Editor With No Opinion]], [[When Gymnastics Ended]], [[Cookies That Never Match]] |
+| One object or habit that keeps coming back | [[A First Haircut at Seventeen]], [[Flowers by the Highway]], [[The 3-30 Alarm]] |
+| A side the rest of the application hides | [[A Train Ride for One Book]] |
+| A real flaw, and then a change | [[The Name That Meant One]] |
+| A voice that lasts to the end | [[Dancing on Paper]] |
+
+## What they'd fix
+
+| Problem | How often it came up | Fix |
+|---|---|---|
+| **The second half is weaker** | The most common one | Give the ending its own scene |
+| Tells, where it could show | Often | One particular day, one real conversation |
+| Tries to cover too much | Several | Pick one, and cut the rest |
+| Repeats the activities list | Now and then | Take it out |
+| Spelling, long paragraphs, too many words | Several | Read it aloud, then ask someone careful |
+
+> [!key] The most useful thing in the whole book
+> **All of these writers got in, and the editors still found something to improve in every essay they reviewed.** You aren't trying to write a perfect essay. You're trying to write one that couldn't be by anyone else.
+
+> [!why] Why is the second half so often the weak half?
+> The start is a *memory*, so it comes with pictures. The end is usually an *opinion about the memory*, so it comes with big words. Fix: end on something you **did**, not on something you learned.
+
+> [!mistake] Don't copy a topic
+> Alarm clocks, bagels and bookstores are taken. What you can borrow is the *move*: the bookend, the side door, the ladder. And remember that these writers also had strong grades and activities. The essay helped, but it wasn't the only reason.
+
+> [!question] Which *one* of these problems is in your draft right now?
+
+> [!answer]- How to find out
+> Give a friend only your **last paragraph**. Can they tell it was written by you, and not by anyone in your class? If they can't, start there.
+=== Unit 6 Real Essays, People and Passions/Practice, Be the Reviewer
+Do what the editors do. For each made-up opening, say **what works**, **what to improve**, and **what you'd remember**.
+
+## 1
+
+> "The elevator in our building has been broken for two years, so I know everyone's groceries. Mr. Haddad on six buys one lemon at a time."
+
+> [!answer]- Check
+> **Works:** a problem that turned into a way of knowing people, and one perfect detail. **Improve:** we need the writer soon. Do they carry the bags? **Remember:** the lemon.
+
+## 2
+
+> "Ever since I was a child, I have been fascinated by the human brain, which is the most complex object in the known universe."
+
+> [!answer]- Check
+> **Works:** a clear interest. **Improve:** no person in it, and thousands of essays start this way. What did you *do* because of it? Try: "My grandmother calls me by my mother's name, and I've stopped correcting her. I'd like to know where my own name went." **Remember:** nothing yet.
+
+## 3
+
+> "I have been captain of the debate team, president of the Key Club, and a volunteer at three hospitals. These taught me leadership."
+
+> [!answer]- Check
+> **Works:** it's true. **Improve:** every word is already in the activities list. Pick one afternoon from one of them. **Remember:** nothing, and that's the danger.
+
+## 4. Match the move
+
+Which move is each one using? *Bookend, side door, ladder, borrowed vocabulary*
+
+- **A.** Blocks at 4, Lego at 9, a treehouse at 13, a wheelchair ramp at 17
+- **B.** An essay about chess that starts with the writer's cold tea
+- **C.** "Practice was over. My violin went back to its bed, and pulled the blanket up."
+- **D.** It starts and ends with the same voicemail
+
+> [!answer]- Check
+> **A** ladder. **B** side door. **C** borrowed vocabulary. **D** bookend.
+
+## 5. Yours
+
+- [ ] Choose one move
+- [ ] Write 150 words in 15 minutes
+- [ ] Review it yourself: works, improve, remember
+- [ ] Give it to someone and ask only: **"What will you remember tomorrow?"**
+
+If they name the thing you hoped for, keep going. If they name something else, that may be your real topic.
+=== Unit 7 Tests/SAT or ACT
 Many colleges are **test-optional**, some require scores again, and some don't look at all. Check each one's own page this year.
 
 ## Side by side
@@ -414,7 +1109,7 @@ Look up the college's middle 50% range. **In the middle or above: send.** Well b
 ## When?
 
 First try in spring of 11th grade, again in summer or early fall. Most people go up the second time. After three, stop, since your essays and grades matter more.
-=== Unit 4 Tests/How to Study for Them
+=== Unit 7 Tests/How to Study for Them
 **Free and enough:** Khan Academy (official SAT practice), full tests in Bluebook, and ACT's own free practice test.
 
 ## Eight weeks, 3 to 4 hours a week
@@ -459,7 +1154,7 @@ Keep a mistake notebook. Redo each one a week later **without looking**. Doing 5
 - [ ] Charged laptop with the app already set up, ID, admission ticket, calculator, snack
 - [ ] No new studying the night before
 - [ ] No penalty for guessing: **answer everything**
-=== Unit 4 Tests/Practice, Mistakes Worth Making
+=== Unit 7 Tests/Practice, Mistakes Worth Making
 Try each, and then *name the kind of mistake* you made, or nearly made.
 
 > [!question] 1. Punctuation: which is correct?
@@ -503,7 +1198,7 @@ Try each, and then *name the kind of mistake* you made, or nearly made.
 > "I'm bad at math" can't be fixed. "I solve for the wrong thing" can, by Thursday, with an underline. Most people find that *two* kinds make up most of their lost points.
 
 Free practice that's really from the test makers: full tests in **Bluebook**, and Khan Academy's official SAT practice. For the ACT, use its own free test first.
-=== Unit 5 People/Recommendations and Interviews
+=== Unit 8 People/Recommendations and Interviews
 ## Who to ask
 
 Teachers from **11th grade**, in main subjects, who've seen you *struggle and improve*. Not the one who gave you the easiest A, and not the most famous person your parents know.
@@ -545,7 +1240,7 @@ Usually a chat with a former student. It rarely decides anything, so relax. It c
 | **Questions for me?** | Three: "What surprised you there?" "What would you do again?" |
 
 Be five minutes early, phone away, listen as much as you talk. Send a two-line thank-you that night.
-=== Unit 5 People/Practice Interview and Emails
+=== Unit 8 People/Practice Interview and Emails
 ## Twenty minutes with a friend
 
 They read these out. You answer aloud, one minute each. Record it.
@@ -594,7 +1289,7 @@ Only ask what isn't already on the website.
 ## Your email address
 
 Use a plain one with your name, only for college, and **check it every day**, spam folder too. Interview invitations expire.
-=== Unit 5 People/Practice, Weak Answers and Better Ones
+=== Unit 8 People/Practice, Weak Answers and Better Ones
 > [!question] 1. "Tell me about yourself."
 > "Well, I'm a senior, I have a 3.8, and I'm in student council."
 
@@ -625,7 +1320,7 @@ Use a plain one with your name, only for college, and **check it every day**, sp
 
 > [!why] Why give the teacher moments, and not a list of prizes?
 > They have a hundred students. A list makes them write a list. A moment brings back the day, and then they'll write about *you*.
-=== Unit 6 Money/Paying for College
+=== Unit 9 Money and Deciding/Paying for College
 ![[net-price.svg|Never cross a college off because of the listed price]]
 
 ## Kinds of money
@@ -670,7 +1365,7 @@ Politely, with a reason: a parent lost a job, medical bills, or a better offer f
 ## How much to borrow?
 
 A common guide: **total** loans under what you expect to earn in your first year of work.
-=== Unit 6 Money/Finding Scholarships
+=== Unit 9 Money and Deciding/Finding Scholarships
 ## Where the real money is
 
 1. **The colleges themselves.** By far the biggest. Some give automatic awards for certain grades.
@@ -706,40 +1401,7 @@ Ask your counselor for the local list. Do those first.
 - **ROTC**, apprenticeships, employers who pay tuition
 
 Not going straight away is a real option as well. Work, service, training: college will still be there.
-=== Unit 6 Money/Practice, Compare Two Offers
-Made up, but laid out the way real letters are.
-
-> **College A.** "Congratulations! Your award: **$42,000 a year!**" Cost of attendance: $68,000. The award: grant $24,000, federal loan $5,500, work-study $2,500, *parent loan $10,000*.
-> **College B.** "Your award: **$9,000**." Cost of attendance: $29,000. The award: grant $9,000 a year for four years, if you keep a 3.0.
-
-> [!question] 1. What does your family really pay in the first year?
-
-> [!answer]- Check
-> **A:** 68,000 − 24,000 = **$44,000**. Loans are your own money, later, with interest. Work-study is a job. **B:** 29,000 − 9,000 = **$20,000**. The letter with the bigger number costs more than twice as much.
-
-> [!question] 2. Over four years, what's the difference?
-
-> [!answer]- Check
-> 4 × 24,000 = **$96,000**, before prices rise. That's what to put on the table when you ask, "is A worth it?" For some subjects and some people it might be. Now you know the question.
-
-> [!question] 3. What must you ask each of them?
-
-> [!answer]- Check
-> **A:** Is the grant the *same* each year? **B:** What happens if I get a 2.9 in one hard term? Is there a second chance? Both: what do books, travel and health insurance really cost?
-
-> [!question] 4. A is your first choice. Write the three sentences.
-
-> [!answer]- One way
-> "College A is where I most want to be. We can pay $20,000 a year, and another college's offer comes to that, attached. My mother's hours were cut in January, which isn't in the form. **Is there any way to review my aid?**" Polite, exact, with a reason and proof.
-
-> [!why] Why do letters call a loan an "award"?
-> It makes the number look larger. There's no single form that every college has to use. So ignore the big number, and always ask: **which of these do we *not* pay back?**
-
-> [!question] 5. You want to be a teacher and expect to earn about $45,000 in your first year. How much might you safely borrow in *all four years* together?
-
-> [!answer]- Check
-> A common guide says: less than one year's pay, so well under **$45,000**, and less is better. Four years of the federal loan limits for students come to about $27,000. If a plan needs far more than that, look again at the plan.
-=== Unit 7 Deciding/Waiting, Choosing, and After
+=== Unit 9 Money and Deciding/Waiting, Choosing, and After
 ## Decisions
 
 | Answer | Do |
@@ -783,7 +1445,7 @@ This year can get heavy. Agree on **one evening a week** when nobody in your fam
 - Book: *Who Gets In and Why* (Selingo)
 
 Be careful with videos titled "How I got into Harvard". One person's story isn't a method.
-=== Unit 7 Deciding/Your First Semester
+=== Unit 9 Money and Deciding/Your First Semester
 Nobody tells you this part. Read it the summer before you go.
 
 ## The week
@@ -828,7 +1490,40 @@ Homesickness usually peaks around **October** and passes for most. Tell someone.
 ## Pack less than you think
 
 A fan, a long extension cord, shower shoes, a doctor's note of your medicines, one thing from home. You can buy the rest there.
-=== Unit 7 Deciding/Practice, What Would You Do
+=== Unit 9 Money and Deciding/Practice, Compare Two Offers
+Made up, but laid out the way real letters are.
+
+> **College A.** "Congratulations! Your award: **$42,000 a year!**" Cost of attendance: $68,000. The award: grant $24,000, federal loan $5,500, work-study $2,500, *parent loan $10,000*.
+> **College B.** "Your award: **$9,000**." Cost of attendance: $29,000. The award: grant $9,000 a year for four years, if you keep a 3.0.
+
+> [!question] 1. What does your family really pay in the first year?
+
+> [!answer]- Check
+> **A:** 68,000 − 24,000 = **$44,000**. Loans are your own money, later, with interest. Work-study is a job. **B:** 29,000 − 9,000 = **$20,000**. The letter with the bigger number costs more than twice as much.
+
+> [!question] 2. Over four years, what's the difference?
+
+> [!answer]- Check
+> 4 × 24,000 = **$96,000**, before prices rise. That's what to put on the table when you ask, "is A worth it?" For some subjects and some people it might be. Now you know the question.
+
+> [!question] 3. What must you ask each of them?
+
+> [!answer]- Check
+> **A:** Is the grant the *same* each year? **B:** What happens if I get a 2.9 in one hard term? Is there a second chance? Both: what do books, travel and health insurance really cost?
+
+> [!question] 4. A is your first choice. Write the three sentences.
+
+> [!answer]- One way
+> "College A is where I most want to be. We can pay $20,000 a year, and another college's offer comes to that, attached. My mother's hours were cut in January, which isn't in the form. **Is there any way to review my aid?**" Polite, exact, with a reason and proof.
+
+> [!why] Why do letters call a loan an "award"?
+> It makes the number look larger. There's no single form that every college has to use. So ignore the big number, and always ask: **which of these do we *not* pay back?**
+
+> [!question] 5. You want to be a teacher and expect to earn about $45,000 in your first year. How much might you safely borrow in *all four years* together?
+
+> [!answer]- Check
+> A common guide says: less than one year's pay, so well under **$45,000**, and less is better. Four years of the federal loan limits for students come to about $27,000. If a plan needs far more than that, look again at the plan.
+=== Unit 9 Money and Deciding/Practice, What Would You Do
 > [!question] 1. You're put on the waitlist at your first choice. It's April 20. What do you do by May 1?
 
 > [!answer]- Check
