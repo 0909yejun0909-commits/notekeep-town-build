@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { watchChoices } from '@/lib/choiceMarks';
 import { remarkCallouts } from '@/lib/noteCallouts';
 import { remarkMath } from '@/lib/noteMath';
 import '@/lib/katex/katex.css';
@@ -251,6 +252,7 @@ const READER_CSS = `
   .note-prose > :first-child { margin-top: 0; }
   /* A line break in the text is a line break on the page, as in Obsidian. */
   .note-prose p { margin: 0 0 9px; white-space: pre-line; }
+  .note-prose li:not(:has(> :is(p, ul, ol, blockquote, pre, table, details))) { white-space: pre-line; }
   .note-prose h1, .note-prose h2, .note-prose h3, .note-prose h4 {
     font-family: ${BODY_FONT}; font-weight: 700; color: ${INK}; margin: 14px 0 7px; line-height: 1.25; break-after: avoid;
   }
@@ -768,7 +770,11 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     if (!el || editing) return;
     const onFold = () => setFolds((n) => n + 1);
     el.addEventListener('toggle', onFold, true);
-    return () => el.removeEventListener('toggle', onFold, true);
+    const unwatch = watchChoices(el);
+    return () => {
+      unwatch();
+      el.removeEventListener('toggle', onFold, true);
+    };
   }, [content, editing]);
 
   // ---- Highlight and underline while reading ----

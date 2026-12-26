@@ -215,7 +215,7 @@ Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 > [!why] Why grade yourself with the real guide?
 > You'll find that your answer was "right" but earned nothing, because it left out one step. That surprise, in March, is worth ten videos.
 === The Exam/Mixed Practice Test
-Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the end.
+Twelve questions, 20 minutes. Use a periodic table. Open each **Check** when you've done them all.
 
 1. Which has the smallest radius?
    a) $\mathrm{Mg^{2+}}$
@@ -223,11 +223,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) $\mathrm{Na^{+}}$
    d) $\mathrm{O^{2-}}$
 
+> [!answer]- Check
+> **a) $\mathrm{Mg^{2+}}$.** All have 10 electrons. Mg has the most protons of these.
+
 2. The first four ionization energies of an element are 738, 1451, 7733 and 10,540 kJ/mol. It's in group
    a) 13
    b) 14
    c) 2
    d) 1
+
+> [!answer]- Check
+> **c) 2.** The jump is after the second.
 
 3. The bond angle in $\mathrm{NF_{3}}$ is closest to
    a) 102°
@@ -235,11 +241,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) 180°
    d) 120°
 
+> [!answer]- Check
+> **a) 102°.** Four groups with one lone pair: under 109.5°.
+
 4. Which has the highest boiling point?
    a) $\mathrm{CH_{4}}$
    b) $\mathrm{CH_{3}OH}$
    c) $\mathrm{CH_{3}F}$
    d) $\mathrm{CH_{3}CH_{3}}$
+
+> [!answer]- Check
+> **b) $\mathrm{CH_{3}OH}$.** Hydrogen bonds: H attached to O. In $\mathrm{CH_{3}F}$ the H's are on carbon.
 
 5. A rigid flask of gas is heated from 27°C to 327°C. The pressure
    a) goes up 12 times
@@ -247,11 +259,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) goes up by 300 atm
    d) doubles
 
+> [!answer]- Check
+> **d) doubles.** 300 K to 600 K.
+
 6. The net ionic equation for HF(aq) with NaOH(aq) is
    a) $\mathrm{HF + NaOH \to NaF + H_{2}O}$
    b) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$
    c) $\mathrm{Na^{+} + F^{-} \to NaF}$
    d) $\mathrm{H^{+} + OH^{-} \to H_{2}O}$
+
+> [!answer]- Check
+> **b) $\mathrm{HF + OH^{-} \to F^{-} + H_{2}O}$.** HF is weak, so keep it whole.
 
 7. For $\mathrm{A \to}$ products, a plot of $\ln[\mathrm{A}]$ against time is a straight line. After three half-lives, the fraction left is
    a) $\frac{1}{8}$
@@ -259,11 +277,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) $\frac{1}{3}$
    d) $\frac{1}{6}$
 
+> [!answer]- Check
+> **a) $\frac{1}{8}$.** $\left(\frac{1}{2}\right)^{3}$.
+
 8. $\mathrm{N_{2}O_{4}\,(g)}$ ⇄ $\mathrm{2NO_{2}\,(g)}$ is endothermic. Which change increases K?
    a) a catalyst
    b) a bigger container
    c) raising the temperature
    d) adding $\mathrm{N_{2}O_{4}}$
+
+> [!answer]- Check
+> **c) raising the temperature.** Only temperature changes K. (b) shifts it but leaves K alone.
 
 9. A buffer contains equal moles of HA and $\mathrm{A^{-}}$, pKa 4.2. After a little strong acid is added, the pH is
    a) slightly above 4.2
@@ -271,11 +295,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
    c) 7.0
    d) exactly 4.2
 
+> [!answer]- Check
+> **b) slightly below 4.2.** Some $\mathrm{A^{-}}$ becomes HA, so the ratio drops a bit.
+
 10. Which salt makes a basic solution?
     a) $\mathrm{KNO_{3}}$
     b) $\mathrm{NH_{4}Cl}$
     c) $\mathrm{NaCH_{3}COO}$
     d) NaCl
+
+> [!answer]- Check
+> **c) $\mathrm{NaCH_{3}COO}$.** Acetate comes from a weak acid and takes $\mathrm{H^{+}}$ from water.
 
 11. A reaction has $\Delta H > 0$ and $\Delta S > 0$. It's thermodynamically favorable
     a) always
@@ -283,26 +313,17 @@ Twelve questions, 20 minutes. Use a periodic table. Answers and reasons at the e
     c) only at low temperature
     d) only at high temperature
 
+> [!answer]- Check
+> **d) only at high temperature.** $-T\Delta S$ must outweigh ΔH.
+
 12. In a cell, $\mathrm{Ag^{+}}$/Ag ($+0.80$ V) and $\mathrm{Fe^{2+}}$/Fe ($-0.44$ V). While it runs
     a) the Ag electrode loses mass
     b) $\mathrm{Fe^{2+}}$ is reduced
     c) electrons flow from Ag to Fe
     d) the voltage starts at 1.24 V under standard conditions
 
-## Answers
-
-1. **a.** All have 10 electrons. Mg has the most protons of these.
-2. **$c$.** The jump is after the second.
-3. **a.** Four groups with one lone pair: under 109.5°.
-4. **$b$.** Hydrogen bonds: H attached to O. In $\mathrm{CH_{3}F}$ the H's are on carbon.
-5. **$d$.** 300 K to 600 K.
-6. **$b$.** HF is weak, so keep it whole.
-7. **a.** $\left(\frac{1}{2}\right)^{3}$.
-8. **$c$.** Only temperature changes K. (b) shifts it but leaves K alone.
-9. **$b$.** Some $\mathrm{A^{-}}$ becomes HA, so the ratio drops a bit.
-10. **$c$.** Acetate comes from a weak acid and takes $\mathrm{H^{+}}$ from water.
-11. **$d$.** $-T\Delta S$ must outweigh ΔH.
-12. **$d$.** $0.80 - (-0.44) = 1.24$. Fe is the anode and loses mass, and electrons go from Fe to Ag.
+> [!answer]- Check
+> **d) the voltage starts at 1.24 V under standard conditions.** $0.80 - (-0.44) = 1.24$. Fe is the anode and loses mass, and electrons go from Fe to Ag.
 === The Exam/Quick Cards
 Cover the right side and say it aloud. These also work as flashcards. If you can say *why* each one is true, you'll never mix them up.
 
@@ -653,7 +674,7 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** write out Notes 3's three-step explanation for five different pairs.
 === Unit 1 Atoms/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. How many moles are in 36.0 g of water (18.0 g/mol)?
    a) 0.500 mol
@@ -661,11 +682,17 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
    c) 18.0 mol
    d) 648 mol
 
+> [!answer]- Check
+> **b) 2.00 mol.** Grams divided by grams per mole.
+
 2. An element has two isotopes: 75% has mass 35, and 25% has mass 37. Its average mass is
    a) 35.0
    b) 35.5
    c) 36.0
    d) 36.5
+
+> [!answer]- Check
+> **b) 35.5.** $0.75(35) + 0.25(37)$. Nearer to the common one.
 
 3. A compound is 40.0% C, 6.7% H and 53.3% O by mass. Its empirical formula is
    a) CH₄O
@@ -673,11 +700,17 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
    c) CH₂O
    d) C₂H₄O
 
+> [!answer]- Check
+> **c) CH₂O.** Moles in 100 g: 3.33, 6.7 and 3.33.
+
 4. The electron configuration of sulfur (16) ends in
    a) $3s^23p^4$
    b) $3s^23d^4$
    c) $3s^23p^6$
    d) $2s^22p^4$
+
+> [!answer]- Check
+> **a) $3s^23p^4$.** $2 + 2 + 6 + 2 + 4 = 16$.
 
 5. In a PES graph, the peak farthest to the *left* (highest energy) comes from
    a) the valence electrons
@@ -685,11 +718,17 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
    c) the most numerous electrons
    d) electrons in the 3p
 
+> [!answer]- Check
+> **b) electrons in the 1s.** They're closest to the nucleus, with nothing in between.
+
 6. The *height* of a PES peak shows
    a) how many electrons are at that level
    b) the mass of the atom
    c) how far out they are
    d) how hard they are to remove
+
+> [!answer]- Check
+> **a) how many electrons are at that level.** $2p^6$ is three times as tall as $2s^2$.
 
 7. From left to right across a period, atoms get smaller because
    a) there are more protons, while the electrons go into the same shell
@@ -697,11 +736,17 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
    c) their electrons repel each other less
    d) they lose electrons
 
+> [!answer]- Check
+> **a) there are more protons, while the electrons go into the same shell.** A stronger pull, and no more shielding.
+
 8. Which has the highest *first* ionization energy?
    a) Na
    b) Ne
    c) K
    d) O
+
+> [!answer]- Check
+> **b) Ne.** A full second shell, held by 10 protons.
 
 9. An element's ionization energies are 578, 1817, 2745 and 11,577 kJ/mol. It has
    a) 1 valence electron
@@ -709,29 +754,23 @@ Try saying both in one breath before going on: *"Across: same shell, more proton
    c) 3 valence electrons
    d) 4 valence electrons
 
+> [!answer]- Check
+> **c) 3 valence electrons.** The big jump comes *after* the third.
+
 10. Which is biggest?
    a) Cl⁻
    b) Ca²⁺
    c) K⁺
    d) S²⁻
 
+> [!answer]- Check
+> **d) S²⁻.** All have 18 electrons, and sulfur has the fewest protons to hold them.
+
 ## Free response, 8 points
 
 (a) Write the full electron configuration of Mg and of Mg²⁺. (b) Explain why Mg has a higher first ionization energy than Na. (c) Explain why Mg's *third* ionization energy is much higher than its second. (d) A 4.86 g sample of magnesium reacts completely with chlorine. How many grams of MgCl₂ form? (Mg 24.3, Cl 35.5)
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **b) 2.00 mol.** Grams divided by grams per mole.
-> 2. **b) 35.5.** $0.75(35) + 0.25(37)$. Nearer to the common one.
-> 3. **c) CH₂O.** Moles in 100 g: 3.33, 6.7 and 3.33.
-> 4. **a) $3s^23p^4$.** $2 + 2 + 6 + 2 + 4 = 16$.
-> 5. **b) electrons in the 1s.** They're closest to the nucleus, with nothing in between.
-> 6. **a) how many electrons are at that level.** $2p^6$ is three times as tall as $2s^2$.
-> 7. **a) there are more protons, while the electrons go into the same shell.** A stronger pull, and no more shielding.
-> 8. **b) Ne.** A full second shell, held by 10 protons.
-> 9. **c) 3 valence electrons.** The big jump comes *after* the third.
-> 10. **d) S²⁻.** All have 18 electrons, and sulfur has the fewest protons to hold them.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $1s^22s^22p^63s^2$ **[1]** and $1s^22s^22p^6$ **[1]**
@@ -965,7 +1004,7 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** draw fifteen Lewis structures, counting the electrons before and after.
 === Unit 2 Bonding and Shape/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. Which bond is the most polar?
    a) H-F
@@ -973,11 +1012,17 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
    c) H-Cl
    d) C-H
 
+> [!answer]- Check
+> **a) H-F.** The biggest difference in electronegativity.
+
 2. Which has the highest melting point?
    a) MgO
    b) NaCl
    c) NaF
    d) KBr
+
+> [!answer]- Check
+> **a) MgO.** Charges of 2+ and 2−, and small ions.
 
 3. Metals conduct electricity as solids because
    a) they have ionic bonds
@@ -985,11 +1030,17 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
    c) their ions can move
    d) they have many protons
 
+> [!answer]- Check
+> **b) their valence electrons can move freely.** A sea of shared electrons.
+
 4. The shape of NH₃ is
    a) trigonal pyramidal
    b) trigonal planar
    c) tetrahedral
    d) bent
+
+> [!answer]- Check
+> **a) trigonal pyramidal.** Four electron groups, and one is a lone pair.
 
 5. Which molecule is *nonpolar*, though its bonds are polar?
    a) NH₃
@@ -997,11 +1048,17 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
    c) HCl
    d) H₂O
 
+> [!answer]- Check
+> **b) CO₂.** It's straight, so the two pulls cancel.
+
 6. The hybridization of carbon in C₂H₄ is
    a) $s$
    b) $sp^3$
    c) $sp^2$
    d) $sp$
+
+> [!answer]- Check
+> **c) $sp^2$.** Three groups around it.
 
 7. A double bond consists of
    a) two pi
@@ -1009,11 +1066,17 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
    c) one sigma and one pi
    d) one sigma and two pi
 
+> [!answer]- Check
+> **c) one sigma and one pi.** Every bond has exactly one sigma.
+
 8. Compared with a C-C single bond, a C≡C triple bond is
    a) shorter and stronger
    b) longer and weaker
    c) shorter and weaker
    d) longer and stronger
+
+> [!answer]- Check
+> **a) shorter and stronger.** More shared electrons pull the nuclei closer.
 
 9. The formal charge of the *central* N in N₂O, drawn as N≡N-O, is
    a) $-1$
@@ -1021,29 +1084,23 @@ Lone pairs count too. They're groups of electrons just as real as bonds, only th
    c) $+1$
    d) $+2$
 
+> [!answer]- Check
+> **c) $+1$.** $5 - 0 - 4$.
+
 10. An alloy in which small atoms sit in the *gaps* between bigger ones (such as steel) is
    a) not able to conduct
    b) softer
    c) ionic
    d) harder than the pure metal, because the layers can't slide as easily
 
+> [!answer]- Check
+> **d) harder than the pure metal, because the layers can't slide as easily.** The little atoms jam the layers.
+
 ## Free response, 8 points
 
 Consider SO₂ and SO₃. (a) Draw a Lewis structure for each, and give its shape. (b) One of them is polar. Which, and why? (c) The two S-O bonds in SO₂ have the same length. Explain. (d) Estimate the O-S-O angle in each, and explain the difference.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) H-F.** The biggest difference in electronegativity.
-> 2. **a) MgO.** Charges of 2+ and 2−, and small ions.
-> 3. **b) their valence electrons can move freely.** A sea of shared electrons.
-> 4. **a) trigonal pyramidal.** Four electron groups, and one is a lone pair.
-> 5. **b) CO₂.** It's straight, so the two pulls cancel.
-> 6. **c) $sp^2$.** Three groups around it.
-> 7. **c) one sigma and one pi.** Every bond has exactly one sigma.
-> 8. **a) shorter and stronger.** More shared electrons pull the nuclei closer.
-> 9. **c) $+1$.** $5 - 0 - 4$.
-> 10. **d) harder than the pure metal, because the layers can't slide as easily.** The little atoms jam the layers.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** SO₂: two electron groups to O and one lone pair on S **[1]**, **bent** **[1]**. SO₃: three to O, no lone pair **[1]**, **trigonal planar** **[1]**
@@ -1387,7 +1444,7 @@ Shine light through a colored solution. Each dissolved particle in its path has 
 
 **13 or 14:** go on. **10 to 12:** redo what you missed tomorrow. **Under 10:** this unit is about a fifth of the exam. Write one full "which boils higher, and why" answer every day this week.
 === Unit 3 Matter Between Molecules/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. Which has the highest boiling point?
    a) CH₃F
@@ -1395,11 +1452,17 @@ Shine light through a colored solution. Each dissolved particle in its path has 
    c) CH₃OH
    d) CH₄
 
+> [!answer]- Check
+> **c) CH₃OH.** Hydrogen bonds: H on an O.
+
 2. I₂ is a solid and F₂ is a gas at room temperature because I₂
    a) is polar
    b) has hydrogen bonds
    c) has stronger covalent bonds
    d) has more electrons, so stronger dispersion forces
+
+> [!answer]- Check
+> **d) has more electrons, so stronger dispersion forces.** A bigger, softer electron cloud.
 
 3. What breaks when water *boils*?
    a) The nuclei
@@ -1407,11 +1470,17 @@ Shine light through a colored solution. Each dissolved particle in its path has 
    c) The attractions between molecules
    d) Both
 
+> [!answer]- Check
+> **c) The attractions between molecules.** Steam is still H₂O.
+
 4. A gas at 2.0 atm in 3.0 L is let into 6.0 L at the same temperature. Its pressure is
    a) 0.50 atm
    b) 1.0 atm
    c) 2.0 atm
    d) 4.0 atm
+
+> [!answer]- Check
+> **b) 1.0 atm.** Twice the room, half the pressure.
 
 5. At the same temperature, which gas has the fastest molecules?
    a) H₂
@@ -1419,11 +1488,17 @@ Shine light through a colored solution. Each dissolved particle in its path has 
    c) N₂
    d) CO₂
 
+> [!answer]- Check
+> **a) H₂.** The same average energy, and the lightest.
+
 6. Real gases behave *least* like ideal ones at
    a) high pressure and high temperature
    b) high pressure and low temperature
    c) low pressure and low temperature
    d) low pressure and high temperature
+
+> [!answer]- Check
+> **b) high pressure and low temperature.** Crowded and slow: the attractions and the molecules' own size start to matter.
 
 7. A mixture has 2.0 mol He and 3.0 mol Ar at 10 atm. The partial pressure of He is
    a) 2.0 atm
@@ -1431,11 +1506,17 @@ Shine light through a colored solution. Each dissolved particle in its path has 
    c) 5.0 atm
    d) 6.0 atm
 
+> [!answer]- Check
+> **b) 4.0 atm.** $\frac{2.0}{5.0}(10)$.
+
 8. How many mL of 6.0 M HCl make 300 mL of 1.0 M?
    a) 18 mL
    b) 50 mL
    c) 100 mL
    d) 1800 mL
+
+> [!answer]- Check
+> **b) 50 mL.** $6.0V = 1.0(300)$.
 
 9. In paper chromatography with a *nonpolar* solvent, the spot that travels farthest is
    a) the most polar
@@ -1443,29 +1524,23 @@ Shine light through a colored solution. Each dissolved particle in its path has 
    c) the least polar
    d) the one with the most color
 
+> [!answer]- Check
+> **c) the least polar.** It prefers the solvent to the polar paper.
+
 10. A solution's absorbance is 0.60 at 0.30 M. At 0.20 M it's
    a) 0.20
    b) 0.40
    c) 0.60
    d) 0.90
 
+> [!answer]- Check
+> **b) 0.40.** $A$ is proportional to concentration.
+
 ## Free response, 8 points
 
 (a) A 0.350 g sample of a gas fills 0.280 L at 1.00 atm and 273 K. Find its molar mass. (b) It's either N₂ or CO. Why can't this measurement tell you which? (c) CO boils at 82 K and N₂ at 77 K. Explain. (d) Ethanol (C₂H₅OH) mixes with water, but hexane (C₆H₁₄) doesn't. Explain, using particles.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) CH₃OH.** Hydrogen bonds: H on an O.
-> 2. **d) has more electrons, so stronger dispersion forces.** A bigger, softer electron cloud.
-> 3. **c) The attractions between molecules.** Steam is still H₂O.
-> 4. **b) 1.0 atm.** Twice the room, half the pressure.
-> 5. **a) H₂.** The same average energy, and the lightest.
-> 6. **b) high pressure and low temperature.** Crowded and slow: the attractions and the molecules' own size start to matter.
-> 7. **b) 4.0 atm.** $\frac{2.0}{5.0}(10)$.
-> 8. **b) 50 mL.** $6.0V = 1.0(300)$.
-> 9. **c) the least polar.** It prefers the solvent to the polar paper.
-> 10. **b) 0.40.** $A$ is proportional to concentration.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $n = \frac{1.00(0.280)}{0.08206(273)} = 0.0125$ mol **[1]**, $\frac{0.350}{0.0125} =$ **28.0 g/mol** **[1]**
@@ -1721,7 +1796,7 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** write twenty net ionic equations. They turn up in every unit after this.
 === Unit 4 Reactions/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. The net ionic equation of AgNO₃ with NaCl is
    a) Na⁺ + NO₃⁻ → NaNO₃
@@ -1729,11 +1804,17 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
    c) Ag⁺ + NO₃⁻ → AgNO₃
    d) Ag⁺ + Cl⁻ → AgCl
 
+> [!answer]- Check
+> **d) Ag⁺ + Cl⁻ → AgCl.** The others only watch.
+
 2. Which is a *chemical* change?
    a) Ice melts
    b) A nail rusts
    c) Water boils
    d) Sugar dissolves
+
+> [!answer]- Check
+> **b) A nail rusts.** A new substance forms.
 
 3. 2H₂ + O₂ → 2H₂O. From 4.0 mol H₂ and 3.0 mol O₂, how much water can form?
    a) 3.0 mol
@@ -1741,11 +1822,17 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
    c) 6.0 mol
    d) 7.0 mol
 
+> [!answer]- Check
+> **b) 4.0 mol.** H₂ runs out. 1.0 mol O₂ is left over.
+
 4. 25.0 mL of HCl needs 20.0 mL of 0.500 M NaOH. The HCl is
    a) 0.250 M
    b) 0.400 M
    c) 0.500 M
    d) 0.625 M
+
+> [!answer]- Check
+> **b) 0.400 M.** 0.0100 mol in 0.0250 L.
 
 5. The oxidation number of Mn in KMnO₄ is
    a) $-1$
@@ -1753,11 +1840,17 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
    c) $+4$
    d) $+7$
 
+> [!answer]- Check
+> **d) $+7$.** $+1 + x + 4(-2) = 0$.
+
 6. In Zn + Cu²⁺ → Zn²⁺ + Cu, the zinc
    a) stays the same
    b) is reduced
    c) is oxidized
    d) gains electrons
+
+> [!answer]- Check
+> **c) is oxidized.** It loses two electrons.
 
 7. Which is a Brønsted-Lowry base?
    a) NH₄⁺
@@ -1765,11 +1858,17 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
    c) NH₃
    d) CH₄
 
+> [!answer]- Check
+> **c) NH₃.** It can take a proton.
+
 8. A reaction should give 20.0 g, and gives 15.0 g. The percent yield is
    a) 5.00%
    b) 25.0%
    c) 75.0%
    d) 133%
+
+> [!answer]- Check
+> **c) 75.0%.** Real over possible.
 
 9. When a weak acid is written in a net ionic equation, it's written
    a) whole, as HA
@@ -1777,29 +1876,23 @@ An acid-base reaction moves something else: a **proton**, $\mathrm{H^{+}}$. An $
    c) as A⁻ only
    d) not at all
 
+> [!answer]- Check
+> **a) whole, as HA.** Most of it stays together in water.
+
 10. In a titration the buret drips a little *past* the end point. The acid's concentration comes out
    a) too low
    b) right
    c) too high
    d) as zero
 
+> [!answer]- Check
+> **c) too high.** It looks as if more base was needed.
+
 ## Free response, 8 points
 
 0.650 g of zinc (65.4 g/mol) is dropped into 50.0 mL of 0.300 M HCl. (a) Write the net ionic equation. (b) Which reactant runs out? Show it. (c) What volume of H₂ forms at 1.00 atm and 298 K? (d) What's the concentration of Zn²⁺ at the end? (e) Which species is reduced?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **d) Ag⁺ + Cl⁻ → AgCl.** The others only watch.
-> 2. **b) A nail rusts.** A new substance forms.
-> 3. **b) 4.0 mol.** H₂ runs out. 1.0 mol O₂ is left over.
-> 4. **b) 0.400 M.** 0.0100 mol in 0.0250 L.
-> 5. **d) $+7$.** $+1 + x + 4(-2) = 0$.
-> 6. **c) is oxidized.** It loses two electrons.
-> 7. **c) NH₃.** It can take a proton.
-> 8. **c) 75.0%.** Real over possible.
-> 9. **a) whole, as HA.** Most of it stays together in water.
-> 10. **c) too high.** It looks as if more base was needed.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Zn(s) + 2H⁺(aq) → Zn²⁺(aq) + H₂(g) **[1]**
@@ -2047,7 +2140,7 @@ Add them up, cancel what's on both sides, and you get the overall equation.
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice reading three rate tables, always comparing two tries where only one thing changes.
 === Unit 5 Kinetics/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. [A] doubles, and the rate becomes 4 times as big. The order in A is
    a) 0
@@ -2055,11 +2148,17 @@ Add them up, cancel what's on both sides, and you get the overall equation.
    c) 2
    d) 4
 
+> [!answer]- Check
+> **c) 2.** $2^2 = 4$.
+
 2. Rate $= k[A][B]^2$. The units of $k$ (M, s) are
    a) M⁻² s⁻¹
    b) M s⁻¹
    c) s⁻¹
    d) M⁻¹ s⁻¹
+
+> [!answer]- Check
+> **a) M⁻² s⁻¹.** Third order in all.
 
 3. A graph of ln[A] against time is a straight line. The reaction is
    a) zero order
@@ -2067,11 +2166,17 @@ Add them up, cancel what's on both sides, and you get the overall equation.
    c) first order
    d) second order
 
+> [!answer]- Check
+> **c) first order.** Its slope is $-k$.
+
 4. A first-order reaction has $k = 0.0693$ s⁻¹. Its half-life is
    a) 0.0693 s
    b) 1.00 s
    c) 10.0 s
    d) 14.4 s
+
+> [!answer]- Check
+> **c) 10.0 s.** $\frac{0.693}{k}$.
 
 5. After three half-lives, what's left is
    a) 6.25%
@@ -2079,11 +2184,17 @@ Add them up, cancel what's on both sides, and you get the overall equation.
    c) 25%
    d) 33%
 
+> [!answer]- Check
+> **b) 12.5%.** $\frac{1}{8}$.
+
 6. A higher temperature speeds up a reaction mostly because
    a) more collisions have enough energy
    b) the activation energy gets smaller
    c) the reaction gives off more heat
    d) the molecules get bigger
+
+> [!answer]- Check
+> **a) more collisions have enough energy.** They collide a little more often as well, but that's the smaller effect.
 
 7. A catalyst
    a) makes $\Delta H$ more negative
@@ -2091,11 +2202,17 @@ Add them up, cancel what's on both sides, and you get the overall equation.
    c) offers another path with a lower activation energy
    d) moves the equilibrium toward products
 
+> [!answer]- Check
+> **c) offers another path with a lower activation energy.** It speeds up both directions.
+
 8. In a mechanism, an *intermediate* is
    a) used in one step and made again later
    b) made in one step and used up in a later one
    c) the slowest step
    d) the final product
+
+> [!answer]- Check
+> **b) made in one step and used up in a later one.** Something used up first and made again later is a *catalyst*.
 
 9. Step 1 (slow): NO₂ + NO₂ → NO₃ + NO. Step 2 (fast): NO₃ + CO → NO₂ + CO₂. The rate law is
    a) rate $= k[\text{NO}_2][\text{CO}]$
@@ -2103,29 +2220,23 @@ Add them up, cancel what's on both sides, and you get the overall equation.
    c) rate $= k[\text{NO}_3][\text{CO}]$
    d) rate $= k[\text{NO}_2]^2$
 
+> [!answer]- Check
+> **d) rate $= k[\text{NO}_2]^2$.** The slow step decides.
+
 10. Zinc powder reacts faster with acid than a lump of zinc because
    a) it has a lower activation energy
    b) it has more moles
    c) it's hotter
    d) more of it touches the acid
 
+> [!answer]- Check
+> **d) more of it touches the acid.** More surface, more collisions.
+
 ## Free response, 8 points
 
 For A + B → C, the starting rates are: trial 1, [A] = 0.10 and [B] = 0.10, rate 0.020 M/s. Trial 2, 0.20 and 0.10, 0.040. Trial 3, 0.20 and 0.30, 0.040. (a) Find the order in each. Show your reasoning. (b) Write the rate law, and find $k$ with units. (c) Is a one-step mechanism, A + B → C, possible? (d) In another experiment [A] starts at 0.80 M. How long until it's 0.10 M?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) 2.** $2^2 = 4$.
-> 2. **a) M⁻² s⁻¹.** Third order in all.
-> 3. **c) first order.** Its slope is $-k$.
-> 4. **c) 10.0 s.** $\frac{0.693}{k}$.
-> 5. **b) 12.5%.** $\frac{1}{8}$.
-> 6. **a) more collisions have enough energy.** They collide a little more often as well, but that's the smaller effect.
-> 7. **c) offers another path with a lower activation energy.** It speeds up both directions.
-> 8. **b) made in one step and used up in a later one.** Lowering the activation energy is what a catalyst does.
-> 9. **d) rate $= k[\text{NO}_2]^2$.** The slow step decides.
-> 10. **d) more of it touches the acid.** More surface, more collisions.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** 1 to 2: [A] doubles and so does the rate: **first** order in A **[1]** **[1]**. 2 to 3: [B] triples and nothing changes: **zero** order in B **[1]**
@@ -2315,7 +2426,7 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** say aloud ten times: "breaking costs, making pays". Then redo Notes 2.
 === Unit 6 Heat/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. An ice pack gets cold when salts dissolve in it. The dissolving is
    a) endothermic, $\Delta H > 0$
@@ -2323,11 +2434,17 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
    c) endothermic, $\Delta H < 0$
    d) exothermic, $\Delta H > 0$
 
+> [!answer]- Check
+> **a) endothermic, $\Delta H > 0$.** It takes heat *from* your skin.
+
 2. How much heat warms 100 g of water by 10 °C? ($c = 4.18$ J/g°C)
    a) 41.8 J
    b) 418 J
    c) 4180 J
    d) 41,800 J
+
+> [!answer]- Check
+> **c) 4180 J.** $mc\Delta T$.
 
 3. Breaking a chemical bond
    a) always takes energy
@@ -2335,11 +2452,17 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
    c) depends on the temperature
    d) always gives energy
 
+> [!answer]- Check
+> **a) always takes energy.** Energy comes from *forming* bonds.
+
 4. Bonds broken take 2000 kJ, and bonds formed give 2600 kJ. $\Delta H$ is
    a) $-4600$ kJ
    b) $-600$ kJ
    c) $+600$ kJ
    d) $+4600$ kJ
+
+> [!answer]- Check
+> **b) $-600$ kJ.** Broken minus formed.
 
 5. $\Delta H_f^\circ$ of O₂(g) is
    a) $-286$ kJ/mol
@@ -2347,11 +2470,17 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
    c) negative
    d) 0
 
+> [!answer]- Check
+> **d) 0.** It's an element in its normal form.
+
 6. A reaction is reversed. Its $\Delta H$
    a) doubles
    b) changes sign
    c) becomes zero
    d) stays the same
+
+> [!answer]- Check
+> **b) changes sign.** What it gave out, it now needs.
 
 7. While ice melts at 0 °C, the heat you add
    a) raises the temperature
@@ -2359,11 +2488,17 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
    c) breaks the O-H bonds
    d) pulls the molecules apart, and doesn't raise the temperature
 
+> [!answer]- Check
+> **d) pulls the molecules apart, and doesn't raise the temperature.** The flat part of the heating curve.
+
 8. Hot metal is dropped into cool water in a perfect cup. The heat the metal loses is
    a) more than the water gains
    b) equal to the *temperature change* of the water
    c) equal to the heat the water gains
    d) less than the water gains
+
+> [!answer]- Check
+> **c) equal to the heat the water gains.** Energy is kept. The temperature changes can be very different.
 
 9. The same heat goes into 50 g of iron and 50 g of water. The iron gets hotter because
    a) it's a better conductor
@@ -2371,29 +2506,23 @@ Climb a mountain by the steep path or the winding one, and you end up at the sam
    c) its specific heat is bigger
    d) it's denser
 
+> [!answer]- Check
+> **b) its specific heat is smaller.** It takes less energy for each degree.
+
 10. In a coffee-cup calorimeter, some heat escapes into the room. For an exothermic reaction, the size of $\Delta H$ comes out
    a) right
    b) too small
    c) too big
    d) positive
 
+> [!answer]- Check
+> **b) too small.** The water warmed up less than it should have.
+
 ## Free response, 8 points
 
 50.0 mL of 1.00 M HCl and 50.0 mL of 1.00 M NaOH are mixed in a cup. The temperature goes from 21.0 to 27.8 °C. (Total mass 100. g, $c = 4.18$ J/g°C) (a) Find the heat the solution takes in. (b) Find $\Delta H$ in kJ for each mole of water formed. (c) The real value is $-57$ kJ/mol. Find the percent error, and suggest one cause. (d) The same is done with 100. mL of each. Predict the temperature change, and explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) endothermic, $\Delta H > 0$.** It takes heat *from* your skin.
-> 2. **c) 4180 J.** $mc\Delta T$.
-> 3. **a) always takes energy.** Energy comes from *forming* bonds.
-> 4. **b) $-600$ kJ.** Broken minus formed.
-> 5. **d) 0.** It's an element in its normal form.
-> 6. **b) changes sign.** What it gave out, it now needs.
-> 7. **d) pulls the molecules apart, and doesn't raise the temperature.** The flat part of the heating curve.
-> 8. **c) equal to the heat the water gains.** Energy is kept. The temperature changes can be very different.
-> 9. **b) its specific heat is smaller.** It takes less energy for each degree.
-> 10. **b) too small.** The water warmed up less than it should have.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $100.(4.18)(6.8)$ **[1]** $=$ **2840 J** **[1]**
@@ -2636,7 +2765,7 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** for every change you see, write Q, compare it with K, then decide. Don't guess by "shifting".
 === Unit 7 Equilibrium/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. At equilibrium
    a) the forward and reverse rates are equal
@@ -2644,11 +2773,17 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
    c) both reactions have stopped
    d) the reactants are used up
 
+> [!answer]- Check
+> **a) the forward and reverse rates are equal.** It's still moving, both ways.
+
 2. $K$ is $5 \times 10^{-8}$. At equilibrium there's
    a) mostly product
    b) about half of each
    c) only product
    d) mostly reactant
+
+> [!answer]- Check
+> **d) mostly reactant.** Products over reactants is tiny.
 
 3. Which is left *out* of $K$?
    a) Dissolved ions
@@ -2656,11 +2791,17 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
    c) Products
    d) Solids and pure liquids
 
+> [!answer]- Check
+> **d) Solids and pure liquids.** Their concentration can't change.
+
 4. $Q > K$. The reaction
    a) is at equilibrium
    b) can't happen
    c) runs in reverse until they're equal
    d) runs forward
+
+> [!answer]- Check
+> **c) runs in reverse until they're equal.** Too much product.
 
 5. A reaction with $K = 4$ is reversed. The new $K$ is
    a) $-4$
@@ -2668,11 +2809,17 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
    c) 4
    d) 16
 
+> [!answer]- Check
+> **b) 0.25.** One over it.
+
 6. N₂ + 3H₂ ⇌ 2NH₃. The container is squeezed to half the volume. The equilibrium
    a) shifts toward NH₃
    b) doesn't move
    c) shifts toward N₂ and H₂
    d) $K$ gets bigger
+
+> [!answer]- Check
+> **a) shifts toward NH₃.** Four gas molecules become two.
 
 7. An *exothermic* reaction at equilibrium is heated.
    a) Nothing happens
@@ -2680,11 +2827,17 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
    c) It shifts toward products, and $K$ gets bigger
    d) It shifts, but $K$ stays the same
 
+> [!answer]- Check
+> **b) It shifts toward reactants, and $K$ gets smaller.** Only temperature changes $K$.
+
 8. A catalyst is added at equilibrium.
    a) It shifts toward products
    b) Nothing shifts
    c) It shifts toward reactants
    d) $K$ gets bigger
+
+> [!answer]- Check
+> **b) Nothing shifts.** Both directions speed up equally.
 
 9. The solubility of AgCl ($K_{sp} = 1.8 \times 10^{-10}$) in pure water is about
    a) $9.0 \times 10^{-11}$ M
@@ -2692,29 +2845,23 @@ Salt sits at the bottom of a full solution. Ions are still leaving the crystal a
    c) $3.6 \times 10^{-10}$ M
    d) $1.3 \times 10^{-5}$ M
 
+> [!answer]- Check
+> **d) $1.3 \times 10^{-5}$ M.** $s^2 = K_{sp}$.
+
 10. In 0.10 M NaCl, AgCl is
    a) completely soluble
    b) equally soluble
    c) more soluble
    d) much less soluble than in water
 
+> [!answer]- Check
+> **d) much less soluble than in water.** The common ion, Cl⁻, pushes it back.
+
 ## Free response, 8 points
 
 H₂(g) + I₂(g) ⇌ 2HI(g), with $K_c = 49$ at some temperature. 0.90 mol of H₂ and 0.90 mol of I₂ are put into a 1.0 L flask. (a) Write the expression for $K_c$. (b) Find all three concentrations at equilibrium. (c) 0.50 mol of HI is then added. Calculate $Q$, and say which way it shifts. (d) The volume is halved instead. Which way does it shift? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) the forward and reverse rates are equal.** It's still moving, both ways.
-> 2. **d) mostly reactant.** Products over reactants is tiny.
-> 3. **d) Solids and pure liquids.** Their concentration can't change.
-> 4. **c) runs in reverse until they're equal.** Too much product.
-> 5. **b) 0.25.** One over it.
-> 6. **a) shifts toward NH₃.** Four gas molecules become two.
-> 7. **b) It shifts toward reactants, and $K$ gets smaller.** Only temperature changes $K$.
-> 8. **b) Nothing shifts.** Both directions speed up equally.
-> 9. **d) $1.3 \times 10^{-5}$ M.** $s^2 = K_{sp}$.
-> 10. **d) much less soluble than in water.** The common ion, Cl⁻, pushes it back.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $\frac{[\text{HI}]^2}{[\text{H}_2][\text{I}_2]}$ **[1]**
@@ -2985,7 +3132,7 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
 
 **14 or 15:** go on. **10 to 13:** redo what you missed tomorrow. **Under 10:** draw one titration curve a day, and write what's in the flask at five points.
 === Unit 8 Acids and Bases/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. The pH of 0.010 M HNO₃ is
    a) 0.010
@@ -2993,11 +3140,17 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
    c) 2.00
    d) 12.00
 
+> [!answer]- Check
+> **c) 2.00.** A strong acid gives all of its H⁺.
+
 2. $[\text{OH}^-] = 1.0 \times 10^{-4}$ M. The pH is
    a) 4.00
    b) 7.00
    c) 10.00
    d) 14.00
+
+> [!answer]- Check
+> **c) 10.00.** pOH is 4.
 
 3. Which acid is the *weakest*?
    a) $K_a = 2 \times 10^{-5}$
@@ -3005,11 +3158,17 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
    c) $K_a = 7 \times 10^{-4}$
    d) $K_a = 6 \times 10^{-10}$
 
+> [!answer]- Check
+> **d) $K_a = 6 \times 10^{-10}$.** It lets go of the fewest protons.
+
 4. The conjugate base of a very weak acid is
    a) a very weak base
    b) an acid
    c) a rather strong base
    d) neutral
+
+> [!answer]- Check
+> **c) a rather strong base.** $K_a \times K_b = K_w$.
 
 5. A solution of NaF is
    a) slightly basic
@@ -3017,11 +3176,17 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
    c) neutral
    d) strongly acidic
 
+> [!answer]- Check
+> **a) slightly basic.** F⁻ takes some protons from water.
+
 6. Which pair makes a buffer?
    a) HNO₃ and KNO₃
    b) NaOH and NaCl
    c) NH₃ and NH₄Cl
    d) HCl and NaCl
+
+> [!answer]- Check
+> **c) NH₃ and NH₄Cl.** A *weak* base with its own partner.
 
 7. A buffer has equal amounts of HA and A⁻. Its pH is
    a) equal to $\text{p}K_a$
@@ -3029,11 +3194,17 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
    c) 7
    d) half of $\text{p}K_a$
 
+> [!answer]- Check
+> **a) equal to $\text{p}K_a$.** $\log1 = 0$.
+
 8. At the equivalence point of a *weak* acid with a strong base, the pH is
    a) above 7
    b) below 7
    c) 7
    d) equal to $\text{p}K_a$
+
+> [!answer]- Check
+> **a) above 7.** What's left is its conjugate base.
 
 9. At the *half*-equivalence point there
    a) $\text{pH} = \text{p}K_a$
@@ -3041,29 +3212,23 @@ Titrate 25.0 mL of 0.100 M acetic acid with 0.100 M NaOH. At every point ask: **
    c) pH $= 7$
    d) the acid is all gone
 
+> [!answer]- Check
+> **a) $\text{pH} = \text{p}K_a$.** Half has become A⁻.
+
 10. The best indicator for a titration has
    a) a $\text{p}K_a$ near that of the acid
    b) the darkest color
    c) a $\text{p}K_a$ near the pH of the equivalence point
    d) a $\text{p}K_a$ of 7
 
+> [!answer]- Check
+> **c) a $\text{p}K_a$ near the pH of the equivalence point.** So it changes color on the steep part.
+
 ## Free response, 8 points
 
 25.0 mL of 0.100 M acetic acid ($K_a = 1.8 \times 10^{-5}$) is titrated with 0.100 M NaOH. (a) Find the pH before any base is added. (b) Find the pH after 12.5 mL. (c) Find the pH at the equivalence point. (d) Explain, with an equation, how the mixture in (b) resists a little added acid.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) 2.00.** A strong acid gives all of its H⁺.
-> 2. **c) 10.00.** pOH is 4.
-> 3. **d) $K_a = 6 \times 10^{-10}$.** It lets go of the fewest protons.
-> 4. **c) a rather strong base.** $K_a \times K_b = K_w$.
-> 5. **a) slightly basic.** F⁻ takes some protons from water.
-> 6. **c) NH₃ and NH₄Cl.** A *weak* base with its own partner.
-> 7. **a) equal to $\text{p}K_a$.** $\log1 = 0$.
-> 8. **a) above 7.** What's left is its conjugate base.
-> 9. **a) $\text{pH} = \text{p}K_a$.** Half has become A⁻.
-> 10. **c) a $\text{p}K_a$ near the pH of the equivalence point.** So it changes color on the steep part.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $x^2 = 1.8 \times 10^{-6}$ **[1]**, $x = 1.34 \times 10^{-3}$, pH **2.87** **[1]**
@@ -3299,7 +3464,7 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
 
 **13 or 14:** you've finished the course. Take the mixed test in the exam house. **10 to 12:** redo what you missed tomorrow. **Under 10:** for every reaction in this unit, say three things: does it go, how far, how fast? They're three different questions.
 === Unit 9 Thermodynamics and Cells/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. In which change does entropy *rise*?
    a) Water evaporates
@@ -3307,11 +3472,17 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
    c) Water freezes
    d) Salt crystallizes
 
+> [!answer]- Check
+> **a) Water evaporates.** A gas can be arranged in far more ways.
+
 2. $\Delta H < 0$ and $\Delta S > 0$. The reaction is favorable
    a) only when it's cold
    b) only when it's hot
    c) at no temperature
    d) at every temperature
+
+> [!answer]- Check
+> **d) at every temperature.** Both terms help.
 
 3. $\Delta H = +60$ kJ and $\Delta S = +200$ J/K. It becomes favorable above
    a) 0.30 K
@@ -3319,11 +3490,17 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
    c) 300 K
    d) 600 K
 
+> [!answer]- Check
+> **c) 300 K.** $\frac{60000}{200}$. Watch the units.
+
 4. $K$ is much bigger than 1. So $\Delta G^\circ$ is
    a) positive
    b) bigger than 1
    c) negative
    d) zero
+
+> [!answer]- Check
+> **c) negative.** $-RT\ln K$.
 
 5. Diamond should turn into graphite ($\Delta G < 0$), but doesn't. Why?
    a) Its activation energy is very high
@@ -3331,11 +3508,17 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
    c) It's at equilibrium
    d) Its $\Delta G$ is really positive
 
+> [!answer]- Check
+> **a) Its activation energy is very high.** Favorable doesn't mean *fast*.
+
 6. In a galvanic cell, electrons flow through the wire
    a) through the salt bridge
    b) both ways
    c) from the anode to the cathode
    d) from the cathode to the anode
+
+> [!answer]- Check
+> **c) from the anode to the cathode.** Oxidation at the anode sets them free.
 
 7. Zn²⁺/Zn is $-0.76$ V and Cu²⁺/Cu is $+0.34$ V. The cell gives
    a) $-1.10$ V
@@ -3343,11 +3526,17 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
    c) 0.42 V
    d) 1.10 V
 
+> [!answer]- Check
+> **d) 1.10 V.** $0.34 - (-0.76)$.
+
 8. Without the salt bridge the cell stops because
    a) the electrons run out
    b) the voltage becomes negative
    c) charge would build up on both sides
    d) the metals dissolve
+
+> [!answer]- Check
+> **c) charge would build up on both sides.** Ions must move to keep both sides neutral.
 
 9. As a battery runs down, $Q$ grows and the voltage
    a) rises
@@ -3355,29 +3544,23 @@ Push electrons the "wrong" way with a power supply, and you force an unfavorable
    c) falls to 0 at equilibrium
    d) stays the same
 
+> [!answer]- Check
+> **c) falls to 0 at equilibrium.** Then $Q = K$.
+
 10. 2.00 A flows for 965 s through a solution of Ag⁺. How many moles of silver form?
    a) 0.0100 mol
    b) 0.0200 mol
    c) 0.0400 mol
    d) 1930 mol
 
+> [!answer]- Check
+> **b) 0.0200 mol.** 1930 C, divided by 96,500, with one electron each.
+
 ## Free response, 8 points
 
 A cell is made of Ag⁺/Ag ($+0.80$ V) and Ni²⁺/Ni ($-0.25$ V). (a) Write the overall reaction. (b) Find $E^\circ$. (c) Find $\Delta G^\circ$ in kJ. (d) What happens to the mass of each electrode? (e) [Ag⁺] is lowered. Does the voltage rise or fall? Explain. (f) Is $K$ bigger or smaller than 1?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) Water evaporates.** A gas can be arranged in far more ways.
-> 2. **d) at every temperature.** Both terms help.
-> 3. **c) 300 K.** $\frac{60000}{200}$. Watch the units.
-> 4. **c) negative.** $-RT\ln K$.
-> 5. **a) Its activation energy is very high.** Favorable doesn't mean *fast*.
-> 6. **c) from the anode to the cathode.** Oxidation at the anode sets them free.
-> 7. **d) 1.10 V.** $0.34 - (-0.76)$.
-> 8. **c) charge would build up on both sides.** Ions must move to keep both sides neutral.
-> 9. **c) falls to 0 at equilibrium.** Then $Q = K$.
-> 10. **b) 0.0200 mol.** 1930 C, divided by 96,500, with one electron each.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Ni + 2Ag⁺ → Ni²⁺ + 2Ag **[1]**

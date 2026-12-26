@@ -7,6 +7,8 @@ import remarkGfm from 'remark-gfm';
 import { remarkCallouts } from '@/lib/noteCallouts';
 import { remarkMath } from '@/lib/noteMath';
 import '@/lib/katex/katex.css';
+import '@/lib/choiceMarks.css';
+import { watchChoices } from '@/lib/choiceMarks';
 import { fitPage } from '@/lib/fitPage';
 import { remarkMarks } from '@/lib/noteMarks';
 import { safeUrl } from '@/lib/safeUrl';
@@ -114,6 +116,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
     });
     editorRef.current = editor;
     const fit = requestAnimationFrame(() => fitPage(root));
+    const unwatch = watchChoices(root);
     (root as HTMLDivElement & { __noteEditor?: NoteEditor }).__noteEditor = editor;
     if (live.current.canWrite) {
       root.focus({ preventScroll: true });
@@ -121,6 +124,7 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
     }
     return () => {
       cancelAnimationFrame(fit);
+      unwatch();
       editor.destroy();
       editorRef.current = null;
     };

@@ -193,11 +193,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
    c) stays the same
    d) becomes elastic
 
+> [!answer]- Check
+> **a) rises.** Fewer goods, the same number of buyers: they compete.
+
 2. A company opens with a very low price to win customers fast. This is
    a) skimming
    b) penetration pricing
    c) a loss leader
    d) cost-plus
+
+> [!answer]- Check
+> **b) penetration pricing.** A loss leader is *one product*, to bring people in for others.
 
 3. Rent is best described as
    a) a variable cost
@@ -205,11 +211,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
    c) a fixed cost
    d) equity
 
+> [!answer]- Check
+> **c) a fixed cost.** It's due whether you sell nothing or a thousand.
+
 4. Which is an example of public relations?
    a) A 20% coupon
    b) A television advert
    c) A salesperson's visit
    d) A news story on the shop's food drive
+
+> [!answer]- Check
+> **d) A news story on the shop's food drive.** Free, and told by someone else.
 
 5. Price $25, variable cost $15, fixed costs $2,000. The break-even point is
    a) 80 units
@@ -217,11 +229,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
    c) 200 units
    d) 50 units
 
+> [!answer]- Check
+> **c) 200 units.** 2,000 ÷ (25 − 15).
+
 6. Splitting a market by hobbies and values is
    a) demographic
    b) psychographic
    c) geographic
    d) behavioral
+
+> [!answer]- Check
+> **b) psychographic.** What's in their heads.
 
 7. An upset customer comes in. What should an employee do FIRST?
    a) Explain the store's policy
@@ -229,11 +247,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
    c) Listen
    d) Find the manager
 
+> [!answer]- Check
+> **c) Listen.** *First* is the job word.
+
 8. Which form of business protects its owners' personal property?
    a) Sole proprietorship
    b) Corporation
    c) General partnership
    d) None of them
+
+> [!answer]- Check
+> **b) Corporation.** It's legally separate from them.
 
 9. A bracelet costs $10 and sells for $25. The markup on cost is
    a) 60%
@@ -241,11 +265,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
    c) 250%
    d) 150%
 
+> [!answer]- Check
+> **d) 150%.** 15 ÷ 10. The *margin* is 15 ÷ 25 = 60%, which is why a) is there.
+
 10. You choose to study instead of working a shift. The pay you gave up is
     a) an opportunity cost
     b) a fixed cost
     c) a liability
     d) inflation
+
+> [!answer]- Check
+> **a) an opportunity cost.** The next best thing you gave up.
 
 11. The BEST feedback to a new employee is
     a) "Good job."
@@ -253,11 +283,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
     c) "You greeted each guest by name today. Next time, offer a drink too."
     d) "Watch how others do it."
 
+> [!answer]- Check
+> **c) "You greeted each guest by name today. Next time, offer a drink too.".** Exact, kind, and says what to do next.
+
 12. A shop shows a profit but can't pay its bills this week. The likely cause is
     a) poor cash flow
     b) too many assets
     c) low prices
     d) high demand
+
+> [!answer]- Check
+> **a) poor cash flow.** The money is earned but hasn't arrived.
 
 13. Which is a primary source of marketing information?
     a) A census table
@@ -265,11 +301,17 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
     c) A news article
     d) A trade magazine
 
+> [!answer]- Check
+> **b) Your own customer survey.** You gathered it yourself.
+
 14. A goal that is SMART is
     a) "Sell more."
     b) "Be the best shop in town."
     c) "Improve service soon."
     d) "Raise online orders by 10% by June 1."
+
+> [!answer]- Check
+> **d) "Raise online orders by 10% by June 1.".** A number and a date.
 
 15. A contract needs all of these EXCEPT
     a) an offer
@@ -277,22 +319,8 @@ Fifteen minutes. Then, for each miss, write the three things from [[Studying Sma
     c) a lawyer
     d) something of value on both sides
 
-> [!answer]- Answers and reasons
-> 1. **a.** Fewer goods, the same number of buyers: they compete.
-> 2. **b.** A loss leader is *one product*, to bring people in for others.
-> 3. **c.** It's due whether you sell nothing or a thousand.
-> 4. **d.** Free, and told by someone else.
-> 5. **c.** 2,000 ÷ (25 − 15).
-> 6. **b.** What's in their heads.
-> 7. **c.** *First* is the job word.
-> 8. **b.** It's legally separate from them.
-> 9. **d.** 15 ÷ 10. The *margin* is 15 ÷ 25 = 60%, which is why a) is there.
-> 10. **a.** The next best thing you gave up.
-> 11. **c.** Exact, kind, and says what to do next.
-> 12. **a.** The money is earned but hasn't arrived.
-> 13. **b.** You gathered it yourself.
-> 14. **d.** A number and a date.
-> 15. **c.** Useful, but not required.
+> [!answer]- Check
+> **c) a lawyer.** Useful, but not required.
 
 **13 or more:** you're ready for a full test. **9 to 12:** learn the terms you missed. **Under 9:** start with [[Words You Must Know]], ten a day.
 === Unit 3 Role-plays/The Ten Minutes of Prep

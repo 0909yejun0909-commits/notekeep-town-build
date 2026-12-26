@@ -280,7 +280,7 @@ Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
 **Try before you watch.** Pause as soon as the problem is on the screen. Draw it, name the law, and only then press play.
 === The Exam/Mixed Practice Test
-Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end.
+Twelve questions, 24 minutes. Use $g = 10$ m/s². Open each **Check** when you've done them all.
 
 1. A ball is thrown straight up. At the top
    a) $v = 10$ m/s down
@@ -288,11 +288,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
    c) $v = 0$ and $a = 0$
    d) $v$ is up and a is down
 
+> [!answer]- Check
+> **b) $v = 0$ and $a = 10$ m/s² down.**
+
 2. A car brakes from speed $v$ and stops in distance $d$. From $3v$, with the same brakes, it stops in
    a) $d\sqrt{3}$
    b) $3d$
    c) $9d$
    d) $6d$
+
+> [!answer]- Check
+> **c) $9d$.** $d$ depends on $v^{2}$.
 
 3. A ball rolls off a table at 4 m/s from a height of 1.25 m. It lands how far from the table?
    a) 2 m
@@ -300,11 +306,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
    c) 4 m
    d) 5 m
 
+> [!answer]- Check
+> **a) 2 m.** $1.25 = 5t^{2} \to0.5$ s. $4 \times0.5$.
+
 4. A 50 N box doesn't move while you push it with 15 N on a level floor $(\mu_{s} = 0.4)$. Friction is
    a) 15 N
    b) 20 N
    c) 0
    d) 5 N
+
+> [!answer]- Check
+> **a) 15 N.** Static friction matches the push. 20 N is only its limit.
 
 5. A 2 kg and a 3 kg block touch on a smooth floor. You push the 2 kg one with 10 N toward the other. The force between them is
    a) 6 N
@@ -312,11 +324,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
    c) 10 N
    d) 4 N
 
+> [!answer]- Check
+> **a) 6 N.** $a = \frac{10}{5} = 2$ m/s². The 3 kg block needs $3 \times2$.
+
 6. A satellite moves to an orbit with 4 times the radius. Its speed becomes
    a) 4 times
    b) 2 times
    c) $\frac{1}{4}$
    d) $\frac{1}{2}$
+
+> [!answer]- Check
+> **d) $\frac{1}{2}$.** $v = \sqrt{\frac{GM}{r}}$.
 
 7. A 1 kg block slides from rest down a smooth 0.8 m high ramp and squashes a spring with $k = 400$ N/m. The greatest squash is
    a) 0.04 m
@@ -324,11 +342,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
    c) 0.40 m
    d) 2.0 m
 
+> [!answer]- Check
+> **b) 0.20 m.** $mgh = 8$ J $= \frac{1}{2}(400)x^{2} \to x^{2} = 0.04$.
+
 8. A 3 kg cart at 4 m/s sticks to a 1 kg cart at rest. How much kinetic energy is lost?
    a) 12 J
    b) 18 J
    c) 6 J
    d) 0
+
+> [!answer]- Check
+> **c) 6 J.** Before: 24 J. $v = 3$ m/s. After: $\frac{1}{2}(4)(9) = 18$ J.
 
 9. A uniform 4 m board of weight 100 N rests on supports at its two ends. A 200 N child stands 1 m from the left end. The *left* support pushes with
    a) 100 N
@@ -336,11 +360,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
    c) 250 N
    d) 150 N
 
+> [!answer]- Check
+> **b) 200 N.** Around the right end: $F(4) = 100(2) + 200(3) = 800$.
+
 10. A hoop and a solid disk with the same mass and radius roll from rest down a ramp. At the bottom
     a) same speed, since the mass is the same
     b) the hoop is faster
     c) the hoop has more total energy
     d) the disk is faster
+
+> [!answer]- Check
+> **d) the disk is faster.** Less of its energy goes into spinning. Total energies are equal.
 
 11. A block on a spring has period $T$. Double the mass *and* double the amplitude. The new period is
     a) $2\sqrt{2}$ T
@@ -348,26 +378,17 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Answers and reasons at the end
     c) $2T$
     d) $\sqrt{2}$ T
 
+> [!answer]- Check
+> **d) $\sqrt{2}$ T.** Amplitude doesn't matter.
+
 12. A block floats with $\frac{3}{4}$ of its volume under water. Its density is
     a) 250 kg/m³
     b) 1000 kg/m³
     c) 750 kg/m³
     d) 1333 kg/m³
 
-## Answers
-
-1. **$b$.**
-2. **$c$.** $d$ depends on $v^{2}$.
-3. **a.** $1.25 = 5t^{2} \to0.5$ s. $4 \times0.5$.
-4. **a.** Static friction matches the push. 20 N is only its limit.
-5. **a.** $a = \frac{10}{5} = 2$ m/s². The 3 kg block needs $3 \times2$.
-6. **$d$.** $v = \sqrt{\frac{GM}{r}}$.
-7. **$b$.** $mgh = 8$ J $= \frac{1}{2}(400)x^{2} \to x^{2} = 0.04$.
-8. **$c$.** Before: 24 J. $v = 3$ m/s. After: $\frac{1}{2}(4)(9) = 18$ J.
-9. **$b$.** Around the right end: $F(4) = 100(2) + 200(3) = 800$.
-10. **$d$.** Less of its energy goes into spinning. Total energies are equal.
-11. **$d$.** Amplitude doesn't matter.
-12. **$c$.** $\frac{3}{4}$ of water's 1000.
+> [!answer]- Check
+> **c) 750 kg/m³.** $\frac{3}{4}$ of water's 1000.
 === The Exam/Picture Credits
 The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
 
@@ -683,7 +704,7 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** do the examples again with the answers covered.
 === Unit 1 Motion/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A runner goes 60 m east in 10 s, then 20 m west in 10 s. What's the average *velocity*?
    a) 8 m/s east
@@ -691,11 +712,17 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
    c) 2 m/s west
    d) 4 m/s east
 
+> [!answer]- Check
+> **b) 2 m/s east.** Displacement is 40 m east in 20 s. The 80 m of distance would give the average speed.
+
 2. A position graph is a straight line that slopes down. The object is
    a) moving backward and speeding up
    b) at rest
    c) moving backward at a steady speed
    d) slowing down
+
+> [!answer]- Check
+> **c) moving backward at a steady speed.** The slope is the velocity: negative, and the same everywhere.
 
 3. A ball is thrown straight up. Which is true at the very top?
    a) Its acceleration points up
@@ -703,11 +730,17 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
    c) Its velocity and acceleration are both zero
    d) Its acceleration is zero
 
+> [!answer]- Check
+> **b) Its velocity is zero and its acceleration is $g$ downward.** Gravity never stops. If the acceleration were zero too, the ball would hang there.
+
 4. A car goes from 10 to 30 m/s in 5.0 s, evenly. How far does it go?
    a) 50 m
    b) 75 m
    c) 100 m
    d) 150 m
+
+> [!answer]- Check
+> **c) 100 m.** Average speed 20 m/s for 5 s.
 
 5. A car stops in 25 m from 20 m/s. From 40 m/s, with the same brakes, it stops in
    a) 35 m
@@ -715,11 +748,17 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
    c) 75 m
    d) 100 m
 
+> [!answer]- Check
+> **d) 100 m.** The distance goes with $v^2$: twice the speed, four times the distance.
+
 6. A stone is dropped and falls for 3.0 s. How far does it fall during the *third* second?
    a) 15 m
    b) 25 m
    c) 30 m
    d) 45 m
+
+> [!answer]- Check
+> **b) 25 m.** It has fallen 20 m after 2 s and 45 m after 3 s.
 
 7. On a velocity graph, a line is below the axis and heading *away* from it. The object is
    a) moving backward and slowing down
@@ -727,11 +766,17 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
    c) moving forward and slowing down
    d) moving backward and speeding up
 
+> [!answer]- Check
+> **d) moving backward and speeding up.** Velocity and acceleration are both negative: same signs, so faster.
+
 8. Ball A is dropped. Ball B is thrown sideways from the same height at the same moment. Which lands first?
    a) They land together
    b) B
    c) It depends on their masses
    d) A
+
+> [!answer]- Check
+> **a) They land together.** Sideways motion doesn't change the fall.
 
 9. A ball is kicked from the ground with $v_x = 15$ m/s and $v_y = 20$ m/s. How far away does it land?
    a) 30 m
@@ -739,29 +784,23 @@ Every one of these goes the same way: **what do I know, what do I want, which eq
    c) 60 m
    d) 80 m
 
+> [!answer]- Check
+> **c) 60 m.** In the air for $\frac{2(20)}{10} = 4.0$ s, at 15 m/s sideways.
+
 10. A boat that does 4 m/s in still water points straight across a river flowing at 3 m/s. The river is 40 m wide. How long does the crossing take?
    a) 5.7 s
    b) 8.0 s
    c) 10 s
    d) 13 s
 
+> [!answer]- Check
+> **c) 10 s.** Only the 4 m/s goes *across*. The river carries it along, but can't slow it.
+
 ## Free response, 7 points
 
 A ball is thrown at 25 m/s from the edge of a 30 m roof, at an angle with $\sin\theta = 0.80$ and $\cos\theta = 0.60$ above the horizontal. (a) How high above the *ground* does it get? (b) When does it reach the ground? (c) How far from the building? (d) A second ball is thrown straight up from the same place at 20 m/s, at the same moment. Which lands first? Explain without a calculation.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **b) 2 m/s east** Displacement is 40 m east in 20 s. The 80 m of distance would give the average speed.
-> 2. **c) moving backward at a steady speed** The slope is the velocity: negative, and the same everywhere.
-> 3. **b) Its velocity is zero and its acceleration is $g$ downward** Gravity never stops. If the acceleration were zero too, the ball would hang there.
-> 4. **c) 100 m** Average speed 20 m/s for 5 s.
-> 5. **d) 100 m** The distance goes with $v^2$: twice the speed, four times the distance.
-> 6. **b) 25 m** It has fallen 20 m after 2 s and 45 m after 3 s.
-> 7. **d) moving backward and speeding up** Velocity and acceleration are both negative: same signs, so faster.
-> 8. **a) They land together** Sideways motion doesn't change the fall.
-> 9. **c) 60 m** In the air for $\frac{2(20)}{10} = 4.0$ s, at 15 m/s sideways.
-> 10. **c) 10 s** Only the 4 m/s goes *across*. The river carries it along, but can't slow it.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $v_{0y} = 20$ **[1]**. $h = \frac{20^2}{20} = 20$ m above the roof, so **50 m** **[1]**
@@ -1107,7 +1146,7 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** draw ten free-body diagrams and nothing else.
 === Unit 2 Forces/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A hockey puck slides on ice without friction. Which forces act on it?
    a) Gravity, the normal force and the force of motion
@@ -1115,11 +1154,17 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
    c) Gravity and the normal force
    d) Only the force of motion
 
+> [!answer]- Check
+> **c) Gravity and the normal force.** Nothing is needed to *keep* it moving. There's no such thing as a "force of motion".
+
 2. A 5.0 kg box is pulled with 30 N, and friction is 10 N. Its acceleration is
    a) 2.0 m/s²
    b) 4.0 m/s²
    c) 6.0 m/s²
    d) 8.0 m/s²
+
+> [!answer]- Check
+> **b) 4.0 m/s².** Net force 20 N, divided by 5.0 kg.
 
 3. A truck pulls a trailer and they speed up. Compare the truck's pull on the trailer with the trailer's pull on the truck.
    a) It depends on the road
@@ -1127,11 +1172,17 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
    c) The trailer's pull is bigger
    d) They're equal
 
+> [!answer]- Check
+> **d) They're equal.** Third law, always. The truck speeds up because the *road* pushes it harder than the trailer holds it back.
+
 4. A 60 kg person in an elevator that's going *down* and slowing at 2.0 m/s². The scale reads
    a) 120 N
    b) 480 N
    c) 600 N
    d) 720 N
+
+> [!answer]- Check
+> **d) 720 N.** Going down and slowing means the acceleration is *up*: $N = 60(10 + 2.0)$.
 
 5. A 10 kg box rests on the floor $(\mu_s = 0.50)$. You push with 30 N. The friction is
    a) 30 N
@@ -1139,11 +1190,17 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
    c) 50 N
    d) 0
 
+> [!answer]- Check
+> **a) 30 N.** It isn't moving, so friction matches the push. 50 N is only the most it could be.
+
 6. A block slides down a ramp at a *steady* speed. If the ramp makes an angle $\theta$, then $\mu_k$ is
    a) $\tan\theta$
    b) $\sin\theta$
    c) $\frac{1}{\tan\theta}$
    d) $\cos\theta$
+
+> [!answer]- Check
+> **a) $\tan\theta$.** $mg\sin\theta = \mu mg\cos\theta$.
 
 7. Blocks of 2 kg and 6 kg hang on either side of a light pulley. Their acceleration is
    a) 2.5 m/s²
@@ -1151,11 +1208,17 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
    c) 6.7 m/s²
    d) 10 m/s²
 
+> [!answer]- Check
+> **b) 5.0 m/s².** The difference in weight, 40 N, moves *both* masses, 8 kg.
+
 8. A car turns on a flat road at a steady speed. Which force turns it?
    a) Centrifugal force, outward
    b) Static friction, toward the center
    c) Kinetic friction, backward
    d) The engine's force, forward
+
+> [!answer]- Check
+> **b) Static friction, toward the center.** The tires don't slide on the road, so it's static.
 
 9. A car goes around a curve twice as fast. The force needed toward the center is
    a) 2 times as big
@@ -1163,29 +1226,23 @@ The recipe never changes: **1.** dot and arrows **2.** choose axes, with one alo
    c) the same
    d) 4 times as big
 
+> [!answer]- Check
+> **d) 4 times as big.** It goes with $v^2$.
+
 10. A satellite moves to an orbit with 3 times the radius. Gravity on it becomes
    a) $\frac{1}{3}$ as strong
    b) $\frac{1}{9}$ as strong
    c) 9 times as strong
    d) 3 times as strong
 
+> [!answer]- Check
+> **b) $\frac{1}{9}$ as strong.** $\frac{1}{r^2}$, with $r$ from the planet's center.
+
 ## Free response, 8 points
 
 A 3.0 kg block sits on a rough table $(\mu_k = 0.20)$, tied over a light pulley to a hanging 2.0 kg block. They're let go. (a) Draw a free-body diagram for each. (b) Derive the acceleration in symbols: $m$ on the table, $M$ hanging. (c) Put in the numbers, and find the tension. (d) Is the tension bigger than, smaller than or equal to the hanging block's weight? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) Gravity and the normal force** Nothing is needed to *keep* it moving. There's no such thing as a "force of motion".
-> 2. **b) 4.0 m/s²** Net force 20 N, divided by 5.0 kg.
-> 3. **d) They're equal** Third law, always. The truck speeds up because the *road* pushes it harder than the trailer holds it back.
-> 4. **d) 720 N** Going down and slowing means the acceleration is *up*: $N = 60(10 + 2.0)$.
-> 5. **a) 30 N** It isn't moving, so friction matches the push. 50 N is only the most it could be.
-> 6. **a) $\tan\theta$** $mg\sin\theta = \mu mg\cos\theta$.
-> 7. **b) 5.0 m/s²** The difference in weight, 40 N, moves *both* masses, 8 kg.
-> 8. **b) Static friction, toward the center** The tires don't slide on the road, so it's static.
-> 9. **d) 4 times as big** It goes with $v^2$.
-> 10. **b) $\frac{1}{9}$ as strong** $\frac{1}{r^2}$, with $r$ from the planet's center.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** On the table: $mg$ down, $N$ up, $T$ toward the pulley, friction away from it **[1]**. Hanging: $T$ up, $Mg$ down, with the longer arrow down **[1]**
@@ -1426,7 +1483,7 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** draw the bar chart *first* for every problem. It writes the equation for you.
 === Unit 3 Energy/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. You carry a 50 N bag 10 m across a level floor at a steady speed. The work you do on it is
    a) 0
@@ -1434,11 +1491,17 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
    c) 500 J
    d) 5 J
 
+> [!answer]- Check
+> **a) 0.** Your force is up, and the motion is sideways.
+
 2. A car's speed triples. Its kinetic energy becomes
    a) $\sqrt{3}$ times as big
    b) 9 times as big
    c) 6 times as big
    d) 3 times as big
+
+> [!answer]- Check
+> **b) 9 times as big.** $v^2$.
 
 3. A 2.0 kg ball falls 5.0 m without air resistance. Its speed is
    a) 5.0 m/s
@@ -1446,11 +1509,17 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
    c) 14 m/s
    d) 50 m/s
 
+> [!answer]- Check
+> **b) 10 m/s.** $v = \sqrt{2gh} = \sqrt{100}$. The mass cancels.
+
 4. Two children slide down smooth slides of the same height, one steep and one gentle. At the bottom they have
    a) the gentle one is faster
    b) the steep one is faster
    c) it depends on their masses
    d) the same speed
+
+> [!answer]- Check
+> **d) the same speed.** Only the height counts. The steep one arrives *sooner*, not faster.
 
 5. A spring is pressed in twice as far. The energy stored is
    a) 8 times as much
@@ -1458,11 +1527,17 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
    c) 2 times as much
    d) the same
 
+> [!answer]- Check
+> **b) 4 times as much.** $\frac{1}{2}kx^2$.
+
 6. A 4.0 kg box moving at 5.0 m/s slides to a stop over 10 m. The friction force is
    a) 5.0 N
    b) 10 N
    c) 20 N
    d) 50 N
+
+> [!answer]- Check
+> **a) 5.0 N.** It loses $\frac{1}{2}(4.0)(25) = 50$ J in 10 m.
 
 7. A roller coaster starts from rest at 45 m. Without friction, how high is it when it moves at 20 m/s?
    a) 5 m
@@ -1470,11 +1545,17 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
    c) 25 m
    d) 35 m
 
+> [!answer]- Check
+> **c) 25 m.** $\frac{v^2}{2g} = 20$ m of height has turned into speed.
+
 8. A motor lifts 200 kg by 6.0 m in 10 s. Its power is
    a) 120 W
    b) 1200 W
    c) 2000 W
    d) 12,000 W
+
+> [!answer]- Check
+> **b) 1200 W.** $\frac{2000(6.0)}{10}$.
 
 9. The area under a force-position graph is
    a) the work done
@@ -1482,29 +1563,23 @@ First ask: **does the problem care about time?** If it only asks for speeds, hei
    c) the potential energy at the end
    d) the power
 
+> [!answer]- Check
+> **a) the work done.** Force times distance. Force times *time* would be impulse.
+
 10. A block slides down a ramp with friction. For the block, the ramp and the Earth together, the *mechanical* energy
    a) stays the same
    b) increases
    c) becomes zero
    d) decreases
 
+> [!answer]- Check
+> **d) decreases.** Some turns into thermal energy. The *total* energy stays.
+
 ## Free response, 7 points
 
 A 0.50 kg block is pressed 0.20 m against a spring with $k = 400$ N/m and let go. It crosses a smooth floor, then a rough patch 2.0 m long with $\mu_k = 0.40$, then goes up a smooth ramp. (a) Find its speed as it leaves the spring. (b) How high up the ramp does it go? (c) The spring is pressed in twice as far. A student says, "it'll go twice as high". Is that right? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) 0** Your force is up, and the motion is sideways.
-> 2. **b) 9 times as big** $v^2$.
-> 3. **b) 10 m/s** $v = \sqrt{2gh} = \sqrt{100}$. The mass cancels.
-> 4. **d) the same speed** Only the height counts. The steep one arrives *sooner*, not faster.
-> 5. **b) 4 times as much** $\frac{1}{2}kx^2$.
-> 6. **a) 5.0 N** It loses $\frac{1}{2}(4.0)(25) = 50$ J in 10 m.
-> 7. **c) 25 m** $\frac{v^2}{2g} = 20$ m of height has turned into speed.
-> 8. **b) 1200 W** $\frac{2000(6.0)}{10}$.
-> 9. **a) the work done** Force times distance. Force times *time* would be impulse.
-> 10. **d) decreases** Some turns into thermal energy. The *total* energy stays.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $\frac{1}{2}(400)(0.20)^2 = 8.0$ J **[1]** $= \frac{1}{2}(0.50)v^2$, so **5.7 m/s** **[1]**
@@ -1747,7 +1822,7 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** always write a + direction first, and give every velocity its sign.
 === Unit 4 Momentum/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. Which has the most momentum?
    a) A 70 kg runner at 8 m/s
@@ -1755,11 +1830,17 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
    c) A 0.010 kg bullet at 400 m/s
    d) A 1000 kg car at 5 m/s
 
+> [!answer]- Check
+> **d) A 1000 kg car at 5 m/s.** 5000 kg·m/s, against 4, 560 and 0.
+
 2. A 0.20 kg ball hits a wall at 10 m/s and bounces back at 8 m/s. The size of its change of momentum is
    a) 0.40 N·s
    b) 1.6 N·s
    c) 2.0 N·s
    d) 3.6 N·s
+
+> [!answer]- Check
+> **d) 3.6 N·s.** The directions are opposite, so the change of velocity is 18 m/s.
 
 3. An egg dropped on a pillow doesn't break, but on the floor it does. On the pillow
    a) the same impulse takes longer, so the force is smaller
@@ -1767,11 +1848,17 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
    c) the impulse is smaller
    d) the change of momentum is smaller
 
+> [!answer]- Check
+> **a) the same impulse takes longer, so the force is smaller.** $\Delta p$ is the same both times. Only the time differs.
+
 4. In which collision is kinetic energy kept?
    a) Only when they stick together
    b) Only when one starts at rest
    c) Only in an elastic one
    d) In every collision
+
+> [!answer]- Check
+> **c) Only in an elastic one.** Momentum is kept in all of them.
 
 5. A 3.0 kg cart at 4.0 m/s hits a 1.0 kg cart at rest, and they stick. Their speed is
    a) 1.0 m/s
@@ -1779,11 +1866,17 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
    c) 3.0 m/s
    d) 4.0 m/s
 
+> [!answer]- Check
+> **c) 3.0 m/s.** $12 = 4.0v$.
+
 6. How much kinetic energy is lost there?
    a) 24 J
    b) 6.0 J
    c) 0
    d) 18 J
+
+> [!answer]- Check
+> **b) 6.0 J.** 24 J before and $\frac{1}{2}(4.0)(9.0) = 18$ J after.
 
 7. A 60 kg and a 40 kg skater push apart from rest. The 40 kg one moves at 3.0 m/s. The other moves at
    a) 1.2 m/s
@@ -1791,11 +1884,17 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
    c) 3.0 m/s
    d) 4.5 m/s
 
+> [!answer]- Check
+> **b) 2.0 m/s.** The momenta must be equal: $40(3.0) = 60v$.
+
 8. A shell flying through the air explodes. Its pieces' center of mass
    a) keeps following the same path
    b) stops
    c) moves in the direction of the biggest piece
    d) falls straight down
+
+> [!answer]- Check
+> **a) keeps following the same path.** Only gravity acts from outside. The explosion's forces are inside.
 
 9. Which *must* be true for a system's momentum to stay the same?
    a) The net outside force is zero
@@ -1803,29 +1902,23 @@ Two questions decide everything: **is there a net outside force?** (No: momentum
    c) All the masses are equal
    d) There's no friction inside the system
 
+> [!answer]- Check
+> **a) The net outside force is zero.** Inside forces come in pairs that cancel.
+
 10. Two carts of the same mass move toward each other at the same speed and stick. Afterward
    a) the energy is unchanged
    b) they're at rest
    c) they move at half the speed
    d) they move at the same speed
 
+> [!answer]- Check
+> **b) they're at rest.** The total momentum was zero.
+
 ## Free response, 7 points
 
 Cart A (2.0 kg) moves at 6.0 m/s toward cart B (4.0 kg), which is at rest on a smooth track. Afterward A moves *backward* at 2.0 m/s. (a) Find B's velocity. (b) Is the collision elastic? Show it. (c) It lasted 0.050 s. Find the average force on B. (d) How does the force on A compare with the force on B? And their *changes of velocity*?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **d) A 1000 kg car at 5 m/s** 5000 kg·m/s, against 4, 560 and 0.
-> 2. **d) 3.6 N·s** The directions are opposite, so the change of velocity is 18 m/s.
-> 3. **a) the same impulse takes longer, so the force is smaller** $\Delta p$ is the same both times. Only the time differs.
-> 4. **c) Only in an elastic one** Momentum is kept in all of them.
-> 5. **c) 3.0 m/s** $12 = 4.0v$.
-> 6. **b) 6.0 J** 24 J before and $\frac{1}{2}(4.0)(9.0) = 18$ J after.
-> 7. **b) 2.0 m/s** The momenta must be equal: $40(3.0) = 60v$.
-> 8. **a) keeps following the same path** Only gravity acts from outside. The explosion's forces are inside.
-> 9. **a) The net outside force is zero** Inside forces come in pairs that cancel.
-> 10. **b) they're at rest** The total momentum was zero.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $2.0(6.0) = 2.0(-2.0) + 4.0v$ **[1]** $\to$ **4.0 m/s forward** **[1]**
@@ -2079,7 +2172,7 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** for every problem, mark the axis first, then draw each arm.
 === Unit 5 Torque/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A wheel turns at 20 rad/s. A point 0.30 m from the center moves at
    a) 0.60 m/s
@@ -2087,11 +2180,17 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
    c) 20 m/s
    d) 67 m/s
 
+> [!answer]- Check
+> **b) 6.0 m/s.** $v = r\omega$.
+
 2. Two children sit on a merry-go-round, one twice as far out. Compare them.
    a) The same $v$
    b) The same $\omega$, and the outer one has twice the $v$
    c) The inner one has twice the $v$
    d) The outer one has twice the $\omega$
+
+> [!answer]- Check
+> **b) The same $\omega$, and the outer one has twice the $v$.** They turn together, but the outer one travels a bigger circle.
 
 3. A wheel speeds up from rest at 2.0 rad/s² for 5.0 s. Through what angle does it turn?
    a) 10 rad
@@ -2099,11 +2198,17 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
    c) 25 rad
    d) 50 rad
 
+> [!answer]- Check
+> **c) 25 rad.** $\frac{1}{2}(2.0)(25)$.
+
 4. The same force acts on a door. Where does it make the biggest torque?
    a) At the hinge, at a right angle
    b) In the middle, at a right angle
    c) At the edge, at a right angle
    d) At the edge, pointing at the hinge
+
+> [!answer]- Check
+> **c) At the edge, at a right angle.** Far out *and* square on.
 
 5. A 30 kg child sits 2.0 m from the middle of a seesaw. Where must a 40 kg child sit?
    a) 2.7 m
@@ -2111,11 +2216,17 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
    c) 1.0 m
    d) 2.0 m
 
+> [!answer]- Check
+> **b) 1.5 m from the middle.** $30(2.0) = 40x$.
+
 6. Which has the biggest rotational inertia, for the same mass and radius?
    a) A solid ball
    b) A hoop
    c) A solid disk
    d) They're all equal
+
+> [!answer]- Check
+> **b) A hoop.** All of its mass is at the edge.
 
 7. A net torque of 12 N·m acts on a wheel with $I = 4.0$ kg·m². Its angular acceleration is
    a) 0.33 rad/s²
@@ -2123,11 +2234,17 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
    c) 8.0 rad/s²
    d) 48 rad/s²
 
+> [!answer]- Check
+> **b) 3.0 rad/s².** $\alpha = \frac{\tau}{I}$.
+
 8. An object is balanced and at rest. Which must be zero?
    a) Both the net force and the net torque
    b) All the forces on it
    c) Only the net torque
    d) Only the net force
+
+> [!answer]- Check
+> **a) Both the net force and the net torque.** Otherwise it would start to move, or to turn.
 
 9. You add a 2.0 kg lump 0.50 m from the axis of a wheel. $I$ grows by
    a) 0.25 kg·m²
@@ -2135,29 +2252,23 @@ For anything that turns, first mark the **pivot**. Then for each force ask: *how
    c) 1.0 kg·m²
    d) 2.0 kg·m²
 
+> [!answer]- Check
+> **b) 0.50 kg·m².** $mr^2 = 2.0(0.25)$.
+
 10. A bucket hangs from a string around a heavy wheel, and falls. The tension is
    a) equal to the bucket's weight
    b) less than the bucket's weight
    c) zero
    d) more than the bucket's weight
 
+> [!answer]- Check
+> **b) less than the bucket's weight.** The bucket speeds up downward, so its weight must win.
+
 ## Free response, 7 points
 
 A uniform beam, 6.0 m long and 200 N, rests on supports at its left end and 4.0 m from the left end. (a) Find the force of each support. (b) A 100 N child walks toward the free right end. How far from the left end can the child go before the beam tips? (c) Which support's force becomes zero then? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **b) 6.0 m/s** $v = r\omega$.
-> 2. **b) The same $\omega$, and the outer one has twice the $v$** They turn together, but the outer one travels a bigger circle.
-> 3. **c) 25 rad** $\frac{1}{2}(2.0)(25)$.
-> 4. **c) At the edge, at a right angle** Far out *and* square on.
-> 5. **b) 1.5 m from the middle** $30(2.0) = 40x$.
-> 6. **b) A hoop** All of its mass is at the edge.
-> 7. **b) 3.0 rad/s²** $\alpha = \frac{\tau}{I}$.
-> 8. **a) Both the net force and the net torque** Otherwise it would start to move, or to turn.
-> 9. **b) 0.50 kg·m²** $mr^2 = 2.0(0.25)$.
-> 10. **b) less than the bucket's weight** The bucket speeds up downward, so its weight must win.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Around the left end: $F_R(4.0) = 200(3.0)$ **[1]** $\to$ **150 N** **[1]**, so the left one gives **50 N** **[1]**
@@ -2367,7 +2478,7 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** for each question ask "is there an outside torque?" If not, $I\omega$ is the same before and after.
 === Unit 6 Rotating Energy and Momentum/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A ball rolls without slipping. Its total kinetic energy is
    a) $mv^2 - I\omega^2$
@@ -2375,11 +2486,17 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
    c) $\frac{1}{2}I\omega^2$ only
    d) $\frac{1}{2}mv^2$ only
 
+> [!answer]- Check
+> **b) $\frac{1}{2}mv^2 + \frac{1}{2}I\omega^2$.** It moves *and* spins.
+
 2. A hoop and a solid ball roll from rest down the same hill. Which reaches the bottom first?
    a) The hoop
    b) The ball
    c) They tie
    d) The heavier one
+
+> [!answer]- Check
+> **b) The ball.** Less of its energy goes into spinning. Mass doesn't matter.
 
 3. A skater pulls in both arms, and $I$ becomes a third. The spin becomes
    a) 9 times as fast
@@ -2387,11 +2504,17 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
    c) the same
    d) $\frac{1}{3}$ as fast
 
+> [!answer]- Check
+> **b) 3 times as fast.** $I\omega$ stays the same.
+
 4. And the skater's kinetic energy becomes
    a) 3 times as big
    b) $\frac{1}{3}$ as big
    c) the same
    d) 9 times as big
+
+> [!answer]- Check
+> **a) 3 times as big.** $\frac{1}{2}(I\omega)\omega$, and only $\omega$ grew. The muscles did the work.
 
 5. A wheel with $I = 0.50$ kg·m² at 8.0 rad/s has angular momentum
    a) 2.0 kg·m²/s
@@ -2399,11 +2522,17 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
    c) 16 kg·m²/s
    d) 32 kg·m²/s
 
+> [!answer]- Check
+> **b) 4.0 kg·m²/s.** $I\omega$.
+
 6. A torque of 6.0 N·m acts for 2.0 s on a wheel at rest with $I = 3.0$ kg·m². Then $\omega$ is
    a) 1.0 rad/s
    b) 4.0 rad/s
    c) 12 rad/s
    d) 36 rad/s
+
+> [!answer]- Check
+> **b) 4.0 rad/s.** $\tau\Delta t = 12 = I\omega$.
 
 7. A planet in an oval orbit is fastest
    a) when it's farthest from the Sun
@@ -2411,11 +2540,17 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
    c) nowhere, its speed is steady
    d) when it's closest to the Sun
 
+> [!answer]- Check
+> **d) when it's closest to the Sun.** $rv$ stays the same there, since gravity has no torque about the Sun.
+
 8. A ball rolls *without slipping* down a ramp. Static friction
    a) does no work, but makes it spin
    b) points down the ramp
    c) takes away mechanical energy
    d) is zero
+
+> [!answer]- Check
+> **a) does no work, but makes it spin.** The point that touches isn't sliding.
 
 9. Clay is dropped straight down onto a turning platform, and sticks. The platform
    a) speeds up
@@ -2423,29 +2558,23 @@ Rolling things have **two** kinds of motion energy. Spinning things with no outs
    c) slows down
    d) keeps its speed
 
+> [!answer]- Check
+> **c) slows down.** $I$ grows, so $\omega$ shrinks.
+
 10. In that case, the kinetic energy of the system
    a) stays the same
    b) decreases
    c) becomes zero
    d) increases
 
+> [!answer]- Check
+> **b) decreases.** It's a sticky collision, only turning.
+
 ## Free response, 7 points
 
 A solid ball $(I = \frac{2}{5}MR^2)$ and a small block both start from rest at the top of a ramp of height $H$. The ball rolls without slipping, and the block slides without friction. (a) Derive the ball's speed at the bottom in terms of $g$ and $H$. (b) Which is faster at the bottom? Explain without equations. (c) Both then go up a perfectly smooth hill. Which goes higher? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **b) $\frac{1}{2}mv^2 + \frac{1}{2}I\omega^2$** It moves *and* spins.
-> 2. **b) The ball** Less of its energy goes into spinning. Mass doesn't matter.
-> 3. **b) 3 times as fast** $I\omega$ stays the same.
-> 4. **a) 3 times as big** $\frac{1}{2}(I\omega)\omega$, and only $\omega$ grew. The muscles did the work.
-> 5. **b) 4.0 kg·m²/s** $I\omega$.
-> 6. **b) 4.0 rad/s** $\tau\Delta t = 12 = I\omega$.
-> 7. **d) when it's closest to the Sun** $rv$ stays the same there, since gravity has no torque about the Sun.
-> 8. **a) does no work, but makes it spin** The point that touches isn't sliding.
-> 9. **c) slows down** $I$ grows, so $\omega$ shrinks.
-> 10. **b) decreases** It's a sticky collision, only turning.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $MgH = \frac{1}{2}Mv^2 + \frac{1}{2}I\omega^2$ **[1]**, with $\omega = \frac{v}{R}$ **[1]**: $v = \sqrt{\frac{10gH}{7}}$ **[1]**
@@ -2674,7 +2803,7 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
 
 **9 or 10:** go on. **6 to 8:** redo what you missed tomorrow. **Under 6:** fill in the middle-and-ends table from memory until it's automatic.
 === Unit 7 Oscillations/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A mass on a spring moves back and forth. Where is its *acceleration* greatest?
    a) It's the same everywhere
@@ -2682,11 +2811,17 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
    c) At the ends
    d) Halfway between
 
+> [!answer]- Check
+> **c) At the ends.** The spring pulls hardest where it's stretched the most.
+
 2. The mass is made 4 times as big. The period becomes
    a) 4 times as long
    b) 2 times as long
    c) half as long
    d) the same
+
+> [!answer]- Check
+> **b) 2 times as long.** $\sqrt{m}$.
 
 3. The amplitude is doubled. The period
    a) becomes 4 times as long
@@ -2694,11 +2829,17 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
    c) doubles
    d) stays the same
 
+> [!answer]- Check
+> **d) stays the same.** It has twice as far to go, but moves twice as fast.
+
 4. A pendulum's string is made 4 times as long. Its *frequency* becomes
    a) the same
    b) a quarter
    c) half
    d) 2 times
+
+> [!answer]- Check
+> **c) half.** The period doubles.
 
 5. A mass with $A = 0.10$ m and $k = 200$ N/m has a total energy of
    a) 1.0 J
@@ -2706,11 +2847,17 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
    c) 10 J
    d) 20 J
 
+> [!answer]- Check
+> **a) 1.0 J.** $\frac{1}{2}(200)(0.010)$.
+
 6. A 2.0 kg mass passes the middle at 1.0 m/s. $k = 200$ N/m. Its amplitude is
    a) 0.010 m
    b) 0.10 m
    c) 0.20 m
    d) 1.0 m
+
+> [!answer]- Check
+> **b) 0.10 m.** $\frac{1}{2}mv^2 = \frac{1}{2}kA^2$: $A^2 = \frac{2.0}{200}$.
 
 7. The mass is halfway to the end, at $x = \frac{A}{2}$. What share of the energy is potential?
    a) $\frac{1}{2}$
@@ -2718,11 +2865,17 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
    c) $\frac{3}{4}$
    d) $\frac{1}{8}$
 
+> [!answer]- Check
+> **b) $\frac{1}{4}$.** It goes with $x^2$.
+
 8. A pendulum clock is taken to the Moon. It will
    a) stop
    b) run slow
    c) keep time
    d) run fast
+
+> [!answer]- Check
+> **b) run slow.** Smaller $g$, longer period.
 
 9. The position graph of a swinging mass is at a peak. The *velocity* graph is then
    a) at its lowest
@@ -2730,29 +2883,23 @@ Learn these two tables by *thinking*, not by heart: at the ends it stops, and in
    c) steepest upward
    d) crossing zero
 
+> [!answer]- Check
+> **d) crossing zero.** The slope of the position graph is zero there.
+
 10. Which motion is simple harmonic?
    a) Any motion that repeats
    b) One where the force is proportional to the distance from the middle, and points back to it
    c) A car going around a circle at a steady speed
    d) A ball bouncing on the floor
 
+> [!answer]- Check
+> **b) One where the force is proportional to the distance from the middle, and points back to it.** It needs $F = -kx$.
+
 ## Free response, 7 points
 
 A 0.40 kg block on a smooth table is fixed to a spring with $k = 160$ N/m. It's pulled 0.10 m to the right and let go at $t = 0$. (a) Find the period. (b) Find its greatest speed. (c) Sketch $x$ against $t$ for one period, and write its equation. (d) At the moment when the block is at the far left, a 0.40 kg lump of clay is set gently on top and sticks. How do the amplitude and the period change? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) At the ends** The spring pulls hardest where it's stretched the most.
-> 2. **b) 2 times as long** $\sqrt{m}$.
-> 3. **d) stays the same** It has twice as far to go, but moves twice as fast.
-> 4. **c) half** The period doubles.
-> 5. **a) 1.0 J** $\frac{1}{2}(200)(0.010)$.
-> 6. **b) 0.10 m** $\frac{1}{2}mv^2 = \frac{1}{2}kA^2$: $A^2 = \frac{2.0}{200}$.
-> 7. **b) $\frac{1}{4}$** It goes with $x^2$.
-> 8. **b) run slow** Smaller $g$, longer period.
-> 9. **d) crossing zero** The slope of the position graph is zero there.
-> 10. **b) One where the force is proportional to the distance from the middle, and points back to it** It needs $F = -kx$.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** $T = 2\pi\sqrt{\frac{0.40}{160}} =$ **0.31 s** **[1]**
@@ -3005,7 +3152,7 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
 
 **10 or 11:** go to the exam unit. **7 to 9:** redo what you missed tomorrow. **Under 7:** for each floating or sinking question, draw the free-body diagram first.
 === Unit 8 Fluids/Unit Test, 10 Questions
-**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. How much bigger is the pressure 5.0 m under water than at the surface?
    a) 500 Pa
@@ -3013,11 +3160,17 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
    c) 50,000 Pa
    d) 150,000 Pa
 
+> [!answer]- Check
+> **c) 50,000 Pa.** $\rho gh = 1000(10)(5.0)$.
+
 2. A narrow tube and a wide tank hold water to the same depth. The pressure at the bottom is
    a) the same in both
    b) impossible to compare
    c) bigger in the tube
    d) bigger in the tank
+
+> [!answer]- Check
+> **a) the same in both.** Only the depth counts.
 
 3. A 5.0 N stone displaces 2.0 N of water. Hanging in the water, it seems to weigh
    a) 2.0 N
@@ -3025,11 +3178,17 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
    c) 5.0 N
    d) 7.0 N
 
+> [!answer]- Check
+> **b) 3.0 N.** The water holds up as much as the displaced water weighs.
+
 4. A block floats with $\frac{2}{5}$ of its volume above the water. Its density is
    a) 400 kg/m³
    b) 600 kg/m³
    c) 1000 kg/m³
    d) 1400 kg/m³
+
+> [!answer]- Check
+> **b) 600 kg/m³.** $\frac{3}{5}$ is under water.
 
 5. Two balls of the same size are fully under water, one of wood and one of lead. The buoyant force is
    a) zero on the lead
@@ -3037,11 +3196,17 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
    c) bigger on the wood
    d) the same on both
 
+> [!answer]- Check
+> **d) the same on both.** They push aside the same amount of water.
+
 6. Water flows from a wide pipe into one with half the area. Its speed
    a) stays the same
    b) becomes 4 times as big
    c) doubles
    d) becomes half
+
+> [!answer]- Check
+> **c) doubles.** $A_1v_1 = A_2v_2$.
 
 7. Where the pipe is narrower, at the same height, the pressure is
    a) zero
@@ -3049,11 +3214,17 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
    c) the same
    d) lower
 
+> [!answer]- Check
+> **d) lower.** Pressure energy has turned into motion.
+
 8. A tank has a hole 0.80 m below the water's surface. The water leaves at
    a) 2.8 m/s
    b) 4.0 m/s
    c) 8.0 m/s
    d) 16 m/s
+
+> [!answer]- Check
+> **b) 4.0 m/s.** $\sqrt{2(10)(0.80)}$.
 
 9. A hydraulic lift has pistons of 10 and 500 cm². You push the small one with 40 N. The big one lifts
    a) 40 N
@@ -3061,29 +3232,23 @@ Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the
    c) 2000 N
    d) 20,000 N
 
+> [!answer]- Check
+> **c) 2000 N.** 50 times the area, 50 times the force.
+
 10. Ice floats in a full glass. As it melts, the water level
    a) rises, and spills over
    b) stays the same
    c) falls
    d) first rises, then falls
 
+> [!answer]- Check
+> **b) stays the same.** The ice pushes aside exactly its own weight in water, and that's what it melts into.
+
 ## Free response, 7 points
 
 A 0.60 kg wooden block with a volume of $1.0 \times 10^{-3}$ m³ is held fully under water by a string tied to the bottom. (a) Draw the forces on it. (b) Find the string's tension. (c) The string is cut. Find the block's acceleration at that moment, ignoring drag. (d) When it floats at last, how much of it is under water? (e) The same is done in oil of density 800 kg/m³. Is the tension bigger or smaller? Explain.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) 50,000 Pa** $\rho gh = 1000(10)(5.0)$.
-> 2. **a) the same in both** Only the depth counts.
-> 3. **b) 3.0 N** The water holds up as much as the displaced water weighs.
-> 4. **b) 600 kg/m³** $\frac{3}{5}$ is under water.
-> 5. **d) the same on both** They push aside the same amount of water.
-> 6. **c) doubles** $A_1v_1 = A_2v_2$.
-> 7. **d) lower** Pressure energy has turned into motion.
-> 8. **b) 4.0 m/s** $\sqrt{2(10)(0.80)}$.
-> 9. **c) 2000 N** 50 times the area, 50 times the force.
-> 10. **b) stays the same** The ice pushes aside exactly its own weight in water, and that's what it melts into.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Buoyant force up, gravity down, tension *down* **[1]**

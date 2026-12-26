@@ -235,8 +235,28 @@
 
 .right {
   color: #fff;
-  background: #4f9a5b !important;
+  background: #4f9a5b;
   border-color: #2f6b3a;
+}
+
+/* The right choice fills with green from its left, and its number gets a tap. */
+.option.right {
+  background: linear-gradient(#4f9a5b, #4f9a5b) no-repeat left / 100% 100%, #fffaf0;
+  animation: fill 380ms ease-out;
+}
+.option.right .kbd {
+  border-color: #fff;
+  animation: tap 420ms 120ms ease-out;
+}
+@keyframes fill {
+  from { background-size: 0% 100%; color: #3b2a20; }
+  to { background-size: 100% 100%; }
+}
+@keyframes tap {
+  40% { transform: scale(1.35) rotate(-6deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .option.right, .option.right .kbd { animation: none; }
 }
 
 .wrong {

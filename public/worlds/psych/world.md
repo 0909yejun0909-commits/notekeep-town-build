@@ -159,7 +159,7 @@ Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
 
 **The best practice is your own life.** For each new term, write one thing that happened to *you* this week. You'll never forget *negative reinforcement* once it's your seat belt.
 === The Exam/Mixed Practice Test
-Fourteen questions, 16 minutes. Answers and reasons at the end.
+Fourteen questions, 16 minutes. Open each **Check** when you've done them all.
 
 1. After an accident a woman understands what's said to her but speaks slowly, in broken words. The damage is probably in
    a) Broca's area
@@ -167,11 +167,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    c) the occipital lobe
    d) the cerebellum
 
+> [!answer]- Check
+> **a) Broca's area.** Broken speech, good understanding.
+
 2. A drug that blocks receptors for a neurotransmitter is
    a) an antagonist
    b) a hormone
    c) an agonist
    d) a reuptake inhibitor
+
+> [!answer]- Check
+> **a) an antagonist.**
 
 3. You jump at a loud noise and your heart races. Which system calms you afterward?
    a) central
@@ -179,11 +185,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    c) somatic
    d) sympathetic
 
+> [!answer]- Check
+> **b) parasympathetic.**
+
 4. After news of a shark attack, people overestimate the danger of sharks. This is
    a) anchoring
    b) the gambler's fallacy
    c) the availability heuristic
    d) functional fixedness
+
+> [!answer]- Check
+> **c) the availability heuristic.** Easy to recall seems common.
 
 5. You keep typing your old password when you try to remember your new one. This is
    a) encoding failure
@@ -191,11 +203,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    c) the spacing effect
    d) proactive interference
 
+> [!answer]- Check
+> **d) proactive interference.** *Old* gets in the way of new.
+
 6. A child sees water poured into a taller glass and says there's more now. The child lacks
    a) conservation
    b) attachment
    c) a schema
    d) object permanence
+
+> [!answer]- Check
+> **a) conservation.**
 
 7. A mother stops nagging when the room is clean, so her son cleans more often. For the son, this is
    a) negative punishment
@@ -203,11 +221,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    c) positive reinforcement
    d) negative reinforcement
 
+> [!answer]- Check
+> **d) negative reinforcement.** Something unpleasant is removed and the behavior goes up.
+
 8. A slot machine pays after an unpredictable number of plays. The schedule is
    a) fixed ratio
    b) variable ratio
    c) fixed interval
    d) variable interval
+
+> [!answer]- Check
+> **b) variable ratio.** Number of plays, unpredictable.
 
 9. "He failed because he's lazy; I failed because the test was unfair." This shows
    a) deindividuation
@@ -215,11 +239,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
    c) the actor-observer bias
    d) the halo effect
 
+> [!answer]- Check
+> **c) the actor-observer bias.** Personality for them, situation for me.
+
 10. A man angry with his boss goes home and shouts at his dog. Freud would call it
     a) denial
     b) regression
     c) projection
     d) displacement
+
+> [!answer]- Check
+> **d) displacement.** A safer target.
 
 11. "My heart is pounding, so I must be afraid" fits which theory best?
     a) Cannon-Bard
@@ -227,11 +257,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
     c) drive reduction
     d) Lazarus
 
+> [!answer]- Check
+> **b) James-Lange.** Body first, then the feeling.
+
 12. A person hears voices that aren't there. This is
     a) a negative symptom
     b) a compulsion
     c) a positive symptom
     d) dissociation
+
+> [!answer]- Check
+> **c) a positive symptom.** Something *added*.
 
 13. Researchers find r = −0.85 between screen time at night and hours of sleep. They can say
     a) people with more screen time tend to sleep less
@@ -239,28 +275,17 @@ Fourteen questions, 16 minutes. Answers and reasons at the end.
     c) the two are weakly related
     d) screens cause less sleep
 
+> [!answer]- Check
+> **a) people with more screen time tend to sleep less.** Strong, but a correlation. It never shows cause.
+
 14. The main purpose of random *assignment* is to
     a) make the sample represent the population
     b) make the groups similar at the start
     c) hide the purpose of the study
     d) protect privacy
 
-## Answers
-
-1. **a.** Broken speech, good understanding.
-2. **a.**
-3. **b.**
-4. **c.** Easy to recall seems common.
-5. **d.** *Old* gets in the way of new.
-6. **a.**
-7. **d.** Something unpleasant is removed and the behavior goes up.
-8. **b.** Number of plays, unpredictable.
-9. **c.** Personality for them, situation for me.
-10. **d.** A safer target.
-11. **b.** Body first, then the feeling.
-12. **c.** Something *added*.
-13. **a.** Strong, but a correlation. It never shows cause.
-14. **b.** (a) is random *sampling*.
+> [!answer]- Check
+> **b) make the groups similar at the start.** (a) is random *sampling*.
 === The Exam/Picture Credits
 The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
 
@@ -526,7 +551,7 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
 
 **9 or 10:** go on. **7 or 8:** redo what you missed tomorrow. **Under 7:** explain one part of the brain a day to someone at dinner.
 === Unit 1 Biological Bases/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A neuron gets a weak signal and doesn't fire. A slightly stronger one makes it fire fully. A much stronger one makes it fire just as fully. This shows
    a) Plasticity
@@ -534,11 +559,17 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
    c) The all-or-none principle
    d) Reuptake
 
+> [!answer]- Check
+> **c) The all-or-none principle.** Once the threshold is reached, the size is always the same. A stronger signal makes a neuron fire more *often*, not bigger.
+
 2. A drug keeps serotonin from being taken back into the neuron that released it. The effect is
    a) Damage to the myelin
    b) Less serotonin in the gap
    c) No more action potentials
    d) More serotonin left in the gap to act on the next neuron
+
+> [!answer]- Check
+> **d) More serotonin left in the gap to act on the next neuron.** Reuptake is the cleanup. Block it, and the message stays longer.
 
 3. A drug fits a neurotransmitter's receptor but does nothing except take up the space. It's
    a) A hormone
@@ -546,11 +577,17 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
    c) An agonist
    d) An antagonist
 
+> [!answer]- Check
+> **d) An antagonist.** It's a key that fits the lock and won't turn. An agonist would turn it.
+
 4. After a stroke, a patient understands speech well but can only get out slow, broken words. The damage is probably in
    a) The occipital lobe
    b) The cerebellum
    c) Wernicke's area
    d) Broca's area
+
+> [!answer]- Check
+> **d) Broca's area.** Making speech is Broca's job. With damage to Wernicke's area, the words flow but don't make sense.
 
 5. You hear footsteps behind you at night, and your heart races and your pupils widen. This is the
    a) Parasympathetic nervous system
@@ -558,11 +595,17 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
    c) Sympathetic nervous system
    d) Spinal reflex
 
+> [!answer]- Check
+> **c) Sympathetic nervous system.** Sympathetic gets you ready to fight or run. Parasympathetic calms you down afterward.
+
 6. A split-brain patient sees a spoon flash in the **left** visual field. What can the patient do?
    a) Neither
    b) Name it, but not pick it out
    c) Pick out a spoon with the left hand, but not name it
    d) Both
+
+> [!answer]- Check
+> **c) Pick out a spoon with the left hand, but not name it.** The left field goes to the right hemisphere, which runs the left hand. Speech is usually on the left, and the bridge is cut.
 
 7. Identical twins raised apart are more alike in a trait than fraternal twins raised together. This suggests that
    a) The twins copied each other
@@ -570,11 +613,17 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
    c) The trait is fully inherited
    d) Genes play a large part in the trait
 
+> [!answer]- Check
+> **d) Genes play a large part in the trait.** More shared genes gave more likeness, even with less shared upbringing. It doesn't mean environment does *nothing*.
+
 8. Vivid dreams, a very active brain and almost no muscle movement are signs of
    a) N3 sleep
    b) Insomnia
    c) REM sleep
    d) N1 sleep
+
+> [!answer]- Check
+> **c) REM sleep.** It's called paradoxical sleep because the brain looks awake while the body can't move.
 
 9. You put on a watch, and ten minutes later you don't feel it. This is
    a) Transduction
@@ -582,29 +631,23 @@ The brain sits in the dark and understands only one thing: nerve signals. So eve
    c) Sensory adaptation
    d) Selective attention
 
+> [!answer]- Check
+> **c) Sensory adaptation.** Receptors respond less to what doesn't change. Your senses report news, and the watch isn't news.
+
 10. A person can hear low sounds well but not high ones, after years of loud concerts. The damage is probably to
    a) The occipital lobe
    b) The eardrum
    c) Hair cells in the cochlea
    d) The auditory nerve's myelin
 
+> [!answer]- Check
+> **c) Hair cells in the cochlea.** It's sensorineural loss. The hair cells for high notes sit nearest the entrance and take the most wear. They don't grow back.
+
 ## Free response, 5 points
 
 Maya is about to give a speech. Use each term to explain something that happens: (a) **sympathetic nervous system** (b) **frontal lobe** (c) **sensory adaptation** (d) **circadian rhythm** (the speech is at 3 a.m. by her body's clock) (e) **reuptake**.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **c) The all-or-none principle.** Once the threshold is reached, the size is always the same. A stronger signal makes a neuron fire more *often*, not bigger.
-> 2. **d) More serotonin left in the gap to act on the next neuron.** Reuptake is the cleanup. Block it, and the message stays longer.
-> 3. **d) An antagonist.** It's a key that fits the lock and won't turn. An agonist would turn it.
-> 4. **d) Broca's area.** Making speech is Broca's job. With damage to Wernicke's area, the words flow but don't make sense.
-> 5. **c) Sympathetic nervous system.** Sympathetic gets you ready to fight or run. Parasympathetic calms you down afterward.
-> 6. **c) Pick out a spoon with the left hand, but not name it.** The left field goes to the right hemisphere, which runs the left hand. Speech is usually on the left, and the bridge is cut.
-> 7. **d) Genes play a large part in the trait.** More shared genes gave more likeness, even with less shared upbringing. It doesn't mean environment does *nothing*.
-> 8. **c) REM sleep.** It's called paradoxical sleep because the brain looks awake while the body can't move.
-> 9. **c) Sensory adaptation.** Receptors respond less to what doesn't change. Your senses report news, and the watch isn't news.
-> 10. **c) Hair cells in the cochlea.** It's sensorineural loss. The hair cells for high notes sit nearest the entrance and take the most wear. They don't grow back.
+## Solution
 
 > [!answer]- Free response, scored
 > One point each, only if it's tied to Maya:
@@ -846,7 +889,7 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
 
 **9 or 10:** go on. **7 or 8:** redo what you missed tomorrow. **Under 7:** use this unit on itself: make flashcards and space them out.
 === Unit 2 Cognition/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. You read "THE C▢T" and see "cat" without trying. This is mostly
    a) Top-down processing
@@ -854,11 +897,17 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
    c) Sensory adaptation
    d) Retroactive interference
 
+> [!answer]- Check
+> **a) Top-down processing.** What you *expect* fills in what's missing. Bottom-up would start only from the marks on the page.
+
 2. A door swings open and its image on your eye becomes a thin slice, but you still see a rectangular door. This is
    a) Closure
    b) Shape constancy
    c) Retinal disparity
    d) Proximity
+
+> [!answer]- Check
+> **b) Shape constancy.** Your brain corrects for the angle, because it knows that doors don't change shape.
 
 3. Close one eye, and it gets harder to thread a needle. You've lost
    a) Linear perspective
@@ -866,11 +915,17 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
    c) Interposition
    d) Relative size
 
+> [!answer]- Check
+> **b) Retinal disparity.** Two eyes see from slightly different places, and the difference gives depth. The other three work with one eye.
+
 4. After seeing three plane crashes on the news, Ben drives 900 miles instead of flying. This is
    a) Functional fixedness
    b) The gambler's fallacy
    c) The representativeness heuristic
    d) The availability heuristic
+
+> [!answer]- Check
+> **d) The availability heuristic.** What comes to mind easily *feels* common. Driving is much more dangerous per mile.
 
 5. Jo is quiet, loves poetry and wears glasses. People guess that Jo is a poet and not a nurse, though there are far more nurses. This is
    a) Framing
@@ -878,11 +933,17 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
    c) Anchoring
    d) The availability heuristic
 
+> [!answer]- Check
+> **b) The representativeness heuristic.** They matched Jo to a picture and forgot how many of each there are.
+
 6. You need a hammer, and don't think of using your shoe. This is
    a) Mental set
    b) Confirmation bias
    c) Overconfidence
    d) Functional fixedness
+
+> [!answer]- Check
+> **d) Functional fixedness.** You see an object only for its usual job.
 
 7. You learn a new phone number, and now can't remember your old one. This is
    a) Proactive interference
@@ -890,11 +951,17 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
    c) Source amnesia
    d) Repression
 
+> [!answer]- Check
+> **b) Retroactive interference.** *Retro* means backward: the new blocks the old. Proactive is when the old gets in the way of the new.
+
 8. Which way of studying a word list leads to the best memory?
    a) Making up a sentence about your own life with each word
    b) Counting the letters
    c) Reading the list in a nice font
    d) Saying each word ten times
+
+> [!answer]- Check
+> **a) Making up a sentence about your own life with each word.** Deep processing, about meaning and yourself, makes more hooks to pull the memory out by.
 
 9. Asked how fast the cars were going when they "smashed", people remember broken glass that wasn't there. This shows
    a) The serial position effect
@@ -902,29 +969,23 @@ One useful split: **fluid** intelligence is solving new puzzles quickly, and it 
    c) Chunking
    d) Anterograde amnesia
 
+> [!answer]- Check
+> **b) The misinformation effect.** The question itself got built into the memory. Remembering is rebuilding.
+
 10. A new test gives the same person nearly the same score every time, but doesn't predict anything it's supposed to. It is
    a) Neither
    b) Valid but not reliable
    c) Reliable but not valid
    d) Both
 
+> [!answer]- Check
+> **c) Reliable but not valid.** Reliable means consistent. Valid means it measures what it claims to. A scale that's always 5 pounds off is reliable.
+
 ## Free response, 5 points
 
 Omar crammed all night for a history test, and drew a blank on half of it. The next day he remembered everything in the same room. Explain what happened, or what he should do next time, with: (a) **encoding** (b) **spacing effect** (c) **context-dependent memory** (d) **testing effect** (e) **serial position effect**.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) Top-down processing.** What you *expect* fills in what's missing. Bottom-up would start only from the marks on the page.
-> 2. **b) Shape constancy.** Your brain corrects for the angle, because it knows that doors don't change shape.
-> 3. **b) Retinal disparity.** Two eyes see from slightly different places, and the difference gives depth. The other three work with one eye.
-> 4. **d) The availability heuristic.** What comes to mind easily *feels* common. Driving is much more dangerous per mile.
-> 5. **b) The representativeness heuristic.** They matched Jo to a picture and forgot how many of each there are.
-> 6. **d) Functional fixedness.** You see an object only for its usual job.
-> 7. **b) Retroactive interference.** *Retro* means backward: the new blocks the old. Proactive is when the old gets in the way of the new.
-> 8. **a) Making up a sentence about your own life with each word.** Deep processing, about meaning and yourself, makes more hooks to pull the memory out by.
-> 9. **b) The misinformation effect.** The question itself got built into the memory. Remembering is rebuilding.
-> 10. **c) Reliable but not valid.** Reliable means consistent. Valid means it measures what it claims to. A scale that's always 5 pounds off is reliable.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** He was tired and only reread, so much was never stored well in the first place **[1]**
@@ -1211,7 +1272,7 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
 
 **10 or 11:** go on. **7 to 9:** redo what you missed tomorrow. **Under 7:** find one example of each box in the reinforcement table in your own day.
 === Unit 3 Development and Learning/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A 3-year-old thinks a tall thin glass has more juice than a short wide one, even after seeing it poured. She lacks
    a) Attachment
@@ -1219,11 +1280,17 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
    c) Abstract thought
    d) Object permanence
 
+> [!answer]- Check
+> **b) Conservation.** She looks at one thing (height), and can't yet reverse the pouring in her head. It comes in the concrete operational stage.
+
 2. A father helps with only the parts of a puzzle that his son can't do, and helps less each time. Vygotsky would call this
    a) Assimilation
    b) Shaping
    c) Accommodation
    d) Scaffolding
+
+> [!answer]- Check
+> **d) Scaffolding.** It's support that comes down as the building stands up, in the zone of proximal development.
 
 3. A child calls every four-legged animal "dog". She sees a cow, is corrected, and makes a new category. Making the new category is
    a) Extinction
@@ -1231,11 +1298,17 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
    c) Accommodation
    d) Conservation
 
+> [!answer]- Check
+> **c) Accommodation.** Assimilation stuffs it into what you've got ("big dog"). Accommodation changes what you've got.
+
 4. A cat runs to the kitchen when it hears the can opener. The can opener's sound is
    a) The unconditioned response
    b) The conditioned stimulus
    c) The unconditioned stimulus
    d) The conditioned response
+
+> [!answer]- Check
+> **b) The conditioned stimulus.** It meant nothing until it was paired with food. The food is unconditioned: nobody had to teach the cat to like it.
 
 5. Now it runs at the sound of a blender too. This is
    a) Generalization
@@ -1243,11 +1316,17 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
    c) Extinction
    d) Spontaneous recovery
 
+> [!answer]- Check
+> **a) Generalization.** A similar sound gets the same response. If it learned to run only for the can opener, that would be discrimination.
+
 6. Your car stops its awful beeping when you put on your seat belt, so you now buckle up faster. This is
    a) Positive punishment
    b) Negative reinforcement
    c) Positive reinforcement
    d) Negative punishment
+
+> [!answer]- Check
+> **b) Negative reinforcement.** Something was *taken away* (negative) and the behavior went *up* (reinforcement). Negative doesn't mean bad.
 
 7. Which schedule gives fast, steady behavior that's hard to stop?
    a) Fixed interval, like a weekly paycheck
@@ -1255,11 +1334,17 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
    c) Fixed ratio, like buy ten get one
    d) Reinforcement every time
 
+> [!answer]- Check
+> **b) Variable ratio, like a slot machine.** The next one could always be *the* one. And with rewards that never came regularly, it's hard to notice that they've stopped.
+
 8. Children who watched an adult hit a doll later hit it themselves. This is
    a) Negative reinforcement
    b) Latent learning
    c) Classical conditioning
    d) Observational learning
+
+> [!answer]- Check
+> **d) Observational learning.** Nobody rewarded them. They learned by watching a model, as Bandura showed.
 
 9. A toddler is upset when Mom leaves, and quickly calmed when she comes back. The attachment is
    a) Disorganized
@@ -1267,29 +1352,23 @@ Erik Erikson thought that at each stage of life one question matters most. Answe
    c) Avoidant
    d) Anxious
 
+> [!answer]- Check
+> **b) Secure.** Being upset isn't the problem. What matters is that her return *works*.
+
 10. A 75-year-old is slower at new puzzles but knows more words than ever. This is a fall in ___ intelligence and a rise in ___ intelligence.
    a) Crystallized; fluid
    b) Emotional; fluid
    c) General; specific
    d) Fluid; crystallized
 
+> [!answer]- Check
+> **d) Fluid; crystallized.** Fluid is quick thinking about new things. Crystallized is what you've saved up.
+
 ## Free response, 5 points
 
 Lena wants her little brother to read more. (a) Suggest a use of **positive reinforcement**. (b) Explain a problem that could come from **paying him** for a thing he already enjoys. (c) Use **shaping**. (d) Use **observational learning**. (e) He was once laughed at for reading aloud, and now feels sick when asked to. Explain with **classical conditioning**.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **b) Conservation.** She looks at one thing (height), and can't yet reverse the pouring in her head. It comes in the concrete operational stage.
-> 2. **d) Scaffolding.** It's support that comes down as the building stands up, in the zone of proximal development.
-> 3. **c) Accommodation.** Assimilation stuffs it into what you've got ("big dog"). Accommodation changes what you've got.
-> 4. **b) The conditioned stimulus.** It meant nothing until it was paired with food. The food is unconditioned: nobody had to teach the cat to like it.
-> 5. **a) Generalization.** A similar sound gets the same response. If it learned to run only for the can opener, that would be discrimination.
-> 6. **b) Negative reinforcement.** Something was *taken away* (negative) and the behavior went *up* (reinforcement). Negative doesn't mean bad.
-> 7. **b) Variable ratio, like a slot machine.** The next one could always be *the* one. And with rewards that never came regularly, it's hard to notice that they've stopped.
-> 8. **d) Observational learning.** Nobody rewarded them. They learned by watching a model, as Bandura showed.
-> 9. **b) Secure.** Being upset isn't the problem. What matters is that her return *works*.
-> 10. **d) Fluid; crystallized.** Fluid is quick thinking about new things. Crystallized is what you've saved up.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Add something he likes right after he reads, such as choosing the next book, so he reads more **[1]**
@@ -1553,7 +1632,7 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
 
 **9 or 10:** go on. **7 or 8:** redo what you missed tomorrow. **Under 7:** retell Asch, Milgram and Sherif to a friend, with the *reason* for each result.
 === Unit 4 Social and Personality/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. A driver cuts you off, and you think "what a jerk", not "maybe they're rushing to a hospital". This is
    a) The fundamental attribution error
@@ -1561,11 +1640,17 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
    c) The actor-observer effect in yourself
    d) Cognitive dissonance
 
+> [!answer]- Check
+> **a) The fundamental attribution error.** We explain other people by their character and forget about the situation.
+
 2. You got an A because you're smart, and a C because the test was unfair. This is
    a) Groupthink
    b) Self-serving bias
    c) The just-world belief
    d) Stereotype threat
+
+> [!answer]- Check
+> **b) Self-serving bias.** Successes are me, failures are the world. It protects self-esteem.
 
 3. Smokers who know smoking kills say "my grandfather smoked and lived to 90". They're reducing
    a) Cognitive dissonance
@@ -1573,11 +1658,17 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
    c) Obedience
    d) Social loafing
 
+> [!answer]- Check
+> **a) Cognitive dissonance.** Belief and behavior clash, and that's uncomfortable. It's easier to change the belief than to quit.
+
 4. In Asch's study, people gave a clearly wrong answer about line lengths mainly because
    a) An authority ordered them to
    b) They were paid to
    c) They couldn't see well
    d) Everyone else in the room had given it
+
+> [!answer]- Check
+> **d) Everyone else in the room had given it.** That's conformity. Milgram's study was the one about orders.
 
 5. Forty people see a man fall, and nobody helps. Each thinks someone else will. This is
    a) Obedience
@@ -1585,11 +1676,17 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
    c) Groupthink
    d) Social facilitation
 
+> [!answer]- Check
+> **b) Diffusion of responsibility.** The more people who *could* help, the less each one feels it's their job. So point at one person: "You, in the red coat, call 911."
+
 6. A skilled guitarist plays better in front of a crowd, and a beginner plays worse. This is
    a) Conformity
    b) Group polarization
    c) Social loafing
    d) Social facilitation
+
+> [!answer]- Check
+> **d) Social facilitation.** A crowd raises your energy, which helps what's easy for you and hurts what's hard.
 
 7. Two teams who dislike each other are both stuck in the snow, and must push one bus together. Afterward they get along better. What helped?
    a) Scapegoating
@@ -1597,11 +1694,17 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
    c) The mere exposure effect
    d) The bystander effect
 
+> [!answer]- Check
+> **b) A superordinate goal.** It's a goal neither can reach alone. Just putting them in one room might have made things worse.
+
 8. Which Big Five trait best describes someone who's organized, on time, and finishes what they start?
    a) Extraversion
    b) Conscientiousness
    c) Openness
    d) Agreeableness
+
+> [!answer]- Check
+> **b) Conscientiousness.** It's also the one that best predicts how people do at work and at school.
 
 9. Someone who's angry at their boss comes home and shouts at the dog. Freud would call this
    a) Denial
@@ -1609,29 +1712,23 @@ You meet a bear. Your heart pounds, and you're afraid. Which comes first?
    c) Displacement
    d) Projection
 
+> [!answer]- Check
+> **c) Displacement.** The feeling moves to a safer target. In projection, they'd say it's the *dog* who's angry.
+
 10. You see a bear, your body reacts and you feel fear *at the same time*, with neither causing the other. Which theory is this?
    a) Schachter-Singer (two-factor)
    b) Facial feedback
    c) James-Lange
    d) Cannon-Bard
 
+> [!answer]- Check
+> **d) Cannon-Bard.** James-Lange: the body comes first, then the feeling. Two-factor: the body, plus a label you give it.
+
 ## Free response, 5 points
 
 A school club of eight decides on a very expensive trip in ten minutes, and nobody objects. Later, five say they'd had doubts. Explain, using (a) **groupthink** (b) **conformity (normative social influence)** (c) **group polarization**. Then (d) suggest **one** change to how they meet, and (e) explain why three of them now say the trip was a *great* idea, with **cognitive dissonance**.
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) The fundamental attribution error.** We explain other people by their character and forget about the situation.
-> 2. **b) Self-serving bias.** Successes are me, failures are the world. It protects self-esteem.
-> 3. **a) Cognitive dissonance.** Belief and behavior clash, and that's uncomfortable. It's easier to change the belief than to quit.
-> 4. **d) Everyone else in the room had given it.** That's conformity. Milgram's study was the one about orders.
-> 5. **b) Diffusion of responsibility.** The more people who *could* help, the less each one feels it's their job. So point at one person: "You, in the red coat, call 911."
-> 6. **d) Social facilitation.** A crowd raises your energy, which helps what's easy for you and hurts what's hard.
-> 7. **b) A superordinate goal.** It's a goal neither can reach alone. Just putting them in one room might have made things worse.
-> 8. **b) Conscientiousness.** It's also the one that best predicts how people do at work and at school.
-> 9. **c) Displacement.** The feeling moves to a safer target. In projection, they'd say it's the *dog* who's angry.
-> 10. **d) Cannon-Bard.** James-Lange: the body comes first, then the feeling. Two-factor: the body, plus a label you give it.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** They wanted harmony more than a good decision, so doubts weren't spoken **[1]**
@@ -1822,7 +1919,7 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
 
 **9 or 10:** go on. **7 or 8:** redo what you missed tomorrow. **Under 7:** for each disorder, say which therapy you'd choose, and *why it fits the cause*.
 === Unit 5 Health/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. Selye's general adaptation syndrome goes in this order:
    a) Alarm, resistance, exhaustion
@@ -1830,11 +1927,17 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
    c) Exhaustion, alarm, recovery
    d) Resistance, alarm, exhaustion
 
+> [!answer]- Check
+> **a) Alarm, resistance, exhaustion.** The body sounds the alarm, holds out for as long as it can, and then runs down. That's when you get sick.
+
 2. Making a list of what's due and starting on it is ___-focused coping. Going for a run to feel better is ___-focused.
    a) Emotion; avoidance
    b) Problem; emotion
    c) Emotion; problem
    d) Problem; problem
+
+> [!answer]- Check
+> **b) Problem; emotion.** One changes the problem and the other changes how it feels. If you can't change it, the second can be the wiser one.
 
 3. A person has had at least two weeks of low mood, no interest in anything, bad sleep, and trouble thinking. This fits best with
    a) Generalized anxiety disorder
@@ -1842,11 +1945,17 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
    c) Bipolar I disorder
    d) Schizophrenia
 
+> [!answer]- Check
+> **b) Major depressive disorder.** Bipolar I needs a time of mania. Everyone has bad days: two weeks *and* several symptoms is what makes the difference.
+
 4. Hearing voices is a ___ symptom of schizophrenia. Speaking in a flat voice with no expression is a ___ symptom.
    a) Positive; positive
    b) Negative; positive
    c) Negative; negative
    d) Positive; negative
+
+> [!answer]- Check
+> **d) Positive; negative.** Positive means something *added*. Negative means something normal is *missing*.
 
 5. Someone checks the stove 30 times, since only checking makes the fear go away. The checking is
    a) A delusion
@@ -1854,11 +1963,17 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
    c) A compulsion, kept going by negative reinforcement
    d) An obsession, kept going by punishment
 
+> [!answer]- Check
+> **c) A compulsion, kept going by negative reinforcement.** The thought is the obsession, and the action is the compulsion. The relief that follows is why it comes back.
+
 6. The idea that a disorder needs both a vulnerability and stress to set it off is
    a) The diathesis-stress model
    b) The DSM
    c) The biomedical model
    d) The humanistic view
+
+> [!answer]- Check
+> **a) The diathesis-stress model.** It explains why one twin can have a disorder and the other not, with the same genes.
 
 7. A therapist helps a client notice the thought "everyone hates me" and check it against evidence. This is
    a) Psychoanalysis
@@ -1866,11 +1981,17 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
    c) Systematic desensitization
    d) Cognitive therapy
 
+> [!answer]- Check
+> **d) Cognitive therapy.** It goes for the *thought*, on the idea that thoughts drive feelings.
+
 8. For a fear of dogs, a client relaxes while looking at a photo, then a dog far away, then nearer. This is
    a) Systematic desensitization
    b) Free association
    c) Aversive conditioning
    d) A token economy
+
+> [!answer]- Check
+> **a) Systematic desensitization.** A new response (calm) replaces the old one (fear), one small step at a time.
 
 9. SSRIs are usually given for
    a) Depression and anxiety
@@ -1878,29 +1999,23 @@ Think of a glass. Some people's glass is nearly full from the start: genes, a ha
    c) Schizophrenia
    d) Sleepwalking
 
+> [!answer]- Check
+> **a) Depression and anxiety.** They keep serotonin in the gap longer. Antipsychotics mostly block dopamine, and lithium is for bipolar disorder.
+
 10. A person who gets a sugar pill feels better. To find out if a real drug works, a study should
    a) Give it to everyone
    b) Compare it with a placebo, with neither patients nor doctors knowing who got which
    c) Ask patients if they liked it
    d) Let patients choose
 
+> [!answer]- Check
+> **b) Compare it with a placebo, with neither patients nor doctors knowing who got which.** Expecting to get better helps on its own. The drug has to beat that.
+
 ## Free response, 5 points
 
 Theo has avoided elevators for a year, since being stuck in one. He climbs 14 floors to work. (a) Explain how the fear began, with **classical conditioning**. (b) Explain why it hasn't gone away, with **negative reinforcement**. (c) How would an **exposure** therapist help? (d) How would a **cognitive** therapist help? (e) What would make this a *disorder*, and not just a dislike?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) Alarm, resistance, exhaustion.** The body sounds the alarm, holds out for as long as it can, and then runs down. That's when you get sick.
-> 2. **b) Problem; emotion.** One changes the problem and the other changes how it feels. If you can't change it, the second can be the wiser one.
-> 3. **b) Major depressive disorder.** Bipolar I needs a time of mania. Everyone has bad days: two weeks *and* several symptoms is what makes the difference.
-> 4. **d) Positive; negative.** Positive means something *added*. Negative means something normal is *missing*.
-> 5. **c) A compulsion, kept going by negative reinforcement.** The thought is the obsession, and the action is the compulsion. The relief that follows is why it comes back.
-> 6. **a) The diathesis-stress model.** It explains why one twin can have a disorder and the other not, with the same genes.
-> 7. **d) Cognitive therapy.** It goes for the *thought*, on the idea that thoughts drive feelings.
-> 8. **a) Systematic desensitization.** A new response (calm) replaces the old one (fear), one small step at a time.
-> 9. **a) Depression and anxiety.** They keep serotonin in the gap longer. Antipsychotics mostly block dopamine, and lithium is for bipolar disorder.
-> 10. **b) Compare it with a placebo, with neither patients nor doctors knowing who got which.** Expecting to get better helps on its own. The drug has to beat that.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** The elevator was neutral, and was paired with being trapped (unconditioned). Now it brings fear by itself **[1]**
@@ -2058,7 +2173,7 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
 
 **8 or 9:** you've finished the course. Take the mixed test in the exam house. **6 or 7:** redo what you missed tomorrow. **Under 6:** for every headline you read this week, ask: could it be the other way round? Could a third thing cause both?
 === Unit 6 Research/Unit Test, 10 Questions
-**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+**10 multiple choice and a free response, 27 minutes.** Notes closed. Write your answers on paper, and open each **Check** when you've done them all.
 
 1. Researchers give one group coffee and the other decaf, by coin toss, and then test memory. The coin toss is
    a) Random assignment
@@ -2066,11 +2181,17 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
    c) A double-blind
    d) An operational definition
 
+> [!answer]- Check
+> **a) Random assignment.** It spreads differences between people evenly over the groups. Random *sampling* is how you picked them in the first place.
+
 2. In that study, the score on the memory test is
    a) The dependent variable
    b) A confounding variable
    c) The independent variable
    d) The control group
+
+> [!answer]- Check
+> **a) The dependent variable.** It *depends* on what you did. The coffee is what you changed.
 
 3. The coffee group was tested in the morning, and the decaf group at night. Time of day is
    a) The dependent variable
@@ -2078,11 +2199,17 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
    c) An operational definition
    d) A confounding variable
 
+> [!answer]- Check
+> **d) A confounding variable.** If the scores differ, you can't tell whether it's coffee or the hour.
+
 4. A study finds that people who own more books live longer. You can conclude that
    a) Books make you live longer
    b) The two are related
    c) There's no third variable
    d) Living longer makes you buy books
+
+> [!answer]- Check
+> **b) The two are related.** Money could cause both. Only an experiment could say "because".
 
 5. Which correlation is the strongest?
    a) −0.82
@@ -2090,11 +2217,17 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
    c) +0.10
    d) +0.65
 
+> [!answer]- Check
+> **a) −0.82.** The strength is the distance from zero. The sign tells you only the direction.
+
 6. Scores are 2, 3, 3, 4 and 38. Which best describes a typical score?
    a) The median, 3
    b) The standard deviation
    c) The range, 36
    d) The mean, 10
+
+> [!answer]- Check
+> **a) The median, 3.** One huge score drags the mean up to 10, a score nobody is near.
 
 7. IQ scores have a mean of 100 and a standard deviation of 15. About what percent of people score between 85 and 115?
    a) 34%
@@ -2102,11 +2235,17 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
    c) 68%
    d) 95%
 
+> [!answer]- Check
+> **c) 68%.** That's within one standard deviation on both sides. Two standard deviations (70 to 130) hold about 95%.
+
 8. "p < .05" means that
    a) A difference this large would be rare if there were really no effect
    b) The sample was large
    c) The result is important
    d) There's a 95% chance the theory is true
+
+> [!answer]- Check
+> **a) A difference this large would be rare if there were really no effect.** It's about chance, not size or importance. A tiny, useless difference can be significant in a big study.
 
 9. A psychologist studies one person with a very rare brain injury for ten years. The main weakness is that
    a) It might not apply to other people
@@ -2114,29 +2253,23 @@ Milgram's participants were shaken by what they'd done. Now a board (**IRB**) mu
    c) It's always unethical
    d) It gives too little detail
 
+> [!answer]- Check
+> **a) It might not apply to other people.** A case study is deep but narrow. It's great for starting ideas and poor for proving them.
+
 10. Before a study, people must be told what they'll do and be free to say no. Afterward, any trick must be explained. These are
    a) Debriefing and informed consent
    b) Random assignment and consent
    c) Confidentiality and debriefing
    d) Informed consent and debriefing
 
+> [!answer]- Check
+> **d) Informed consent and debriefing.** Consent comes first. Debriefing comes after, and matters most when there was deception.
+
 ## Free response, 6 points
 
 A researcher wants to know if sleep improves math scores. She asks 60 students how long they sleep, and compares their grades. (a) What kind of study is it? (b) Why can't she say that sleep *causes* better grades? (c) Turn it into an experiment: name the independent variable and give an **operational definition** for the dependent one. (d) How would she use random assignment? (e) Name one ethical rule she needs to follow. (f) All 60 were from one private school. What's the problem?
 
-## Solutions
-
-> [!answer]- Multiple choice, with reasons
-> 1. **a) Random assignment.** It spreads differences between people evenly over the groups. Random *sampling* is how you picked them in the first place.
-> 2. **a) The dependent variable.** It *depends* on what you did. The coffee is what you changed.
-> 3. **d) A confounding variable.** If the scores differ, you can't tell whether it's coffee or the hour.
-> 4. **b) The two are related.** Money could cause both. Only an experiment could say "because".
-> 5. **a) −0.82.** The strength is the distance from zero. The sign tells you only the direction.
-> 6. **a) The median, 3.** One huge score drags the mean up to 10, a score nobody is near.
-> 7. **c) 68%.** That's within one standard deviation on both sides. Two standard deviations (70 to 130) hold about 95%.
-> 8. **a) A difference this large would be rare if there were really no effect.** It's about chance, not size or importance. A tiny, useless difference can be significant in a big study.
-> 9. **a) It might not apply to other people.** A case study is deep but narrow. It's great for starting ideas and poor for proving them.
-> 10. **d) Informed consent and debriefing.** Consent comes first. Debriefing comes after, and matters most when there was deception.
+## Solution
 
 > [!answer]- Free response, scored
 > **(a)** Correlational **[1]**
