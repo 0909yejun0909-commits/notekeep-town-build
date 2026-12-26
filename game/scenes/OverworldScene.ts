@@ -25,6 +25,7 @@ import { placePlazas, renderPlazas, renderYards } from '@/game/townProps';
 import { buildForestBorder, buildGroundCover, buildGroves } from '@/game/nature';
 import { attachDaylight } from '@/game/daylight';
 import { attachAmbience } from '@/game/ambience';
+import { openedName } from '@/lib/ownWorlds';
 import { DEFAULT_TOWN_BIOME } from '@/lib/biome';
 import { BIOME_BACKDROP, skin, skinAnim } from '@/game/biomeArt';
 import { ensureWinterTextures } from '@/game/winterArt';
@@ -561,7 +562,7 @@ export default class OverworldScene extends Phaser.Scene {
           roof: byId.get(r.houseId)?.roofColor ?? 'red',
         })),
         areas: grid.areas.map((a) => ({ name: a.region.name, gx: a.originGx, gy: a.originGy, w: a.width, h: a.height })),
-        townName: world.name,
+        townName: openedName(world.name),
       },
       frame: () => ({
         player: { x: player.x / TILE, y: player.y / TILE - 0.5 },

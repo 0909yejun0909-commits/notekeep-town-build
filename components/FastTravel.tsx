@@ -4,6 +4,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { NoteRef } from '@/lib/types';
 import { openedPreset, presetOutdated, presetStarted, useVault } from '@/lib/vault/open';
 import { HOME_CODE, PRESETS, presetByCode, type Preset } from '@/lib/presets/worlds';
+import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, openedOwnWorld, renameOwnWorld, ownWorldCode, ownWorlds, removeOwnWorld, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
+import { spend, useWallet } from '@/lib/walletStore';
+import Coin from './Coin';
 import { END_MESSAGES } from '@/lib/multiplayer/session';
 import { forgetWorld, travelTo, useTravel, visitedWorlds, type VisitedWorld } from '@/lib/multiplayer/travel';
 import { formatCode, normalizeCode } from '@/lib/multiplayer/worldCode';
@@ -13,11 +16,12 @@ import { bus } from '@/game/bus';
 import styles from './FastTravel.module.css';
 
 // The bar along the top: places in this town, then the other worlds there are to travel to.
-type Tab = 'here' | 'activity' | 'course' | 'friends';
-const TABS: [Tab, string][] = [['here', 'This town'], ['activity', 'Activities'], ['course', 'AP courses'], ['friends', 'Friends']];
+type Tab = 'here' | 'mine' | 'activity' | 'course' | 'friends';
+const TABS: [Tab, string][] = [['here', 'This town'], ['mine', 'My worlds'], ['activity', 'Activities'], ['course', 'AP courses'], ['friends', 'Friends']];
 
-// Another world in the list: a ready-made one, home, or a friend's.
-type WorldRow = { key: string; name: string; code: string; about: string; preset?: Preset; friend?: VisitedWorld };
+// Another world in the list: a ready-made one, one of the player's own, or a friend's. `make` is the
+// row that starts a new one.
+type WorldRow = { key: string; name: string; code: string; about: string; preset?: Preset; friend?: VisitedWorld; mine?: string; here?: boolean; make?: boolean };
 
 const MAX_RESULTS = 8;
 const MAX_RECENT = 5;
@@ -54,6 +58,11 @@ export default function FastTravel() {
   const [active, setActive] = useState(0);
   const [tab, setTab] = useState<Tab>('here');
   const [friends, setFriends] = useState<VisitedWorld[]>([]);
+  const [mine, setMine] = useState<OwnWorld[]>([]);
+  // The name being typed, for a new world or (`renaming`: its id) one there already; null otherwise.
+  const [naming, setNaming] = useState<string | null>(null);
+  const [renaming, setRenaming] = useState<string | null>(null);
+  const wallet = useWallet();
   const [error, setError] = useState<string | null>(null);
   // The world whose Start over was clicked once: again throws the player's copy away.
   const [asking, setAsking] = useState<string | null>(null);
@@ -104,6 +113,8 @@ export default function FastTravel() {
     setError(null);
     setAsking(null);
     setFriends(visitedWorlds());
+    setMine(ownWorlds());
+    setNaming(null);
     setOpen(true);
   };
 
@@ -145,25 +156,35 @@ export default function FastTravel() {
   // The other worlds to list: those on this tab, or, with something typed, any that match it by
   // name or code. A friend's whole code typed in is a place to go too.
   const worlds = useMemo<WorldRow[]>(() => {
-    if (tutorial) return [];
     const here = openedPreset();
-    const home: WorldRow = { key: 'home', name: 'Your town', code: HOME_CODE, about: 'Back to your own town' };
+    const at = openedOwnWorld();
+    const own: WorldRow[] = [
+      { key: HOME, name: homeName(), code: HOME_CODE, about: at === HOME ? 'The town you started with' : 'Back to your own town', mine: HOME, here: at === HOME },
+      ...mine.map((w): WorldRow => ({ key: `my-${w.id}`, name: w.name, code: ownWorldCode(w), about: 'A world you made', mine: w.id, here: at === w.id })),
+    ];
+    const home = own.filter((w) => w.key === HOME && !w.here);
     const ready = PRESETS.filter((p) => p !== here).map((p): WorldRow => ({ key: p.id, name: p.name, code: p.code, about: p.blurb, preset: p }));
     const known = friends.map((f): WorldRow => ({ key: f.code, name: `${f.name}'s world`, code: formatCode(f.code), about: 'Open while its owner is in it', friend: f }));
     if (words.length > 0) {
       const exact = presetByCode(query);
-      const all = [...(here ? [home] : []), ...ready, ...known];
+      const all = [...own.filter((w) => !w.here), ...ready, ...known];
       const found = all.filter((w) => w.preset === exact && !!exact || words.every((word) => `${w.name} ${w.code} ${w.about}`.toLowerCase().includes(word)));
       if (friendCode && !found.some((w) => normalizeCode(w.code) === friendCode)) found.unshift({ key: friendCode, name: "A friend's world", code: formatCode(friendCode), about: 'Teleport to the world with this code' });
-      return found.sort((a, b) => Number(b.preset === exact && !!exact) - Number(a.preset === exact && !!exact));
+      const first = (w: WorldRow) => Number((!!exact && w.preset === exact) || w.name.toLowerCase() === query.trim().toLowerCase());
+      return found.sort((a, b) => first(b) - first(a));
     }
     if (tab === 'here') return [];
-    return [...(here ? [home] : []), ...(tab === 'friends' ? known : ready.filter((w) => w.preset!.group === tab))];
-  }, [tab, words, query, friendCode, friends, tutorial, open]);
+    if (tab === 'mine') return mine.length < MAX_OWN_WORLDS ? [...own, { key: 'make', name: 'New world', code: '', about: 'Another town of your own, for a class, a club or anything else', make: true }] : own;
+    return [...home, ...(tab === 'friends' ? known : ready.filter((w) => w.preset!.group === tab))];
+  }, [tab, words, query, friendCode, friends, mine, open]);
+
+  const price = worldPrice(mine.length);
+  // A visitor being shown their host's purse can't build a world out of it.
+  const canPay = price === 0 || (wallet.active && wallet.source !== 'host' && wallet.balance >= price);
 
   // One list for the arrow keys: places here first, unless another tab is open.
   const places = words.length > 0 || tab === 'here' ? results : [];
-  const worldsFirst = words.length > 0 && worlds.length > 0 && (tab !== 'here' || !!presetByCode(query) || !!friendCode);
+  const worldsFirst = words.length > 0 && worlds.length > 0 && (tab !== 'here' || !!presetByCode(query) || !!friendCode || worlds[0].name.toLowerCase() === query.trim().toLowerCase());
   const total = places.length + worlds.length;
 
   useEffect(() => {
@@ -171,12 +192,47 @@ export default function FastTravel() {
   }, [travelling]);
 
   const goTo = async (code: string, restart = false) => {
+    if (tutorial) return setError("That's how you'd go! Finish the tutorial first, then every world here is open to you.");
     setError(null);
     const r = await travelTo(code, restart);
     if (r === 'bad-code') setError(END_MESSAGES['bad-code']);
     if (r === 'unsaved') setError("Couldn't save the open note first. Try again.");
   };
+  const pick = (w: WorldRow) => {
+    if (w.make) {
+      if (tutorial) return void goTo('');
+      setRenaming(null);
+      setError(canPay ? null : `The next world costs ${price} coins, and there are ${wallet.active ? wallet.balance : 0} in this purse. Notes, quizzes and achievements earn more.`);
+      return setNaming(canPay ? '' : null);
+    }
+    if (w.here) return setOpen(false);
+    void goTo(w.code);
+  };
+  const make = async () => {
+    const name = naming ?? '';
+    const others = [{ id: HOME, name: homeName() }, ...mine].filter((w) => w.id !== renaming).map((w) => w.name);
+    const problem = worldNameProblem(name, others);
+    if (problem) return setError(problem);
+    if (renaming) {
+      renameOwnWorld(renaming, name);
+      setMine(ownWorlds());
+      setNaming(null);
+      setError(null);
+      return inputRef.current?.focus();
+    }
+    // Written down before it's paid for, and crossed out again if the coins aren't there.
+    const world = addOwnWorld(name);
+    if (!world) return setError("This browser couldn't keep another world.");
+    if (!spend(price)) {
+      removeOwnWorld(world.id);
+      return setError(`You need ${price} coins for another world.`);
+    }
+    setMine(ownWorlds());
+    setNaming(null);
+    await goTo(ownWorldCode(world));
+  };
   const pickTab = (t: Tab) => {
+    setNaming(null);
     setTab(t);
     setQuery('');
     setActive(0);
@@ -198,7 +254,7 @@ export default function FastTravel() {
 
   if (!open) {
     return (
-      <button className={styles.launcher} onClick={show} title="Travel to a note, a house or another world">
+      <button className={styles.launcher} data-tour="travel" onClick={show} title="Travel to a note, a house or another world">
         Travel <kbd className={styles.kbd}>{shortcut}</kbd>
       </button>
     );
@@ -210,7 +266,7 @@ export default function FastTravel() {
     const p = places[worldsFirst ? active - worlds.length : active];
     const w = worlds[worldsFirst ? active : active - places.length];
     if (p) travel(p);
-    else if (w) void goTo(w.code);
+    else if (w) pick(w);
     // Something typed that's nowhere: said as a code that isn't one, on the tabs for worlds.
     else if (query.trim() && tab !== 'here') void goTo(query);
   };
@@ -221,8 +277,8 @@ export default function FastTravel() {
     const newer = w.preset && presetOutdated(w.preset);
     return (
       <div key={w.key} className={styles.worldRow} onMouseMove={() => setActive(at)}>
-        <button data-index={at} data-travel-world={w.code} className={`${styles.row} ${at === active ? styles.active : ''}`} onClick={() => void goTo(w.code)}>
-          <span className={`${styles.icon} ${styles.iconWorld}`} />
+        <button data-index={at} data-travel-world={w.code} className={`${styles.row} ${at === active ? styles.active : ''}`} onClick={() => pick(w)}>
+          <span className={`${styles.icon} ${w.make ? styles.iconMake : styles.iconWorld}`}>{w.make ? '+' : ''}</span>
           <span className={styles.text}>
             <span className={styles.title}>
               <Highlight text={w.name} words={words} />
@@ -230,7 +286,12 @@ export default function FastTravel() {
             <span className={styles.preview}>{w.about}</span>
           </span>
           {started && <span className={styles.yours}>{newer ? 'New notes' : 'Your copy'}</span>}
-          <span className={styles.code}>{w.code}</span>
+          {w.here && <span className={styles.yours}>You&apos;re here</span>}
+          {w.make ? (
+            <span className={styles.price}>{price === 0 ? 'Free' : <><Coin size={16} /> {price}</>}</span>
+          ) : (
+            !w.mine && <span className={styles.code}>{w.code}</span>
+          )}
         </button>
         {at === active && started && (
           <button
@@ -239,6 +300,18 @@ export default function FastTravel() {
             onClick={() => (asking === w.key ? void goTo(w.code, true) : setAsking(w.key))}
           >
             {asking === w.key ? 'Lose your changes?' : 'Start over'}
+          </button>
+        )}
+        {at === active && w.mine && !tutorial && (
+          <button
+            className={styles.side}
+            onClick={() => {
+              setRenaming(w.mine!);
+              setError(null);
+              setNaming(w.name);
+            }}
+          >
+            Rename
           </button>
         )}
         {at === active && w.friend && (
@@ -259,15 +332,24 @@ export default function FastTravel() {
   const recentCount = words.length === 0 ? results.filter((d) => d.kind === 'note').length : 0;
 
   return (
-    <div className={styles.backdrop} onClick={() => setOpen(false)}>
-      <div className={styles.panel} onClick={(e) => e.stopPropagation()}>
+    <div
+      className={styles.backdrop}
+      onClick={() => setOpen(false)}
+      onKeyDown={(e) => {
+        // From a button that was clicked; the search box has its own keys.
+        e.stopPropagation();
+        if (e.key === 'Escape') setOpen(false);
+      }}
+      onKeyUp={(e) => e.stopPropagation()}
+    >
+      <div className={styles.panel} data-panel="travel" onClick={(e) => e.stopPropagation()}>
         <div className={styles.header}>
           <span className={styles.label}>Travel to</span>
           <input
             ref={inputRef}
             className={styles.input}
             value={query}
-            placeholder={tutorial ? 'a note, a topic, a house…' : tab === 'here' ? 'a note, a house, a world or its code…' : 'a world or its code, like AP-BIO…'}
+            placeholder={tab === 'here' ? 'a note, a house, a world or its code…' : 'a world or its code, like AP-BIO…'}
             spellCheck={false}
             onChange={(e) => {
               setQuery(e.target.value);
@@ -282,7 +364,7 @@ export default function FastTravel() {
               } else if (e.key === 'ArrowUp') {
                 e.preventDefault();
                 setActive((a) => Math.max(a - 1, 0));
-              } else if (e.key === 'Tab' && !tutorial) {
+              } else if (e.key === 'Tab') {
                 e.preventDefault();
                 const at = TABS.findIndex(([t]) => t === tab);
                 pickTab(TABS[(at + (e.shiftKey ? TABS.length - 1 : 1)) % TABS.length][0]);
@@ -298,17 +380,40 @@ export default function FastTravel() {
           />
         </div>
 
-        {!tutorial && (
-          <div className={styles.tabs} role="tablist">
-            {TABS.map(([t, label]) => (
-              <button key={t} role="tab" aria-selected={tab === t} data-travel-tab={t} className={`${styles.tab} ${tab === t ? styles.tabOn : ''}`} onClick={() => pickTab(t)}>
-                {label}
-              </button>
-            ))}
-          </div>
+        <div className={styles.tabs} role="tablist">
+          {TABS.map(([t, label]) => (
+            <button key={t} role="tab" aria-selected={tab === t} data-travel-tab={t} className={`${styles.tab} ${tab === t ? styles.tabOn : ''}`} onClick={() => pickTab(t)}>
+              {label}
+            </button>
+          ))}
+        </div>
+
+        {naming !== null && (
+          <form
+            className={styles.maker}
+            data-new-world
+            onSubmit={(e) => {
+              e.preventDefault();
+              void make();
+            }}
+            onKeyDown={(e) => {
+              e.stopPropagation();
+              if (e.key !== 'Escape') return;
+              e.preventDefault();
+              setNaming(null);
+              setError(null);
+              inputRef.current?.focus();
+            }}
+            onKeyUp={(e) => e.stopPropagation()}
+          >
+            <input key={renaming ?? 'new'} className={styles.input} autoFocus onFocus={(e) => e.target.select()} value={naming} maxLength={MAX_WORLD_NAME} placeholder={renaming ? 'Its new name' : 'Name your new world'} spellCheck={false} onChange={(e) => setNaming(e.target.value)} />
+            <button type="submit" className={styles.makeButton}>
+              {renaming ? 'Rename' : price === 0 ? 'Make it, free' : <>Make it for <Coin size={16} /> {price}</>}
+            </button>
+          </form>
         )}
 
-        <div ref={listRef} className={styles.list}>
+        <div ref={listRef} className={styles.list} data-tour="travel-list">
           {error && <div className={styles.empty} role="alert">{error}</div>}
           {total === 0 && !error && (
             <div className={styles.empty}>
@@ -347,7 +452,7 @@ export default function FastTravel() {
           {!worldsFirst && worldRows}
         </div>
 
-        <div className={styles.hint}>{tutorial ? '' : 'Tab to switch · '}↑↓ to choose · Enter to travel · Esc to stay put</div>
+        <div className={styles.hint}>Tab to switch · ↑↓ to choose · Enter to travel · Esc to stay put</div>
       </div>
     </div>
   );

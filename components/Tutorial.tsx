@@ -185,6 +185,10 @@ const noteOpen = () => !!el('.note-book');
 const roomEditorOpen = () => !!el('[data-tour="room-grid"]');
 const houseEditorOpen = () => !!el('[data-tour="house-editor"]');
 const buildOpen = () => !!el('[data-panel="town-editor"]');
+const travelOpen = () => !!el('[data-panel="travel"]');
+const tabOn = (t: string) => el(`[data-travel-tab="${t}"]`)?.getAttribute('aria-selected') === 'true';
+// Steps inside the travel menu begin again at its button if it was closed.
+const travelLost = () => (travelOpen() ? null : 'travel');
 const closeButton = () =>
   el('[data-tour="note-close"]') ? '[data-tour="note-close"]'
   : el('[data-tour="note-cancel"]') ? '[data-tour="note-cancel"]'
@@ -432,7 +436,74 @@ const STEPS: Step[] = [
     target: () => rectOf('[aria-label="Town biome"]'),
   },
   {
+    id: 'travel',
+    text: (
+      <>
+        <p>This town isn&apos;t the only one. There are ready-made worlds full of notes, practice and quizzes for school and clubs.</p>
+        <p>Click Travel to see them.</p>
+      </>
+    ),
+    target: () => rectOf('[data-tour="travel"]'),
+    done: travelOpen,
+    auto: () => click('[data-tour="travel"]'),
+  },
+  {
+    id: 'travel-courses',
+    text: <p>Click AP courses.</p>,
+    enterInField: true,
+    target: () => rectOf('[data-travel-tab="course"]'),
+    done: () => tabOn('course'),
+    auto: () => click('[data-travel-tab="course"]'),
+    lost: travelLost,
+  },
+  {
+    id: 'travel-list',
+    text: (
+      <p>
+        Each of these is a whole course: a house for every unit, with notes, practice, tests and the exam. They&apos;re all
+        free: click one and you&apos;re there, with a copy of your own that you can write in too.
+      </p>
+    ),
+    enterInField: true,
+    target: () => rectOf('[data-tour="travel-list"]'),
+    lost: travelLost,
+  },
+  {
+    id: 'travel-activities',
+    text: <p>Clubs are under Activities: debate, Model UN, DECA, mock trial, robotics, leadership and college apps. Click it for a look.</p>,
+    enterInField: true,
+    target: () => rectOf('[data-travel-tab="activity"]'),
+    done: () => tabOn('activity'),
+    auto: () => click('[data-travel-tab="activity"]'),
+    lost: travelLost,
+  },
+  {
+    id: 'travel-mine',
+    text: <p>And under My worlds you can make more towns of your own. Click it.</p>,
+    enterInField: true,
+    target: () => rectOf('[data-travel-tab="mine"]'),
+    done: () => tabOn('mine'),
+    auto: () => click('[data-travel-tab="mine"]'),
+    lost: travelLost,
+  },
+  {
+    id: 'travel-new',
+    text: (
+      <p>
+        New world makes another empty town: one for each class, say. Your first extra one is free, and after that they cost
+        coins. Friends lists worlds you&apos;ve visited with a friend&apos;s code.
+      </p>
+    ),
+    enterInField: true,
+    target: () => rectOf('[data-tour="travel-list"]'),
+    lost: travelLost,
+  },
+  {
     id: 'home',
+    onEnter: () => {
+      // Away with the travel menu, which would cover the button.
+      if (travelOpen()) el('[data-panel="travel"]')?.parentElement?.click();
+    },
     text: (
       <p>
         That&apos;s everything! Home takes you back to the title screen, where Your town is ready for your first notes.

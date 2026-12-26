@@ -18,6 +18,7 @@ import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, 
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
+import { HOME, TOWN_NAME, homeName, ownWorldByCode, setOpenedOwnWorld, type OwnWorld } from '@/lib/ownWorlds';
 
 
 export function publishWorld(
@@ -175,7 +176,6 @@ export async function openVault(): Promise<VaultHandle | null> {
 
 // "Your town": a vault kept in the browser's own private storage, so anyone can start writing
 // without picking a folder. It starts as one house with a welcome note in it.
-export const TOWN_NAME = 'Your town';
 const TOWN_KEY = 'notekeep:your-town';
 const TOWN_REGION = 'My Town';
 const WELCOME = `# Welcome home
@@ -187,7 +187,10 @@ This is your first house. Every note you write here is a book on its shelf, and 
 - Press Build in town to add houses, bring in a folder of notes, decorate and buy land
 `;
 
-export async function openTown(): Promise<VaultHandle | null> {
+export const openTown = () => openOwnWorld(null);
+
+// "Your town", or another world the player made for themselves (lib/ownWorlds.ts).
+export async function openOwnWorld(world: OwnWorld | null): Promise<VaultHandle | null> {
   await testReset;
   const storage = navigator.storage as StorageManager & { getDirectory?: () => Promise<FileSystemDirectoryHandle> };
   if (!storage?.getDirectory) {
@@ -196,7 +199,8 @@ export async function openTown(): Promise<VaultHandle | null> {
   // Ask the browser not to clear it when space runs low; it may say no, which is fine.
   void storage.persist?.();
   const root = await storage.getDirectory();
-  const dir = escapedDir(await root.getDirectoryHandle('your-town', { create: true }), TOWN_NAME);
+  const name = world?.first ?? TOWN_NAME;
+  const dir = escapedDir(await root.getDirectoryHandle(world ? `my-world-${world.id}` : 'your-town', { create: true }), name);
   let empty = true;
   for await (const _ of (dir as any).entries()) {
     empty = false;
@@ -208,9 +212,10 @@ export async function openTown(): Promise<VaultHandle | null> {
     await writeFile(await home.getFileHandle('Welcome.md', { create: true }), WELCOME);
   }
   // It may be come home to from a ready-made world, with its own look.
-  setBiomeWorld(null);
+  setBiomeWorld(world ? `my-world-${world.id}` : null);
   opened = null;
-  return openFolder(dir, { name: TOWN_NAME, key: TOWN_KEY, grant: TOWN_GRANT });
+  setOpenedOwnWorld(world?.id ?? HOME);
+  return openFolder(dir, { name, key: world ? `notekeep:my-world-${world.id}` : TOWN_KEY, grant: TOWN_GRANT, another: !!world });
 }
 
 // ---- Ready-made worlds (lib/presets) ----
@@ -392,6 +397,7 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
     }
   }
   setBiomeWorld(preset.id, preset.biome);
+  setOpenedOwnWorld(null);
   const looks = units.map((_, n) => lookOf(preset, n));
   const vault = await openFolder(dir, {
     name: preset.name,
@@ -431,12 +437,16 @@ export function closeTown() {
   stopAchievements();
   setBiomeWorld(null);
   opened = null;
+  setOpenedOwnWorld(null);
 }
 
-// The town a code that isn't another player's leads to: a ready-made world, or home. Null for
+// The town a code that isn't another player's leads to: a ready-made world, one of the player's
+// own, or home. Null for
 // any other code.
 export function townWithCode(code: string): { name: string; open: (restart?: boolean) => Promise<VaultHandle | null> } | null {
-  if (isHomeCode(code)) return { name: TOWN_NAME.toLowerCase(), open: () => openTown() };
+  if (isHomeCode(code)) return { name: homeName() === TOWN_NAME ? TOWN_NAME.toLowerCase() : homeName(), open: () => openTown() };
+  const own = ownWorldByCode(code);
+  if (own) return { name: own.name, open: () => openOwnWorld(own) };
   const preset = presetByCode(code);
   return preset ? { name: preset.name, open: (restart = false) => openPreset(preset, restart) } : null;
 }
@@ -542,7 +552,8 @@ function stableFingerprint(key: string, houseIds: string[]): string {
 
 async function openFolder(
   dir: FileSystemDirectoryHandle,
-  { name, key, grant, preset }: { name: string; key: string; grant: number; preset?: { fresh: boolean; furnish: (fingerprint: string) => void; unlocks: string[] } },
+  // `another`: a world besides the first, whose starting coins aren't counted as earned.
+  { name, key, grant, preset, another }: { name: string; key: string; grant: number; another?: boolean; preset?: { fresh: boolean; furnish: (fingerprint: string) => void; unlocks: string[] } },
 ): Promise<VaultHandle> {
   const files = new Map<string, FileSystemFileHandle>();
   const folders: string[] = [];
@@ -587,7 +598,7 @@ async function openFolder(
   const reparse = async () => (current = await parseVault(name, paths, async (p) => heads.get(p) ?? '', folders, houses));
   const houseIds = current.regions.flatMap((r) => r.houses.map((h) => h.id));
   startAchievements(key, true);
-  startWallet(key, true, heads, grant, !preset);
+  startWallet(key, true, heads, grant, !preset && !another);
   const fingerprint = stableFingerprint(key, houseIds);
   if (preset?.fresh) {
     preset.furnish(fingerprint);
@@ -778,6 +789,7 @@ export async function openDemoVault(): Promise<VaultHandle | null> {
     return path;
   };
   const houseIds = world.regions.flatMap((r) => r.houses.map((h) => h.id));
+  setOpenedOwnWorld(null);
   startAchievements(DEMO_VAULT_NAME, false);
   startWallet(DEMO_VAULT_NAME, false, new Map(paths.filter(isNotePath).map((p) => [p, files[p]])));
   publishWorld(world, vaultFingerprint(DEMO_VAULT_NAME, houseIds));

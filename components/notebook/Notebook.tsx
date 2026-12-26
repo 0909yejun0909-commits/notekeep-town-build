@@ -6,6 +6,7 @@ import { replaceWorld, useVault } from '@/lib/vault/open';
 import { ROOT_ID } from '@/lib/vault/parse';
 import { bus } from '@/game/bus';
 import { noteProgress, noteSaved, useWallet } from '@/lib/walletStore';
+import { openedName } from '@/lib/ownWorlds';
 import { onBeforeViewSwitch, setFocusNote, takeFocusNote } from '@/lib/displayPrefs';
 import { moveHouseSaves } from '@/lib/houseRename';
 import { renameNote } from '@/lib/noteRename';
@@ -426,8 +427,8 @@ export default function Notebook() {
   return (
     <div className={styles.shell} data-panel="notebook" onKeyDown={(e) => e.stopPropagation()} onKeyUp={(e) => e.stopPropagation()}>
       <aside className={styles.side}>
-        <div className={styles.vaultName} title={world.name}>
-          {world.name}
+        <div className={styles.vaultName} title={openedName(world.name)}>
+          {openedName(world.name)}
         </div>
         <input className={styles.search} placeholder="Search notes" value={query} onChange={(e) => setQuery(e.target.value)} />
         <nav className={styles.tree}>
@@ -451,7 +452,7 @@ export default function Notebook() {
         {open ? (
           <>
             <div className={styles.top}>
-              <span className={styles.crumbs}>{where(open.note) || world.name}</span>
+              <span className={styles.crumbs}>{where(open.note) || openedName(world.name)}</span>
               {canWrite && (
                 <MarkTools
                   onHighlight={(c) => richRef.current?.highlight(c)}

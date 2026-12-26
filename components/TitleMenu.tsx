@@ -8,13 +8,14 @@ import CharacterCreator from './CharacterCreator';
 import TitleFrame from './TitleFrame';
 import Spotlight from './Spotlight';
 import spot from './Spotlight.module.css';
-import { openDemoVault, openTown, VaultError } from '@/lib/vault/open';
+import { openDemoVault, openOwnWorld, openTown, VaultError } from '@/lib/vault/open';
+import { MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, ownWorlds, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
 import { bus } from '@/game/bus';
 import { sfx } from '@/game/audio/sfx';
 import type { VaultHandle } from '@/lib/types';
 import { endTutorial, markTutorialOffered, startTutorial, tutorialOffered } from '@/lib/tutorial';
 
-type Choice = 'town' | 'demo' | 'hero' | 'credits';
+type Choice = 'town' | 'demo' | 'hero' | 'credits' | 'back' | 'new' | `world:${string}`;
 
 const ITEMS: Array<[Choice, string]> = [
   ['town', 'Your town'],
@@ -23,11 +24,30 @@ const ITEMS: Array<[Choice, string]> = [
   ['credits', 'Credits'],
 ];
 
+const HOME_WORLD: Choice = 'world:';
+
 const DEVELOPERS = ['Jayden Yang', 'Jason Kim', 'Roy Park', 'Ian Hsu'];
 
 export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultHandle) => void; notice?: string | null }) {
-  const [view, setView] = useState<'menu' | 'hero' | 'credits'>('menu');
+  const [view, setView] = useState<'menu' | 'worlds' | 'name' | 'hero' | 'credits'>('menu');
   const [cursor, setCursor] = useState(0);
+  // "Your town" asks which of the player's worlds to open: the first, those they've made, or a new one.
+  const [worlds, setWorlds] = useState<OwnWorld[]>([]);
+  const [home, setHome] = useState('');
+  const [newName, setNewName] = useState('');
+  useEffect(() => {
+    setWorlds(ownWorlds());
+    setHome(homeName());
+  }, []);
+  const items: Array<[Choice, string]> =
+    view === 'worlds'
+      ? [
+          [HOME_WORLD, home],
+          ...worlds.map((w): [Choice, string] => [`world:${w.id}`, w.name]),
+          ...(worlds.length < MAX_OWN_WORLDS ? [['new', worldPrice(worlds.length) === 0 ? '+ New world (free)' : '+ New world'] as [Choice, string]] : []),
+          ['back', 'Back'],
+        ]
+      : ITEMS;
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
   // Known only in the browser, so set after the page has hydrated.
@@ -67,15 +87,48 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
   const choose = (choice: Choice) => {
     if (busy) return;
     sfx('select');
+    if (choice === 'back') {
+      setStatus(null);
+      setView('menu');
+      return setCursor(0);
+    }
+    setStatus(null);
+    if (choice === 'town') {
+      setView('worlds');
+      return setCursor(0);
+    }
+    if (choice === 'new') {
+      // Coins are in a town's purse, and none is open here.
+      const price = worldPrice(worlds.length);
+      if (price > 0) return setStatus(`Your next world costs ${price} coins. Open a world, then make it from Travel, under My worlds.`);
+      setNewName('');
+      return setView('name');
+    }
     if (choice !== 'hero' && choice !== 'credits') {
       markTutorialOffered();
       setFirstVisit(false);
     }
-    if (choice === 'town') load(openTown, 'Opening your town...');
+    if (choice === HOME_WORLD) load(openTown, `Opening ${home === 'Your town' ? 'your town' : home}...`);
+    else if (choice.startsWith('world:')) {
+      const world = worlds.find((w) => `world:${w.id}` === choice)!;
+      load(() => openOwnWorld(world), `Opening ${world.name}...`);
+    }
     else if (choice === 'demo') {
       startTutorial();
       load(openDemoVault, 'Starting the tutorial...');
-    } else setView(choice);
+    } else setView(choice === 'hero' ? 'hero' : 'credits');
+  };
+
+  const makeWorld = () => {
+    const problem = worldNameProblem(newName, [home, ...worlds.map((w) => w.name)]);
+    if (problem) return setStatus(problem);
+    const world = addOwnWorld(newName);
+    if (!world) return setStatus("This browser couldn't keep another world.");
+    sfx('select');
+    setWorlds(ownWorlds());
+    setView('worlds');
+    markTutorialOffered();
+    load(() => openOwnWorld(world), `Making ${world.name}...`);
   };
 
   const dismissPointer = () => {
@@ -101,14 +154,15 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
   }, [view]);
 
   useEffect(() => {
-    if (view !== 'menu') return;
+    if (view !== 'menu' && view !== 'worlds') return;
     const onKey = (e: KeyboardEvent) => {
       const k = e.key;
-      if (k === 'ArrowUp' || k === 'w' || k === 'W') moveTo((cursor + ITEMS.length - 1) % ITEMS.length);
-      else if (k === 'ArrowDown' || k === 's' || k === 'S') moveTo((cursor + 1) % ITEMS.length);
+      if (k === 'ArrowUp' || k === 'w' || k === 'W') moveTo((cursor + items.length - 1) % items.length);
+      else if (k === 'ArrowDown' || k === 's' || k === 'S') moveTo((cursor + 1) % items.length);
       else if (k === 'Enter' || k === ' ') {
-        if (!e.repeat) choose(ITEMS[cursor][0]);
-      } else return;
+        if (!e.repeat) choose(items[cursor][0]);
+      } else if (k === 'Escape' && view === 'worlds') choose('back');
+      else return;
       e.preventDefault();
     };
     window.addEventListener('keydown', onKey);
@@ -119,17 +173,19 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
     <TitleFrame
       subtitle="Your notes, as a town you can walk around"
       hint={
-        view === 'menu'
+        view === 'menu' || view === 'worlds'
           ? 'Arrow keys to choose, Enter to select'
           : view === 'credits'
             ? 'Enter or Esc to go back'
+            : view === 'name'
+            ? 'Enter to make it, Esc to go back'
             : 'Up/Down picks a row, Left/Right changes it, Enter when done'
       }
     >
-      {view === 'menu' ? (
+      {view === 'menu' || view === 'worlds' ? (
         <div className={pixel.parchment}>
-          <ul role="menu" className={styles.menu}>
-            {ITEMS.map(([choice, label], i) => (
+          <ul role="menu" className={`${styles.menu} ${view === 'worlds' ? styles.worlds : ''}`}>
+            {items.map(([choice, label], i) => (
               <li key={choice} role="none">
                 <button
                   role="menuitem"
@@ -148,6 +204,28 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
           </ul>
           {(status ?? notice) && <p className={styles.status}>{status ?? notice}</p>}
         </div>
+      ) : view === 'name' ? (
+        <form
+          className={`${pixel.parchment} ${styles.namer}`}
+          onSubmit={(e) => {
+            e.preventDefault();
+            makeWorld();
+          }}
+          onKeyDown={(e) => {
+            e.stopPropagation();
+            if (e.key === 'Escape') choose('town');
+          }}
+        >
+          <label className={styles.namerLabel}>
+            Name your new world
+            <input className={styles.namerInput} autoFocus value={newName} maxLength={MAX_WORLD_NAME} placeholder="Biology class" spellCheck={false} onChange={(e) => setNewName(e.target.value)} />
+          </label>
+          <button type="submit" className={`${pixel.item} ${pixel.current}`}>
+            <span className={pixel.cursor} />
+            Make it
+          </button>
+          {status && <p className={styles.status}>{status}</p>}
+        </form>
       ) : view === 'credits' ? (
         <div className={`${pixel.parchment} ${styles.credits}`}>
           <h2 className={styles.creditsTitle}>Credits</h2>
