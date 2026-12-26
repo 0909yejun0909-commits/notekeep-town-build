@@ -198,10 +198,8 @@ export function makeLinkResolver(paths: string[]): LinkResolver {
   const shortest = (arr: string[]) =>
     arr.slice().sort((a, b) => a.length - b.length || comparePaths(a, b))[0];
 
-  return (link) => {
-    let target = link.split('|')[0].split('#')[0].trim();
-    try { target = decodeURIComponent(target); } catch { /* keep raw */ }
-    target = target.replace(/\\/g, '/').replace(/^\.?\//, '').replace(/\/+$/, '');
+  const find = (raw: string): string | null => {
+    const target = raw.replace(/\\/g, '/').replace(/^\.?\//, '').replace(/\/+$/, '');
     if (!target) return null;
     if (exact.has(target)) return target;
     if (exact.has(`${target}.md`)) return `${target}.md`;
@@ -214,6 +212,18 @@ export function makeLinkResolver(paths: string[]): LinkResolver {
       return pl === lower || pl.endsWith(`/${lower}`) || pl === `${lower}.md` || pl.endsWith(`/${lower}.md`);
     });
     return shortest(suffix.length ? suffix : cands);
+  };
+
+  return (link) => {
+    // A file's own name comes first: "C#.md" and "50%20off.md" are names too, and reading them as links
+    // found another note, or none.
+    if (exact.has(link)) return link;
+    const name = link.split('|')[0].trim();
+    const whole = /[#%]/.test(name) ? find(name) : null;
+    if (whole) return whole;
+    let target = name.split('#')[0].trim();
+    try { target = decodeURIComponent(target); } catch { /* keep raw */ }
+    return find(target);
   };
 }
 
