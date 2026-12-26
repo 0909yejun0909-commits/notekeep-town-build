@@ -2123,7 +2123,7 @@ For A + B → C, the starting rates are: trial 1, [A] = 0.10 and [B] = 0.10, rat
 > 5. **b) 12.5%.** $\frac{1}{8}$.
 > 6. **a) more collisions have enough energy.** They collide a little more often as well, but that's the smaller effect.
 > 7. **c) offers another path with a lower activation energy.** It speeds up both directions.
-> 8. **b) made in one step and used up in a later one.** The second choice describes a catalyst.
+> 8. **b) made in one step and used up in a later one.** Lowering the activation energy is what a catalyst does.
 > 9. **d) rate $= k[\text{NO}_2]^2$.** The slow step decides.
 > 10. **d) more of it touches the acid.** More surface, more collisions.
 

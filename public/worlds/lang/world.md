@@ -285,6 +285,66 @@ These also work as flashcards.
 
 > [!answer]- Check
 > First **uniting** the workers against a common opponent. Then opening a door: neighbors can make a **deal**. He may want them ready to settle.
+=== Unit 1 Reading Like a Writer/Unit Test, 7 Questions
+**7 multiple choice, 9 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> The city wants to cut down the forty sycamores on Mill Street, because their roots lift the sidewalk. I've lived there for sixty-one years. I have tripped, by my count, four times. I have been cooled by those trees on something like five thousand afternoons. I'm eighty-three, and I can do that arithmetic. I hope the council can.
+> *Letter to a city council (made up for this test)*
+
+1. The writer's main purpose is to
+   a) Complain about falling
+   b) Tell the story of a street
+   c) Explain how roots grow
+   d) Persuade the council to keep the trees
+
+2. The exigence (what made the writer write now) is
+   a) The writer's age
+   b) The plan to cut the trees
+   c) A fall last week
+   d) The heat
+
+3. By admitting to four falls, the writer mainly
+   a) Makes the reader laugh at old people
+   b) Asks for money
+   c) Shows that the trees are dangerous
+   d) Seems fair, and makes the other side's reason look small
+
+4. "I'm eighty-three, and I can do that arithmetic" works because it
+   a) Gives proof that the writer is good at math
+   b) Turns a possible weakness into a small challenge
+   c) Uses technical language
+   d) Changes the subject
+
+5. The writer uses "I" throughout. The effect is that
+   a) Long personal experience becomes the evidence
+   b) The audience is left out
+   c) The argument has no evidence
+   d) It sounds like a scientific report
+
+6. Which change would best suit a new **audience**, the city's engineers?
+   a) Add more about childhood
+   b) Use longer words
+   c) Take out all numbers
+   d) Add the cost of grinding or bridging the sidewalk
+
+7. The tone is best described as
+   a) Dry and firm
+   b) Neutral
+   c) Sad and defeated
+   d) Furious
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) Persuade the council to keep the trees.** The falls are there only to be weighed against the shade. Purpose is what the writer wants to *happen*.
+> 2. **b) The plan to cut the trees.** Ask: what would have to be different for this letter not to exist?
+> 3. **d) Seems fair, and makes the other side's reason look small.** If you say it first, nobody can use it against you. And four in sixty-one years is an argument.
+> 4. **b) Turns a possible weakness into a small challenge.** It's polite and it stings. The council would have to say that it *can't* count.
+> 5. **a) Long personal experience becomes the evidence.** Nobody else at that meeting has five thousand afternoons there.
+> 6. **d) Add the cost of grinding or bridging the sidewalk.** Same purpose, new readers. Engineers need a fix they can do.
+> 7. **a) Dry and firm.** It's never loud. "By my count" and "I hope the council can" are quiet jabs.
+
+**6 or more right:** you're ready for the next unit. **4 to 5:** redo the ones you missed in two days, without looking. **Under 4:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Arguments/Thesis and Line of Reasoning
 > [!question] Warm up
 > "Homework has advantages and disadvantages." Who would disagree with that?
@@ -427,6 +487,73 @@ It uses the *other side's own reason*.
 
 > [!answer]- Check
 > For example: "Parents who start work at eight aren't being selfish. A later bell means that a seven-year-old waits alone. **But** the same parents pay for tired teenagers at the wheel. A short, supervised morning program would solve the first problem without keeping the second."
+=== Unit 2 Arguments/Unit Test, 8 Questions
+**8 multiple choice, 11 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> Our school should start at 9:00. **(1)** Teenagers' body clocks run late: their brains don't release the sleep signal until about 11 at night. **(2)** So a 7:30 start doesn't teach discipline. It teaches chemistry to people who are asleep. **(3)** Some parents say that they need to drop children off before work, and that's a real problem. **(4)** But we already open the library at 7:00, so no one would have to wait outside. **(5)**
+> *Student editorial (made up for this test)*
+
+1. The thesis is in
+   a) The first sentence
+   b) Sentence 2
+   c) Sentence 4
+   d) It isn't stated
+
+2. What does "their brains don't release the sleep signal until about 11 at night" do?
+   a) States a new claim
+   b) Appeals to fear
+   c) Answers an objection
+   d) Gives evidence for why the early start fails
+
+3. "It teaches chemistry to people who are asleep" mainly
+   a) Gives a statistic
+   b) Makes the reasoning clear, and funny enough to remember
+   c) Attacks chemistry teachers
+   d) Is off the subject
+
+4. Sentence 4 ("Some parents say...") is
+   a) A thesis
+   b) An anecdote
+   c) A hasty generalization
+   d) A concession
+
+5. Which would be the **strongest** added evidence?
+   a) The writer's own bad morning
+   b) A quotation about sleep from Shakespeare
+   c) A poll of students' favorite start time
+   d) Results from a nearby school that moved to 9:00
+
+6. "If we start at 9:00, soon we'll start at noon, and then nobody will go to school." This is
+   a) A slippery slope
+   b) An appeal to authority
+   c) A straw man
+   d) Circular reasoning
+
+7. "The principal's plan can't be right, since she was a terrible gym teacher." This is
+   a) A false choice
+   b) A hasty generalization
+   c) An attack on the person (ad hominem)
+   d) A concession
+
+8. Which is a **qualified** claim?
+   a) "Early starts have never helped anyone."
+   b) "Every student hates mornings."
+   c) "Most students would probably learn more in the morning if school began later."
+   d) "School should start later."
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) The first sentence.** It's a claim someone could disagree with, and everything after it helps to prove it.
+> 2. **d) Gives evidence for why the early start fails.** It's the *because*. Without it, the claim's only a wish.
+> 3. **b) Makes the reasoning clear, and funny enough to remember.** It connects evidence to claim. That sentence is the *line of reasoning*, wearing a joke.
+> 4. **d) A concession.** It grants that the other side has a point. Then sentence 5 answers it, which is the rebuttal.
+> 5. **d) Results from a nearby school that moved to 9:00.** It shows the same change, in a similar place, *working*. A poll shows what people want, not what helps.
+> 6. **a) A slippery slope.** Each step needs its own proof. You can stop at 9:00.
+> 7. **c) An attack on the person (ad hominem).** Bad gym teachers can have good plans. Look at the plan.
+> 8. **c) "Most students would probably learn more in the morning if school began later.".** *Most* and *probably* make it easier to defend. One early bird would sink "every student".
+
+**7 or more right:** you're ready for the next unit. **5 to 6:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Rhetorical Analysis/How to Write It
 You get a nonfiction passage and 40 minutes. **How does the writer's language work on the audience to achieve a purpose?**
 
@@ -575,6 +702,76 @@ In November 1872, **Susan B. Anthony** voted in Rochester, New York. Women weren
 
 > [!answer]- Check yourself
 > Is the first sentence about her **strategy**? Are the quotes under ten words? Is there more commentary than quotation? Did you say what *these listeners* would feel? Could any of your sentences be about a different speech? If so, cut it.
+=== Unit 3 Rhetorical Analysis/Unit Test, 7 Questions
+**7 multiple choice and a free response, 29 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> "In the first place, I look upon it as a truth not to be disputed, that a tranquil sea and favorable breeze are pleasant things. But I have noticed that they teach nobody to sail. My father, who taught me, would take the boat out on the mornings when others were tying theirs up. I used to think he was unkind. I've since met captains who had only ever had good weather."
+> *From a graduation speech (made up for this test)*
+
+1. The speaker opens with something nobody would argue with in order to
+   a) Bore the audience on purpose
+   b) Win agreement before turning against it
+   c) Prove that the sea is calm
+   d) Show that sailing is easy
+
+2. The father's lesson works as
+   a) An example, which stands for hard experience in general
+   b) A technical instruction
+   c) A counterargument
+   d) A complaint about parents
+
+3. The last sentence has its effect mainly by
+   a) Repeating the first line
+   b) Giving a statistic
+   c) Leaving out what happened to those captains
+   d) Naming them
+
+4. The shift from "I used to think" to "I've since met" shows the speaker as
+   a) Someone who dislikes the father
+   b) Unsure
+   c) An expert on ships
+   d) Someone who has learned, and can now be trusted on it
+
+5. Which thesis would earn the point on a rhetorical analysis essay?
+   a) "This speech is about sailing and hard work."
+   b) "I agree that hard times teach us."
+   c) "The speaker uses many rhetorical devices."
+   d) "By admitting that ease is pleasant before showing what it fails to teach, the speaker leads graduates to welcome difficulty."
+
+6. Which sentence is **commentary**, and not summary?
+   a) "The word 'unkind' lets the audience remember their own strict parents, so they're ready to forgive them."
+   b) "Then the speaker talks about their father."
+   c) "The speech mentions captains."
+   d) "The speaker says 'unkind'."
+
+7. A student writes: "The speaker uses a metaphor, which makes it more interesting." The best fix is to
+   a) Take out the metaphor
+   b) Say what the metaphor makes the audience think or feel, and why that helps the purpose
+   c) Use a longer word for "interesting"
+   d) Add two more devices
+
+## Free response, 6 points
+
+Write a rhetorical analysis paragraph (10 minutes) on **one** choice in the passage above. Include a claim, a short quotation, and at least two sentences of commentary.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Win agreement before turning against it.** You nod, and then "But". A concession at the start makes the turn stronger.
+> 2. **a) An example, which stands for hard experience in general.** At a graduation, no one's really being taught to sail. It's about their next ten years.
+> 3. **c) Leaving out what happened to those captains.** The audience fills it in, and what you work out for yourself hits harder.
+> 4. **d) Someone who has learned, and can now be trusted on it.** It's quiet credibility: I've been wrong about this, just as you may be now.
+> 5. **d) "By admitting that ease is pleasant before showing what it fails to teach, the speaker leads graduates to welcome difficulty.".** It names *choices* and says what they're *for*. "Uses many rhetorical devices" could be said of any speech in the world.
+> 6. **a) "The word 'unkind' lets the audience remember their own strict parents, so they're ready to forgive them.".** It explains what the word *does* to a listener. Look for "so" and "because".
+> 7. **b) Say what the metaphor makes the audience think or feel, and why that helps the purpose.** "More interesting" is true of everything. Ask: interesting *how*, and to *whom*?
+
+> [!answer]- Free response, scored
+> **Sample:**
+> The speaker lets the audience enjoy an easy idea before taking it away. **[1 claim]** A calm sea is called "a truth not to be disputed", a phrase so grand that graduates can relax and agree. **[1 evidence]** Then comes "But", and what they'd just agreed to is shown to be worthless: calm weather "teach[es] nobody to sail". Because they've already nodded, they can't easily disagree. They have to ask instead whether their own easy days have taught them anything. **[2 commentary]** This suits a graduation, where the audience expects to be wished smooth sailing, and gets the opposite as a gift. **[1 context]**
+> Add **[1]** if it reads clearly from start to end.
+> **Check yours:** cross out every sentence that only tells what happens. Is there anything left?
+
+**6 or more right:** you're ready for the next unit. **4 to 5:** redo the ones you missed in two days, without looking. **Under 4:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 The Argument Essay/How to Write It
 > [!question] Warm up
 > "Money can't buy happiness." Do you agree? Now ask: *how much* money? And what does *happiness* mean?
@@ -829,6 +1026,77 @@ Get the **thesis** and strong **commentary** first. They're five of the six poin
 
 > [!answer]- Check
 > For example: "He'd practiced for weeks, in the shower, on the bus, under his breath in class. He stood up, looked at the faces and opened his mouth. **Nothing came.**"
+=== Unit 6 Style/Unit Test, 9 Questions
+**9 multiple choice, 12 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Which is the best way to join these? *The bridge was closed. We walked.*
+   a) "The bridge was closed, however we walked."
+   b) "The bridge was closed, we walked."
+   c) "The bridge was closed we walked."
+   d) "Because the bridge was closed, we walked."
+
+2. "Running for the bus, my hat blew off." What's wrong?
+   a) It says that the hat was running
+   b) "Blew" is the wrong tense
+   c) Nothing
+   d) It needs a semicolon
+
+3. Which sentence is parallel?
+   a) "She likes to read, running and arguments."
+   b) "She likes to read, to run and to argue."
+   c) "She likes reading and to run."
+   d) "She likes reading, to run and arguing."
+
+4. "It was the smell that I remembered: gasoline, oranges, rain." The colon
+   a) Joins two unrelated ideas
+   b) Shows a pause for breath only
+   c) Is a mistake
+   d) Promises something, and then delivers it
+
+5. Which is the most **concise** with the same meaning?
+   a) "The reason why he quit was because of the noise that there was."
+   b) "He quit because of the noise."
+   c) "Noise was a factor in his making of the decision to quit."
+   d) "He made the decision to quit due to the fact that there was noise."
+
+6. A writer follows three long sentences with "She said no." The effect is
+   a) Emphasis, since the short one stops you
+   b) Confusion
+   c) Humor in every case
+   d) A calmer pace
+
+7. Which transition fits? *The first study had only nine people in it. ____, its results changed how hospitals work.*
+   a) Even so
+   b) Therefore
+   c) For example
+   d) Similarly
+
+8. Which revision best avoids a cliché? *"At the end of the day, communication is key."*
+   a) "Good communication goes a long way."
+   b) "All in all, communication is the key to success."
+   c) "We'd have saved two years if one of us had asked."
+   d) "Communication is, when all is said and done, key."
+
+9. Which gives the **sophistication** point its best chance?
+   a) Adding a quotation from a famous person
+   b) Exploring a tension in your own argument, all the way through
+   c) Writing six paragraphs
+   d) Using long words
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) "Because the bridge was closed, we walked.".** "Because" shows *how* they're connected. A comma alone can't join two sentences (a comma splice), nothing at all is a run-on, and "however" needs a semicolon before it.
+> 2. **a) It says that the hat was running.** The opening phrase attaches to whatever comes next. "As I ran for the bus, my hat blew off."
+> 3. **b) "She likes to read, to run and to argue.".** Things in a list should have the same shape, so the reader can feel the rhythm.
+> 4. **d) Promises something, and then delivers it.** What comes before a colon should be able to stand alone. What comes after explains it.
+> 5. **b) "He quit because of the noise.".** Look for a verb hiding inside a noun: "made the decision to quit" is just "quit".
+> 6. **a) Emphasis, since the short one stops you.** You hear it as you'd hear a door close. It works because the others were long.
+> 7. **a) Even so.** The second sentence is a surprise, given the first. A transition names the relationship, so work that out before you choose.
+> 8. **c) "We'd have saved two years if one of us had asked.".** It says something only this writer could say. The rest change the wrapping.
+> 9. **b) Exploring a tension in your own argument, all the way through.** It rewards thinking, not decoration. "This is true, *and yet*..." carried through the essay is the usual way.
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 7 Multiple Choice/Reading and Writing Questions
 **45 questions, 60 minutes, five sets.** About half ask you to *read*, and half ask you to *improve a student's draft*.
 

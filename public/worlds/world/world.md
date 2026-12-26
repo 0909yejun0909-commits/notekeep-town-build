@@ -470,6 +470,88 @@ Each part of a short answer is worth one point: **answer** it, **name** somethin
 - **Dar al-Islam:** lands where Islam is the main faith
 - **Syncretism:** blending of two or more beliefs or cultures
 - **Feudalism:** land in exchange for loyalty and military service
+=== Unit 1 Global Tapestry 1200-1450/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Song China filled government jobs by exam, and not only by birth. This helped the emperor because
+   a) Anyone could become emperor
+   b) Merchants ran the government
+   c) Officials owed their jobs to him, and shared one set of ideas
+   d) It ended all inequality
+
+2. Why did fast-ripening Champa rice change China so much?
+   a) Two or three harvests a year fed many more people, and freed some for other work
+   b) It replaced silk
+   c) It needed no water
+   d) It was sold to Europe
+
+3. In the *mit'a* system, people in the Inca Empire
+   a) Were bought and sold
+   b) Paid taxes in gold coins
+   c) Owed work to the state for part of the year
+   d) Chose their rulers
+
+4. The Aztecs ruled mainly by
+   a) Sending officials to run each town
+   b) Converting all to one written law
+   c) Sharing power equally
+   d) Making conquered peoples send goods, while leaving local rulers in place
+
+> **Two societies around 1300.** *Western Europe:* a lord gives land to nobles in return for soldiers; peasants are tied to the land. *Japan:* a shogun and lords give land to samurai in return for loyalty and fighting.
+
+5. What do these have in common?
+   a) Both had strong central rulers
+   b) Power was split up, and held together by land and loyalty
+   c) Both were run by merchants
+   d) Both chose officials by exam
+
+6. Which is a real **difference** between them?
+   a) Only Europe had land
+   b) Only Europe had warriors
+   c) European ties were written as contracts; Japan's leaned on personal loyalty
+   d) Only Japan had farmers
+
+7. Baghdad's House of Wisdom matters to world history mostly because it
+   a) Began the Crusades
+   b) Was the largest army base
+   c) Banned foreign books
+   d) Saved and added to Greek, Persian and Indian learning
+
+8. Islam spread to West Africa and Southeast Asia mostly through
+   a) The Mongols only
+   b) Merchants and Sufi teachers
+   c) European missionaries
+   d) Large armies
+
+9. The Delhi Sultanate had trouble ruling India because
+   a) A Muslim minority ruled a mostly Hindu population
+   b) It had no army
+   c) India was empty
+   d) Everyone converted at once
+
+## Free response, 3 points
+
+(a) Identify **one** way that a ruler between 1200 and 1450 used religion to justify power. (b) Explain **one** similarity between how two states governed. (c) Explain **one** difference.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) Officials owed their jobs to him, and shared one set of ideas.** A noble has his own land and soldiers. A scholar has only his post, so he stays loyal.
+> 2. **a) Two or three harvests a year fed many more people, and freed some for other work.** More food, more people, bigger cities, more goods. China's population about doubled.
+> 3. **c) Owed work to the state for part of the year.** There was no money, so the tax was *time*. Spain later took the same name for something much crueler.
+> 4. **d) Making conquered peoples send goods, while leaving local rulers in place.** It was cheap to run, but it left many enemies. That's why so many joined Cortés.
+> 5. **b) Power was split up, and held together by land and loyalty.** Where the center is weak, protection is local. In both, land pays for it.
+> 6. **c) European ties were written as contracts; Japan's leaned on personal loyalty.** For a comparison to score, name both sides, and add why it matters.
+> 7. **d) Saved and added to Greek, Persian and Indian learning.** Algebra, better medicine and Greek philosophy reached Europe largely through Arabic.
+> 8. **b) Merchants and Sufi teachers.** Sharing a faith made trust easier between traders. And Sufis let people keep some older customs.
+> 9. **a) A Muslim minority ruled a mostly Hindu population.** Rulers used a tax on non-Muslims, and also hired Hindus. Bhakti and Sufi teachers found common ground.
+
+> [!answer]- Free response, scored
+> **(a)** Inca rulers claimed to be descended from the sun, so to obey them was a religious duty **[1]**
+> **(b)** Song China and the Abbasids both used trained officials to collect taxes far from the capital **[1]**
+> **(c)** The Song chose theirs by exam, while feudal lords in Europe got power by birth, so China's center was stronger **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Networks 1200-1450/Notes 1, Why Trade Grew
 > [!question] Warm up
 > Silk went from China to Rome, but almost no Chinese ever went to Rome. How?
@@ -617,6 +699,88 @@ For each theme, one change, one continuity, and **why**. The last column is what
 > (a) 1 point: safe trade along the Silk Roads. (b) 1 point: skilled horse archers, organized by merit. (c) 1 point: fewer workers meant higher wages, which weakened serfdom
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** for each trade route, say *what it carried and why only that*.
+=== Unit 2 Networks 1200-1450/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Caravanserais (inns for traders) made more trade happen since they
+   a) Taxed all goods heavily
+   b) Gave a safe place to rest, and to swap goods and news
+   c) Were run by monks only
+   d) Stood in every village in Europe
+
+2. Merchants on the Indian Ocean waited for months in foreign ports. This led to
+   a) Empires run by sailors
+   b) Communities of foreign traders, who married there and spread their faith
+   c) A single shared language
+   d) The end of trade
+
+3. Compared with the Silk Roads, Indian Ocean trade carried more
+   a) Only gold
+   b) No goods, only ideas
+   c) Heavy, everyday goods, such as cotton and timber
+   d) Only silk
+
+> **Travelers in the 1300s.** *Ibn Battuta* went from Morocco to China, and found work as a judge in Muslim lands along the way. *Merchants' handbooks* called the road across Asia safe by day and by night under Mongol rule.
+
+4. Ibn Battuta could find work so far from home mainly because
+   a) The Mongols had hired him
+   b) Everybody spoke Greek
+   c) Muslim lands shared a faith, a law and a language of learning
+   d) He was rich
+
+5. The handbooks show that Mongol rule
+   a) Was only destructive
+   b) Made long-distance trade safer
+   c) Ended all trade
+   d) Kept foreigners out
+
+6. The same roads also carried
+   a) Potatoes
+   b) Smallpox to the Americas
+   c) Steam engines
+   d) The Black Death
+
+7. Mansa Musa's pilgrimage in 1324 showed
+   a) That Mali was poor
+   b) That Mali had converted to Christianity
+   c) That gold came from Egypt
+   d) How trade across the Sahara had made Mali rich, and part of the Muslim world
+
+8. Paper money and credit in China helped trade because
+   a) Merchants didn't have to carry heavy metal
+   b) Paper was rare
+   c) Only nobles could use it
+   d) It stopped prices from rising
+
+9. The Swahili language, with Bantu grammar and many Arabic words, is evidence of
+   a) Isolation
+   b) Conquest by China
+   c) A European colony
+   d) Cultural mixing through trade
+
+## Free response, 3 points
+
+(a) Identify **one** technology that increased trade between 1200 and 1450. (b) Explain **one** effect of trade on **culture**. (c) Explain **one** effect on the **environment**.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Gave a safe place to rest, and to swap goods and news.** Less risk on the road means more people willing to go.
+> 2. **b) Communities of foreign traders, who married there and spread their faith.** The monsoon winds blow one way for half the year. If you miss the change, you stay.
+> 3. **c) Heavy, everyday goods, such as cotton and timber.** A ship carries far more than a camel, and costs less per pound. On land, only light and expensive things paid.
+> 4. **c) Muslim lands shared a faith, a law and a language of learning.** It's Dar al-Islam at work: a judge trained in one place was useful in another.
+> 5. **b) Made long-distance trade safer.** Conquest was terrible, and the peace afterward was good for business. Hold both ideas at once.
+> 6. **d) The Black Death.** It killed about a third of Europe. With fewer workers, those who were left could ask for more pay.
+> 7. **d) How trade across the Sahara had made Mali rich, and part of the Muslim world.** He gave away so much gold in Cairo that its price fell for years.
+> 8. **a) Merchants didn't have to carry heavy metal.** Easier to carry and harder to rob. "Flying cash" let you pay in at one city and draw it out in another.
+> 9. **d) Cultural mixing through trade.** Language keeps the record of who talked to whom. City-states such as Kilwa grew on that trade.
+
+> [!answer]- Free response, scored
+> **(a)** The compass, the lateen sail, the camel saddle, or the astrolabe **[1]**
+> **(b)** Islam spread along the Indian Ocean as Muslim merchants settled in port cities **[1]**
+> **(c)** New crops, such as bananas in Africa, fed larger populations; or fleas on traders' animals carried the plague **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Land Empires 1450-1750/Big Questions, 1450-1750
 Period 2 is Units 3 and 4. Three questions cover almost everything.
 
@@ -789,6 +953,88 @@ Sort these as you learn them. Every one of them answers one of three questions: 
 - **Divine right:** the idea that God chose the king
 - **Millet:** Ottoman religious community that governed itself
 - **Protestant Reformation:** the split from the Catholic Church that began with Luther in 1517
+=== Unit 3 Land Empires 1450-1750/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. The Ottomans, Safavids and Mughals are called gunpowder empires because they
+   a) Traded only in guns
+   b) Were at war with China
+   c) Used cannons and guns to take land and keep it
+   d) Invented gunpowder
+
+2. In the *devshirme*, the Ottomans took Christian boys, converted them and trained them as soldiers and officials. It helped the sultan because
+   a) Their parents ran the empire
+   b) They were nobles
+   c) They depended on him alone, and not on a powerful family
+   d) They were cheap
+
+3. Louis XIV built Versailles mostly to
+   a) House the army
+   b) Keep nobles close, busy and dependent on him
+   c) Give work to peasants
+   d) Hide from the pope
+
+> **Akbar, Mughal emperor (ruled 1556 to 1605):** ended the tax on non-Muslims, married Hindu princesses, and held debates between scholars of several religions. **Aurangzeb (ruled 1658 to 1707):** brought back the tax, and destroyed some temples.
+
+4. Akbar's policies are best explained by
+   a) The need to keep the loyalty of a Hindu majority
+   b) European advice
+   c) His conversion to Christianity
+   d) A lack of money
+
+5. What most likely followed from Aurangzeb's change?
+   a) Peace between religions
+   b) The rise of the Ottomans
+   c) Revolts that weakened the empire
+   d) Trade with the Americas
+
+6. The split between the Ottomans and the Safavids was deepened by
+   a) Buddhism against Hinduism
+   b) Language only
+   c) Sunni against Shia Islam
+   d) Protestant against Catholic
+
+7. Luther's ideas spread quickly, and earlier critics' hadn't, mainly because of
+   a) The pope's support
+   b) The compass
+   c) The printing press
+   d) The plague
+
+8. Tax farming (selling the right to collect taxes) gave rulers money fast, but
+   a) Collectors squeezed people and kept the extra
+   b) Only nobles paid
+   c) It needed no collectors
+   d) It brought in no money
+
+9. Tokugawa Japan made lords spend every other year in Edo, and leave their families there. The aim was to
+   a) Reward them
+   b) Use up their money and hold their families, so they wouldn't rebel
+   c) Teach them farming
+   d) Make them Christians
+
+## Free response, 3 points
+
+(a) Identify **one** way that rulers between 1450 and 1750 showed their power through buildings or art. (b) Explain **one** similarity in how two land empires controlled their nobles. (c) Explain **one** way that religion *weakened* a state.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) Used cannons and guns to take land and keep it.** China invented it. Cannons broke castle walls, so local lords couldn't hide from a central ruler any more.
+> 2. **c) They depended on him alone, and not on a powerful family.** It's the same problem as in Unit 1 (nobles are dangerous), with a different answer.
+> 3. **b) Keep nobles close, busy and dependent on him.** A noble who's fighting for the honor of holding the king's shirt isn't raising an army at home.
+> 4. **a) The need to keep the loyalty of a Hindu majority.** Tolerance can be kind and also practical.
+> 5. **c) Revolts that weakened the empire.** Marathas and Sikhs fought back. Within decades the empire was breaking up, which let the British in.
+> 6. **c) Sunni against Shia Islam.** They also fought over land. Religion gave each a reason why the other had no right to rule.
+> 7. **c) The printing press.** Hundreds of thousands of copies in a few years. Princes who wanted Church land also helped.
+> 8. **a) Collectors squeezed people and kept the extra.** The ruler traded tomorrow for today. In the long run, it made the center weaker.
+> 9. **b) Use up their money and hold their families, so they wouldn't rebel.** Compare Versailles. When two far-off rulers solve a problem the same way, that's a ready-made comparison.
+
+> [!answer]- Free response, scored
+> **(a)** The Taj Mahal, or Versailles, showed wealth and the right to rule **[1]**
+> **(b)** France and Japan both made nobles live near the ruler, so they couldn't build up power at home **[1]**
+> **(c)** The Protestant Reformation led to the Thirty Years' War, which broke the Holy Roman Empire's power **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 Ocean Empires 1450-1750/Notes 1, Why Europeans Crossed the Oceans
 > [!question] Warm up
 > Pepper cost 30 times more in Lisbon than in India. What would you do, if you were the king of Portugal?
@@ -990,6 +1236,88 @@ Spain ranked everyone by ancestry: the **casta** system. At the top, those *born
 > (a) 1 point: chattel slavery. (b) 1 point: sugar needed many workers, and Native populations had collapsed. (c) 1 point: Maroon communities of escaped people
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** follow one silver coin from Potosí to Beijing, and name everyone whose life it touches.
+=== Unit 4 Ocean Empires 1450-1750/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Portugal went to sea before other Europeans mainly because it
+   a) Knew about America
+   b) Had the most people
+   c) Had the biggest army
+   d) Faced the Atlantic, was shut out of the Mediterranean trade, and had royal support
+
+2. Which invention let ships sail into the wind?
+   a) The compass
+   b) The lateen (triangular) sail
+   c) The astrolabe
+   d) The cannon
+
+3. Silver from Potosí mostly ended up in
+   a) Africa
+   b) Australia
+   c) Russia
+   d) China
+
+> **People taken from Africa across the Atlantic, estimates.** 1501 to 1600: 0.3 million. 1601 to 1700: 1.9 million. 1701 to 1800: 6.5 million.
+
+4. What best explains the rise?
+   a) The fall of the price of ships
+   b) Growing demand for sugar grown on plantations
+   c) Laws against slavery
+   d) More people wanting to move
+
+5. What was one effect in West Africa?
+   a) Fast growth of the population
+   b) Fewer men than women in many places, and more wars to take captives
+   c) Less contact with Europe
+   d) The end of all kingdoms
+
+6. Joint-stock companies, such as the Dutch VOC, made long voyages possible by
+   a) Being owned by the king
+   b) Sharing the cost and the risk among many investors
+   c) Selling only shares in land
+   d) Avoiding trade
+
+7. Which was a result of the Columbian Exchange in **Asia and Africa**?
+   a) Horses arrived for the first time
+   b) Sugar was discovered
+   c) Smallpox arrived for the first time
+   d) Populations grew, with maize, potatoes and cassava
+
+8. Vodun, in the Caribbean, mixes West African beliefs with Catholic saints. This is an example of
+   a) Syncretism
+   b) Mercantilism
+   c) Isolation
+   d) Nationalism
+
+9. Maroon societies were
+   a) Groups of Catholic priests
+   b) Communities of people who had escaped slavery
+   c) Companies
+   d) Portuguese trading posts
+
+## Free response, 3 points
+
+(a) Identify **one** labor system used in the Americas between 1450 and 1750. (b) Explain **one** way that it changed an *existing* system. (c) Explain **one** reason that enslaved Africans became the main workers on sugar plantations.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) Faced the Atlantic, was shut out of the Mediterranean trade, and had royal support.** Little land and Venice in the way: the ocean was the only way out.
+> 2. **b) The lateen (triangular) sail.** The Portuguese learned it from sailors in the Indian Ocean. Most "European" ship technology came from someone else.
+> 3. **d) China.** The Ming wanted taxes paid in silver, and Europeans wanted silk and porcelain. The world's first global trade ran on it.
+> 4. **b) Growing demand for sugar grown on plantations.** Work on sugar killed people so quickly that planters kept buying more.
+> 5. **b) Fewer men than women in many places, and more wars to take captives.** Some states, such as Dahomey, grew strong by selling captives. Others were emptied.
+> 6. **b) Sharing the cost and the risk among many investors.** If a ship sinks, everyone loses a little, and nobody loses everything.
+> 7. **d) Populations grew, with maize, potatoes and cassava.** Cassava grows in poor soil and can stay in the ground until needed, so it also helps in bad years.
+> 8. **a) Syncretism.** People kept what mattered, under a cover that owners would accept. It's culture as resistance.
+> 9. **b) Communities of people who had escaped slavery.** Palmares in Brazil lasted for most of the 1600s. In Jamaica, Maroons forced Britain to sign a treaty.
+
+> [!answer]- Free response, scored
+> **(a)** The encomienda, mit'a, indentured labor, or chattel slavery **[1]**
+> **(b)** Spain took the Inca mit'a and changed it from shared public work to deadly work in silver mines **[1]**
+> **(c)** Native populations had fallen from disease, and European servants were too few and left after some years **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 5 Revolutions 1750-1900/Big Questions, 1750-1900
 Period 3 is Units 5 and 6.
 
@@ -1202,6 +1530,92 @@ For each: long-term causes, the spark, the turning point, what changed.
 - **Capitalism:** private owners, free markets, profit
 - **Nationalism:** the belief that a people should have its own state
 - **Social contract:** a government's power comes from an agreement with the people
+=== Unit 5 Revolutions 1750-1900/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> "Men are born and remain free and equal in rights."
+> *Declaration of the Rights of Man and of the Citizen, France, 1789*
+
+1. The ideas behind this line came mainly from
+   a) The Enlightenment
+   b) The divine right of kings
+   c) Mercantilism
+   d) Feudalism
+
+2. Who took this line at its word, and won independence in 1804?
+   a) Workers in Manchester
+   b) The Zulu
+   c) Enslaved people in Saint-Domingue (Haiti)
+   d) Indian merchants
+
+3. Olympe de Gouges wrote her own version in 1791, because
+   a) She opposed the Revolution from the start
+   b) It wasn't in French
+   c) "Man" had left out women
+   d) She wanted the king to have more power
+
+4. Creoles such as Simón Bolívar led revolutions in Latin America mostly because they
+   a) Were sent by France
+   b) Wanted to end private property
+   c) Were rich and educated, but shut out of the top jobs by people born in Spain
+   d) Were enslaved
+
+5. Which best explains why industry began in **Britain**?
+   a) Coal near water, workers from the farms, money to invest, and a government that protected property
+   b) It was the only country with iron
+   c) It had the largest population
+   d) Its king ordered it
+
+> "The history of all hitherto existing society is the history of class struggles."
+> *Karl Marx and Friedrich Engels, 1848*
+
+6. What were they mostly reacting to?
+   a) The fall of the Aztecs
+   b) The end of the Roman Empire
+   c) The Seven Years' War
+   d) The conditions of factory workers
+
+7. They believed the end result would be
+   a) Workers taking over, and no more classes
+   b) A return to farming
+   c) A stronger king
+   d) Small businesses replacing factories
+
+8. Japan's Meiji government and Muhammad Ali of Egypt both
+   a) Used the state to build industry, to resist Europe
+   b) Left industry to private owners
+   c) Refused all foreign ideas
+   d) Became British colonies in 1870
+
+9. In the 1800s, middle-class women in industrial cities were mostly expected to
+   a) Serve in parliament
+   b) Run factories
+   c) Work in mines
+   d) Stay at home and raise children
+
+## Free response, 3 points
+
+(a) Identify **one** Enlightenment idea. (b) Explain **one** way that it led to a revolution between 1750 and 1900. (c) Explain **one** way in which that revolution did *not* live up to the idea.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) The Enlightenment.** Locke, Rousseau and others said that rights come first and governments second.
+> 2. **c) Enslaved people in Saint-Domingue (Haiti).** It's the only successful revolution led by enslaved people. It frightened every slaveholding country.
+> 3. **c) "Man" had left out women.** The Revolution executed her. Each group left out asks the same question, for the next 200 years.
+> 4. **c) Were rich and educated, but shut out of the top jobs by people born in Spain.** So independence changed who ruled much more than how people lived.
+> 5. **a) Coal near water, workers from the farms, money to invest, and a government that protected property.** No single one is enough. A good answer names two and says how they work *together*.
+> 6. **d) The conditions of factory workers.** They had seen children in mills, and owners getting rich.
+> 7. **a) Workers taking over, and no more classes.** It didn't come where they'd expected. The first try was in Russia, with few factories.
+> 8. **a) Used the state to build industry, to resist Europe.** They'd seen what happened to China. Japan got further, partly because Britain pushed Egypt back to growing cotton.
+> 9. **d) Stay at home and raise children.** Poor women worked for wages because they had to. The "ideal" was for those who could afford it.
+
+> [!answer]- Free response, scored
+> **(a)** Natural rights, the social contract, or government by consent **[1]**
+> **(b)** American colonists said a government that ignored their rights had broken the contract, and declared independence **[1]**
+> **(c)** It kept slavery, and left out women and Native peoples **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 6 Effects of Industry 1750-1900/Notes 1, Why Europe Took the World
 > [!question] Warm up
 > In 1800 Europeans held only a few spots on Africa's coast. By 1914 they held nearly all of it. What had changed?
@@ -1386,6 +1800,89 @@ Write four sentences arguing that railways **also** brought changes that some Af
 > (a) 1 point: demand for raw materials. (b) 1 point: dependence on one crop. (c) 1 point: Ethiopia used modern weapons and diplomacy at Adwa, while the Xhosa turned to prophecy
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** make one long arrow: coal → factories → raw materials → colonies → resistance. Explain each arrow.
+=== Unit 6 Effects of Industry 1750-1900/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> "Take up the White Man's burden, / Send forth the best ye breed..."
+> *Rudyard Kipling, 1899*
+
+1. The poem supports the idea that
+   a) Europeans and Americans had a duty to "civilize" others
+   b) Colonies should be freed
+   c) Empire was only about money
+   d) All cultures are equal
+
+2. Which point of view does the poem leave out?
+   a) Americans
+   b) The people being ruled
+   c) British readers
+   d) Soldiers
+
+3. What let Europeans take over the **inside** of Africa after 1870, when they couldn't before?
+   a) The slave trade
+   b) The compass
+   c) Quinine, steamboats and machine guns
+   d) Invitations from kings
+
+4. At the Berlin Conference (1884-85),
+   a) Germany gave up its colonies
+   b) European countries agreed on rules for dividing Africa, with no Africans there
+   c) African leaders divided their land
+   d) Slavery was brought back
+
+5. Britain fought China in the Opium Wars mainly to
+   a) Stop the use of opium
+   b) Keep selling opium, and force China to open to trade
+   c) Help the emperor
+   d) Take Beijing for good
+
+6. Under British rule, India's cloth makers
+   a) Became the richest in the world
+   b) Moved to Britain
+   c) Took over British mills
+   d) Lost their work, as cheap machine-made cloth came in from Britain
+
+7. Which was an **indirect**, religious way of resisting colonial rule?
+   a) The British East India Company
+   b) The Berlin Conference
+   c) The Suez Canal
+   d) The Xhosa cattle killing, after a prophecy
+
+8. In 1857, Indian soldiers rebelled partly over cartridges greased with animal fat. The British answer was to
+   a) End the Company's rule, and govern India directly
+   b) Give Indians the vote
+   c) Make India Christian by law
+   d) Leave India
+
+9. After slavery ended, plantations in the Caribbean and Fiji found workers by
+   a) Using machines for all the work
+   b) Paying local people very high wages
+   c) Closing down
+   d) Bringing in indentured workers from India and China
+
+## Free response, 3 points
+
+(a) Identify **one** economic reason for imperialism. (b) Explain **one** way that colonized people resisted between 1750 and 1900. (c) Explain **one** way that migration changed a society that *received* migrants.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) Europeans and Americans had a duty to "civilize" others.** It calls conquest a gift. When you read it, ask who profits from thinking so.
+> 2. **b) The people being ruled.** For document questions, "who isn't in this?" is often the best sentence you can write.
+> 3. **c) Quinine, steamboats and machine guns.** Before quinine, malaria killed them first. These are *how*. *Why* is markets, raw materials and rivalry.
+> 4. **b) European countries agreed on rules for dividing Africa, with no Africans there.** Borders were drawn through peoples, and many of the results are still with us.
+> 5. **b) Keep selling opium, and force China to open to trade.** Britain wanted tea and had nothing China wanted. Opium fixed that for Britain and ruined it for China.
+> 6. **d) Lost their work, as cheap machine-made cloth came in from Britain.** India went from selling cloth to selling raw cotton. That's what "colony" means in economics.
+> 7. **d) The Xhosa cattle killing, after a prophecy.** Not every resistance is a battle. Compare the Ghost Dance in North America.
+> 8. **a) End the Company's rule, and govern India directly.** The cartridges were the spark, but the fuel was years of lost land and little respect.
+> 9. **d) Bringing in indentured workers from India and China.** That's why there are large Indian communities in Trinidad and Fiji today.
+
+> [!answer]- Free response, scored
+> **(a)** Factories needed raw materials such as rubber and cotton, and places to sell goods **[1]**
+> **(b)** Menelik II of Ethiopia bought modern weapons and beat Italy at Adwa in 1896 **[1]**
+> **(c)** Chinese workers in the US built ethnic neighborhoods, and met laws to keep them out, such as the Chinese Exclusion Act **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 7 Global Conflict 1900-Now/Big Questions, 1900 to Now
 Period 4 is Units 7, 8 and 9.
 
@@ -1570,6 +2067,88 @@ For each, sort it into long-term causes, spark, turning point, results.
 - **Collectivization:** the Soviet state taking over private farms
 - **Genocide:** the deliberate destruction of a people
 - **Fascism:** a movement that puts nation and leader above everything
+=== Unit 7 Global Conflict 1900-Now/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. The assassination in Sarajevo turned into a *world* war mostly because of
+   a) The League of Nations
+   b) Alliances, which pulled in one country after another
+   c) The Russian Revolution
+   d) The Great Depression
+
+2. Why did soldiers in the First World War stay stuck in trenches?
+   a) Winter lasted four years
+   b) Governments told them not to fight
+   c) They had no weapons
+   d) Machine guns made attacking deadly, and defending easy
+
+3. "Total war" means that
+   a) Whole societies, factories and colonies are used for the war
+   b) There are no rules at sea
+   c) Everyone in the world fights
+   d) Only soldiers are involved
+
+> **German unemployment and votes for the Nazi Party.** 1928: 1.4 million out of work, 2.6% of votes. 1930: 3.1 million, 18.3%. July 1932: about 5.4 million, 37.3%.
+
+4. What does this suggest?
+   a) Most Germans voted for the Nazis
+   b) Economic misery helped the Nazis grow
+   c) Unemployment had no effect
+   d) The Nazis caused the Depression
+
+5. Which other complaint did the Nazis use most?
+   a) The Suez Crisis
+   b) The Opium Wars
+   c) The Berlin Conference
+   d) The Treaty of Versailles
+
+6. The Soviet Union under Stalin industrialized by
+   a) Loans from the US
+   b) Free markets
+   c) Five-Year Plans, and taking farms from peasants
+   d) Selling colonies
+
+7. Japan expanded into Manchuria in 1931 mainly to get
+   a) A place for the League of Nations
+   b) Raw materials and land
+   c) An alliance with China
+   d) Revenge for an attack
+
+8. The Mexican Revolution (1910-20) was driven mostly by
+   a) A war with Spain
+   b) Communist orders from Moscow
+   c) The Nazis
+   d) Peasants wanting land that a few owners held
+
+9. Which is an example of genocide in this period?
+   a) The killing of Armenians in the Ottoman Empire
+   b) The Russian Civil War
+   c) The bombing of London
+   d) The Battle of the Somme
+
+## Free response, 3 points
+
+(a) Identify **one** cause of the First World War. (b) Explain **one** way that the First World War helped cause the Second. (c) Explain **one** difference in how the two wars were fought.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Alliances, which pulled in one country after another.** Austria, then Russia, then Germany, then France and Britain, in about a week. Colonies made it global.
+> 2. **d) Machine guns made attacking deadly, and defending easy.** New weapons met old tactics. Tanks and planes were tried to break it.
+> 3. **a) Whole societies, factories and colonies are used for the war.** It's why women went into factories, posters were everywhere, and cities became targets.
+> 4. **b) Economic misery helped the Nazis grow.** It shows two things rising together. To say it's a *cause*, add evidence, such as what they promised to the unemployed.
+> 5. **d) The Treaty of Versailles.** Lost land, huge payments and the blame for the war. It made an easy story: *we were betrayed*.
+> 6. **c) Five-Year Plans, and taking farms from peasants.** Factories went up fast. In Ukraine, millions starved while grain was exported.
+> 7. **b) Raw materials and land.** An industrial island with little oil or iron. The Depression had closed its markets.
+> 8. **d) Peasants wanting land that a few owners held.** Zapata's words were "land and liberty". The constitution of 1917 promised both.
+> 9. **a) The killing of Armenians in the Ottoman Empire.** Genocide means trying to destroy a *people*. The Holocaust killed six million Jews, and millions of others.
+
+> [!answer]- Free response, scored
+> **(a)** Nationalism, militarism, alliances or imperial rivalry **[1]**
+> **(b)** The Treaty of Versailles left Germany angry and poor, which helped Hitler win support **[1]**
+> **(c)** The First was mostly fixed trenches; the Second moved fast, with tanks and planes, and bombed cities on purpose **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 8 Cold War and Decolonization/Notes 1, The Cold War
 > [!question] Warm up
 > Two boxers stand in a ring, each with a bomb that would kill both. Do they fight?
@@ -1750,6 +2329,88 @@ The exam loves this comparison. The last column is the reason, and the reason ea
 > (a) 1 point: Ghana, through strikes and elections. (b) 1 point: Britain was weakened by the war and couldn't afford to hold on. (c) 1 point: its economy depended on exporting cocoa
 
 **8 or 9:** go on. **6 or 7:** rewrite what you missed. **Under 6:** for any two countries, explain why one became free peacefully and the other didn't.
+=== Unit 8 Cold War and Decolonization/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+> In 1945, Ho Chi Minh declared Vietnam's independence. He began with "All men are created equal," and named where it came from: the American Declaration of 1776.
+
+1. He probably chose these words to
+   a) Show he was a capitalist
+   b) Ask for American support, by using America's own ideals against France
+   c) Make fun of Vietnam
+   d) Support French rule
+
+2. What does it show about leaders of independence movements?
+   a) They used Western ideas to argue against Western rule
+   b) They'd never read Western books
+   c) They all wanted to stay in empires
+   d) They had no ideas of their own
+
+3. India got its independence in 1947 mostly through
+   a) A Soviet invasion
+   b) A long war
+   c) A vote in the United Nations
+   d) Mass nonviolent protest, and a Britain made weak by war
+
+4. Algeria's road was much more violent, mainly since
+   a) It had no army
+   b) It was communist
+   c) It belonged to Britain
+   d) About a million European settlers lived there and wouldn't leave
+
+5. The US and the Soviet Union never fought each other directly, largely because
+   a) They were too far away
+   b) The UN stopped them
+   c) They were allies
+   d) Both had nuclear weapons
+
+6. The Non-Aligned Movement wanted to
+   a) Spread communism
+   b) Join NATO
+   c) Bring back empires
+   d) Stay out of both blocs
+
+7. Mao's Great Leap Forward (1958-62) led to
+   a) The end of communism in China
+   b) A war with Japan
+   c) The fastest growth in the world
+   d) A famine that killed tens of millions
+
+8. Nasser took over the Suez Canal in 1956. When Britain, France and Israel attacked, they had to leave because
+   a) Egypt had nuclear weapons
+   b) The canal was closed for good
+   c) They lost every battle
+   d) Both superpowers were against it
+
+9. Which helped to end the Soviet Union in 1991?
+   a) High military costs, a weak economy, and reforms that let people speak
+   b) A defeat by China
+   c) A plague
+   d) An invasion by NATO
+
+## Free response, 3 points
+
+(a) Identify **one** country that became independent by negotiation, and **one** by war. (b) Explain **one** reason for the difference. (c) Explain **one** way that the Cold War affected a newly independent country.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) Ask for American support, by using America's own ideals against France.** It didn't work. By 1950 the US was paying for much of France's war.
+> 2. **a) They used Western ideas to argue against Western rule.** Compare Haiti in Unit 5. That's a line you can draw through a whole essay.
+> 3. **d) Mass nonviolent protest, and a Britain made weak by war.** Partition came with it: up to 15 million people moved, and up to a million or more died.
+> 4. **d) About a million European settlers lived there and wouldn't leave.** Where settlers stay, they fight. See Kenya too. In Ghana, with few settlers, it was mostly peaceful.
+> 5. **d) Both had nuclear weapons.** So they fought through others: Korea, Vietnam, Angola, Afghanistan.
+> 6. **d) Stay out of both blocs.** Leaders such as Nehru, Nasser and Sukarno tried to get help from both sides and orders from neither.
+> 7. **d) A famine that killed tens of millions.** Villages were told to make steel, not food, and nobody dared to report the truth.
+> 8. **d) Both superpowers were against it.** It showed who ran the world now, and it wasn't Britain and France.
+> 9. **a) High military costs, a weak economy, and reforms that let people speak.** Glasnost let people say what was wrong, and by then a lot was.
+
+> [!answer]- Free response, scored
+> **(a)** Ghana (or India) by negotiation; Algeria (or Vietnam) by war **[1]**
+> **(b)** France counted Algeria as part of France, and had a million settlers there, so it fought to keep it **[1]**
+> **(c)** In Angola, the superpowers armed different sides, and the civil war lasted for decades **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
 === Unit 9 Globalization 1900-Now/Notes 1, Science Changes Everything
 > [!question] Warm up
 > It took all of history until about 1800 to reach one billion people. Today there are over eight. Were people having more children?
@@ -1910,3 +2571,85 @@ Each row is one long-essay topic. Pick a row and argue *how much really changed*
 > (a) 1 point: container shipping made transport cheap. (b) 1 point: factories moved to countries with low wages. (c) 1 point: the Seattle protests of 1999 against the WTO
 
 **6:** you've finished the course. Take the mixed test in the exam house. **4 or 5:** rewrite what you missed. **Under 4:** pick one row of the big table and tell it as a story, from 1200 to today.
+=== Unit 9 Globalization 1900-Now/Unit Test, 9 Questions
+**9 multiple choice and a free response, 22 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. The Green Revolution of the 1960s mostly
+   a) Raised harvests, with new seeds, fertilizer and irrigation
+   b) Cut the population
+   c) Overthrew governments
+   d) Protected forests
+
+2. Diseases such as heart disease and Alzheimer's became more common in rich countries mainly because
+   a) They're caught from travelers
+   b) People live long enough to get them
+   c) Medicine got worse
+   d) Food got scarce
+
+> **Where one phone comes from.** Designed in California. Cobalt from the Congo. Chips from Taiwan. Put together in China. Sold in 100 countries.
+
+3. This is best described as
+   a) Mercantilism
+   b) A global supply chain run by a multinational company
+   c) Import substitution
+   d) A planned economy
+
+4. Which question would a **critic** of globalization ask about it?
+   a) How fast is the phone?
+   b) Who mined the cobalt, and what were they paid?
+   c) What color is it?
+   d) How many were sold in California?
+
+5. Free-market policies spread in the 1980s. They're linked with
+   a) Stalin and Hitler
+   b) Lenin, Mao and Castro
+   c) Reagan, Thatcher, Pinochet and Deng Xiaoping's reforms
+   d) Nehru and Nasser
+
+6. The end of apartheid in South Africa came from
+   a) A drought
+   b) An invasion
+   c) Protest at home, and boycotts from abroad
+   d) An order from Britain
+
+7. People have protested world trade meetings and also used the internet to do it. This shows that globalization
+   a) Also gives tools to the people who resist it
+   b) Has ended
+   c) Affects only business
+   d) Is supported by all
+
+8. K-pop, Bollywood and anime being popular worldwide shows that
+   a) Governments control all culture
+   b) National cultures have vanished
+   c) Culture doesn't flow only from the West
+   d) Only American culture spreads
+
+9. Which problem most needs countries to act *together*, and why?
+   a) Climate change, because gases from one place warm all of it
+   b) School rules, because all children learn
+   c) Street names, because maps are shared
+   d) Local traffic, because all cities have it
+
+## Free response, 3 points
+
+(a) Identify **one** technology since 1900 that changed how people live. (b) Explain **one** *unintended* effect of it. (c) Explain **one** way that globalization since 1900 is like the trade of 1450 to 1750, and one way that it's different.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) Raised harvests, with new seeds, fertilizer and irrigation.** India went from fearing famine to storing grain. It also used up water, and favored farmers who could pay.
+> 2. **b) People live long enough to get them.** In 1900 people died of infections first. It's a strange sign of success.
+> 3. **b) A global supply chain run by a multinational company.** Each step goes to where it's cheapest or done best. It makes phones cheap, and problems in one place everyone's problem.
+> 4. **b) Who mined the cobalt, and what were they paid?** The costs are often far from the buyer, where they're hard to see.
+> 5. **c) Reagan, Thatcher, Pinochet and Deng Xiaoping's reforms.** Very different governments. China opened its markets, and kept its one-party rule.
+> 6. **c) Protest at home, and boycotts from abroad.** The boycotts could work since its economy was tied to the world's. Mandela was elected in 1994.
+> 7. **a) Also gives tools to the people who resist it.** It's a good complexity point: the same thing causes a problem and helps to fight it.
+> 8. **c) Culture doesn't flow only from the West.** In the early 1900s most of it went one way. Now it goes in many directions.
+> 9. **a) Climate change, because gases from one place warm all of it.** If one country cuts and the others don't, it pays and all gain. That's why agreements are hard to keep.
+
+> [!answer]- Free response, scored
+> **(a)** Vaccines, antibiotics, the birth control pill, cars, or the internet **[1]**
+> **(b)** Antibiotics saved millions, but overuse led to bacteria that resist them **[1]**
+> **(c)** Both tied continents together, with some places supplying raw materials. But now goods, money and news move in hours or seconds, and companies matter as much as states **[1]**
+
+**8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
