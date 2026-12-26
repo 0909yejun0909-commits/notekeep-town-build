@@ -68,3 +68,17 @@ test('long heading answers are trimmed', () => {
 test('a paragraph that only introduces a list is not an answer', () => {
   assert.deepEqual(pairs('# Series\nOrder of tests to try:\n\n1. Divergence test first.'), []);
 });
+
+test('a term in bold with its colon inside is a card, and formulas and labels are not split up', () => {
+  const cards = extractCards({ id: 'n', title: 'n', roomId: 'r' }, [
+    '- **Mercantilism:** colonies exist to make the mother country rich',
+    '- **$y - 2 = 3(x - 5)$**',
+    '- $N - mg = ma$, so $N = 720$ N',
+    '- **Answer:** B',
+    '- **Slope, $1 - x$:** falls as $x$ grows',
+  ].join('\n'));
+  assert.deepEqual(cards.map((c) => [c.front, c.back]), [
+    ['Mercantilism', 'colonies exist to make the mother country rich'],
+    ['Slope, $1 - x$', 'falls as $x$ grows'],
+  ]);
+});

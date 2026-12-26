@@ -301,7 +301,7 @@ function Quiz({ cards, houseId, onDone }: { cards: Card[]; houseId: string; onDo
                 onClick={() => answer(n)}
               >
                 <kbd className={styles.kbd}>{n + 1}</kbd>
-                <span>{o}</span>
+                <span><MathText text={o} /></span>
               </button>
             </li>
           ))}
@@ -328,7 +328,7 @@ function Quiz({ cards, houseId, onDone }: { cards: Card[]; houseId: string; onDo
       {picked && (
         <div className={styles.feedback}>
           <p className={picked.right ? styles.good : styles.bad}>
-            {picked.right ? 'Right!' : `Answer: ${q.kind === 'choice' ? q.options[q.answer] : q.answer}`}
+            {picked.right ? 'Right!' : <>Answer: <MathText text={q.kind === 'choice' ? q.options[q.answer] : q.answer} /></>}
           </p>
           <p className={styles.source}>from <SourceLink card={q.card} houseId={houseId} /></p>
           <button className={styles.button} onClick={next}>

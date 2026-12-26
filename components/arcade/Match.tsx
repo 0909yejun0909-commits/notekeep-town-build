@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { shuffle } from '@/lib/quiz';
 import type { GameProps } from '../Arcade';
+import MathText from '../MathText';
 import styles from '../Arcade.module.css';
 
 const PAIRS = 8;
@@ -72,7 +73,7 @@ export default function Match({ cards, best, onEnd }: GameProps) {
               className={[styles.tile, shown ? styles.shown : '', done.has(t.pair) ? styles.matched : '', shown ? styles[t.side] : ''].join(' ')}
               onClick={() => flip(i)}
             >
-              {shown ? t.text : '?'}
+              {shown ? <MathText text={t.text} /> : '?'}
             </button>
           );
         })}

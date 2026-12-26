@@ -42,11 +42,12 @@ function body(md: string): string[] {
   return out;
 }
 
+// A note's formulas, set aside while it's taken apart: a minus sign, colon, * or _ in one means nothing here.
+let math: string[] = [];
+const setAside = (text: string) => text.replace(MATH_IN_TEXT, (m) => `\u0001${math.push(m) - 1}\u0001`);
+
 function clean(text: string): string {
-  // Formulas are kept as they are: a * or _ in one isn't formatting.
-  const math: string[] = [];
-  const s = text.replace(MATH_IN_TEXT, (m) => `\u0001${math.push(m) - 1}\u0001`);
-  return s
+  return setAside(text)
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/!\[\[[^\]]*\]\]/g, '')
     .replace(/\[\[([^\]|]*)\|([^\]]*)\]\]/g, '$2')
@@ -74,11 +75,17 @@ function pairOf(front: string, back: string): [string, string] | null {
   return [f, b];
 }
 
+// Labels in a list that aren't terms to learn.
+const LABEL = /^(answer|why|why it.?s remembered|works well|could be better|check|note|tip|hint|example|for example|start|end|after|before|then|first|second|third|next|finally|step \d+|part [a-d]|source|sources|remember|warning|common mistakes?|yes|no|true|false|so|up|down|inside|outside|[a-e]|\d+)$/i;
+
 function bulletPair(line: string): [string, string] | null {
   if (!LIST.test(line) || TASK.test(line)) return null;
-  const item = line.replace(LIST, '');
+  // "**Term:** meaning" is the same as "**Term**: meaning".
+  const item = line.replace(LIST, '').replace(/^(\*\*|__)([^*_]+?):\1\s+/, '$1$2$1: ');
   const m = item.match(/^(.+?)(?::\s+|\s[-–—]\s)(.+)$/);
-  if (!m || URL_RE.test(m[1]) || /^https?$/i.test(m[1].trim())) return null;
+  if (!m || URL_RE.test(m[1]) || /^https?$/i.test(m[1].trim()) || LABEL.test(m[1].replace(/[*_]/g, '').trim())) return null;
+  // The dash was in the middle of something in bold: not a term and its meaning.
+  if ((m[1].split('**').length - 1) % 2) return null;
   return pairOf(m[1], m[2]);
 }
 
@@ -96,14 +103,15 @@ function clozes(line: string): Array<[string, string]> {
 
 export function extractCards(src: CardSource, md: string): Card[] {
   const found: Array<['pair' | 'cloze', string, string]> = [];
-  const lines = body(md);
+  math = [];
+  const lines = body(md).map(setAside);
   let section: { heading: string; cards: number; para: string[]; paraDone: boolean } | null = null;
 
   const closeSection = () => {
     if (section && section.cards === 0 && section.para.length > 0) {
       const sentence = firstSentence(clean(section.para.join(' ')));
       // "Order of tests to try:" only introduces the list below it.
-      const pair = sentence.endsWith(':') ? null : pairOf(section.heading, sentence);
+      const pair = sentence.endsWith(':') || sentence.length < 8 ? null : pairOf(section.heading, sentence);
       if (pair) found.push(['pair', ...pair]);
     }
   };

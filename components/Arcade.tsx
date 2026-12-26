@@ -64,7 +64,8 @@ export default function Arcade() {
   const end = (id: CartridgeId, score: number) => {
     const cart = CARTRIDGES.find((c) => c.id === id)!;
     const best = scores[keyOf(id)];
-    const record = best === undefined || (cart.better === 'higher' ? score > best : score < best);
+    // Nothing scored is no record, first time or not.
+    const record = (score > 0 || cart.better === 'lower') && (best === undefined || (cart.better === 'higher' ? score > best : score < best));
     if (record) {
       const next = { ...scores, [keyOf(id)]: score };
       setScores(next);
