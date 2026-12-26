@@ -601,6 +601,94 @@ Two warnings before you start: temperatures go in **kelvins**, and $W$ here is t
 > 1 point: molecules hit a wall that's moving *toward* them. 1 point: they bounce off faster. 1 point: a higher average kinetic energy is a higher temperature
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** fill in the table of four processes from memory until it's automatic.
+=== Unit 1 Thermodynamics/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Helium and argon are at the same temperature. Compare the *average kinetic energy* of their atoms.
+   a) Argon's is bigger
+   b) It depends on the pressure
+   c) Helium's is bigger
+   d) They're equal
+
+2. A gas is heated from 27 °C to 327 °C in a closed steel tank. Its pressure
+   a) becomes 12 times as big
+   b) doubles
+   c) becomes 4 times as big
+   d) stays the same
+
+3. A gas expands and pushes a piston out. The work done *on* the gas is
+   a) equal to $Q$
+   b) zero
+   c) negative
+   d) positive
+
+4. 500 J of heat goes into a gas, and it does 200 J of work on its surroundings. $\Delta U$ is
+   a) $-300$ J
+   b) $+200$ J
+   c) $+300$ J
+   d) $+700$ J
+
+5. In which process does the temperature stay the same?
+   a) Isothermal
+   b) Adiabatic
+   c) Isochoric
+   d) Isobaric
+
+6. A gas is squeezed so fast that no heat can escape. Its temperature
+   a) rises
+   b) stays the same
+   c) falls
+   d) becomes zero
+
+7. For a full cycle on a $PV$ diagram, which is always zero?
+   a) $Q$
+   b) $\Delta U$
+   c) $W$
+   d) The area inside
+
+8. Two blocks touch. Heat flows
+   a) from the one with more thermal energy
+   b) from the bigger to the smaller
+   c) both ways equally
+   d) from the hotter to the colder
+
+9. A wall is made twice as thick. The heat lost each second
+   a) stays the same
+   b) becomes half
+   c) doubles
+   d) becomes a quarter
+
+10. 0.50 kg of water at 90 °C is mixed with 1.0 kg at 30 °C. The final temperature is
+   a) 40 °C
+   b) 50 °C
+   c) 60 °C
+   d) 70 °C
+
+## Free response, 8 points
+
+One mole of an ideal gas goes around this cycle. A to B: the pressure stays at $2.0 \times 10^5$ Pa while the volume grows from 0.010 to 0.030 m³. B to C: the volume stays the same while the pressure falls to $1.0 \times 10^5$ Pa. C to A: a straight line back. (a) Sketch it. (b) At which point is the gas hottest? Justify. (c) Find the work done on the gas from A to B, and from C to A. (d) Find the net heat added in one full cycle.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) They're equal** That's what temperature measures. Helium's atoms are *faster*, because they're lighter.
+> 2. **b) doubles** 300 K to 600 K. Always use kelvins.
+> 3. **c) negative** The gas does work on the piston, so it loses that energy.
+> 4. **c) $+300$ J** $\Delta U = Q + W = 500 - 200$.
+> 5. **a) Isothermal** So $\Delta U = 0$.
+> 6. **a) rises** Work goes in and nothing goes out. A bicycle pump gets warm like this.
+> 7. **b) $\Delta U$** It's back in its first state.
+> 8. **d) from the hotter to the colder** Temperature decides, not the amount of energy. A match can heat a swimming pool.
+> 9. **b) becomes half** $\frac{kA\Delta T}{L}$.
+> 10. **b) 50 °C** $0.50(90 - T) = 1.0(T - 30)$.
+
+> [!answer]- Free response, scored
+> **(a)** A right-angled triangle, with labeled axes and arrows **[1]**
+> **(b)** **B** **[1]**: $T$ goes with $PV$, which is 2000 at A, 6000 at B and 3000 J at C **[1]**
+> **(c)** A to B: $-(2.0 \times 10^5)(0.020) =$ **$-4000$ J** **[1]**. C to A: the average pressure is $1.5 \times 10^5$ Pa and the gas is squeezed **[1]**: **$+3000$ J** **[1]**
+> **(d)** In total $W = -1000$ J, and $\Delta U = 0$ **[1]**, so $Q =$ **$+1000$ J** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Electric Force, Field and Potential/Notes 1, Force and Field
 > [!question] Warm up
 > You shuffle across a carpet and touch a doorknob. Zap. What moved?
@@ -855,6 +943,93 @@ For **forces and fields**, draw arrows first, and use the sizes of the charges w
 > 1 point: **$Q$ stays**. 1 point: $C$ grows, so **$V$ drops**. 1 point: **the energy drops**, because the field pulls the slab in
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** draw the table of four formulas from memory, and say which are arrows.
+=== Unit 2 Electric Force, Field and Potential/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Two charges are moved 3 times as far apart. The force becomes
+   a) $\frac{1}{9}$ as strong
+   b) 3 times as strong
+   c) 9 times as strong
+   d) $\frac{1}{3}$ as strong
+
+2. A charged rod is held near a neutral metal ball, without touching. The ball is
+   a) repelled
+   b) attracted
+   c) attracted only if the rod is positive
+   d) not affected
+
+3. Metal balls with $+6$ and $-2$ μC are the same size. They touch and are pulled apart. Each now has
+   a) 0
+   b) $+4$ μC
+   c) $+2$ μC
+   d) $+3$ and $-1$ μC
+
+4. Electric field lines
+   a) show the path of every moving charge
+   b) can cross
+   c) start on positive charges and end on negative ones
+   d) form closed loops
+
+5. Inside a charged metal ball, the field is
+   a) pointing outward
+   b) the same as at the surface
+   c) zero
+   d) strongest at the center
+
+6. And the potential inside that ball is
+   a) highest at the center
+   b) lowest at the center
+   c) the same as at the surface
+   d) zero
+
+7. A $+2.0$ μC charge moves from 100 V to 40 V. Its electric potential energy
+   a) stays the same
+   b) rises by 120 μJ
+   c) falls by 120 μJ
+   d) falls by 60 μJ
+
+8. An *electron* is let go in an electric field. It moves
+   a) against the field, toward higher potential
+   b) against the field, toward lower potential
+   c) along an equipotential line
+   d) along the field, toward lower potential
+
+9. Plates 0.020 m apart have 100 V between them. The field is
+   a) 2.0 V/m
+   b) 50 V/m
+   c) 200 V/m
+   d) 5000 V/m
+
+10. At the point midway between $+q$ and $-q$
+   a) $V = 0$ but $E \ne 0$
+   b) $E = 0$ but $V \ne 0$
+   c) neither is zero
+   d) both are zero
+
+## Free response, 7 points
+
+Two charges, each $+3.0$ μC, are fixed at $(0, 0.30)$ and $(0, -0.30)$ m. Point P is at $(0.40, 0)$. (a) Find the field at P, with its direction. (b) Find the potential at P. (c) A $-1.0$ μC charge is let go at P. Describe its motion in words.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) $\frac{1}{9}$ as strong** $\frac{1}{r^2}$.
+> 2. **b) attracted** Charges in it shift, and the opposite ones are nearer.
+> 3. **c) $+2$ μC** The total, $+4$, is shared equally.
+> 4. **c) start on positive charges and end on negative ones** Where lines are closer, the field is stronger.
+> 5. **c) zero** Otherwise the free charges would still be moving.
+> 6. **c) the same as at the surface** No field, so no change of voltage.
+> 7. **c) falls by 120 μJ** $q\Delta V = 2.0(-60)$.
+> 8. **a) against the field, toward higher potential** Negative charges do everything the other way round.
+> 9. **d) 5000 V/m** $\frac{\Delta V}{d}$.
+> 10. **a) $V = 0$ but $E \ne 0$** The voltages cancel. The two fields point the same way, so they add.
+
+> [!answer]- Free response, scored
+> **(a)** Each is 0.50 m away **[1]**, with a field of $\frac{(9.0 \times 10^9)(3.0 \times 10^{-6})}{0.25} = 1.08 \times 10^5$ N/C **[1]**. The vertical parts cancel **[1]**: $2(1.08 \times 10^5)(0.80) =$ **$1.7 \times 10^5$ N/C, away from the charges** ($+x$) **[1]**
+> **(b)** $2\frac{(9.0 \times 10^9)(3.0 \times 10^{-6})}{0.50} =$ **$1.1 \times 10^5$ V** **[1]**
+> **(c)** It's pulled toward the origin and speeds up **[1]**, passes it at top speed, slows on the other side, and turns around at $x = -0.40$ m. It swings back and forth **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Circuits/Notes 1, Resistors
 > [!question] Warm up
 > In a loop with two bulbs, is there less current after the first bulb than before it?
@@ -1093,6 +1268,94 @@ That's why the time constant is $R \times C$.
 > 1 point: measure $V$ at the battery's ends and I for each resistor. 1 point: $V = \mathcal{E} - Ir$, so plot $V$ against I. 1 point: **the slope is $-r$**
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** redraw ten circuits, and label every current and voltage before you calculate anything.
+=== Unit 3 Circuits/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A wire is replaced by one twice as long and twice as thick across (diameter). Its resistance is
+   a) a quarter
+   b) half
+   c) double
+   d) the same
+
+2. 3.0 Ω and 6.0 Ω are in parallel. Together they are
+   a) 0.50 Ω
+   b) 2.0 Ω
+   c) 4.5 Ω
+   d) 9.0 Ω
+
+3. A bulb is added in *parallel* to another on a battery. The first bulb
+   a) gets brighter
+   b) stays as bright
+   c) gets dimmer
+   d) goes out
+
+4. Two different resistors are in *series*. Which uses more power?
+   a) The first one the current reaches
+   b) They use the same
+   c) The bigger one
+   d) The smaller one
+
+5. And in *parallel*?
+   a) They use the same
+   b) The bigger one
+   c) The one nearer the battery
+   d) The smaller one
+
+6. A battery with $\mathcal{E} = 12$ V and $r = 1.0$ Ω feeds a 5.0 Ω resistor. The voltage across its ends is
+   a) 2.0 V
+   b) 10 V
+   c) 11 V
+   d) 12 V
+
+7. Kirchhoff's junction rule comes from the conservation of
+   a) momentum
+   b) energy
+   c) charge
+   d) voltage
+
+8. An empty capacitor is connected to a battery through a resistor. *Just after* the switch closes, the capacitor acts like
+   a) a wire
+   b) a gap
+   c) a battery
+   d) a large resistor
+
+9. A long time later it acts like
+   a) a wire
+   b) nothing changes
+   c) a gap
+   d) a small resistor
+
+10. 4.0 μF and 12 μF in series make
+   a) 0.33 μF
+   b) 3.0 μF
+   c) 8.0 μF
+   d) 16 μF
+
+## Free response, 8 points
+
+A 12 V ideal battery feeds $R_1 = 2.0$ Ω, followed by $R_2 = 6.0$ Ω and $R_3 = 3.0$ Ω in parallel. (a) Find the current through each. (b) Find the total power. (c) $R_3$ burns out, and becomes a gap. Does $R_2$ use more power, less or the same? Explain. (d) Instead, $R_3$ is replaced by an empty capacitor. Find the battery's current just after, and a long time after.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) half** Twice the length, but 4 times the area.
+> 2. **b) 2.0 Ω** $\frac{3(6)}{3 + 6}$. Always less than the smaller one.
+> 3. **b) stays as bright** It still has the whole battery's voltage.
+> 4. **c) The bigger one** Same current, and $P = I^2R$.
+> 5. **d) The smaller one** Same voltage, and $P = \frac{V^2}{R}$.
+> 6. **b) 10 V** $I = \frac{12}{6.0} = 2.0$ A, so 2.0 V is lost inside.
+> 7. **c) charge** What flows in must flow out. The *loop* rule is about energy.
+> 8. **a) a wire** It has no voltage yet, so it doesn't hold anything back.
+> 9. **c) a gap** Full, so no more current flows.
+> 10. **b) 3.0 μF** Capacitors in series combine like resistors in parallel.
+
+> [!answer]- Free response, scored
+> **(a)** $R_2$ and $R_3$ make 2.0 Ω **[1]**, so in total 4.0 Ω and $I_1 =$ **3.0 A** **[1]**. The pair has 6.0 V: **1.0 A** and **2.0 A** **[1]**
+> **(b)** $12(3.0) =$ **36 W** **[1]**
+> **(c)** **More** **[1]**. Now it gets $12\left(\frac{6.0}{8.0}\right) = 9.0$ V and not 6.0 **[1]**
+> **(d)** Just after: the capacitor is a wire beside $R_2$, so $\frac{12}{2.0} =$ **6.0 A** **[1]**. Long after: a gap, so $\frac{12}{8.0} =$ **1.5 A** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 Magnetism/Notes 1, Magnetic Force and Field
 > [!question] Warm up
 > You cut a bar magnet in half. Do you get a north piece and a south piece?
@@ -1353,6 +1616,95 @@ In every problem do the **direction with your hand** first, and the size with a 
 > 1 point: **midway**. 1 point: there both fields point the same way and add. 1 point: outside they point opposite ways, and partly cancel
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** do Lenz's three steps out loud for ten sketches.
+=== Unit 4 Magnetism/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A charge moves *along* a magnetic field line. The force on it is
+   a) $qvB$, backward
+   b) $qvB$, forward
+   c) zero
+   d) $qvB$, sideways
+
+2. A magnetic force can change a charge's
+   a) speed, but not its direction
+   b) speed and direction
+   c) mass
+   d) direction, but not its speed
+
+3. A proton circles in a magnetic field. It's given twice the speed. The radius
+   a) stays the same
+   b) becomes half
+   c) becomes 4 times as big
+   d) doubles
+
+4. A positive charge moves right, and the field points into the page. The force is
+   a) left
+   b) down
+   c) out of the page
+   d) up
+
+5. Two parallel wires carry current in the same direction. They
+   a) don't affect each other
+   b) attract
+   c) turn to face each other
+   d) repel
+
+6. You go twice as far from a long wire. Its field becomes
+   a) a quarter
+   b) double
+   c) half
+   d) the same
+
+7. In which case is *no* current induced in a loop?
+   a) It turns in a field
+   b) It moves inside a perfectly even field
+   c) A magnet is pushed into it
+   d) It's pulled out of a field
+
+8. A magnet's north pole moves *toward* a loop. The side of the loop that faces it becomes
+   a) first north, then south
+   b) neither
+   c) a south pole
+   d) a north pole
+
+9. A 0.20 m² loop with 50 turns is in a 0.30 T field that disappears in 0.10 s. The average emf is
+   a) 0.60 V
+   b) 3.0 V
+   c) 6.0 V
+   d) 30 V
+
+10. A 0.40 m rod moves at 5.0 m/s across a 0.20 T field. The emf is
+   a) 0.040 V
+   b) 0.40 V
+   c) 2.0 V
+   d) 4.0 V
+
+## Free response, 8 points
+
+A square wire loop, 0.20 m on a side with 0.50 Ω, is pulled to the right at a steady 3.0 m/s. It leaves a region with a field of 0.40 T into the page. (a) Find the emf while it's leaving. (b) Find the current, and its direction. Explain. (c) Which force must you pull with? (d) Show that the power you put in equals the heat in the wire. (e) What's the current when the loop is completely *inside* the field? Why?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) zero** $\sin0 = 0$.
+> 2. **d) direction, but not its speed** It's always across the motion, so it does no work.
+> 3. **d) doubles** $r = \frac{mv}{qB}$.
+> 4. **d) up** Right hand: fingers into the page, thumb right, palm up.
+> 5. **b) attract** Like *currents* attract, unlike like charges.
+> 6. **c) half** $\frac{\mu_0I}{2\pi r}$, not $r^2$.
+> 7. **b) It moves inside a perfectly even field** The flux has to *change*.
+> 8. **d) a north pole** It pushes back. That's Lenz.
+> 9. **d) 30 V** $50\left(\frac{0.30(0.20)}{0.10}\right)$.
+> 10. **b) 0.40 V** $B\ell v$.
+
+> [!answer]- Free response, scored
+> **(a)** $0.40(0.20)(3.0) =$ **0.24 V** **[1]**
+> **(b)** **0.48 A** **[1]**, **clockwise** **[1]**: the flux into the page is shrinking, so the loop makes more of it **[1]**
+> **(c)** $BI\ell = 0.40(0.48)(0.20) =$ **0.038 N** **[1]**, to the right
+> **(d)** $Fv = 0.115$ W, and $I^2R = 0.115$ W **[1]**
+> **(e)** **0** **[1]**. It moves, but its flux doesn't change **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 5 Geometric Optics/Notes 1, Reflection and Refraction
 > [!question] Warm up
 > A straw in a glass of water looks bent. What's really bending?
@@ -1601,6 +1953,94 @@ Sketch **two rays** before you calculate. The sketch tells you which side the im
 > 1 point: $\frac{1}{d_{i}} = \frac{1}{f} - \frac{1}{d_{o}}$. 1 point: plot **$\frac{1}{d_{i}}$ against $\frac{1}{d_{o}}$**. 1 point: the intercept is **$\frac{1}{f}$** (and the slope should be $-1$)
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** draw ray diagrams for an object beyond $2f$, between $f$ and $2f$, and inside $f$.
+=== Unit 5 Geometric Optics/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Light goes from air into glass. What stays the same?
+   a) Its speed
+   b) Its direction, always
+   c) Its frequency
+   d) Its wavelength
+
+2. Light in glass with $n = 1.5$ travels at
+   a) $1.5 \times 10^8$ m/s
+   b) $2.0 \times 10^8$ m/s
+   c) $3.0 \times 10^8$ m/s
+   d) $4.5 \times 10^8$ m/s
+
+3. Going from water into air, a ray bends
+   a) not at all
+   b) away from the normal
+   c) back into the water, always
+   d) toward the normal
+
+4. Total internal reflection can happen when light goes
+   a) from air toward water
+   b) between any two materials
+   c) from glass toward air
+   d) from air toward glass
+
+5. You want to see your *whole* body in a flat mirror. It must be at least
+   a) your full height
+   b) a quarter of your height
+   c) twice your height
+   d) half your height
+
+6. A converging lens has $f = 20$ cm, with an object at 60 cm. The image is at
+   a) 15 cm
+   b) 30 cm
+   c) 40 cm
+   d) 80 cm
+
+7. That image is
+   a) real, upright and larger
+   b) virtual, upright and larger
+   c) real, upside down and smaller
+   d) virtual, upside down and smaller
+
+8. A magnifying glass works when the object is
+   a) beyond $2f$
+   b) between $f$ and $2f$
+   c) exactly at $f$
+   d) closer than $f$
+
+9. A diverging lens always makes an image that's
+   a) real and upside down
+   b) virtual and larger
+   c) real and smaller
+   d) virtual, upright and smaller
+
+10. Someone covers the lower half of a projector's lens. The picture on the screen
+   a) loses its lower half
+   b) loses its upper half
+   c) stays whole, but gets dimmer
+   d) disappears
+
+## Free response, 7 points
+
+An object 2.0 cm high stands 15 cm from a converging lens with $f = 10$ cm. (a) Draw at least two rays, and show the image. (b) Calculate where the image is, and how high. (c) The object is moved to 5.0 cm. Find the new image. Could it be caught on a screen? Explain. (d) The whole thing is put under water. Does $f$ get longer, shorter or stay the same? Explain.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) Its frequency** The source sets the frequency.
+> 2. **b) $2.0 \times 10^8$ m/s** $\frac{c}{n}$.
+> 3. **b) away from the normal** It speeds up.
+> 4. **c) from glass toward air** Only from the slower side to the faster one.
+> 5. **d) half your height** And it doesn't matter how far away you stand.
+> 6. **b) 30 cm** $\frac{1}{20} - \frac{1}{60} = \frac{2}{60}$.
+> 7. **c) real, upside down and smaller** The object is beyond $2f$.
+> 8. **d) closer than $f$** Then the image is virtual, upright and larger.
+> 9. **d) virtual, upright and smaller** Wherever the object is.
+> 10. **c) stays whole, but gets dimmer** Every part of the lens sends light to every part of the picture.
+
+> [!answer]- Free response, scored
+> **(a)** One ray parallel to the axis, then through $f$; one straight through the center; they cross at the image **[1]**
+> **(b)** $\frac{1}{s_i} = \frac{1}{10} - \frac{1}{15}$ **[1]** $\to$ **30 cm** on the other side **[1]**, and **4.0 cm** high, upside down **[1]**
+> **(c)** $s_i =$ **$-10$ cm**: virtual, 4.0 cm high, upright **[1]**. **No screen**: the rays spread, and only *seem* to come from there **[1]**
+> **(d)** **Longer** **[1]**. Water's $n$ is closer to that of glass, so the light bends less
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 6 Waves and Physical Optics/Notes 1, Waves and Sound
 > [!question] Warm up
 > A wave passes a floating leaf. Does the leaf travel with it?
@@ -1863,6 +2303,94 @@ Two facts carry you far: **$v = f\lambda$**, and **the source sets $f$, while th
 > 1 point: **dark**. 1 point: the top reflection flips, the bottom one doesn't. 1 point: with almost no path difference, they're half a wave apart and cancel
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** for every interference question, first ask: "how different are the two paths, in wavelengths?"
+=== Unit 6 Waves and Physical Optics/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A wave's frequency doubles in the same medium. Its wavelength
+   a) becomes half
+   b) doubles
+   c) stays the same
+   d) becomes a quarter
+
+2. A string is fixed at both ends. Its longest standing wave has a wavelength of
+   a) $4L$
+   b) $\frac{L}{2}$
+   c) $L$
+   d) $2L$
+
+3. A pipe closed at one end sounds at 200 Hz at its lowest. The next note it can make is
+   a) 300 Hz
+   b) 400 Hz
+   c) 600 Hz
+   d) 800 Hz
+
+4. A siren comes toward you. You hear
+   a) a higher frequency than it sends
+   b) the same frequency, but louder
+   c) a frequency that keeps rising
+   d) a lower frequency
+
+5. Notes of 500 and 504 Hz sound together. You hear beats at
+   a) 2 Hz
+   b) 4 Hz
+   c) 502 Hz
+   d) 1004 Hz
+
+6. Two waves arrive with a path difference of $2.5\lambda$. They
+   a) make beats
+   b) cancel
+   c) add up
+   d) have different frequencies
+
+7. In a two-slit pattern, the slits are moved *closer together*. The bright lines
+   a) spread farther apart
+   b) stay where they are
+   c) move closer together
+   d) disappear
+
+8. Which light spreads most when it goes through a narrow slit?
+   a) Green
+   b) Blue
+   c) All the same
+   d) Red
+
+9. What shows that light is a *transverse* wave?
+   a) It can interfere
+   b) It can be polarized
+   c) It reflects
+   d) It bends in glass
+
+10. A thin soap film just before it bursts looks dark in reflected light, because
+   a) no light reaches it
+   b) it absorbs all colors
+   c) only one of the two reflections is flipped
+   d) both reflections are flipped
+
+## Free response, 7 points
+
+Light of 600 nm shines on two slits 0.30 mm apart. The screen is 2.0 m away. (a) Find the distance between neighboring bright lines. (b) Explain, using path difference, why the center is bright. (c) What changes if one slit is covered? (d) What changes if everything is under water ($n = 1.33$)? Give the new distance.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) becomes half** $v = f\lambda$, and the medium sets $v$.
+> 2. **d) $2L$** Half a wave fits.
+> 3. **c) 600 Hz** Only odd multiples.
+> 4. **a) a higher frequency than it sends** The waves are squeezed together in front.
+> 5. **b) 4 Hz** The difference.
+> 6. **b) cancel** Half a wavelength out of step, after two whole ones.
+> 7. **a) spread farther apart** $\Delta y = \frac{\lambda L}{d}$.
+> 8. **d) Red** The longest wavelength.
+> 9. **b) It can be polarized** Sound can do the other three as well.
+> 10. **c) only one of the two reflections is flipped** With nearly no extra path, that one flip makes them cancel.
+
+> [!answer]- Free response, scored
+> **(a)** $\frac{(600 \times 10^{-9})(2.0)}{3.0 \times 10^{-4}}$ **[1]** $=$ **4.0 mm** **[1]**
+> **(b)** The two paths there are equally long **[1]**, so the waves arrive in step and add up **[1]**
+> **(c)** The fine lines vanish, and one wide bright band is left, dimmer **[1]**
+> **(d)** The wavelength is $\frac{600}{1.33} = 451$ nm **[1]**, so the lines are closer: **3.0 mm** **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 7 Modern Physics/Notes 1, Photons and Atoms
 > [!question] Warm up
 > Bright red light can't knock electrons out of a metal, but weak violet light can. Why is that strange for a wave?
@@ -2138,3 +2666,92 @@ One shortcut saves you most of the arithmetic: **$hc = 1240$ eV·nm**. So a phot
 > 1 point: 222 and 86 after the alpha. 1 point: **$222$**. 1 point: **$87$**
 
 **11 or 12:** you've finished the course. Go to the exam review. **8 to 10:** redo what you missed tomorrow. **Under 8:** do every photon question with $hc = 1240$ eV·nm. It turns them all into one division.
+=== Unit 7 Modern Physics/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. Light shines on a metal, and no electrons come out. What might help?
+   a) Light of a higher frequency
+   b) Light of a longer wavelength
+   c) Brighter light of the same color
+   d) Waiting longer
+
+2. Light that *does* free electrons is made twice as bright.
+   a) Nothing changes
+   b) Twice as many come out, with the same greatest energy
+   c) They come out sooner
+   d) The same number, each with twice the energy
+
+3. A photon has 3.1 eV. Its wavelength is
+   a) 250 nm
+   b) 400 nm
+   c) 620 nm
+   d) 3844 nm
+
+4. An electron in hydrogen falls from $-1.5$ eV to $-3.4$ eV. The photon has
+   a) 1.5 eV
+   b) 1.9 eV
+   c) 3.4 eV
+   d) 4.9 eV
+
+5. An atom has levels at $-10$, $-6$ and $-1$ eV. Which photon can it absorb from the lowest level?
+   a) 3 eV
+   b) 4 eV
+   c) 5 eV
+   d) 6 eV
+
+6. Which has the longest de Broglie wavelength, at the same *speed*?
+   a) A proton
+   b) An electron
+   c) A helium nucleus
+   d) A baseball
+
+7. A nucleus gives off an alpha particle. Its mass number falls by
+   a) 0
+   b) 1
+   c) 2
+   d) 4
+
+8. In beta minus decay, a neutron becomes
+   a) two protons
+   b) a proton and a positron
+   c) a proton and an electron (and an antineutrino)
+   d) an alpha particle
+
+9. A sample's activity falls from 800 to 100 counts in 30 minutes. The half-life is
+   a) 3.75 min
+   b) 7.5 min
+   c) 10 min
+   d) 15 min
+
+10. A star's surface is twice as hot as another's, with the same size. It gives off
+   a) 16 times the power, with a peak at twice the wavelength
+   b) twice the power, with the same peak
+   c) 4 times the power, with a peak at twice the wavelength
+   d) 16 times the power, with a peak at half the wavelength
+
+## Free response, 8 points
+
+Light of different frequencies shines on a metal, and the stopping voltage is measured. (a) What would you plot to get a straight line, and what do its slope and its crossing points mean? (b) The line crosses the frequency axis at $5.0 \times 10^{14}$ Hz. Find the work function in eV. (c) Find the stopping voltage for 400 nm light. (d) A second metal with a *bigger* work function is used. How does its line compare? (e) Explain why a wave picture of light can't explain that there's a lowest frequency.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) Light of a higher frequency** Each photon alone must have enough.
+> 2. **b) Twice as many come out, with the same greatest energy** Twice the photons, each the same as before.
+> 3. **b) 400 nm** $\frac{1240}{3.1}$.
+> 4. **b) 1.9 eV** The difference.
+> 5. **b) 4 eV** It must fit exactly: 4 or 9.
+> 6. **b) An electron** $\lambda = \frac{h}{mv}$: the lightest.
+> 7. **d) 4** And its proton number by 2.
+> 8. **c) a proton and an electron (and an antineutrino)** The charge is still zero in total.
+> 9. **c) 10 min** $800 \to 400 \to 200 \to 100$: three halvings.
+> 10. **d) 16 times the power, with a peak at half the wavelength** $T^4$, and $\lambda_{max} = \frac{b}{T}$.
+
+> [!answer]- Free response, scored
+> **(a)** Stopping voltage against frequency **[1]**. The slope is $\frac{h}{e}$ **[1]**, it crosses the frequency axis at the threshold, and the voltage axis at $-\frac{\phi}{e}$ **[1]**
+> **(b)** $(4.14 \times 10^{-15})(5.0 \times 10^{14}) =$ **2.1 eV** **[1]**
+> **(c)** $\frac{1240}{400} = 3.1$ eV, minus 2.07: **1.0 V** **[1]**
+> **(d)** The same slope, moved to the right (or down) **[1]**
+> **(e)** In a wave, energy builds up over time **[1]**, so any frequency should work if it's bright enough or you wait. It doesn't, so light must arrive in packets **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.

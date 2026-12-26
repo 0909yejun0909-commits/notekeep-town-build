@@ -612,6 +612,94 @@ Choose the tool first. **Ball, long cylinder, big sheet: Gauss. Anything else: s
 > 1 point: $E = 0$ inside the metal, so the charge enclosed there is 0. 1 point: **inner $-Q$**. 1 point: **outer $+Q$**
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** practice only the first step: draw the surface, and say why $E$ is the same all over it.
+=== Unit 1 Fields and Gauss's Law/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A ring of charge. The field at its center is
+   a) along the axis
+   b) greatest
+   c) $\frac{kQ}{R^2}$
+   d) zero
+
+2. A box contains $+3q$ and $-1q$. The electric flux out of it is
+   a) $\frac{2q}{\varepsilon_0}$
+   b) $\frac{4q}{\varepsilon_0}$
+   c) It depends on the box's shape
+   d) $\frac{3q}{\varepsilon_0}$
+
+3. A charge sits just *outside* a closed surface. The net flux through the surface is
+   a) negative
+   b) $\frac{q}{\varepsilon_0}$
+   c) zero
+   d) $\frac{q}{2\varepsilon_0}$
+
+4. An insulating ball has charge spread evenly. Inside, $E$ grows like
+   a) $r^2$
+   b) $r$
+   c) $\frac{1}{r^2}$
+   d) it's zero
+
+5. Around a very long charged wire, $E$ falls off like
+   a) $\frac{1}{r^2}$
+   b) it's constant
+   c) $\frac{1}{r}$
+   d) $\frac{1}{r^3}$
+
+6. You move from 1 cm to 2 cm away from a *huge* charged sheet. $E$
+   a) doubles
+   b) stays the same
+   c) becomes a quarter
+   d) becomes half
+
+7. A metal shell carries $+Q$, and a charge $-Q$ sits at its center. Outside the shell, $E$ is
+   a) $\frac{kQ}{2r^2}$
+   b) $\frac{2kQ}{r^2}$
+   c) zero
+   d) $\frac{kQ}{r^2}$
+
+8. And the charge on the shell's *inner* face is
+   a) 0
+   b) $\frac{Q}{2}$
+   c) $-Q$
+   d) $+Q$
+
+9. For which shape can you find $E$ with Gauss's law *alone*?
+   a) A short rod
+   b) A ring
+   c) A very long cylinder
+   d) A cube
+
+10. On the axis of a ring, far away $(x \gg R)$, the field is nearly
+   a) 0
+   b) $\frac{kQx}{R^3}$
+   c) $\frac{kQ}{x^2}$
+   d) $\frac{kQ}{x}$
+
+## Free response, 8 points
+
+A solid insulating ball of radius $R$ has $\rho(r) = \rho_0\frac{r}{R}$. (a) Find its total charge. (b) Derive $E$ for $r < R$. (c) Derive $E$ for $r > R$, and check that both agree at $r = R$. (d) Sketch $E$ against $r$.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) zero** Every piece has one opposite it that cancels it.
+> 2. **a) $\frac{2q}{\varepsilon_0}$** Only the net charge inside counts.
+> 3. **c) zero** What goes in comes out on the other side.
+> 4. **b) $r$** $\frac{r^3}{r^2}$.
+> 5. **c) $\frac{1}{r}$** $E(2\pi rL) = \frac{\lambda L}{\varepsilon_0}$.
+> 6. **b) stays the same** $\frac{\sigma}{2\varepsilon_0}$ has no distance in it.
+> 7. **c) zero** The total inside is zero.
+> 8. **d) $+Q$** It must cancel the $-Q$ for the metal's own Gaussian surface.
+> 9. **c) A very long cylinder** $E$ must be the same all over your surface.
+> 10. **c) $\frac{kQ}{x^2}$** From far away it looks like a point.
+
+> [!answer]- Free response, scored
+> **(a)** $Q = \int_0^R \rho_0\frac{r}{R}4\pi r^2dr$ **[1]** $= \pi\rho_0R^3$ **[1]**
+> **(b)** $q_{enc} = \frac{\pi\rho_0r^4}{R}$ **[1]**, $E(4\pi r^2) = \frac{q_{enc}}{\varepsilon_0}$ **[1]**, $E = \frac{\rho_0r^2}{4\varepsilon_0R}$ **[1]**
+> **(c)** $E = \frac{\rho_0R^3}{4\varepsilon_0r^2}$ **[1]**. At $r = R$ both give $\frac{\rho_0R}{4\varepsilon_0}$ **[1]**
+> **(d)** A curve that rises like $r^2$ to $R$, then falls like $\frac{1}{r^2}$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 2 Electric Potential/Notes 1, Energy and Voltage
 > [!question] Warm up
 > You push two positive charges together. Where does your work go?
@@ -831,6 +919,94 @@ $V$ has no direction, so it's often the easier way in: **add up $V$, then take i
 > 1 point: energy is kept. 1 point: $\frac{1}{2}mv_{0}^{2} = \frac{kQq}{r}$. 1 point: **$r = \frac{2kQq}{mv_{0}^{2}}$**
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** make a table of $E$ and $V$ for a point, a ball, a ring, a wire and a sheet, from memory.
+=== Unit 2 Electric Potential/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $V(x) = 3x^2 - 6x$. The field at $x = 2$ m is
+   a) $-12$ V/m
+   b) $-6$ V/m
+   c) 0
+   d) $+6$ V/m
+
+2. The potential at the center of a ring $(Q, R)$ is
+   a) $\frac{kQ}{R^2}$
+   b) 0
+   c) $\frac{kQ}{R}$
+   d) $\frac{kQ}{2R}$
+
+3. Where the potential is constant over a region, the field there is
+   a) impossible to know
+   b) constant, but not zero
+   c) zero
+   d) greatest
+
+4. A proton and an alpha particle ($+2e$) are sped up from rest through the same voltage. The alpha's kinetic energy is
+   a) 4 times
+   b) half
+   c) 2 times the proton's
+   d) the same
+
+5. How much work does it take to bring three charges $q$ from far away to the corners of a triangle with side $a$?
+   a) $\frac{kq^2}{a}$
+   b) $\frac{3kq^2}{a}$
+   c) $\frac{3kq^2}{a^2}$
+   d) $\frac{6kq^2}{a}$
+
+6. Equipotential surfaces are always
+   a) parallel to the field lines
+   b) equally spaced
+   c) at right angles to the field lines
+   d) spheres
+
+7. Between $r = a$ and $r = b$ outside a long wire, $|\Delta V|$ is
+   a) $\frac{\lambda}{2\pi\varepsilon_0}\left(\frac{1}{a} - \frac{1}{b}\right)$
+   b) $k\lambda ab$
+   c) $\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{b}{a}$
+   d) $\frac{\lambda}{2\pi\varepsilon_0}(b - a)$
+
+8. A metal shell of radius $R$ has charge $Q$. At $r = \frac{R}{2}$, $V$ is
+   a) 0
+   b) $\frac{kQ}{R}$
+   c) $\frac{kQ}{2R}$
+   d) $\frac{2kQ}{R}$
+
+9. The electric field points
+   a) toward positive charges
+   b) toward lower potential
+   c) along equipotential lines
+   d) toward higher potential
+
+10. Two metal balls, one twice as wide, are joined by a long wire. They end up with
+   a) the same field at their surfaces
+   b) the same charge
+   c) the same charge on each square meter
+   d) the same potential
+
+## Free response, 7 points
+
+A thin rod of length $L$ with charge $Q$ lies on the $x$-axis from $x = 0$ to $x = L$. Point P is at $x = L + d$. (a) Derive $V$ at P. (b) Use it to derive $E$ at P. (c) Show what $E$ becomes when $d$ is much bigger than $L$. (d) A charge $q$ is moved from far away to P. How much work does that take?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) $-6$ V/m** $E = -(6x - 6)$.
+> 2. **c) $\frac{kQ}{R}$** Every piece is $R$ away, and voltages have no direction to cancel.
+> 3. **c) zero** $E$ is the slope of $V$.
+> 4. **c) 2 times the proton's** $q\Delta V$. The mass doesn't matter for the energy.
+> 5. **b) $\frac{3kq^2}{a}$** Three pairs.
+> 6. **c) at right angles to the field lines** No work is done along them.
+> 7. **c) $\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{b}{a}$** $\int\frac{dr}{r}$.
+> 8. **b) $\frac{kQ}{R}$** $E = 0$ inside, so $V$ stays at its surface value.
+> 9. **b) toward lower potential** A positive charge rolls downhill.
+> 10. **d) the same potential** Charge flows until $V$ is equal. The small one then has the *stronger* field.
+
+> [!answer]- Free response, scored
+> **(a)** $V = \int_0^L\frac{k\lambda\,dx}{L + d - x}$ **[1]** $= \frac{kQ}{L}\ln\frac{L + d}{d}$ **[1]**
+> **(b)** $E = -\frac{dV}{dd}$ **[1]** $= \frac{kQ}{L}\left(\frac{1}{d} - \frac{1}{L + d}\right)$ **[1]** $= \frac{kQ}{d(L + d)}$ **[1]**
+> **(c)** $\approx \frac{kQ}{d^2}$, a point charge **[1]**
+> **(d)** $qV = \frac{kQq}{L}\ln\frac{L + d}{d}$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 3 Conductors and Capacitors/Notes 1, Conductors
 > [!question] Warm up
 > Why is a car a safe place in a lightning storm?
@@ -1056,6 +1232,95 @@ Finding $C$ is always four steps: **put $\pm Q$ on it → Gauss for $E$ → inte
 > 1 point: **$V$ stays**. 1 point: **$Q$ doubles**. 1 point: **$U$ doubles** (the battery supplies it)
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** for each question, first ask: "what can't change here, $Q$ or $V$?"
+=== Unit 3 Conductors and Capacitors/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. A capacitor's plates are moved twice as far apart while the battery *stays connected*. The charge
+   a) doubles
+   b) stays the same
+   c) becomes a quarter
+   d) becomes half
+
+2. The same, but with the battery *removed* first. The voltage
+   a) becomes half
+   b) stays the same
+   c) becomes 4 times as big
+   d) doubles
+
+3. And the energy, with the battery removed
+   a) doubles
+   b) becomes a quarter
+   c) becomes half
+   d) stays the same
+
+4. A slab with $\kappa = 3$ fills a capacitor that isn't connected to anything. The field inside becomes
+   a) zero
+   b) $\frac{1}{3}$ as strong
+   c) the same
+   d) 3 times as strong
+
+5. 2.0 μF and 6.0 μF are in series on 16 V. The voltage across the 2.0 μF is
+   a) 4.0 V
+   b) 8.0 V
+   c) 12 V
+   d) 16 V
+
+6. The capacitance of one lone metal ball depends on
+   a) its mass
+   b) its charge
+   c) its voltage
+   d) its radius
+
+7. The energy in each cubic meter of an electric field is
+   a) $\frac{E^2}{2\varepsilon_0}$
+   b) $\frac{1}{2}\varepsilon_0E$
+   c) $\varepsilon_0E$
+   d) $\frac{1}{2}\varepsilon_0E^2$
+
+8. The net charge of a conductor at rest sits
+   a) evenly through its volume
+   b) near the positive end
+   c) at its center
+   d) on its surface
+
+9. Just outside a conductor, the field is
+   a) zero
+   b) $\frac{\sigma}{\varepsilon_0}$, at a right angle to the surface
+   c) $\frac{\sigma}{2\varepsilon_0}$, along the surface
+   d) $\frac{\sigma}{2\varepsilon_0}$, at a right angle
+
+10. A metal sheet, a third as thick as the gap, is slid between the plates. $C$ becomes
+   a) $\frac{2}{3}$ times
+   b) 3 times
+   c) $\frac{3}{2}$ times as big
+   d) the same
+
+## Free response, 8 points
+
+A capacitor is made of a metal ball of radius $a$ inside a thin metal shell of radius $b$. The ball has $+Q$ and the shell $-Q$. (a) Derive $E$ between them. (b) Derive the potential difference. (c) Derive the capacitance. (d) Show that for a very small gap, $b - a = d$, it becomes the formula for flat plates. (e) The space is filled with oil $(\kappa = 2)$ while $Q$ stays. What happens to $V$ and to the energy?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **d) becomes half** $C$ is halved, and $V$ is fixed.
+> 2. **d) doubles** $Q$ is fixed.
+> 3. **a) doubles** $\frac{Q^2}{2C}$. You did work, pulling them apart.
+> 4. **b) $\frac{1}{3}$ as strong** The slab's own charges push back.
+> 5. **c) 12 V** The same charge, 24 μC, on both. The smaller one takes more voltage.
+> 6. **d) its radius** $4\pi\varepsilon_0R$. Only the shape counts.
+> 7. **d) $\frac{1}{2}\varepsilon_0E^2$** Field twice as strong, four times the energy.
+> 8. **d) on its surface** Any inside would make a field, and move.
+> 9. **b) $\frac{\sigma}{\varepsilon_0}$, at a right angle to the surface** Twice that of a sheet, because all of it goes out on one side.
+> 10. **c) $\frac{3}{2}$ times as big** Two thirds of the gap is left.
+
+> [!answer]- Free response, scored
+> **(a)** Gauss: $E(4\pi r^2) = \frac{Q}{\varepsilon_0}$ **[1]**, $E = \frac{Q}{4\pi\varepsilon_0r^2}$ **[1]**
+> **(b)** $\int_a^bE\,dr$ **[1]** $= \frac{Q}{4\pi\varepsilon_0}\left(\frac{1}{a} - \frac{1}{b}\right)$ **[1]**
+> **(c)** $C = \frac{4\pi\varepsilon_0ab}{b - a}$ **[1]**
+> **(d)** $ab \approx a^2$, so $C \approx \frac{\varepsilon_0(4\pi a^2)}{d} = \frac{\varepsilon_0A}{d}$ **[1]**
+> **(e)** Both become **half** **[1]**, because $C$ doubles while $Q$ stays: $V = \frac{Q}{C}$ and $U = \frac{Q^2}{2C}$ **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 4 Circuits/Notes 1, Current and Resistance
 > [!question] Warm up
 > Two bulbs are in series. Is the current smaller after the first bulb?
@@ -1302,6 +1567,95 @@ With a capacitor, look only at two moments first. **At the start an empty capaci
 > 1 point: it empties through the 8.0 Ω only. 1 point: **$\tau= 40 \mu s$**. 1 point: $\frac{16}{8} =$ **2.0 A**
 
 **12 or 13:** go on. **9 to 11:** redo what you missed tomorrow. **Under 9:** for ten circuits, just redraw them at $t = 0$ and after a long time.
+=== Unit 4 Circuits/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $q(t) = 4t^2 - 2t$ passes a point. The current at $t = 1$ s is
+   a) 2 A
+   b) 4 A
+   c) 6 A
+   d) 8 A
+
+2. A wire is stretched to twice its length, without losing any metal. Its resistance becomes
+   a) 4 times as big
+   b) 2 times as big
+   c) half
+   d) the same
+
+3. $J$ is the same everywhere in a wire of radius $R$. Through the inner part, out to $\frac{R}{2}$, flows
+   a) $\frac{1}{4}$ of the current
+   b) $\frac{1}{8}$
+   c) $\frac{1}{2}$
+   d) all of it
+
+4. A battery ($\mathcal{E}$, $r$) gives the *most power* to an outside resistor of
+   a) $2r$
+   b) $r$
+   c) as large as possible
+   d) 0
+
+5. A capacitor charges through $R$. At $t = RC$ its charge is
+   a) 50%
+   b) 100%
+   c) 37%
+   d) 63% of the final
+
+6. At that moment, the current is
+   a) 37% of what it was at the start
+   b) zero
+   c) 50%
+   d) 63%
+
+7. A capacitor empties through $R$. Its *energy* has fallen to half after
+   a) $2RC\ln2$
+   b) $\frac{RC\ln2}{2}$
+   c) $RC\ln2$
+   d) $RC$
+
+8. A battery charges a capacitor through a resistor. Of the energy the battery gives, the resistor turns into heat
+   a) all of it
+   b) none, if $R$ is small
+   c) more, if $R$ is big
+   d) half, whatever $R$ is
+
+9. A capacitor sits in parallel with $R_2$, both after $R_1$ and a battery. After a long time its voltage is
+   a) $\mathcal{E}\frac{R_1}{R_1 + R_2}$
+   b) $\mathcal{E}\frac{R_2}{R_1 + R_2}$
+   c) $\mathcal{E}$
+   d) 0
+
+10. And its time constant is
+   a) $R_2C$
+   b) $(R_1 + R_2)C$
+   c) $R_1C$
+   d) $\frac{R_1R_2}{R_1 + R_2}C$
+
+## Free response, 8 points
+
+A battery $\mathcal{E}$, a resistor $R$ and an empty capacitor $C$ are in series. The switch closes at $t = 0$. (a) Write Kirchhoff's loop rule as a differential equation for $q$. (b) Solve it. (c) Find $I(t)$. (d) At what time is the capacitor's voltage equal to the resistor's? (e) A second, identical capacitor is added in *series*. Does the circuit reach 63% sooner or later?
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **c) 6 A** $8t - 2$.
+> 2. **a) 4 times as big** Twice as long, and half the area.
+> 3. **a) $\frac{1}{4}$ of the current** It goes with the area.
+> 4. **b) $r$** $\frac{d}{dR}\frac{\mathcal{E}^2R}{(R + r)^2} = 0$.
+> 5. **d) 63% of the final** $1 - e^{-1}$.
+> 6. **a) 37% of what it was at the start** $e^{-1}$.
+> 7. **b) $\frac{RC\ln2}{2}$** $U \propto e^{-2t/RC}$.
+> 8. **d) half, whatever $R$ is** The battery gives $QV$, and the capacitor keeps $\frac{1}{2}QV$.
+> 9. **b) $\mathcal{E}\frac{R_2}{R_1 + R_2}$** The same as that of $R_2$.
+> 10. **d) $\frac{R_1R_2}{R_1 + R_2}C$** With the battery as a wire, the capacitor sees both in parallel.
+
+> [!answer]- Free response, scored
+> **(a)** $\mathcal{E} - R\frac{dq}{dt} - \frac{q}{C} = 0$ **[1]**
+> **(b)** $\int_0^q\frac{dq}{C\mathcal{E} - q} = \int_0^t\frac{dt}{RC}$ **[1]** $\to -\ln\frac{C\mathcal{E} - q}{C\mathcal{E}} = \frac{t}{RC}$ **[1]** $\to q = C\mathcal{E}\left(1 - e^{-t/RC}\right)$ **[1]**
+> **(c)** $I = \frac{\mathcal{E}}{R}e^{-t/RC}$ **[1]**
+> **(d)** $1 - e^{-t/RC} = e^{-t/RC}$ **[1]** $\to t = RC\ln2$ **[1]**
+> **(e)** **Sooner**: together they have $\frac{C}{2}$, so $\tau$ is half **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 5 Magnetic Fields/Notes 1, Magnetic Force
 > [!question] Warm up
 > A charge sits still next to a strong magnet. What force does it feel?
@@ -1537,6 +1891,94 @@ When there's no symmetry, add up the pieces: $dB = \left(\frac{\mu_{0}}{4\pi}\ri
 > 1 point: near side $\frac{\mu_{0}I_{1}I_{2}s}{2\pi s}$. 1 point: far side, half as big and opposite. 1 point: **$\frac{\mu_{0}I_{1}I_{2}}{4\pi}$**
 
 **11 or 12:** go on. **8 to 10:** redo what you missed tomorrow. **Under 8:** practice the right-hand rule on twenty quick sketches. It's half of this unit.
+=== Unit 5 Magnetic Fields/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\vec{v} = v\hat{i}$ and $\vec{B} = B\hat{j}$, for a *negative* charge. The force points along
+   a) $+\hat{j}$
+   b) $-\hat{k}$
+   c) $+\hat{k}$
+   d) $-\hat{i}$
+
+2. A charged particle's time for one circle in a magnetic field depends on
+   a) $v$ and $B$
+   b) its kinetic energy
+   c) its radius
+   d) $m$, $q$ and $B$, but not on $v$
+
+3. In a velocity selector, the charges that go straight have
+   a) $v = \frac{B}{E}$
+   b) $v = EB$
+   c) $v = \frac{E}{B}$
+   d) $v = \frac{qE}{m}$
+
+4. The field at the center of a loop $(I, R)$ is
+   a) $\frac{\mu_0I}{4R}$
+   b) $\frac{\mu_0I}{2R}$
+   c) $\frac{\mu_0I}{2\pi R}$
+   d) 0
+
+5. A thick wire of radius $R$ carries an even current. $B$ is strongest
+   a) far away
+   b) at its surface
+   c) at its center
+   d) at $\frac{R}{2}$
+
+6. Outside a coaxial cable with equal and opposite currents, $B$ is
+   a) $\frac{\mu_0I}{\pi r}$
+   b) 0
+   c) $\frac{\mu_0I}{2\pi r}$
+   d) $\frac{\mu_0I}{4\pi r}$
+
+7. A solenoid is stretched to twice its length, with the same number of turns and current. $B$ inside
+   a) stays the same
+   b) becomes a quarter
+   c) doubles
+   d) becomes half
+
+8. $\oint\vec{B}\cdot d\vec{A}$ over any closed surface is
+   a) $\mu_0I$
+   b) $\frac{q}{\varepsilon_0}$
+   c) $\Phi_B$
+   d) 0
+
+9. Straight wire pieces that point *at* P make a field at P of
+   a) $\frac{\mu_0I}{4\pi r}$
+   b) $\frac{\mu_0I}{2\pi r}$
+   c) infinity
+   d) 0
+
+10. A current loop in an even magnetic field feels
+   a) a torque, but no net force
+   b) both
+   c) neither
+   d) a net force, but no torque
+
+## Free response, 7 points
+
+A long wire of radius $R$ has $J(r) = J_0\frac{r}{R}$. (a) Find the total current. (b) Derive $B$ for $r < R$. (c) Derive $B$ for $r > R$. (d) A second long wire with current $I_2$ in the same direction lies a distance $d$ away $(d > R)$. Find the force on each meter of it, and its direction.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **b) $-\hat{k}$** $\hat{i} \times \hat{j} = \hat{k}$, and the charge turns it around.
+> 2. **d) $m$, $q$ and $B$, but not on $v$** $T = \frac{2\pi m}{qB}$.
+> 3. **c) $v = \frac{E}{B}$** $qE = qvB$.
+> 4. **b) $\frac{\mu_0I}{2R}$** All pieces add up in the same direction.
+> 5. **b) at its surface** It grows like $r$ inside, and falls like $\frac{1}{r}$ outside.
+> 6. **b) 0** The net current enclosed is zero.
+> 7. **d) becomes half** $n$ is turns on each *meter*.
+> 8. **d) 0** There are no single magnetic poles.
+> 9. **d) 0** $d\vec{\ell} \times \hat{r} = 0$.
+> 10. **a) a torque, but no net force** The forces on opposite sides cancel, but can still turn it.
+
+> [!answer]- Free response, scored
+> **(a)** $I = \int_0^RJ_0\frac{r}{R}2\pi r\,dr$ **[1]** $= \frac{2}{3}\pi J_0R^2$ **[1]**
+> **(b)** $I_{enc} = \frac{2\pi J_0r^3}{3R}$ **[1]**, $B(2\pi r) = \mu_0I_{enc} \to B = \frac{\mu_0J_0r^2}{3R}$ **[1]**
+> **(c)** $B = \frac{\mu_0J_0R^2}{3r}$ **[1]**
+> **(d)** $\frac{F}{\ell} = I_2B(d) = \frac{\mu_0J_0R^2I_2}{3d}$ **[1]**, **toward** the first wire **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
 === Unit 6 Induction/Notes 1, Faraday and Lenz
 > [!question] Warm up
 > You push a magnet into a coil, and a current flows. You hold it still inside. What happens?
@@ -1791,3 +2233,93 @@ For $\Phi = \int \vec{B}\cdot d\vec{A}$, ask if $B$ is the **same all over** the
 > 1 point: $\frac{1}{2}LI^{2} =$ **9.0 J**. 1 point: $\tau= 0.20$ s. 1 point: $\frac{3.0}{e} =$ **1.1 A**
 
 **12 or 13:** you've finished the course. Go to the exam review. **9 to 11:** redo what you missed tomorrow. **Under 9:** do the sliding bar again, from the flux to $v(t)$. It has the whole unit in it.
+=== Unit 6 Induction/Unit Test, 10 Questions
+**10 multiple choice and a free response, 40 minutes.** Notes closed. Write your answers on paper, and open the solutions only at the end.
+
+1. $\Phi_B = 3t^2 - 6t$ (in Wb) through one loop. The emf is zero at
+   a) $t = 1$ s
+   b) $t = 2$ s
+   c) $t = 3$ s
+   d) $t = 0$
+
+2. A bar slides along rails across a field. You pull so that its speed is steady. If you want twice the speed, the *power* you need is
+   a) 4 times as big
+   b) 8 times
+   c) the same
+   d) 2 times
+
+3. Just after a switch closes, an inductor with no current acts like
+   a) a capacitor
+   b) a gap
+   c) a wire
+   d) a battery that helps
+
+4. After a long time it acts like
+   a) a capacitor
+   b) a gap
+   c) a resistor
+   d) a wire
+
+5. $L = 4.0$ H and $R = 2.0$ Ω. The time constant is
+   a) 0.50 s
+   b) 2.0 s
+   c) 4.0 s
+   d) 8.0 s
+
+6. An inductor's current doubles. Its stored energy becomes
+   a) 4 times as big
+   b) 2 times
+   c) the same
+   d) half
+
+7. In an $LC$ circuit, when the capacitor is *empty*
+   a) the current is zero
+   b) everything stops
+   c) the current is greatest
+   d) the coil has no energy
+
+8. A coil gets twice as many turns, with the same length and area. $L$ becomes
+   a) the same
+   b) 2 times
+   c) half
+   d) 4 times as big
+
+9. A loop beside a long wire, whose current grows. The current in the loop's nearer side flows
+   a) the same way as the wire's current
+   b) back and forth
+   c) There's none
+   d) opposite to the wire's current
+
+10. A rod falls through a magnetic field on rails joined by a resistor. After a while it
+   a) swings up and down
+   b) falls with $a = g$
+   c) falls at a steady speed
+   d) stops
+
+## Free response, 8 points
+
+A battery $\mathcal{E}$, a resistor $R$ and a coil $L$ are in series. The switch closes at $t = 0$. (a) Write the loop rule. (b) Solve for $I(t)$. (c) Find the coil's voltage as a function of time. (d) How much energy is in the coil after a long time? (e) At what time is the current half of its final value? (f) The switch is suddenly opened, and a spark jumps. Explain.
+
+## Solutions
+
+> [!answer]- Multiple choice, with reasons
+> 1. **a) $t = 1$ s** $\frac{d\Phi}{dt} = 6t - 6$.
+> 2. **a) 4 times as big** $\frac{(B\ell v)^2}{R}$.
+> 3. **b) a gap** It won't let the current jump.
+> 4. **d) a wire** The current is steady, so there's no emf.
+> 5. **b) 2.0 s** $\frac{L}{R}$.
+> 6. **a) 4 times as big** $\frac{1}{2}LI^2$.
+> 7. **c) the current is greatest** All the energy is in the coil.
+> 8. **d) 4 times as big** $N^2$.
+> 9. **d) opposite to the wire's current** It must weaken the growing flux, so it's pushed *away* from the wire.
+> 10. **c) falls at a steady speed** Terminal speed, where $BI\ell = mg$.
+
+> [!answer]- Free response, scored
+> **(a)** $\mathcal{E} - IR - L\frac{dI}{dt} = 0$ **[1]**
+> **(b)** Separate: $\frac{dI}{\mathcal{E}/R - I} = \frac{R}{L}dt$ **[1]** $\to I = \frac{\mathcal{E}}{R}\left(1 - e^{-Rt/L}\right)$ **[1]**
+> **(c)** $V_L = L\frac{dI}{dt} = \mathcal{E}e^{-Rt/L}$ **[1]**
+> **(d)** $\frac{1}{2}L\frac{\mathcal{E}^2}{R^2}$ **[1]**
+> **(e)** $t = \frac{L}{R}\ln2$ **[1]**
+> **(f)** The current must fall to zero almost at once, so $\frac{dI}{dt}$ is huge **[1]**, and so is the emf $L\frac{dI}{dt}$, enough to break through the air **[1]**
+
+**8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
