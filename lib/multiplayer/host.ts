@@ -5,7 +5,8 @@ import { bus } from '@/game/bus';
 import { applyExteriorOverride, getExteriorOverride, saveExteriorOverride } from '@/lib/exteriorStore';
 import { getLayout, saveLayout } from '@/lib/interiorStore';
 import { emptyTownEdits, loadTownEdits, saveTownEdits, type TownEdits } from '@/lib/townEdits';
-import type { InteriorLayout, TownBiome, VaultHandle, WorldModel } from '@/lib/types';
+import { HOUSE_FOOTPRINT } from '@/lib/houseCatalog';
+import type { House, InteriorLayout, TownBiome, VaultHandle, WorldModel } from '@/lib/types';
 import { available } from '@/lib/wallet';
 import { computeDefaultLayout } from '@/lib/interiorLayout';
 import { boardId, lifetimeCoins, metPlayer } from '@/lib/coinLedger';
@@ -61,7 +62,22 @@ export function mergeTown(host: TownEdits, guest: TownEdits): TownEdits {
     plots: [...new Set([...host.plots, ...guest.plots])],
     cut: [...new Set([...host.cut, ...guest.cut])],
     houses: host.houses,
+    size: host.size,
   };
+}
+
+// Whether a visitor's new spot for a house is one the game could have picked: near where it stands
+// (game/housePlacement.ts spotForShape looks 16 tiles around) and clear of every other house.
+export function spotAllowed(houses: House[], pins: TownEdits['houses'], houseId: string, variant: number, at: [number, number]): boolean {
+  const from = pins[houseId];
+  if (!from || Math.abs(at[0] - from[0]) > 30 || Math.abs(at[1] - from[1]) > 30) return false;
+  const [w, h] = HOUSE_FOOTPRINT[variant] ?? HOUSE_FOOTPRINT[0];
+  return houses.every((o) => {
+    const p = pins[o.id];
+    if (o.id === houseId || !p) return true;
+    const [ow, oh] = HOUSE_FOOTPRINT[o.variant] ?? HOUSE_FOOTPRINT[0];
+    return at[0] + w <= p[0] || p[0] + ow <= at[0] || at[1] + h <= p[1] || p[1] + oh <= at[1];
+  });
 }
 
 // What a visitor may unlock with the owner's coins: looks for houses and rooms, not outfits.
@@ -246,11 +262,16 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
       case 'exterior': {
         if (!perms.build) return no("The owner hasn't let you build here.");
         if (!world.regions.some((r) => r.houses.some((h) => h.id === op.houseId))) return no('That house is not in this town.');
-        saveExteriorOverride(fingerprint, op.houseId, op.variant, op.material, op.wallColor, op.roofColor);
-        if (op.at) {
-          const town = loadTownEdits(fingerprint);
-          saveTownEdits(fingerprint, { ...town, houses: { ...town.houses, [op.houseId]: op.at } });
+        const town = loadTownEdits(fingerprint);
+        const houses = buildWorldPayload(world, fingerprint, 'town').world.regions.flatMap((r) => r.houses);
+        const at = op.at ?? town.houses[op.houseId];
+        if (at && houses.find((h) => h.id === op.houseId)?.variant !== op.variant) {
+          if (!spotAllowed(houses, town.houses, op.houseId, op.variant, at)) return no("There's no room for that one here.");
+          const now = (window as any).__game?.scene?.getScene('OverworldScene')?.plotSize as [number, number] | undefined;
+          const size: [number, number] | undefined = now ? [Math.max(now[0], town.size?.[0] ?? 0), Math.max(now[1], town.size?.[1] ?? 0)] : town.size;
+          saveTownEdits(fingerprint, { ...town, ...(size ? { size } : {}), houses: { ...town.houses, [op.houseId]: at } });
         }
+        saveExteriorOverride(fingerprint, op.houseId, op.variant, op.material, op.wallColor, op.roofColor);
         recordVisitor(playerId, { add: { changes: 1 } });
         bus.emit('world-updated', { exteriorChanged: true });
         sendWorldToAll();

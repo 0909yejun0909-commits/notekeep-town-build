@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { saveNote } from '@/lib/noteMerge';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { watchChoices } from '@/lib/choiceMarks';
@@ -832,15 +833,19 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
       setSaveState('saving');
       setSaveError(null);
       try {
-        await vault.writeNote(note.id, next);
-        noteSaved(note.id, next, note.title);
+        const written = await saveNote(vault, note.id, raw ?? next, next);
+        noteSaved(note.id, written, note.title);
+        if (written !== next) {
+          setRaw(written);
+          await display(written, () => false);
+        }
         setSaveState('saved');
       } catch (err) {
         setSaveState('error');
         setSaveError(err instanceof Error ? err.message : 'Could not save');
       }
     },
-    [note, vault, display],
+    [note, vault, display, raw],
   );
 
   const markWhileReading = useCallback(
@@ -937,20 +942,36 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     commitDraft(edit.text, [toVisible(after, edit.map(a, 'start')), toVisible(after, edit.map(b, 'end'))], false);
   };
 
+  // Words not saved yet aren't thrown away by one press of Esc: the first asks, the second does it.
+  const unsaved = useCallback(() => editingRef.current && canWrite && draftRef.current !== (raw ?? '').replace(/\r\n?/g, '\n'), [raw, canWrite]);
+  const [discarding, setDiscarding] = useState<string | null>(null);
+  const asked = discarding !== null && discarding === draft;
   const cancelEdit = useCallback(() => {
+    if (unsaved() && !asked) {
+      setDiscarding(draftRef.current);
+      return;
+    }
+    setDiscarding(null);
     setEditing(false);
     editingRef.current = false;
-  }, []);
+  }, [unsaved, asked]);
+  useEffect(() => {
+    const onUnload = (e: BeforeUnloadEvent) => {
+      if (unsaved()) e.preventDefault();
+    };
+    window.addEventListener('beforeunload', onUnload);
+    return () => window.removeEventListener('beforeunload', onUnload);
+  }, [unsaved]);
 
   const save = useCallback(async () => {
     if (!note || !vault?.writeNote) return;
     setSaveState('saving');
     setSaveError(null);
     try {
-      await vault.writeNote(note.id, draft);
-      noteSaved(note.id, draft, note.title);
-      setRaw(draft);
-      await display(draft, () => false);
+      const written = await saveNote(vault, note.id, raw ?? draft, draft);
+      noteSaved(note.id, written, note.title);
+      setRaw(written);
+      await display(written, () => false);
       setSaveState('saved');
       setEditing(false);
       editingRef.current = false;
@@ -958,7 +979,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
       setSaveState('error');
       setSaveError(err instanceof Error ? err.message : 'Could not save');
     }
-  }, [note, vault, draft, display]);
+  }, [note, vault, draft, raw, display]);
 
   // The title typed over: the note's file is renamed, and the book reopens it under its new
   // name (an edit in progress carries on).
@@ -986,8 +1007,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     if (!note) return;
     const text = draftRef.current;
     if (editingRef.current && vault?.writeNote && text !== raw) {
-      await vault.writeNote(note.id, text);
-      noteSaved(note.id, text, note.title);
+      noteSaved(note.id, await saveNote(vault, note.id, raw ?? text, text), note.title);
     }
     setFocusNote(note.id);
     bus.emit('close-note', undefined);
@@ -1485,6 +1505,8 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                   'Saving…'
                 ) : saveState === 'error' ? (
                   `Could not save: ${saveError ?? ''}`
+                ) : asked ? (
+                  'Not saved yet'
                 ) : !canWrite ? (
                   'Read-only vault'
                 ) : progress ? (
@@ -1539,7 +1561,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                     {editorMode === 'page' ? 'Markdown' : 'Page'}
                   </button>
                   <button className="note-btn" data-tour="note-cancel" onClick={cancelEdit} title="Stop editing (Esc)">
-                    Cancel
+                    {asked ? 'Throw away' : 'Cancel'}
                   </button>
                   <button
                     className="note-btn"

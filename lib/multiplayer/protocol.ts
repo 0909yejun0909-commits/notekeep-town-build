@@ -86,7 +86,8 @@ export const MAX_NAME = 24;
 const FACINGS = ['down', 'right', 'up', 'left'];
 
 export function cleanName(name: string): string {
-  return name.replace(/\s+/g, ' ').trim().slice(0, MAX_NAME) || 'Guest';
+  // Characters nobody sees, some of which turn the text around them backwards, aren't part of a name.
+  return name.replace(/[\u0000-\u001f\u007f\u200b\u200e\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, MAX_NAME) || 'Guest';
 }
 
 const str = (v: unknown) => (typeof v === 'string' ? v : undefined);

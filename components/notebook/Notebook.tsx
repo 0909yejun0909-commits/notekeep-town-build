@@ -1,5 +1,6 @@
 'use client';
 
+import { saveNote } from '@/lib/noteMerge';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { House, NoteRef, Region, Room, VaultHandle, WorldModel } from '@/lib/types';
 import { replaceWorld, useVault } from '@/lib/vault/open';
@@ -80,9 +81,12 @@ export default function Notebook() {
     setSave('saving');
     const run = writing.current.then(async () => {
       try {
-        await v.writeNote!(p.note.id, text);
-        noteSaved(p.note.id, text, p.note.title);
+        // Changed by someone else meanwhile, the note has both sets of changes. `saved` stays what's
+        // on this page, so the next save still tells theirs from what's typed here.
+        const written = await saveNote(v, p.note.id, p.saved, text);
+        noteSaved(p.note.id, written, p.note.title);
         p.saved = text;
+        if (written !== text) setToast('Someone else changed this note too. Both are saved: open it again to see theirs.');
         setSaveError(null);
         setSave(p.text === text ? 'saved' : 'dirty');
       } catch (err) {
@@ -180,9 +184,12 @@ export default function Notebook() {
   useEffect(() => {
     if (!wallet.notice) return;
     setToast(`+${wallet.notice.amount} ${wallet.notice.text}`);
-    const t = setTimeout(() => setToast(null), 5000);
-    return () => clearTimeout(t);
   }, [wallet.notice]);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), toast.startsWith('+') ? 5000 : 9000);
+    return () => clearTimeout(t);
+  }, [toast]);
 
   // The title typed over: saved first, so the renamed file has every word.
   const renameOpen = async (title: string): Promise<boolean> => {
@@ -520,7 +527,7 @@ export default function Notebook() {
         {loadError && open && <div className={styles.loadError}>{loadError}</div>}
         {toast && (
           <div className={styles.toast} onClick={() => setToast(null)}>
-            <Coin size={16} /> {toast}
+            {toast.startsWith('+') && <Coin size={16} />} {toast}
           </div>
         )}
       </main>
