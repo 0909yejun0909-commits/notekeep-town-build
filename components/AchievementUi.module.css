@@ -91,3 +91,8 @@ ol.list { margin: 0; padding: 0 6px 0 0; list-style: none; min-height: 220px; }
 .total { display: flex; align-items: center; gap: 6px; font-size: 20px; }
 .hint { margin: 10px 0 0; text-align: center; font-size: 15px; line-height: 19px; }
 @media (prefers-reduced-motion: reduce) { .ready { animation: none; } }
+
+/* In a narrow window the Build bar runs right across, and the trophy sat on its first item. */
+@media (max-width: 1000px) {
+  :global(body:has([data-panel='town-editor'])) .trophy { display: none; }
+}

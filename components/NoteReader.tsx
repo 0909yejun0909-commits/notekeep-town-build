@@ -72,7 +72,7 @@ function bookAt(k: number): Book {
     pagesH: Math.round(105.5 * k),
     gap,
     stride: pagesW + gap, // one "turn" = two columns + one gap
-    text: k < 4.5 ? 14.5 : k < 6 ? 15 : 16,
+    text: k < 3.5 ? 13 : k < 4.5 ? 14.5 : k < 6 ? 15 : 16,
   };
 }
 
@@ -80,7 +80,7 @@ function bookFit(): Book {
   // The control plank hangs below the book, so it counts towards the height.
   const fit = Math.min((window.innerWidth - 20) / ART_W, (window.innerHeight - 20 - BAR_GAP - BAR_H) / ART_H);
   const step = 4 * (window.devicePixelRatio || 1);
-  return bookAt(Math.min(9, Math.max(3.5, Math.floor(fit * step) / step)));
+  return bookAt(Math.min(9, Math.max(2.5, Math.floor(fit * step) / step)));
 }
 
 const INK = '#3b2a20';

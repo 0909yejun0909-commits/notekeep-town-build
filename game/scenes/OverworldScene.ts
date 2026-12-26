@@ -696,7 +696,43 @@ export default class OverworldScene extends Phaser.Scene {
     const outline = this.add.graphics().setDepth(1e6 - 1);
     this.hover?.clear();
     this.placing = { ghost, outline, at: null };
+    this.pointOutRoom(variant);
   };
+
+  // In a small town nothing in sight may have room for a house, so the way to the nearest place is told.
+  private pointOutRoom(variant: number) {
+    const g = this.grid;
+    if (!g || !this.placing || !this.player) return;
+    const [w, h] = HOUSE_FOOTPRINT[variant] ?? HOUSE_FOOTPRINT[0];
+    const fixed = new Set([...this.town.props.flatMap(propCells), ...this.paintedWater()]);
+    const px = this.player.x / TILE - w / 2;
+    const py = this.player.y / TILE - h / 2;
+    const view = this.cameras.main.worldView;
+    // Behind the Build bar isn't in sight.
+    const seen = (gx: number, gy: number) =>
+      gx * TILE >= view.x && gy * TILE >= view.y && (gx + w) * TILE <= view.right && (gy + h) * TILE <= view.y + view.height * 0.7;
+    let best: [number, number] | null = null;
+    let far = Infinity;
+    let wooded = false;
+    for (let gy = 0; gy < g.h; gy++) {
+      for (let gx = 0; gx < g.w; gx++) {
+        const d = Math.hypot(gx - px, gy - py) + (seen(gx, gy) ? 0 : 1000);
+        if (d >= far || !houseFits(g, variant, gx, gy, fixed)) continue;
+        if (treesInTheWay(g, variant, gx, gy).length > 0) wooded = true;
+        else [best, far] = [[gx, gy], d];
+      }
+    }
+    if (!best) return this.message(wooded ? 'Every spot has trees on it. Cut some down with the axe, under Trees.' : "There's no room left. Buy more land, or pick some decorations up.");
+    if (seen(best[0], best[1])) {
+      this.placing.ghost.setPosition(best[0] * TILE, best[1] * TILE).setVisible(true);
+      this.placing.outline.fillStyle(0x63c74d, 0.25).fillRect(best[0] * TILE, best[1] * TILE, w * TILE, h * TILE);
+      return;
+    }
+    const dx = best[0] - px;
+    const dy = best[1] - py;
+    const ways = [Math.abs(dy) > 4 && (dy < 0 ? 'up' : 'down'), Math.abs(dx) > 4 && (dx < 0 ? 'left' : 'right')].filter(Boolean);
+    this.message(`There's no clear room in sight. Walk ${ways.join(' and ') || 'a little further'} with the arrow keys to find some.`);
+  }
 
   private endPlacing = () => {
     this.placing?.ghost.destroy();

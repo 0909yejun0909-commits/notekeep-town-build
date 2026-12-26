@@ -198,6 +198,8 @@ export default function TownEditor() {
     if (!name) return setNote('Give the house a name first.');
     setNote(null);
     setPlacing({ name, files: picked });
+    // Out of the name box, or the arrow keys would move its cursor instead of the player.
+    (document.activeElement as HTMLElement | null)?.blur();
     bus.emit('place-house', { name });
   }
   return (
