@@ -12,6 +12,11 @@ export const HOME = 'home';
 export const TOWN_NAME = 'Your town';
 const HOME_NAME_KEY = 'notekeep:home-name';
 
+// What a world's coins, looks and achievements are kept under.
+export const townKey = (id: string) => (id === HOME ? 'notekeep:your-town' : `notekeep:my-world-${id}`);
+// Every one of them, for paying with the coins in all of the player's worlds.
+export const townKeys = () => [HOME, ...ownWorlds().map((w) => w.id)].map(townKey);
+
 const KEY = 'notekeep:own-worlds';
 export const MAX_WORLD_NAME = 24;
 export const MAX_OWN_WORLDS = 20;

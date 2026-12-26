@@ -1,7 +1,7 @@
 'use client';
 
 import { TEST_MODE } from '@/lib/testMode';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import styles from './TitleMenu.module.css';
 import pixel from './pixelUi.module.css';
 import CharacterCreator from './CharacterCreator';
@@ -9,7 +9,9 @@ import TitleFrame from './TitleFrame';
 import Spotlight from './Spotlight';
 import spot from './Spotlight.module.css';
 import { openDemoVault, openOwnWorld, openTown, VaultError } from '@/lib/vault/open';
-import { MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, ownWorlds, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
+import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, ownWorlds, removeOwnWorld, townKey, townKeys, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
+import { coinsAcross, spendAcross } from '@/lib/walletStore';
+import Coin from './Coin';
 import { bus } from '@/game/bus';
 import { sfx } from '@/game/audio/sfx';
 import type { VaultHandle } from '@/lib/types';
@@ -44,10 +46,15 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
       ? [
           [HOME_WORLD, home],
           ...worlds.map((w): [Choice, string] => [`world:${w.id}`, w.name]),
-          ...(worlds.length < MAX_OWN_WORLDS ? [['new', worldPrice(worlds.length) === 0 ? '+ New world (free)' : '+ New world'] as [Choice, string]] : []),
+          ...(worlds.length < MAX_OWN_WORLDS ? [['new', '+ New world'] as [Choice, string]] : []),
           ['back', 'Back'],
         ]
       : ITEMS;
+  // A new world is paid for with the coins in all of the player's worlds together.
+  const price = worldPrice(worlds.length);
+  const picking = view === 'worlds' || view === 'name';
+  const coins = useMemo(() => (picking ? coinsAcross(townKeys()) : 0), [picking, worlds]);
+  const coinsOf = (choice: Choice) => (choice.startsWith('world:') ? coinsAcross([townKey(choice.slice(6) || HOME)]) : 0);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
   // Known only in the browser, so set after the page has hydrated.
@@ -98,9 +105,7 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
       return setCursor(0);
     }
     if (choice === 'new') {
-      // Coins are in a town's purse, and none is open here.
-      const price = worldPrice(worlds.length);
-      if (price > 0) return setStatus(`Your next world costs ${price} coins. Open a world, then make it from Travel, under My worlds.`);
+      if (coins < price) return setStatus(`You have ${coins} of the ${price} coins. Write notes to earn more!`);
       setNewName('');
       return setView('name');
     }
@@ -124,6 +129,10 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
     if (problem) return setStatus(problem);
     const world = addOwnWorld(newName);
     if (!world) return setStatus("This browser couldn't keep another world.");
+    if (!spendAcross(townKeys(), price)) {
+      removeOwnWorld(world.id);
+      return setStatus(`You need ${price} coins for another world.`);
+    }
     sfx('select');
     setWorlds(ownWorlds());
     setView('worlds');
@@ -178,15 +187,16 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
           : view === 'credits'
             ? 'Enter or Esc to go back'
             : view === 'name'
-            ? 'Enter to make it, Esc to go back'
+            ? 'Type a name, then Enter'
             : 'Up/Down picks a row, Left/Right changes it, Enter when done'
       }
     >
       {view === 'menu' || view === 'worlds' ? (
-        <div className={pixel.parchment}>
+        <div className={`${pixel.parchment} ${view === 'worlds' ? styles.picker : ''}`}>
+          {view === 'worlds' && <h2 className={styles.pickerTitle}>Your worlds</h2>}
           <ul role="menu" className={`${styles.menu} ${view === 'worlds' ? styles.worlds : ''}`}>
             {items.map(([choice, label], i) => (
-              <li key={choice} role="none">
+              <li key={choice} role="none" className={view === 'worlds' && (choice === 'new' || choice === 'back') ? styles[choice] : undefined}>
                 <button
                   role="menuitem"
                   data-tour={choice === 'demo' ? 'tutorial' : choice === 'town' ? 'your-town' : undefined}
@@ -197,7 +207,17 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
                   onClick={() => choose(choice)}
                 >
                   <span className={`${pixel.cursor} ${i === cursor && !busy ? '' : pixel.cursorIdle}`} />
-                  {label}
+                  <span className={styles.itemLabel}>{label}</span>
+                  {choice === 'new' && (
+                    <span className={`${styles.tag} ${coins < price ? styles.short : ''}`}>
+                      {price === 0 ? 'Free' : <><Coin size={16} /> {price}</>}
+                    </span>
+                  )}
+                  {choice.startsWith('world:') && (
+                    <span className={styles.purse} title="Coins in this world">
+                      <Coin size={16} /> {coinsOf(choice)}
+                    </span>
+                  )}
                 </button>
               </li>
             ))}
@@ -216,15 +236,20 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
             if (e.key === 'Escape') choose('town');
           }}
         >
-          <label className={styles.namerLabel}>
-            Name your new world
-            <input className={styles.namerInput} autoFocus value={newName} maxLength={MAX_WORLD_NAME} placeholder="Biology class" spellCheck={false} onChange={(e) => setNewName(e.target.value)} />
-          </label>
-          <button type="submit" className={`${pixel.item} ${pixel.current}`}>
-            <span className={pixel.cursor} />
-            Make it
-          </button>
-          {status && <p className={styles.status}>{status}</p>}
+          <h2 className={styles.pickerTitle}>New world</h2>
+          <input className={`${pixel.field} ${styles.namerInput}`} autoFocus aria-label="Name your new world" value={newName} maxLength={MAX_WORLD_NAME} placeholder="Name it" spellCheck={false} onChange={(e) => {
+              setNewName(e.target.value);
+              setStatus(null);
+            }} />
+          <p className={styles.namerNote}>{status ?? (price === 0 ? 'This one is free.' : `You have ${coins} coins across your worlds.`)}</p>
+          <div className={styles.namerButtons}>
+            <button type="button" className={styles.quiet} onClick={() => choose('town')}>
+              Back
+            </button>
+            <button type="submit" className={styles.buy}>
+              {price === 0 ? 'Make it' : <>Buy for <Coin size={16} /> {price}</>}
+            </button>
+          </div>
         </form>
       ) : view === 'credits' ? (
         <div className={`${pixel.parchment} ${styles.credits}`}>

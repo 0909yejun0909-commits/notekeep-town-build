@@ -424,6 +424,43 @@ export function spend(amount: number): boolean {
   return true;
 }
 
+// ---- Buying something that isn't any one town's: another world (lib/ownWorlds.ts) ----
+
+// The purses to pay from, by where they're kept: the open one first (unless it's a host's, or the
+// tutorial's), then the towns named, as saved.
+function purses(towns: string[]): string[] {
+  const here = session && session.mode !== 'host' && session.key ? [session.key] : [];
+  return [...new Set([...here, ...towns.map((t) => `wallet:${t}`)])];
+}
+const isOpen = (key: string) => session?.key === key && session.mode !== 'host';
+
+export function coinsAcross(towns: string[]): number {
+  return purses(towns).reduce((n, key) => n + (isOpen(key) ? session!.data.balance : (load(key)?.balance ?? 0)), 0);
+}
+
+// All of it or none: false when there isn't enough between them.
+export function spendAcross(towns: string[], amount: number): boolean {
+  if (amount <= 0) return true;
+  if (coinsAcross(towns) < amount) return false;
+  let left = amount;
+  for (const key of purses(towns)) {
+    const saved = isOpen(key) ? session!.data : load(key);
+    const part = Math.min(left, Math.max(0, saved?.balance ?? 0));
+    if (!saved || part === 0) continue;
+    if (isOpen(key)) spend(part);
+    else {
+      try {
+        localStorage.setItem(key, JSON.stringify({ ...saved, balance: saved.balance - part }));
+      } catch {
+        return false;
+      }
+    }
+    left -= part;
+    if (left === 0) break;
+  }
+  return true;
+}
+
 export function commitLayoutChange(saved: { item: CatalogItemId }[], draft: { item: CatalogItemId }[]) {
   if (!session) return;
   let inventory = applyLayoutChange(session.data.inventory, saved, draft);

@@ -18,7 +18,7 @@ import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, 
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
-import { HOME, TOWN_NAME, homeName, ownWorldByCode, setOpenedOwnWorld, type OwnWorld } from '@/lib/ownWorlds';
+import { HOME, TOWN_NAME, homeName, ownWorldByCode, setOpenedOwnWorld, townKey, type OwnWorld } from '@/lib/ownWorlds';
 
 
 export function publishWorld(
@@ -176,7 +176,6 @@ export async function openVault(): Promise<VaultHandle | null> {
 
 // "Your town": a vault kept in the browser's own private storage, so anyone can start writing
 // without picking a folder. It starts as one house with a welcome note in it.
-const TOWN_KEY = 'notekeep:your-town';
 const TOWN_REGION = 'My Town';
 const WELCOME = `# Welcome home
 
@@ -215,7 +214,7 @@ export async function openOwnWorld(world: OwnWorld | null): Promise<VaultHandle 
   setBiomeWorld(world ? `my-world-${world.id}` : null);
   opened = null;
   setOpenedOwnWorld(world?.id ?? HOME);
-  return openFolder(dir, { name, key: world ? `notekeep:my-world-${world.id}` : TOWN_KEY, grant: TOWN_GRANT, another: !!world });
+  return openFolder(dir, { name, key: townKey(world?.id ?? HOME), grant: TOWN_GRANT, another: !!world });
 }
 
 // ---- Ready-made worlds (lib/presets) ----

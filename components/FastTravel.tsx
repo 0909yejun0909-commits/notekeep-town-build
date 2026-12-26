@@ -4,8 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { NoteRef } from '@/lib/types';
 import { openedPreset, presetOutdated, presetStarted, useVault } from '@/lib/vault/open';
 import { HOME_CODE, PRESETS, presetByCode, type Preset } from '@/lib/presets/worlds';
-import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, openedOwnWorld, renameOwnWorld, ownWorldCode, ownWorlds, removeOwnWorld, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
-import { spend, useWallet } from '@/lib/walletStore';
+import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, openedOwnWorld, renameOwnWorld, townKeys, ownWorldCode, ownWorlds, removeOwnWorld, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
+import { coinsAcross, spendAcross, useWallet } from '@/lib/walletStore';
 import Coin from './Coin';
 import { END_MESSAGES } from '@/lib/multiplayer/session';
 import { forgetWorld, travelTo, useTravel, visitedWorlds, type VisitedWorld } from '@/lib/multiplayer/travel';
@@ -179,8 +179,9 @@ export default function FastTravel() {
   }, [tab, words, query, friendCode, friends, mine, open]);
 
   const price = worldPrice(mine.length);
-  // A visitor being shown their host's purse can't build a world out of it.
-  const canPay = price === 0 || (wallet.active && wallet.source !== 'host' && wallet.balance >= price);
+  // Paid for with the coins in all of the player's own worlds, this one's first.
+  const coins = useMemo(() => (open ? coinsAcross(townKeys()) : 0), [open, mine, wallet.balance]);
+  const canPay = coins >= price;
 
   // One list for the arrow keys: places here first, unless another tab is open.
   const places = words.length > 0 || tab === 'here' ? results : [];
@@ -202,7 +203,7 @@ export default function FastTravel() {
     if (w.make) {
       if (tutorial) return void goTo('');
       setRenaming(null);
-      setError(canPay ? null : `The next world costs ${price} coins, and there are ${wallet.active ? wallet.balance : 0} in this purse. Notes, quizzes and achievements earn more.`);
+      setError(canPay ? null : `You have ${coins} of the ${price} coins across your worlds. Notes, quizzes and achievements earn more.`);
       return setNaming(canPay ? '' : null);
     }
     if (w.here) return setOpen(false);
@@ -223,7 +224,7 @@ export default function FastTravel() {
     // Written down before it's paid for, and crossed out again if the coins aren't there.
     const world = addOwnWorld(name);
     if (!world) return setError("This browser couldn't keep another world.");
-    if (!spend(price)) {
+    if (!spendAcross(townKeys(), price)) {
       removeOwnWorld(world.id);
       return setError(`You need ${price} coins for another world.`);
     }

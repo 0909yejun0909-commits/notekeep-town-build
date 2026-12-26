@@ -82,31 +82,106 @@
   pointer-events: auto;
 }
 
-/* Naming a new world */
+/* ---- Picking a world, and buying another ---- */
+.picker,
+.namer {
+  width: 440px;
+  max-width: 88vw;
+}
+.picker .menu {
+  padding-right: 0;
+}
+.pickerTitle {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid rgba(154, 97, 73, 0.35);
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: normal;
+  text-align: center;
+}
+.itemLabel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.purse,
+.tag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 21px;
+  line-height: 27px;
+}
+.purse {
+  color: #9a6149;
+}
+.tag {
+  padding: 1px 10px;
+  background: #3f2832;
+  color: #ffe066;
+}
+.short {
+  background: rgba(63, 40, 50, 0.45);
+  color: #fff7e6;
+}
+.new {
+  margin-top: 6px;
+  padding-top: 12px;
+  border-top: 3px solid rgba(154, 97, 73, 0.35);
+}
+.back button {
+  font-size: 21px;
+  line-height: 27px;
+}
 .namer {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-.namerLabel {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 21px;
-  text-align: center;
 }
 .namerInput {
-  width: 300px;
-  max-width: 70vw;
-  padding: 6px 10px;
-  background: #fffaf0;
-  border: 3px solid #3f2832;
-  color: #3f2832;
-  font: inherit;
   text-align: center;
-  outline: none;
 }
-.status {
-  max-width: 340px;
+.namerNote {
+  margin: 12px 0 14px;
+  font-size: 21px;
+  line-height: 27px;
+  text-align: center;
+  color: #9a6149;
+}
+.namerButtons {
+  display: flex;
+  gap: 10px;
+}
+.quiet,
+.buy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border: 3px solid #3f2832;
+  font: inherit;
+  font-size: 24px;
+  line-height: 30px;
+  cursor: pointer;
+}
+.quiet {
+  background: none;
+  border-color: transparent;
+  color: #9a6149;
+}
+.quiet:hover {
+  color: #3f2832;
+}
+.buy {
+  flex: 1;
+  background: #3e8948;
+  box-shadow: inset 0 -4px 0 #265c42;
+  color: #fff7e6;
+}
+.buy:hover {
+  background: #4fa35a;
 }
