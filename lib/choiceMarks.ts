@@ -37,10 +37,45 @@ export function answerLetter(text: string, bold = ''): string | null {
   return letter.toLowerCase();
 }
 
-// A loop drawn by hand: not quite round, and its end runs past its start.
-export function ringPath(w: number, h: number): string {
-  const p = (x: number, y: number) => `${(x * w).toFixed(1)} ${(y * h).toFixed(1)}`;
-  return `M${p(0.68, 0.07)} C${p(0.34, -0.03)} ${p(0.03, 0.2)} ${p(0.04, 0.53)} C${p(0.05, 0.86)} ${p(0.36, 1.0)} ${p(0.6, 0.95)} C${p(0.88, 0.9)} ${p(1.0, 0.66)} ${p(0.95, 0.4)} C${p(0.9, 0.14)} ${p(0.66, 0.02)} ${p(0.4, 0.1)}`;
+// A loop the way a quick hand draws one: it leans, wobbles, goes round once and a bit (or nearly
+// twice), misses its own start and flicks away at the end. The same seed always draws the same loop.
+export function ringPath(w: number, h: number, seed = 1): string {
+  let s = (seed * 2654435761) >>> 0 || 1;
+  const rnd = (lo: number, hi: number) => {
+    s ^= s << 13;
+    s >>>= 0;
+    s ^= s >>> 17;
+    s ^= s << 5;
+    s >>>= 0;
+    return lo + (s / 4294967296) * (hi - lo);
+  };
+  for (let i = 0; i < 4; i++) rnd(0, 1);
+  const turns = rnd(0, 1) < 0.55 ? rnd(1.12, 1.3) : rnd(1.75, 2.05);
+  const lean = rnd(-0.42, -0.08);
+  const start = rnd(-1.5, -0.7);
+  const [p2, p3] = [rnd(0, 6.28), rnd(0, 6.28)];
+  const [a2, a3] = [rnd(0.05, 0.1), rnd(0.025, 0.055)];
+  const [driftX, driftY] = [rnd(-0.07, 0.07), rnd(-0.06, 0.08)];
+  const grow = rnd(0.1, 0.2);
+  const n = Math.round(turns * 9);
+  const pts = Array.from({ length: n + 1 }, (_, i) => {
+    const t = i / n;
+    const angle = start - t * turns * 2 * Math.PI;
+    const flick = i === n ? 0.13 : 0;
+    const r = 0.92 - grow / 2 + grow * t + flick + a2 * Math.sin(2 * angle + p2) + a3 * Math.sin(3 * angle + p3 + 2 * t) + rnd(-0.022, 0.022);
+    const [x, y] = [Math.cos(angle) * r, Math.sin(angle) * r * 0.94];
+    return [
+      w * (0.5 + 0.5 * (x * Math.cos(lean) - y * Math.sin(lean) + driftX * (t - 0.5) * 2)),
+      h * (0.5 + 0.5 * (x * Math.sin(lean) + y * Math.cos(lean) + driftY * (t - 0.5) * 2)),
+    ];
+  });
+  const f = (v: number) => v.toFixed(1);
+  let d = `M${f(pts[0][0])} ${f(pts[0][1])}`;
+  for (let i = 0; i < n; i++) {
+    const [a, b, c, e] = [pts[Math.max(0, i - 1)], pts[i], pts[i + 1], pts[Math.min(n, i + 2)]];
+    d += ` C${f(b[0] + (c[0] - a[0]) / 6)} ${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)} ${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])} ${f(c[1])}`;
+  }
+  return d;
 }
 
 const BLOCKS = 'p, li, div, tr, blockquote, h1, h2, h3, h4, summary';
@@ -100,7 +135,7 @@ function questionOf(root: Element, answer: Element): Element[] {
   return out;
 }
 
-function rightChoice(root: Element, answer: HTMLElement): { letter: Range; words: Range } | null {
+function rightChoice(root: Element, answer: HTMLElement): { letter: Range; words: Range; seed: number } | null {
   const body = [...answer.children].filter((c) => c.tagName !== 'SUMMARY');
   const first = body[0]?.firstElementChild;
   const letter = answerLetter(readText(body).text, first?.tagName === 'STRONG' ? (first.textContent ?? '') : '');
@@ -109,7 +144,9 @@ function rightChoice(root: Element, answer: HTMLElement): { letter: Range; words
   const choice = choicesIn(text).find((c) => c.letter === letter);
   if (!choice) return null;
   const words = choice.from + 2 + text.slice(choice.from + 2).search(/\S/);
-  return { letter: rangeOf(spots, choice.from, choice.from + 2), words: rangeOf(spots, words, choice.to) };
+  let seed = 7;
+  for (const c of text) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
+  return { letter: rangeOf(spots, choice.from, choice.from + 1), words: rangeOf(spots, words, choice.to), seed };
 }
 
 type Box = { x: number; y: number; w: number; h: number };
@@ -129,6 +166,20 @@ function linesOf(range: Range): DOMRect[] {
     out[i] = new DOMRect(x, y, Math.max(o.right, r.right) - x, Math.max(o.bottom, r.bottom) - y);
   }
   return out.sort((a, b) => a.top - b.top);
+}
+
+// Where a letter's ink is, up and down: an "a" sits lower in its line than a "b".
+let ruler: CanvasRenderingContext2D | null = null;
+function inkMiddle(range: Range, r: DOMRect, k: number): number {
+  const el = range.startContainer.parentElement;
+  ruler ??= document.createElement('canvas').getContext('2d');
+  if (!el || !ruler) return r.top + r.height / 2;
+  const css = getComputedStyle(el);
+  ruler.font = `${css.fontStyle} ${css.fontWeight} ${css.fontSize} ${css.fontFamily}`;
+  const m = ruler.measureText(range.toString());
+  const [up, down] = [m.fontBoundingBoxAscent * k, m.fontBoundingBoxDescent * k];
+  const baseline = r.top + (r.height - up - down) / 2 + up;
+  return baseline - ((m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2) * k;
 }
 
 const SVG = 'http://www.w3.org/2000/svg';
@@ -157,9 +208,9 @@ export function watchChoices(root: HTMLElement): () => void {
     const letter = linesOf(right.letter)[0];
     if (!letter) return;
     const l = box(letter);
-    // Round, and centred on the letter rather than on the letter and its bracket.
-    const size = Math.max(l.h, l.w) * 1.28;
-    const ring = { x: l.x + l.w * 0.46 - size / 2, y: l.y + l.h / 2 - size / 2 };
+    // Around the letter alone; its bracket is left outside.
+    const size = l.h * 0.86;
+    const ring = { x: l.x + l.w / 2 - size / 2, y: (inkMiddle(right.letter, letter, k) - o.top) / k - size / 2 };
     Object.assign(mark.style, { left: `${ring.x}px`, top: `${ring.y}px`, width: `${size}px`, height: `${size}px` });
 
     linesOf(right.words).forEach((r, i) => {
@@ -172,7 +223,7 @@ export function watchChoices(root: HTMLElement): () => void {
     const svg = document.createElementNS(SVG, 'svg');
     svg.setAttribute('viewBox', `0 0 ${size} ${size}`);
     const path = document.createElementNS(SVG, 'path');
-    path.setAttribute('d', ringPath(size, size));
+    path.setAttribute('d', ringPath(size, size, right.seed));
     path.setAttribute('pathLength', '1');
     svg.appendChild(path);
     mark.appendChild(svg);

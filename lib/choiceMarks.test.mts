@@ -29,6 +29,18 @@ test('an answer that is not one choice marks nothing', () => {
   assert.equal(answerLetter('3x = 18, so 6x = 36.', '36'), null);
 });
 
-test('the ring closes around its box', () => {
-  assert.match(ringPath(20, 20), /^M13\.6 1\.4 C/);
+test('every ring stays near its letter, and no two are quite alike', () => {
+  const seen = new Set<string>();
+  for (let seed = 1; seed <= 300; seed++) {
+    const d = ringPath(20, 20, seed);
+    assert.equal(d, ringPath(20, 20, seed));
+    seen.add(d);
+    const ends = [...d.matchAll(/(-?[\d.]+) (-?[\d.]+)(?= C|$)/g)].map((m) => [Number(m[1]), Number(m[2])]);
+    assert.ok(ends.length > 9);
+    for (const [x, y] of ends) {
+      const r = Math.hypot(x - 10, y - 10);
+      assert.ok(r > 5 && r < 14, `seed ${seed}: ${r}`);
+    }
+  }
+  assert.equal(seen.size, 300);
 });

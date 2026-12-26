@@ -382,7 +382,7 @@ Group similar questions across colleges and write one strong version of each. **
 
 **Tonight:** 20 minutes on "a small thing that makes me angry". Don't stop, and don't reread until tomorrow.
 === Unit 4 Real Essays, Identity/What the Book's Introduction Says
-The notes in this house and the next two are lessons on eighteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
+The notes in this house and the next two are lessons on fourteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
 
 **These notes don't contain the essays.** They explain, in our own words, what each essay does and what the editors said about it. Get the book from a library or a bookstore, and read each essay *next to* its note.
 
@@ -399,7 +399,7 @@ The notes in this house and the next two are lessons on eighteen essays from ***
 One thing that keeps coming back through the essay: an object, a habit, a word, a person, a memory. The editors say the best anchors are often tied to a **relationship**.
 
 > [!why] Why does an anchor help so much?
-> A reader gets through your essay in a few minutes. If a haircut, a bagel or an alarm clock comes back at the end, the reader feels that the essay was *one* thing, and has a handle to remember it by. "The alarm clock one" gets talked about. "The one about hard work" doesn't.
+> A reader gets through your essay in a few minutes. If a haircut, a flower or an alarm clock comes back at the end, the reader feels that the essay was *one* thing, and has a handle to remember it by. "The alarm clock one" gets talked about. "The one about hard work" doesn't.
 
 ## Questions to start with
 
@@ -611,38 +611,6 @@ The writer's mother is suddenly in the hospital, and doesn't live. He drives hou
 
 > [!answer]- What to do with it
 > Put it in the first paragraph, *without explaining it*. Bring it back at the end. If you need a sentence to say what it means, try cutting that sentence.
-=== Unit 5 Real Essays, Curiosity/The Plain Bagel Girl
-**Chapter in the book:** Turning Adversity into Opportunity
-
-*This note looks at the opening only.*
-
-## What it's about
-
-After church, a family races to the bagel shop, hungry, and by the time they get to the front the plain ones are often gone. Take another kind, or wait 20 more minutes? The writer always waits. She has a theory that your bagel tells people who you are, and hers says she knows exactly what she wants.
-
-## How the opening works
-
-1. **A family habit**, with a time and a place
-2. **A tiny problem** that comes up every week
-3. **A playful theory** that sorts everyone in line into types
-4. **Her own type**, said proudly: patient, certain, plain
-
-You can already guess where this may go: what happens when someone so sure of what she wants can't have it?
-
-> [!why] Why would an admissions reader enjoy a bagel?
-> It's low pressure and very exact. In a few lines you have a family, a faith, a sister, a neighborhood and a sense of humor, and she hasn't *told* you about any of them.
-
-## Steal this move
-
-**A silly theory of people.** Sort everyone you know by one small choice, then put yourself in it honestly.
-
-> [!question] Finish this: "You can tell everything about a person by how they ___."
-
-> [!answer]- Ideas
-> "...load a dishwasher." "...leave a group chat." "...pick a seat on an empty bus." Now write three sentences: two about other types, and one that admits which you are.
-
-> [!mistake] Careful
-> A theory is an *opening*, not an essay. By the middle, something real has to test it.
 === Unit 5 Real Essays, Curiosity/A Train Ride for One Book
 **Chapter in the book:** Intellectual Desires
 
@@ -708,38 +676,6 @@ On a dark plane, an alarm goes off: the theme song from a TV show, at an hour wh
 
 > [!answer]- Check
 > **B.** The other two are already on another page of your application. If a prize matters to the *story*, give it half a sentence.
-=== Unit 5 Real Essays, Curiosity/The Bookstore Pilgrimage
-**Chapter in the book:** Intellectual Desires
-
-*This note looks at the opening and at the editors' comments.*
-
-## What it's about
-
-Every weekend a father and two children go to the same big chain bookstore, and the writer describes it like a holy place: the doors, the coffee, the smell of new paper, the voice on the loudspeaker. Other families meet around dinner. This one meets around books.
-
-## How the opening works
-
-1. **A grand entrance**, as if it were a temple
-2. **All the senses:** you can smell it and hear it
-3. **A quotation about dining well**, which is then turned around: this family lives on knowledge
-
-## What the editors said
-
-- **Works well:** all the different books show how many things the writer is curious about. Then the store visits lead to a wider point about education and family, so it gets more personal
-- **Could be better:** some of the words are very unusual, and they pull your attention away from the rest
-- **Why it's remembered:** a strong attachment to a *shop* tells you a lot about a mind
-
-> [!why] Why can big words hurt an essay?
-> When you meet a word nobody says, you look at the *word*, and stop seeing the room. A few are fine, if you'd really say them. The test: read it aloud to a friend. Did you feel silly?
-
-## Steal this move
-
-**Treat an ordinary place as if it were sacred.** Be a little bit serious about it, and a little bit funny.
-
-> [!question] Rewrite this plainly: "I ambulated through the emporium, beholding a plethora of comestibles."
-
-> [!answer]- One way
-> "I walked the aisles with my grandmother's list, and she had spelled everything the way she says it." It's shorter, and now there's someone in it.
 === Unit 5 Real Essays, Curiosity/The Library of Every Book
 **Chapter in the book:** Intellectual Desires
 
@@ -806,36 +742,6 @@ A ladder. Each step is **the same wish with a better material**:
 
 > [!answer]- One answer
 > Making things findable, or perhaps calm. So the essay isn't about spreadsheets. Start with the candy, and ask **why** a mess bothers them so much. The best rung is the newest one, so give it the most space.
-=== Unit 5 Real Essays, Curiosity/Learning a New Town's Language
-**Chapter in the book:** Intellectual Desires
-
-*This note looks at the opening only.*
-
-## What it's about
-
-A student at an international boarding school in Armenia is bothered by feeling, because of the school, a little above the town around it. There's a theory that the language you speak shapes how you see the world. So the writer picks up a textbook, walks out of the bubble, and starts to talk with older people in the streets of Dilijan. For months it's mostly nodding. Then the nods turn into words.
-
-## How the opening works
-
-1. **A feeling, stated plainly:** something's wrong here
-2. **An idea** that explains what might fix it
-3. **An action**, that same page: the book, the street, the first conversations
-4. **People:** neighbors with long stories
-
-> [!why] Why is it good to understand nothing at first?
-> It shows someone who went out to *listen*. Essays about other countries often go wrong when the writer arrives as the helper or the expert. Here the writer is the one who doesn't know, and the older people are the teachers.
-
-## Steal this move
-
-**Notice something wrong that you're part of**, and tell us the first small thing you did.
-
-> [!question] Which is stronger? **A.** "I learned to respect other cultures." **B.** "For four months I nodded."
-
-> [!answer]- Check
-> **B.** It's honest, a little funny, and it shows time and effort. A is what the reader should end up thinking, so let them get there.
-
-> [!mistake] Careful with theories
-> One line about an idea from class is plenty. If the reader needs a footnote, the people in your story are waiting outside.
 === Unit 6 Real Essays, People and Passions/A Grandfather and a Basketball Poem
 **Chapter in the book:** Influential Figures
 
@@ -965,38 +871,7 @@ The first batch, made on a snowy day, was perfect. The writer has never managed 
 
 > [!answer]- One way
 > First you time it, like a race: when does it squeak, and for how long? Then you learn that Korean has different words for different squeaks, and realize there are *two* of them. We now know three things about you, and it's still about a door.
-=== Unit 6 Real Essays, People and Passions/The Storyteller Who Made Lists
-**Chapter in the book:** Passions
-
-*This note looks at the opening only.*
-
-## What it's about
-
-The writer claims to be a lifelong storyteller, and also, since the age of five, a suspected fish killer: a head full of stories may have left the class pet unfed. A whole pencil got daydreamed into dust. And there were lists of everything: toy animals, cities, packing lists for stuffed bears, a family tree for people who never existed.
-
-## How the opening works
-
-1. **One serious claim, one ridiculous one**, side by side
-2. **Two quick disasters** that prove it
-3. **A list about lists**, each item stranger than the last
-
-> [!why] Why do these examples work so well?
-> Each is **exact**. Not "I was imaginative" but a pencil sharpened down to nothing. Not "I liked history" but a made-up family in one particular century. Exact things are funny, and they're also hard to invent, so we trust the writer.
-
-## Steal this move
-
-**Pair a boast with a confession.** "I've always been ___, but I've only been ___ since ___."
-
-> [!question] Make this exact: "I was a very organized child."
-
-> [!answer]- One way
-> "At six I charged my brother a late fee on his own books." One line, and you can see the desk, the stamp and the brother.
-
-> [!question] What should come next in an essay like this?
-
-> [!answer]- One idea
-> **The turn.** When did lists stop being enough? A good second half would show the day that only a *story* would do, or what the writer makes now.
-=== Unit 6 Real Essays, People and Passions/Patterns in All Eighteen
+=== Unit 6 Real Essays, People and Passions/Patterns in All Fourteen
 Read a few reviews, and you see that the editors keep saying the same things.
 
 ## What they praised
@@ -1026,7 +901,7 @@ Read a few reviews, and you see that the editors keep saying the same things.
 > The start is a *memory*, so it comes with pictures. The end is usually an *opinion about the memory*, so it comes with big words. Fix: end on something you **did**, not on something you learned.
 
 > [!mistake] Don't copy a topic
-> Alarm clocks, bagels and bookstores are taken. What you can borrow is the *move*: the bookend, the side door, the ladder. And remember that these writers also had strong grades and activities. The essay helped, but it wasn't the only reason.
+> Alarm clocks, cookies and potions are taken. What you can borrow is the *move*: the bookend, the side door, the ladder. And remember that these writers also had strong grades and activities. The essay helped, but it wasn't the only reason.
 
 > [!question] Which *one* of these problems is in your draft right now?
 
