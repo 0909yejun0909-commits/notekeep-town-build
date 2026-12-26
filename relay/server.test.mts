@@ -191,3 +191,12 @@ test('a flooding connection is told once and its excess is dropped', T, async ()
   host.ws.close();
   await relay.close();
 });
+
+test('junk is ignored and never stops the relay', T, async () => {
+  const { relay, host, guests: [a] } = await room({}, 1);
+  for (const junk of ['null', '5', '[]', '{}', '""', 'not json', '{"to":"all"}', '{"to":"__proto__","data":"x"}', '{"to":null,"data":null}']) a.ws.send(junk);
+  a.send('host', 'still here');
+  assert.equal((await host.next('msg')).data, 'still here');
+  host.ws.close();
+  await relay.close();
+});

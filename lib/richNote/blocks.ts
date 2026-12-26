@@ -60,14 +60,16 @@ function listItems(list: Parent, md: string, out: Draft[]) {
       continue;
     }
     const head = /^([ \t]*)([-*+]|\d{1,9}[.)])/.exec(md.slice(from))!;
-    const checked = (item as { checked?: boolean | null }).checked;
+    // A to-do with nothing after its box yet reads as the words "[ ]": here it's still a to-do.
+    const box = para && /^\[([ xX])\]$/.exec(md.slice(start(para), end(para)));
+    const checked = box ? box[1] !== ' ' : (item as { checked?: boolean | null }).checked;
     const to = para ? end(para) : from + md.slice(from).split('\n')[0].trimEnd().length;
     out.push({
       kind: 'li',
       indent: head[1],
       marker: head[2],
       task: checked === undefined || checked === null ? null : checked,
-      runs: para ? runsOfNode(para, md) : [],
+      runs: para && !box ? runsOfNode(para, md) : [],
       src: md.slice(from, to),
       from,
       to,
@@ -256,7 +258,7 @@ export function serializeNote(note: Note): string {
       // Kept as written while the two were neighbours of these kinds; an emptied list item
       // ("-") right under a paragraph would underline it into a heading, so not that.
       const same = b.was?.prev === prev.id && b.was.kind === b.kind && prev.was?.kind === prev.kind;
-      out += same && !(emptyItem(b) && prev.kind !== 'li') ? b.gap : gapFor(prev, b);
+      out += same && !(emptyItem(b) && prev.kind !== 'li' && (b.edited || prev.edited)) ? b.gap : gapFor(prev, b);
     }
     out += b.edited ? writeBlock(b) : b.src;
   });

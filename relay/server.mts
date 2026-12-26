@@ -61,7 +61,8 @@ export async function createRelay(opts: RelayOptions = {}) {
       else perIp.delete(ip);
     });
 
-    const query = new URL(req.url ?? '/', 'http://relay').searchParams;
+    // Not `new URL(req.url)`: an address like "//" makes that throw, which would stop the relay for everyone.
+    const query = new URLSearchParams(/\?([^]*)$/.exec(req.url ?? '')?.[1] ?? '');
     const wanted = query.get('room');
     const asked = query.get('id');
     const peer: Peer = { id: randomBytes(8).toString('base64url'), ws, alive: true, windowStart: Date.now(), sent: 0 };
@@ -117,13 +118,13 @@ export async function createRelay(opts: RelayOptions = {}) {
         return;
       }
 
-      let msg: { to?: unknown; data?: unknown };
+      let msg: { to?: unknown; data?: unknown } | null;
       try {
         msg = JSON.parse(raw.toString());
       } catch {
         return;
       }
-      if (typeof msg.to !== 'string' || typeof msg.data !== 'string') return;
+      if (typeof msg?.to !== 'string' || typeof msg.data !== 'string') return;
       const out = { type: 'msg', from: peer.id, data: msg.data };
       if (msg.to === 'all') {
         for (const other of room.peers.values()) if (other !== peer) send(other, out);

@@ -125,3 +125,10 @@ test('random notes, written from their blocks, read back as the same blocks', ()
   }
   assert.equal(failures, 0);
 });
+
+test('an empty to-do stays a to-do, and a note nobody edited is written back exactly', () => {
+  const [b] = parseNote('- [ ]').blocks;
+  assert.equal(b.kind === 'li' && b.task, false);
+  assert.equal(serializeNote({ blocks: [touched(b)], tail: '' }), '- [ ]');
+  for (const md of ['---\n10) ', '> [!question]\n## H\n*', 'a\n\n1. \n\n- [ ] ']) assert.equal(serializeNote(parseNote(md)), md);
+});

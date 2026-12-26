@@ -41,18 +41,49 @@ function atomOf(src: string, kind: AtomKind, m: Marks): Run {
   return { atom: src, kind, text: src, m };
 }
 
-// Text with any [[wikilinks]] and ![[embeds]] in it made atoms. Only text that's a straight
-// copy of the note can hold one: an escaped \[\[ isn't a link.
-function pushText(out: Run[], text: string, m: Marks, literal: boolean) {
-  if (!literal) {
+const ENTITY = /^&(?:#(\d{1,7})|#[xX]([0-9a-fA-F]{1,6})|([A-Za-z][A-Za-z0-9]{1,31}));/;
+const NAMED: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: '\u00a0' };
+
+// Where each character of `text` was copied from in `src`, the Markdown it was read from; -1 for one that
+// was written another way (\[ or &amp;). Null if the two can't be matched up.
+function copiedFrom(src: string, text: string): number[] | null {
+  const from: number[] = [];
+  let i = 0;
+  while (i < src.length) {
+    const c = src[i];
+    const now = text[from.length];
+    const entity = c === '&' ? ENTITY.exec(src.slice(i)) : null;
+    const code = entity && (entity[1] ? Number(entity[1]) : entity[2] ? parseInt(entity[2], 16) : null);
+    const means = entity && (code ? (code <= 0x10ffff ? String.fromCodePoint(code) : '\ufffd') : NAMED[entity[3]]);
+    if (c === '\\' && /[!-/:-@[-`{-~]/.test(src[i + 1] ?? '') && now === src[i + 1]) {
+      from.push(-1);
+      i += 2;
+    } else if (entity && means && text.startsWith(means, from.length) && !text.startsWith(entity[0], from.length)) {
+      for (let k = 0; k < means.length; k++) from.push(-1);
+      i += entity[0].length;
+    } else if (now === c) from.push(i++);
+    // A line's indent, its quote mark, and spaces at its end aren't in the text.
+    else if (/[ \t>\r]/.test(c)) i++;
+    else return null;
+  }
+  return from.length === text.length ? from : null;
+}
+
+// Text with any [[wikilinks]] and ![[embeds]] in it made atoms: only what's written so in the note
+// (`src`, or null when it's not known), as an escaped \[\[ isn't a link.
+function pushText(out: Run[], text: string, m: Marks, src: string | null) {
+  const from = src === text || src === null ? null : copiedFrom(src, text);
+  if (src !== text && !from) {
     if (text) out.push({ text, m });
     return;
   }
   let last = 0;
   for (const match of text.matchAll(WIKI)) {
-    if (match.index! > last) out.push({ text: text.slice(last, match.index), m });
+    const at = match.index!;
+    if (from && from.slice(at, at + match[0].length).some((f, k) => f < 0 || f !== from[at] + k)) continue;
+    if (at > last) out.push({ text: text.slice(last, at), m });
     out.push(atomOf(match[0], match[1] ? 'embed' : 'wikilink', m));
-    last = match.index! + match[0].length;
+    last = at + match[0].length;
   }
   if (last < text.length) out.push({ text: text.slice(last), m });
 }
@@ -68,14 +99,14 @@ function walk(nodes: Nodes[], m: Marks, md: string, out: Run[]) {
     switch (node.type as string) {
       case 'text': {
         const value = (node as { value: string }).value;
-        pushText(out, value, m, slice(md, node) === value);
+        pushText(out, value, m, slice(md, node));
         break;
       }
       case 'noteText': {
         // Text the highlight pass (remarkMarks) rewrapped: it says whether it's a straight copy.
         const p = (node.data as any)?.hProperties;
         const value = ((node as Parent).children as { value: string }[]).map((c) => c.value).join('');
-        pushText(out, value, m, p?.dataLin === 1);
+        pushText(out, value, m, p?.dataLin === 1 ? value : typeof p?.dataS === 'number' ? md.slice(p.dataS, p.dataE) : null);
         break;
       }
       case 'paragraph':

@@ -95,3 +95,15 @@ test('random runs always save to Markdown that reads back as them', () => {
   }
   assert.equal(failures, 0);
 });
+
+test('links and pictures survive beside escapes, entities and wrapped lines', () => {
+  for (const md of ['cost \\$5, see [[Note|here]]', '\\_![[p.png]] and [[Other]]', 'a &amp; b [[Note]] &#36;', 'first line\n  [[Note]] on the next', '**x \\* [[Note]]** ==y \\= [[Two]]==']) {
+    const atoms = (s: string) => parseInline(s)!.filter((r) => 'atom' in r).map((r) => (r as { atom: string }).atom);
+    const links = md.match(/!?\[\[[^\]]+\]\]/g);
+    assert.deepEqual(atoms(md), links, md);
+    const once = serializeInline(parseInline(md)!).md;
+    assert.deepEqual(atoms(once), links, once);
+    assert.equal(serializeInline(parseInline(once)!).md, once);
+  }
+  assert.equal(parseInline('not \\[\\[a link]] but [[this]]')!.filter((r) => 'atom' in r).length, 1);
+});
