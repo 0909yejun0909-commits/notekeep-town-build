@@ -6,24 +6,22 @@ import { useWallet, type Notice } from '@/lib/walletStore';
 import { sfx } from '@/game/audio/sfx';
 import Coin from './Coin';
 import styles from './CoinPurse.module.css';
-import { endTutorial } from '@/lib/tutorial';
 import { getSession } from '@/lib/multiplayer/session';
-import { travelHome } from '@/lib/multiplayer/travel';
+import { useHostStatus } from '@/lib/multiplayer/host';
+import { toTitle, travelHome } from '@/lib/multiplayer/travel';
 
 // 9x9 pixel house for the Home button, drawn like the biome picker's icons.
 const HOME_ICON = ['....O....', '...ORO...', '..ORRRO..', '.ORRRRRO.', 'OOOOOOOOO', '.OWWWWWO.', '.OWWDWWO.', '.OWWDWWO.', '.OOOOOOO.'];
 const HOME_COLOR: Record<string, string> = { O: '#3f2832', R: '#c0392b', W: '#f4e4c1', D: '#91533b' };
 
-// Back to the title screen. A reload, like the study session's "Back to title": every
-// scene, overlay and wallet starts clean, and everything worth keeping is already saved.
-function goHome() {
-  if (getSession().role === 'guest') return void travelHome();
-  endTutorial();
-  window.location.assign(window.location.pathname);
+// Back to the title screen, or from someone else's world to one's own.
+function goHome(hosting: boolean) {
+  void (getSession().role === 'guest' ? travelHome() : toTitle(hosting));
 }
 
 export default function CoinPurse() {
   const wallet = useWallet();
+  const host = useHostStatus();
   const [shown, setShown] = useState<Notice | null>(null);
 
   useEffect(() => {
@@ -39,7 +37,7 @@ export default function CoinPurse() {
   return (
     <div className={styles.corner} data-hud>
       <div className={styles.bar}>
-        <button className={styles.home} data-tour="home" title="Back to the title screen" onClick={goHome}>
+        <button className={styles.home} data-tour="home" title="Back to the title screen" onClick={() => goHome(host.state === 'open' || host.state === 'opening')}>
           <svg width={27} height={27} viewBox="0 0 9 9" shapeRendering="crispEdges" aria-hidden>
             {HOME_ICON.flatMap((row, y) =>
               [...row].map((c, x) => (HOME_COLOR[c] ? <rect key={`${x},${y}`} x={x} y={y} width={1} height={1} fill={HOME_COLOR[c]} /> : null)),

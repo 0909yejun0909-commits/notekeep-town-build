@@ -37,8 +37,8 @@ export function answerLetter(text: string, bold = ''): string | null {
   return letter.toLowerCase();
 }
 
-// A loop the way a quick hand draws one: it leans, wobbles, and stops just short of where it
-// started, a little farther out, so it never quite closes. The same seed always draws the same loop.
+// A loop the way a quick hand draws one: it leans, wobbles, and runs on a little past where it
+// started, farther out, so the two ends overlap without meeting. The same seed always draws the same loop.
 export function ringPath(w: number, h: number, seed = 1): string {
   let s = (seed * 2654435761) >>> 0 || 1;
   const rnd = (lo: number, hi: number) => {
@@ -50,7 +50,7 @@ export function ringPath(w: number, h: number, seed = 1): string {
     return lo + (s / 4294967296) * (hi - lo);
   };
   for (let i = 0; i < 4; i++) rnd(0, 1);
-  const turns = rnd(0.86, 0.97);
+  const turns = rnd(1.07, 1.2);
   const lean = rnd(-0.42, -0.08);
   const start = rnd(-1.5, -0.7);
   const [p2, p3] = [rnd(0, 6.28), rnd(0, 6.28)];

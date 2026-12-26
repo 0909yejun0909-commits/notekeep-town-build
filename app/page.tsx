@@ -40,10 +40,15 @@ import RestHud from '@/components/RestHud';
 import NowPlaying from '@/components/NowPlaying';
 import NotebookMode from '@/components/NotebookMode';
 import PictureViewer from '@/components/PictureViewer';
+import { BIOME_GROUND } from '@/lib/biome';
 import { bus } from '@/game/bus';
 import { readInvite, type Invite } from '@/lib/multiplayer/guest';
 import { enterTown, enterTunnel, onTownChange } from '@/lib/multiplayer/travel';
 import type { NoteRef } from '@/lib/types';
+
+// Behind the game until its first picture, from before anything else has loaded: the ground of
+// the player's town, or the dark of the tunnel when they're on their way to a world.
+const BACKDROP = `(function(){var c=${JSON.stringify(BIOME_GROUND)},b;try{b=localStorage.getItem('notekeep-town:biome')}catch(e){}document.currentScript.parentElement.style.backgroundColor=/world=|tp=1/.test(location.hash)?'#171329':c[b]||c.forest})()`;
 
 const PhaserCanvas = dynamic(() => import('@/components/PhaserCanvas'), { ssr: false });
 
@@ -64,6 +69,10 @@ function Game() {
       setOpenNote(null);
       setVisitors(false);
       setVault(next);
+      if (!next) {
+        setInvite(null);
+        setArrivalError(null);
+      }
       setTown((n) => n + 1);
     });
     return () => onTownChange(null);
@@ -96,7 +105,8 @@ function Game() {
   }, []);
 
   return (
-    <div className="relative h-screen w-screen overflow-hidden bg-black">
+    <div className="relative h-screen w-screen overflow-hidden bg-black" suppressHydrationWarning>
+      <script dangerouslySetInnerHTML={{ __html: BACKDROP }} />
       <PhaserCanvas />
 
       <Fragment key={town}>

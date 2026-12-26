@@ -3,6 +3,8 @@ import type { TownBiome } from './types';
 export const TOWN_BIOMES: readonly TownBiome[] = ['forest', 'snow', 'desert'];
 export const TOWN_BIOME_LABEL: Record<TownBiome, string> = { forest: 'Forest', snow: 'Snow', desert: 'Desert' };
 export const DEFAULT_TOWN_BIOME: TownBiome = 'forest';
+// The ground's own colour, shown until the art to draw it has loaded.
+export const BIOME_GROUND: Record<TownBiome, string> = { forest: '#3e8948', snow: '#eef3fa', desert: '#e6c283' };
 
 // A ready-made world keeps a look of its own (lib/vault/open.ts openPreset); every other town
 // shares one.

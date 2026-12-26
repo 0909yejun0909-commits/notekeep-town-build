@@ -3,7 +3,11 @@
 import { useSyncExternalStore } from 'react';
 import { bus } from '@/game/bus';
 import { saveOpenWork } from '@/lib/displayPrefs';
-import { townWithCode } from '@/lib/vault/open';
+import { TEST_MODE } from '@/lib/testMode';
+import { loadTownBiome } from '@/lib/biome';
+import { endTutorial } from '@/lib/tutorial';
+import { stopAll } from '@/game/audio/chill';
+import { closeTown, townWithCode } from '@/lib/vault/open';
 import type { VaultHandle } from '@/lib/types';
 import { townUrl, travelUrl } from './guest.ts';
 import { endSession, getSession } from './session.ts';
@@ -45,9 +49,9 @@ export function useTravel(): Travel {
 }
 
 // Puts another town on screen in place of the one that's open: app/page.tsx starts everything
-// that's drawn over the game anew for it.
-let showTown: ((v: VaultHandle) => void) | null = null;
-export function onTownChange(show: ((v: VaultHandle) => void) | null) {
+// that's drawn over the game anew for it. (Null: the title screen.)
+let showTown: ((v: VaultHandle | null) => void) | null = null;
+export function onTownChange(show: ((v: VaultHandle | null) => void) | null) {
   showTown = show;
 }
 
@@ -73,6 +77,31 @@ async function changeTown(town: NonNullable<ReturnType<typeof townWithCode>>, re
     // Reloading into it says what went wrong, on the title screen.
     return false;
   }
+}
+
+// Back to the title screen. The game keeps running, so its street is there at once: reloading
+// would load all the art again first. A world with visitors in it, or open to them, is left by
+// reloading, which closes it cleanly and has it open again next time.
+export async function toTitle(hosting: boolean) {
+  const game = (window as any).__game;
+  const reload = () => window.location.assign(window.location.pathname);
+  if (state.phase !== 'idle') return;
+  if (TEST_MODE || hosting || !showTown || !game?.registry?.get('world') || getSession().status === 'live') {
+    endTutorial();
+    return reload();
+  }
+  if (!(await saveOpenWork())) return;
+  endTutorial();
+  game.scene.stop('InteriorScene');
+  game.scene.stop('OverworldScene');
+  for (const key of [...TOWN_KEYS, 'arriving']) game.registry.remove(key);
+  game.registry.set('minView', null);
+  closeTown();
+  stopAll();
+  game.registry.set('townBiome', loadTownBiome());
+  history.replaceState(null, '', window.location.pathname);
+  showTown(null);
+  game.scene.start('TitleScene');
 }
 
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));

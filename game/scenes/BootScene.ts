@@ -16,7 +16,7 @@ import {
   shoesTextureKey,
 } from '@/lib/characterCatalog';
 import { createSceneryAnims, preloadScenery } from '@/game/sceneryAssets';
-import { loadTownBiome } from '@/lib/biome';
+import { BIOME_GROUND, loadTownBiome } from '@/lib/biome';
 import { bus } from '@/game/bus';
 
 export default class BootScene extends Phaser.Scene {
@@ -25,6 +25,7 @@ export default class BootScene extends Phaser.Scene {
   }
 
   preload() {
+    this.cameras.main.setBackgroundColor(BIOME_GROUND[loadTownBiome()]);
     // Phaser text keeps whatever font was ready when it was drawn; start the pixel font now.
     void document.fonts?.load("28px 'Tiny5'");
     void document.fonts?.load("28px 'VT323'");

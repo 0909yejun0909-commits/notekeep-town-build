@@ -424,6 +424,15 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
 let opened: Preset | null = null;
 export const openedPreset = () => opened;
 
+// Back on the title screen, no town is open: its purse and achievements are put away (saved
+// already), and the look goes back to the player's own.
+export function closeTown() {
+  stopWallet();
+  stopAchievements();
+  setBiomeWorld(null);
+  opened = null;
+}
+
 // The town a code that isn't another player's leads to: a ready-made world, or home. Null for
 // any other code.
 export function townWithCode(code: string): { name: string; open: (restart?: boolean) => Promise<VaultHandle | null> } | null {
