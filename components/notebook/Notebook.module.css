@@ -23,7 +23,7 @@
 }
 
 .side {
-  width: 272px;
+  width: 296px;
   flex: none;
   display: flex;
   flex-direction: column;
@@ -102,6 +102,18 @@
   background: var(--nb-hover);
 }
 
+/* A house's books: set well in from its name, under a line that runs down from its arrow. */
+.books {
+  margin-top: 3px;
+  margin-bottom: 10px;
+  padding-left: 14px;
+  border-left: 1px solid #d9d6cf;
+}
+
+.folder .label {
+  font-weight: 600;
+}
+
 .noteRow {
   color: #4b4943;
 }
@@ -145,16 +157,16 @@
   text-overflow: ellipsis;
 }
 
+/* Only there while the row is pointed at, so names have the whole width the rest of the time. */
 .actions {
-  display: flex;
+  display: none;
   gap: 2px;
   padding-right: 4px;
-  opacity: 0;
 }
 
 .folder:hover .actions,
-.actions:focus-within {
-  opacity: 1;
+.folder:focus-within .actions {
+  display: flex;
 }
 
 .iconBtn {

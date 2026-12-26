@@ -49,7 +49,10 @@ export default function Notebook() {
   const [save, setSave] = useState<SaveState>('saved');
   const [saveError, setSaveError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
-  const [closed, setClosed] = useState<Set<string>>(new Set());
+  // Folders the player has opened or shut. Houses start shut, their books put away until asked for;
+  // regions and rooms start open.
+  const [flipped, setFlipped] = useState<Set<string>>(new Set());
+  const shut = (id: string) => flipped.has(id) !== id.startsWith('house:');
   const [naming, setNaming] = useState<Naming | null>(null);
   const [name, setName] = useState('');
   const [busy, setBusy] = useState(false);
@@ -205,11 +208,10 @@ export default function Notebook() {
   if (!vault || !world) return null;
   const canWrite = !!vault.writeNote;
 
-  const toggle = (id: string) =>
-    setClosed((c) => {
+  const toggle = (...ids: string[]) =>
+    setFlipped((c) => {
       const next = new Set(c);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
+      for (const id of ids) if (!next.delete(id)) next.add(id);
       return next;
     });
 
@@ -219,6 +221,9 @@ export default function Notebook() {
   };
 
   const startNaming = (n: Naming, initial = '') => {
+    // The name is typed where the new thing will be, so whatever it goes in opens.
+    const inside = n.kind === 'house' ? [`region:${n.regionId}`] : n.kind === 'rename' ? [] : [`house:${n.houseId}`, ...(n.kind === 'note' ? [`room:${n.folder}`] : [])];
+    toggle(...inside.filter(shut));
     setNaming(n);
     setName(initial);
     setActionError(null);
@@ -250,6 +255,7 @@ export default function Notebook() {
           const fingerprint = (window as any).__game?.registry.get('vaultFingerprint') as string | undefined;
           if (fingerprint) moveHouseSaves(fingerprint, from, to);
           newWorld(next);
+          if (!shut(`house:${from}`)) toggle(`house:${to}`);
           // The open note moved with its house.
           const p = pending.current;
           if (p && (p.note.id === from || p.note.id.startsWith(`${from}/`))) {
@@ -312,8 +318,8 @@ export default function Notebook() {
 
   const folderRow = (id: string, label: string, depth: number, kind: string, actions: React.ReactNode) => (
     <div className={styles.folder} style={{ paddingLeft: 4 + depth * 14 }}>
-      <button className={styles.row} onClick={() => toggle(id)} title={kind}>
-        <span className={styles.caret}>{closed.has(id) ? '▸' : '▾'}</span>
+      <button className={styles.row} onClick={() => toggle(id)} title={kind} aria-expanded={!shut(id)}>
+        <span className={styles.caret}>{shut(id) ? '▸' : '▾'}</span>
         <span className={styles.label}>{label}</span>
       </button>
       {canWrite && <span className={styles.actions}>{actions}</span>}
@@ -345,7 +351,7 @@ export default function Notebook() {
             +
           </button>,
         )}
-        {!closed.has(id) && body}
+        {!shut(id) && body}
       </div>
     );
   };
@@ -383,11 +389,11 @@ export default function Notebook() {
             </>,
           )
         )}
-        {!closed.has(id) && (
-          <>
-            {naming?.kind === 'room' && naming.houseId === house.id && <div style={{ paddingLeft: 12 + (depth + 1) * 14 }}>{nameField('Room name')}</div>}
-            {house.rooms.map((room, i) => roomTree(house, room, depth + 1, i > 0))}
-          </>
+        {!shut(id) && (
+          <div className={styles.books} style={{ marginLeft: 17 + depth * 14 }}>
+            {naming?.kind === 'room' && naming.houseId === house.id && <div style={{ paddingLeft: 12 }}>{nameField('Room name')}</div>}
+            {house.rooms.map((room, i) => roomTree(house, room, 0, i > 0))}
+          </div>
         )}
       </div>
     );
@@ -410,7 +416,7 @@ export default function Notebook() {
               </button>
             ),
           )}
-        {!closed.has(id) && (
+        {!shut(id) && (
           <>
             {naming?.kind === 'house' && naming.regionId === region.id && <div style={{ paddingLeft: 26 }}>{nameField('House name')}</div>}
             {region.houses.map((h) => houseTree(h, flat ? 0 : 1))}
