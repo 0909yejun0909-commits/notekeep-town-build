@@ -6,7 +6,7 @@ import pixel from './pixelUi.module.css';
 import { CLOTH_COLORS, HAIR_COLORS, HAIR_STYLES } from '@/lib/characterCatalog';
 import { loadAppearance, saveAppearance } from '@/lib/appearance';
 import type { Appearance, ClothColor, HairColor } from '@/lib/types';
-import { SKINS, PETS, SKIN_CLASS_LABEL } from '@/lib/rewards';
+import { SKINS, PETS, SKIN_CLASS_LABEL, outfitAssetPath, petAssetPath } from '@/lib/rewards';
 import { outfitLayerUrls } from '@/lib/outfitLayers';
 import { achievementFor } from '@/lib/achievements';
 import { equip, getEquipped, type Equipped } from '@/lib/achievementStore';
@@ -45,10 +45,27 @@ const ROWS: Row[] = [
   { key: 'shoesColor', label: 'Shoes', options: CLOTH_COLORS },
 ];
 type RewardKind = 'skin' | 'pet';
-const REWARD_ROWS: { kind: RewardKind; label: string }[] = [
-  { kind: 'skin', label: 'Outfit' },
-  { kind: 'pet', label: 'Pet' },
+const REWARD_ROWS: { kind: RewardKind; label: string; about: string }[] = [
+  { kind: 'skin', label: 'Costume', about: 'over your clothes' },
+  { kind: 'pet', label: 'Pet', about: 'follows you' },
 ];
+const NAMES: Record<string, string> = { hairStyle: 'Hair style', hairColor: 'hair', shirtColor: 'shirt', pantsColor: 'pants', shoesColor: 'shoes' };
+
+// Costumes and pets are extra art that a checkout may not have (scripts/install-rewards.mts): the first
+// picture of each says whether they're there.
+const SAMPLE: Record<RewardKind, string> = { skin: `/${outfitAssetPath('knight-iron', 1)}`, pet: `/${petAssetPath('cat')}` };
+function useRewardArt(): Record<RewardKind, boolean | null> {
+  const [art, setArt] = useState<Record<RewardKind, boolean | null>>({ skin: null, pet: null });
+  useEffect(() => {
+    for (const kind of ['skin', 'pet'] as const) {
+      const img = new Image();
+      img.onload = () => setArt((a) => ({ ...a, [kind]: true }));
+      img.onerror = () => setArt((a) => ({ ...a, [kind]: false }));
+      img.src = SAMPLE[kind];
+    }
+  }, []);
+  return art;
+}
 
 function Portrait({ src, scale }: { src: string; scale: number }) {
   return (
@@ -99,7 +116,12 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
   const [tipped, setTipped] = useState(false);
   const earned = useAchievements();
   const wallet = useWallet();
-  const doneRow = ROWS.length + REWARD_ROWS.length;
+  const art = useRewardArt();
+  const rewardRows = REWARD_ROWS.filter(({ kind }) => art[kind]);
+  const uninstalled = REWARD_ROWS.filter(({ kind }) => art[kind] === false);
+  const doneRow = ROWS.length + rewardRows.length;
+  // What's under the pointer, said in words where notes go.
+  const [about, setAbout] = useState<string | null>(null);
 
   useEffect(() => {
     const a = loadAppearance();
@@ -129,12 +151,22 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
   const clothesCost = (a: Appearance) => ROWS.reduce((n, { key }) => n + costOf(key, a[key]), 0);
   const total = appearance ? clothesCost(appearance) + REWARD_ROWS.reduce((n, { kind }) => n + costOfCharacter(kind, equipped[kind]), 0) : 0;
 
+  function describe(kind: RewardKind, id: string): string {
+    const price = costOfCharacter(kind, id);
+    const a = price > 0 ? achievementFor(kind, id) : undefined;
+    const name = (kind === 'skin' ? SKINS : PETS).find((e) => e.id === id)?.name;
+    return price > 0 ? `${name}: ${price} coins${a ? (a.secret ? ', or free for a secret achievement.' : `, or free for "${a.name}": ${a.description}`) : '.'}` : `${name}: yours.`;
+  }
+  const describePiece = (key: keyof Appearance, value: string | number) => {
+    const name = key === 'hairStyle' ? `Hair style ${value}` : `${String(value)[0].toUpperCase()}${String(value).slice(1)} ${NAMES[key]}`;
+    const price = costOf(key, value);
+    return price > 0 ? `${name}: ${price} coins.` : `${name}: yours.`;
+  };
+
   function choose(kind: RewardKind, id: string | null) {
     setTipped(true);
     const price = costOfCharacter(kind, id);
-    const a = id !== null && price > 0 ? achievementFor(kind, id) : undefined;
-    const name = (kind === 'skin' ? SKINS : PETS).find((e) => e.id === id)?.name;
-    setNote(price > 0 ? `${name}: ${price} coins${a ? (a.secret ? ', or free for a secret achievement.' : `, or free for "${a.name}": ${a.description}`) : '.'}` : null);
+    setNote(id === null ? null : describe(kind, id));
     if (price === 0) equip({ [kind]: id } as Partial<Equipped>);
     setEquipped((e) => ({ ...e, [kind]: id }) as Equipped);
   }
@@ -178,7 +210,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
         const i = options.indexOf(appearance[key]);
         update({ [key]: options[(i + (left ? -1 : 1) + options.length) % options.length] } as Partial<Appearance>);
       } else if ((left || right) && row < doneRow) {
-        cycle(REWARD_ROWS[row - ROWS.length].kind, left ? -1 : 1);
+        cycle(rewardRows[row - ROWS.length].kind, left ? -1 : 1);
       } else if (k === 'Enter' || k === ' ') {
         if (!e.repeat) finish();
       } else if (k === 'Escape') {
@@ -205,21 +237,24 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
   const cursor = (i: number) => `${pixel.cursor} ${i === row ? '' : pixel.cursorIdle}`;
 
   return (
-    <div className={`${pixel.parchment} ${styles.panel}`}>
+    <div className={`${pixel.parchment} ${styles.panel}`} data-hero-page>
       {tip && tipped && (
         <p className={styles.tip} role="status">
           <b>Tip:</b> {tip}
         </p>
       )}
       <h2 className={styles.heading}>Your hero</h2>
+      <p className={styles.legend}>
+        Click anything to try it on. A coin <Coin size={16} /> means you don&apos;t own it yet.
+      </p>
       <span className={styles.coins} title="Coins in all your worlds">
         <Coin size={16} /> {coins}
       </span>
       <div className={styles.body}>
         <div className={styles.stage}>
           <Figure
-            layers={equipped.skin ? ['/assets/character/base.png', ...outfitLayerUrls(equipped.skin, appearance)] : layers}
-            crop={equipped.skin ? OUTFIT_BODY : BODY}
+            layers={equipped.skin && art.skin ? ['/assets/character/base.png', ...outfitLayerUrls(equipped.skin, appearance)] : layers}
+            crop={equipped.skin && art.skin ? OUTFIT_BODY : BODY}
             scale={5}
             idle
           />
@@ -241,6 +276,8 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                         className={`${styles.slot} ${selected ? styles.selected : ''}`}
                         aria-label={`Hair style ${value}`}
                         onMouseDown={(e) => e.preventDefault()}
+                        onMouseEnter={() => setAbout(describePiece(key, value))}
+                        onMouseLeave={() => setAbout(null)}
                         onClick={pick}
                         title={costOf(key, value) ? `${costOf(key, value)} coins` : undefined}
                       >
@@ -266,6 +303,8 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                       title={costOf(key, value) ? `${value}: ${costOf(key, value)} coins` : String(value)}
                       aria-label={String(value)}
                       onMouseDown={(e) => e.preventDefault()}
+                      onMouseEnter={() => setAbout(describePiece(key, value))}
+                      onMouseLeave={() => setAbout(null)}
                       onClick={pick}
                     >
                       {costOf(key, value) > 0 && <Coin size={12} />}
@@ -277,14 +316,18 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
           ))}
         </div>
 
+        {(rewardRows.length > 0 || uninstalled.length > 0) && (
         <div className={`${styles.rows} ${styles.characters}`}>
-          {REWARD_ROWS.map(({ kind, label }, i) => {
+          {rewardRows.map(({ kind, label, about: what }, i) => {
             const index = ROWS.length + i;
             const entries = kind === 'skin' ? SKINS : PETS;
             return (
               <div key={kind} className={styles.row} onMouseEnter={() => setRow(index)}>
                 <span className={cursor(index)} />
-                <span className={styles.label}>{label}</span>
+                <span className={styles.label}>
+                  {label}
+                  <small className={styles.what}>{what}</small>
+                </span>
                 <div className={`${styles.options} ${styles.rewardOptions}`}>
                   <button
                     className={`${styles.slot} ${styles.none} ${equipped[kind] === null ? styles.selected : ''}`}
@@ -306,6 +349,8 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                         aria-label={price ? `${title}, ${price} coins` : title}
                         title={price ? `${title}: ${price} coins` : title}
                         onMouseDown={(ev) => ev.preventDefault()}
+                        onMouseEnter={() => setAbout(describe(kind, e.id))}
+                        onMouseLeave={() => setAbout(null)}
                         onClick={() => choose(kind, e.id)}
                       >
                         {price > 0 && <span className={styles.lock}><Coin size={12} /></span>}
@@ -323,14 +368,20 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
               </div>
             );
           })}
+          {uninstalled.length > 0 && (
+            <p className={styles.uninstalled}>
+              {uninstalled.map(({ label }, i) => `${i ? label.toLowerCase() : label}s`).join(' and ')} aren&apos;t installed on this computer yet. In the project folder, run <code>npm run install-rewards</code>.
+            </p>
+          )}
         </div>
+        )}
       </div>
 
       <div className={styles.foot}>
           <div className={styles.finish} onMouseEnter={() => setRow(doneRow)}>
             <span className={cursor(doneRow)} />
             <button className={styles.done} onMouseDown={(e) => e.preventDefault()} onClick={finish}>
-              {total > 0 ? 'Buy and done' : 'Done'}
+              {total > 0 ? 'Buy and wear' : 'Done'}
             </button>
             {total > 0 && (
               <span className={styles.price}>
@@ -339,7 +390,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
               </span>
             )}
           </div>
-        <p className={styles.note}>{note}</p>
+        <p className={styles.note}>{about ?? note}</p>
       </div>
     </div>
   );

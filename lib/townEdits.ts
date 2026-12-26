@@ -28,6 +28,9 @@ export type TownEdits = {
   props: TownProp[];
   // Decorations picked back up: placed again for free.
   bag: Partial<Record<TownPropId, number>>;
+  // The town's size in plots when a house last changed shape: it never gets smaller than this, or a house
+  // near its edge would end up out under the clouds.
+  size?: [number, number];
   // Tile positions count the band of plots around the town (older saves get moved on load).
   v: 2;
 };
@@ -109,6 +112,7 @@ export function parseTownEdits(raw: unknown): TownEdits {
       if (k in TOWN_PROP_BY_ID && Number.isInteger(v) && (v as number) > 0) out.bag[k as TownPropId] = v as number;
     }
   }
+  if (Array.isArray(r.size) && r.size.length === 2 && r.size.every((n) => Number.isInteger(n) && (n as number) > 0 && (n as number) < 200)) out.size = [r.size[0], r.size[1]];
   // Saved before the band of plots pushed the whole town PLOT_MARGIN tiles in: move it too.
   return r.v === 2 ? out : shifted(out, PLOT_MARGIN);
 }

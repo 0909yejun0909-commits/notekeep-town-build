@@ -53,7 +53,7 @@ export type HostOp =
   | { op: 'note-write'; path: string; text: string }
   | { op: 'note-create'; folder: string; title: string }
   | { op: 'layout'; roomId: string; layout: InteriorLayout }
-  | { op: 'exterior'; houseId: string; variant: number; material: MaterialId; wallColor: WallColor; roofColor: RoofColor }
+  | { op: 'exterior'; houseId: string; variant: number; material: MaterialId; wallColor: WallColor; roofColor: RoofColor; at?: [number, number] }
   | { op: 'town'; town: TownEdits }
   | { op: 'buy'; item: string }
   | { op: 'spend'; amount: number }
@@ -134,7 +134,11 @@ function parseOp(m: Record<string, any>): HostOp | null {
       return typeof m.houseId === 'string' && (HOUSE_VARIANTS as readonly number[]).includes(m.variant) &&
         (MATERIALS as readonly string[]).includes(m.material) && (WALL_COLORS as readonly string[]).includes(m.wallColor) &&
         (ROOF_COLORS as readonly string[]).includes(m.roofColor)
-        ? { op: 'exterior', houseId: m.houseId, variant: m.variant, material: m.material, wallColor: m.wallColor, roofColor: m.roofColor }
+        ? {
+            op: 'exterior', houseId: m.houseId, variant: m.variant, material: m.material, wallColor: m.wallColor, roofColor: m.roofColor,
+            // Where it stands now, when its new shape had to shift to fit.
+            ...(Array.isArray(m.at) && m.at.length === 2 && m.at.every((n: unknown) => Number.isInteger(n) && (n as number) >= 0 && (n as number) < 1000) ? { at: [m.at[0], m.at[1]] as [number, number] } : {}),
+          }
         : null;
     case 'town':
       return m.town && typeof m.town === 'object' ? { op: 'town', town: parseTownEdits(m.town) } : null;

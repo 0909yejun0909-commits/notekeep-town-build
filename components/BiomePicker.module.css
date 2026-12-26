@@ -130,3 +130,8 @@
     box-shadow: inset 0 -3px 0 #c8964f, inset 0 3px 0 #ffe066, 0 0 0 3px #fff7e6;
   }
 }
+
+/* The hero page needs the room, and describes things down there. */
+:global(body:has([data-hero-page])) .corner {
+  display: none;
+}

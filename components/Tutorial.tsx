@@ -135,7 +135,7 @@ function openNearestHouseEditor() {
   const world = game()?.registry.get('world') as WorldModel | undefined;
   const region = world?.regions.find((r) => r.houses.some((h) => h.id === houseId));
   const house = region?.houses.find((h) => h.id === houseId);
-  if (house && region) scene('OverworldScene').openExteriorEditor(house, region);
+  if (house && region) scene('OverworldScene').openExteriorEditor(house);
 }
 
 // Empty floor tiles are the cells nothing reacts to but the furniture list: try them in

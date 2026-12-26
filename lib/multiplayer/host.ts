@@ -247,6 +247,10 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
         if (!perms.build) return no("The owner hasn't let you build here.");
         if (!world.regions.some((r) => r.houses.some((h) => h.id === op.houseId))) return no('That house is not in this town.');
         saveExteriorOverride(fingerprint, op.houseId, op.variant, op.material, op.wallColor, op.roofColor);
+        if (op.at) {
+          const town = loadTownEdits(fingerprint);
+          saveTownEdits(fingerprint, { ...town, houses: { ...town.houses, [op.houseId]: op.at } });
+        }
         recordVisitor(playerId, { add: { changes: 1 } });
         bus.emit('world-updated', { exteriorChanged: true });
         sendWorldToAll();

@@ -53,9 +53,8 @@ type BusEvents = {
     currentMaterial: MaterialId;
     currentWallColor: WallColor;
     currentRoofColor: RoofColor;
-    siblingHouses: Array<{ id: string; gx: number; gy: number; variant: number }>;
-    gx: number;
-    gy: number;
+    // The shapes there's room for (game/housePlacement.ts spotForShape).
+    fits: number[];
   };
   'close-exterior-editor': undefined;
   // Village building (components/TownEditor.tsx <-> OverworldScene).

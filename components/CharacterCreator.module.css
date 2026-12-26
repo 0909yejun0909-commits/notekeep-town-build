@@ -44,7 +44,7 @@
 }
 
 .heading {
-  margin: 0 0 12px;
+  margin: 0 0 2px;
   font-size: 28px;
   line-height: 36px;
   text-align: center;
@@ -62,7 +62,7 @@
   align-items: flex-start;
 }
 .characters .label {
-  width: 60px;
+  width: 78px;
   padding-top: 8px;
 }
 .characters .row > :first-child {
@@ -195,7 +195,36 @@
   image-rendering: pixelated;
 }
 .none { width: 38px; height: 38px; font: inherit; font-size: 21px; color: inherit; }
-.locked { filter: brightness(0) opacity(0.35); }
+/* Not bought yet: faded, but plain to see. */
+.locked { opacity: 0.6; }
+
+.legend {
+  margin: 0 0 14px;
+  font-size: 18px;
+  line-height: 22px;
+  text-align: center;
+  color: #9a6149;
+}
+.legend svg {
+  display: inline;
+  vertical-align: -2px;
+}
+.what {
+  display: block;
+  font-size: 14px;
+  line-height: 16px;
+  color: #9a6149;
+}
+.uninstalled {
+  max-width: 300px;
+  margin: 0;
+  font-size: 17px;
+  line-height: 22px;
+  color: #9a6149;
+}
+.uninstalled code {
+  color: #3f2832;
+}
 /* A coin on a piece marks one still to buy; .price is what the shown look costs. */
 .lock {
   position: absolute;

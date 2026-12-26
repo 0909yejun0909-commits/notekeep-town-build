@@ -14,10 +14,10 @@ import { bus } from '@/game/bus';
 import { attachRemotePlayers } from '@/game/remotePlayers';
 import { hash } from '@/lib/types';
 import {
-  DEFAULT_MATERIAL, DEFAULT_WALL_COLOR, HOUSE_FOOTPRINT, ROOF_COLORS, STARTER_HOUSE_VARIANT, houseTextureKey,
+  DEFAULT_MATERIAL, DEFAULT_WALL_COLOR, HOUSE_DOOR, HOUSE_FOOTPRINT, HOUSE_VARIANTS, ROOF_COLORS, STARTER_HOUSE_VARIANT, houseTextureKey,
 } from '@/lib/houseCatalog';
 import { arrangeHouses, decorateTown, ownedRing, regionCells } from '@/game/decorate';
-import { houseFits, treesInTheWay } from '@/game/housePlacement';
+import { houseFits, spotForShape, treesInTheWay } from '@/game/housePlacement';
 import { key, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
 import { buildGround, GID_WATER, retileRoads, type Ground as GroundTiles } from '@/game/ground';
 import { placePonds, renderWater } from '@/game/water';
@@ -98,13 +98,14 @@ export default class OverworldScene extends Phaser.Scene {
     wallColor: WallColor;
     roofColor: RoofColor;
   }) => {
+    const at = mayBuild() ? this.reshapeHouse(houseId, variant) : null;
     if (this.fingerprint) saveExteriorOverride(this.fingerprint, houseId, variant, material, wallColor, roofColor);
     else if (mayBuild()) {
       // Someone else's house: shown changed here at once, and the host is asked to keep it.
       const world = this.game.registry.get('world') as WorldModel | undefined;
       const house = world?.regions.flatMap((r) => r.houses).find((h) => h.id === houseId);
       if (house) applyExteriorOverride(house, { variant, material, wallColor, roofColor });
-      void askHost({ op: 'exterior', houseId, variant, material, wallColor, roofColor }).then((r) => {
+      void askHost({ op: 'exterior', houseId, variant, material, wallColor, roofColor, ...(at ? { at } : {}) }).then((r) => {
         if (!r.ok) bus.emit('guest-refused', { error: r.error });
       });
     } else return;
@@ -112,11 +113,43 @@ export default class OverworldScene extends Phaser.Scene {
     // the registry's one-shot `returnTile` — otherwise the player would visually teleport back
     // to the first house's entry every time they customize a building elsewhere on the map.
     if (this.player) {
-      const { gx, gy } = worldToTile(this.player.x, this.player.y);
+      let { gx, gy } = worldToTile(this.player.x, this.player.y);
+      // Standing where the house now is: back in front of its door.
+      const [w, h] = HOUSE_FOOTPRINT[variant] ?? HOUSE_FOOTPRINT[0];
+      const [dx, dy] = HOUSE_DOOR[variant] ?? HOUSE_DOOR[0];
+      if (at && gx >= at[0] && gx < at[0] + w && gy >= at[1] && gy < at[1] + h) [gx, gy] = [at[0] + dx, at[1] + dy + 2];
       this.game.registry.set('returnTile', { gx, gy });
     }
     this.scene.restart();
   };
+
+  // Water the player painted: the one thing of theirs a house can't go on.
+  private paintedWater = () => new Set(Object.keys(this.town.ground).filter((k) => this.town.ground[k] === 'water'));
+
+  // A house taking another shape: where it goes, with every other house staying put and any decorations
+  // it covers back in the player's bag. Null when its shape isn't changing.
+  private reshapeHouse(houseId: string, variant: number): [number, number] | null {
+    const world = this.game.registry.get('world') as WorldModel | undefined;
+    const house = world?.regions.flatMap((r) => r.houses).find((h) => h.id === houseId);
+    const rect = this.grid?.houses.find((r) => r.houseId === houseId);
+    if (!this.grid || !rect || !house) return null;
+    const [w, h] = HOUSE_FOOTPRINT[variant] ?? HOUSE_FOOTPRINT[0];
+    if (rect.w === w && rect.h === h && house.variant === variant) return null;
+    const at = spotForShape(this.grid, rect, variant, this.paintedWater());
+    if (!at) return null;
+    for (const r of this.grid.houses) this.town.houses[r.houseId] ??= [r.gx, r.gy];
+    this.town.houses[houseId] = at;
+    this.town.size = [...this.plotSize];
+    const [dx, dy] = HOUSE_DOOR[variant] ?? HOUSE_DOOR[0];
+    const under = (x: number, y: number) => (x >= at[0] && x < at[0] + w && y >= at[1] && y < at[1] + h) || (x === at[0] + dx && y === at[1] + dy + 2);
+    this.town.props = this.town.props.filter((p) => {
+      if (!propCells(p).some((k) => under(...(k.split(',').map(Number) as [number, number])))) return true;
+      this.town.bag[p.item] = (this.town.bag[p.item] ?? 0) + 1;
+      return false;
+    });
+    this.saveTown();
+    return at;
+  }
 
   private onTeleportOut = () => {
     if (this.player) beamOut(this, this.player);
@@ -200,8 +233,8 @@ export default class OverworldScene extends Phaser.Scene {
     const cellW = maxW + REGION_PAD;
     const cellH = maxH + REGION_PAD;
     // The town, rounded up to whole plots, inside the band of plots for sale, inside the forest.
-    const plotCols = Math.ceil((cols * cellW) / PLOT);
-    const plotRows = Math.ceil((rows * cellH) / PLOT);
+    const plotCols = Math.max(Math.ceil((cols * cellW) / PLOT), this.town.size?.[0] ?? 0);
+    const plotRows = Math.max(Math.ceil((rows * cellH) / PLOT), this.town.size?.[1] ?? 0);
     const inset = BORDER + PLOT_MARGIN;
     const worldW = plotCols * PLOT + inset * 2;
     const worldH = plotRows * PLOT + inset * 2;
@@ -285,7 +318,7 @@ export default class OverworldScene extends Phaser.Scene {
           img
             .setData('houseId', house.id)
             .setInteractive({ useHandCursor: true })
-            .on('pointerdown', () => this.openExteriorEditor(house, region));
+            .on('pointerdown', () => this.openExteriorEditor(house));
         }
       }
     });
@@ -724,6 +757,7 @@ export default class OverworldScene extends Phaser.Scene {
   // with it: every house is pinned where it stands first.
   private onHouseRenamed = ({ from, to }: { from: string; to: string }) => {
     for (const r of this.grid?.houses ?? []) this.town.houses[r.houseId] ??= [r.gx, r.gy];
+    for (const r of this.grid?.houses ?? []) if (r.houseId === from) r.houseId = to;
     const at = this.town.houses[from];
     delete this.town.houses[from];
     if (at) this.town.houses[to] = at;
@@ -972,9 +1006,11 @@ export default class OverworldScene extends Phaser.Scene {
     this.saveTown();
   }
 
-  private openExteriorEditor(house: House, region: Region) {
+  private openExteriorEditor(house: House) {
     if (this.editingExterior || this.building || !mayBuild()) return;
     this.editingExterior = true;
+    const rect = this.grid?.houses.find((r) => r.houseId === house.id);
+    const water = this.paintedWater();
     bus.emit('open-exterior-editor', {
       houseId: house.id,
       name: house.name,
@@ -982,9 +1018,7 @@ export default class OverworldScene extends Phaser.Scene {
       currentMaterial: house.material,
       currentWallColor: house.wallColor,
       currentRoofColor: house.roofColor,
-      siblingHouses: region.houses.map((h) => ({ id: h.id, gx: h.gx, gy: h.gy, variant: h.variant })),
-      gx: house.gx,
-      gy: house.gy,
+      fits: HOUSE_VARIANTS.filter((v) => v === house.variant || (!!this.grid && !!rect && !!spotForShape(this.grid, rect, v, water))),
     });
   }
 

@@ -34,7 +34,10 @@ asset files are gitignored and not part of this repo. To run the game with real 
    live somewhere other than `~/kenmi-art`). This copies the specific files the game uses
    into `public/assets/`, which is gitignored. It needs Python 3 with Pillow
    (`pip install Pillow`) for two steps; on Windows, run it from Git Bash.
-3. `npm run dev` and open `http://localhost:3000`.
+3. Run `npm run install-rewards` for the hero's costumes, from the same packs. For pets too, first unzip
+   the free [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) pack into
+   `~/ninja-adventure` (or set `NINJA=`).
+4. `npm run dev` and open `http://localhost:3000`.
 
 Re-run step 2 whenever you pull changes that use new art. Anything missing shows as a black
 box in the game, with a banner listing which folders to reinstall.

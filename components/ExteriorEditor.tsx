@@ -11,7 +11,7 @@ import { unlockAll, unlockCost, useWallet } from '@/lib/walletStore';
 import styles from './ExteriorEditor.module.css';
 import pixel from './pixelUi.module.css';
 import {
-  HOUSE_FOOTPRINT, HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, availableWallColors, canPlaceHouseVariant, exteriorChanged,
+  HOUSE_FOOTPRINT, HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, WALL_COLORS, availableWallColors, exteriorChanged,
 } from '@/lib/houseCatalog';
 import type { MaterialId, RoofColor, WallColor } from '@/lib/types';
 
@@ -28,9 +28,7 @@ type Session = {
   currentMaterial: MaterialId;
   currentWallColor: WallColor;
   currentRoofColor: RoofColor;
-  siblingHouses: Array<{ id: string; gx: number; gy: number; variant: number }>;
-  gx: number;
-  gy: number;
+  fits: number[];
 };
 
 // Approximate swatch colors for the wall/roof color rows — the live thumbnail preview below
@@ -127,9 +125,8 @@ export default function ExteriorEditor() {
   function pickVariant(next: number) {
     if (!session) return;
     if (next === variant) return;
-    const fits = canPlaceHouseVariant({ id: session.houseId, gx: session.gx, gy: session.gy }, next, session.siblingHouses);
-    if (!fits) {
-      setError("Doesn't fit here. Try a smaller building.");
+    if (!session.fits.includes(next)) {
+      setError("There's no room for that one here. Try a smaller building.");
       return;
     }
     setError(null);
@@ -142,7 +139,7 @@ export default function ExteriorEditor() {
     if (!session) return;
     for (let i = 1; i < HOUSE_VARIANTS.length; i++) {
       const next = HOUSE_VARIANTS[(variant + dir * i + HOUSE_VARIANTS.length * i) % HOUSE_VARIANTS.length];
-      if (canPlaceHouseVariant({ id: session.houseId, gx: session.gx, gy: session.gy }, next, session.siblingHouses)) {
+      if (session.fits.includes(next)) {
         pickVariant(next);
         return;
       }
@@ -321,6 +318,7 @@ export default function ExteriorEditor() {
                   </button>
                 ))}
                 {price(costOf('wall', wallColor))}
+                {wallChoices.length === 1 && <span className={styles.only}>{MATERIAL_LABEL[material]} has one colour. Wood has {WALL_COLORS.length}.</span>}
               </div>
             </div>
 

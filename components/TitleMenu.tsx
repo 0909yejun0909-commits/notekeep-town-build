@@ -190,7 +190,7 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
             ? 'Enter or Esc to go back'
             : view === 'name'
             ? 'Type a name, then Enter'
-            : 'Enter when done'
+            : 'Arrow keys work too. Enter when done'
       }
     >
       {view === 'menu' || view === 'worlds' ? (
