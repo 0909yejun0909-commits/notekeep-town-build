@@ -8,7 +8,8 @@ import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, openedOwnW
 import { coinsAcross, spendAcross, useWallet } from '@/lib/walletStore';
 import Coin from './Coin';
 import { END_MESSAGES } from '@/lib/multiplayer/session';
-import { forgetWorld, travelTo, useTravel, visitedWorlds, type VisitedWorld } from '@/lib/multiplayer/travel';
+import { useHostStatus } from '@/lib/multiplayer/host';
+import { forgetWorld, toWorldPicker, travelTo, useTravel, visitedWorlds, type VisitedWorld } from '@/lib/multiplayer/travel';
 import { formatCode, normalizeCode } from '@/lib/multiplayer/worldCode';
 import { useTutorialStep } from '@/lib/tutorial';
 import { buildIndex, escapeRe, searchIndex, type Destination } from '@/lib/noteSearch';
@@ -63,6 +64,7 @@ export default function FastTravel() {
   const [naming, setNaming] = useState<string | null>(null);
   const [renaming, setRenaming] = useState<string | null>(null);
   const wallet = useWallet();
+  const host = useHostStatus();
   const [error, setError] = useState<string | null>(null);
   // The world whose Start over was clicked once: again throws the player's copy away.
   const [asking, setAsking] = useState<string | null>(null);
@@ -159,7 +161,7 @@ export default function FastTravel() {
     const here = openedPreset();
     const at = openedOwnWorld();
     const own: WorldRow[] = [
-      { key: HOME, name: homeName(), code: HOME_CODE, about: at === HOME ? 'The town you started with' : 'Back to your own town', mine: HOME, here: at === HOME },
+      { key: HOME, name: homeName(), code: HOME_CODE, about: 'Choose between your worlds', mine: HOME, here: at === HOME },
       ...mine.map((w): WorldRow => ({ key: `my-${w.id}`, name: w.name, code: ownWorldCode(w), about: 'A world you made', mine: w.id, here: at === w.id })),
     ];
     const home = own.filter((w) => w.key === HOME && !w.here);
@@ -205,6 +207,10 @@ export default function FastTravel() {
       setRenaming(null);
       setError(canPay ? null : `You have ${coins} of the ${price} coins across your worlds. Notes, quizzes and achievements earn more.`);
       return setNaming(canPay ? '' : null);
+    }
+    if (w.key === HOME && !tutorial) {
+      setOpen(false);
+      return void toWorldPicker(host.state === 'open' || host.state === 'opening');
     }
     if (w.here) return setOpen(false);
     void goTo(w.code);

@@ -12,6 +12,7 @@ import { openDemoVault, openOwnWorld, openTown, VaultError } from '@/lib/vault/o
 import { HOME, MAX_OWN_WORLDS, MAX_WORLD_NAME, addOwnWorld, homeName, ownWorlds, removeOwnWorld, townKey, townKeys, worldNameProblem, worldPrice, type OwnWorld } from '@/lib/ownWorlds';
 import { coinsAcross, spendAcross } from '@/lib/walletStore';
 import Coin from './Coin';
+import { takePicker } from '@/lib/multiplayer/travel';
 import { bus } from '@/game/bus';
 import { sfx } from '@/game/audio/sfx';
 import type { VaultHandle } from '@/lib/types';
@@ -40,6 +41,7 @@ export default function TitleMenu({ onVault, notice }: { onVault: (vault: VaultH
   useEffect(() => {
     setWorlds(ownWorlds());
     setHome(homeName());
+    if (takePicker()) setView('worlds');
   }, []);
   const items: Array<[Choice, string]> =
     view === 'worlds'

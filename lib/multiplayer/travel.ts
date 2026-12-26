@@ -79,18 +79,49 @@ async function changeTown(town: NonNullable<ReturnType<typeof townWithCode>>, re
   }
 }
 
+// The title screen opens on the page where the player picks one of their worlds. Kept for the tab, as
+// getting there may take a reload.
+const PICKER_KEY = 'notekeep:pick-world';
+function askForPicker() {
+  try {
+    sessionStorage.setItem(PICKER_KEY, '1');
+  } catch {
+    // Storage unavailable: the title screen opens on its menu.
+  }
+}
+export function takePicker(): boolean {
+  try {
+    const asked = sessionStorage.getItem(PICKER_KEY) === '1';
+    sessionStorage.removeItem(PICKER_KEY);
+    return asked;
+  } catch {
+    return false;
+  }
+}
+
+// To that page, from any world.
+export async function toWorldPicker(hosting: boolean) {
+  if (getSession().role !== 'guest') return toTitle(hosting, true);
+  askForPicker();
+  return travelHome();
+}
+
 // Back to the title screen. The game keeps running, so its street is there at once: reloading
 // would load all the art again first. A world with visitors in it, or open to them, is left by
 // reloading, which closes it cleanly and has it open again next time.
-export async function toTitle(hosting: boolean) {
+export async function toTitle(hosting: boolean, picker = false) {
   const game = (window as any).__game;
-  const reload = () => window.location.assign(window.location.pathname);
+  const reload = () => {
+    if (picker) askForPicker();
+    window.location.assign(window.location.pathname);
+  };
   if (state.phase !== 'idle') return;
   if (TEST_MODE || hosting || !showTown || !game?.registry?.get('world') || getSession().status === 'live') {
     endTutorial();
     return reload();
   }
   if (!(await saveOpenWork())) return;
+  if (picker) askForPicker();
   endTutorial();
   game.scene.stop('InteriorScene');
   game.scene.stop('OverworldScene');
