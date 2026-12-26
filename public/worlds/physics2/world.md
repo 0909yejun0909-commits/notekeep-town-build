@@ -408,6 +408,30 @@ Why does heat go from hot to cold? Where they touch, fast molecules hit slow one
 
 > [!answer]- Check
 > Heat lost $=$ heat gained: $0.2(80 - T) = 0.3(T - 20) \to22 = 0.5T \to$ **44 °C**
+
+## More practice
+
+> [!question] 1.
+> A gas at 300 K and 1.0 atm is heated in a sealed can to 450 K. Find the pressure.
+
+> [!answer]- Check
+> Same volume: $\frac{450}{300} =$ **1.5 atm**. Use kelvins, always.
+
+> [!question] 2.
+> In two boxes at the same temperature are helium and neon. Which is the same for both?
+> a) pressure
+> b) average speed
+> c) mass
+> d) average kinetic energy
+
+> [!answer]- Check
+> **d) average kinetic energy.** Temperature *is* average kinetic energy. The lighter helium has to go faster to have as much.
+
+> [!question] 3.
+> A window is 2.0 m² and 4.0 mm thick, $k = 0.80$ W/(m·K), 20 °C inside and 0 °C outside. How much heat goes out each second?
+
+> [!answer]- Check
+> $\frac{0.80(2.0)(20)}{0.0040} =$ **8000 W**. (Really much less, since a thin layer of still air on each side also insulates.)
 === Unit 1 Thermodynamics/Notes 2, The Laws and PV Diagrams
 > [!question] Warm up
 > You pump up a bike tire, and the pump gets hot. Where did that energy come from?
@@ -482,6 +506,30 @@ Energy is the same. There are far more ways to have it spread out than gathered 
 
 > [!answer]- Check
 > The water's does go down, but the heat it gives off raises the *surroundings'* entropy by **more**. The total goes up.
+
+## More practice
+
+> [!question] 1.
+> A gas takes in 500 J and does 200 J of work. How does its internal energy change?
+
+> [!answer]- Check
+> $500 - 200 =$ **+300 J**
+
+> [!question] 2.
+> A gas goes around a clockwise loop on a PV diagram and back to the start. For the loop,
+> a) no heat goes in or out
+> b) no work is done
+> c) $\Delta U = 0$, and the gas does work equal to the area
+> d) $\Delta U$ is the area
+
+> [!answer]- Check
+> **c) $\Delta U = 0$, and the gas does work equal to the area.** Same state, same temperature, so the same $U$. The net heat in became work.
+
+> [!question] 3.
+> At a constant $2.0 \times 10^5$ Pa, a gas grows from 0.010 to 0.025 m³. Find the work it does.
+
+> [!answer]- Check
+> $2.0 \times 10^5(0.015) =$ **3000 J**
 === Unit 1 Thermodynamics/Examples, Step by Step
 Two warnings before you start: temperatures go in **kelvins**, and $W$ here is the work done **on** the gas, so it's *negative* when the gas expands.
 
@@ -762,6 +810,30 @@ $12 \times\frac{2}{2^{2}} =$ **6.0 N**
 
 > [!answer]- Check
 > **Equal sizes, opposite ways.** The electron's acceleration is about 1800 times bigger.
+
+## More practice
+
+> [!question] 1.
+> Two 3.0 µC charges are 0.30 m apart. Find the force on each.
+
+> [!answer]- Check
+> $\frac{9.0 \times 10^9(3.0 \times 10^{-6})^2}{0.30^2} =$ **0.90 N**, pushing apart
+
+> [!question] 2.
+> Move them to 0.60 m, and the force is
+> a) the same
+> b) twice
+> c) half
+> d) one quarter
+
+> [!answer]- Check
+> **d) one quarter.** Twice the distance spreads it over 4 times the area.
+
+> [!question] 3.
+> +4 µC sits at $x = 0$ and +1 µC at $x = 0.30$ m. Where between them is the field zero?
+
+> [!answer]- Check
+> $\frac{4}{x^2} = \frac{1}{(0.30 - x)^2}$, so $x = 2(0.30 - x)$: **$x = 0.20$ m**, nearer the small one
 === Unit 2 Electric Force, Field and Potential/Notes 2, Energy and Potential
 > [!question] Warm up
 > On a hiking map, what does it mean when the height lines are close together?
@@ -847,6 +919,30 @@ Two metal plates, close but not touching. A battery pulls electrons off one and 
 
 > [!answer]- Check
 > $V$ stays, $C$ halves, so $Q$ **halves** and the energy **halves**.
+
+## More practice
+
+> [!question] 1.
+> Find the potential 0.50 m from a +2.0 nC charge.
+
+> [!answer]- Check
+> $\frac{9.0 \times 10^9(2.0 \times 10^{-9})}{0.50} =$ **36 V**
+
+> [!question] 2.
+> A proton is let go in an electric field. It moves toward
+> a) lower potential, and speeds up
+> b) lower potential, and slows down
+> c) higher potential, and speeds up
+> d) it doesn't move
+
+> [!answer]- Check
+> **a) lower potential, and speeds up.** It's like a ball rolling downhill. An electron would roll *uphill*.
+
+> [!question] 3.
+> Two plates 2.0 cm apart have 100 V between them. Find the field, and the kinetic energy an electron gains going across.
+
+> [!answer]- Check
+> $\frac{100}{0.020} =$ **5000 V/m**. **100 eV**, or $1.6 \times 10^{-17}$ J
 === Unit 2 Electric Force, Field and Potential/Examples, Step by Step
 For **forces and fields**, draw arrows first, and use the sizes of the charges without signs. For **potential and energy**, no arrows at all, but *keep* the signs.
 
@@ -1127,6 +1223,30 @@ The battery makes one end of the wire "higher" (in volts) than the other, so the
 > [!key] Kirchhoff's rules
 > **Junction:** current in $=$ current out (charge is kept)
 > **Loop:** the voltage changes add up to 0 (energy is kept)
+
+## More practice
+
+> [!question] 1.
+> A 6 Ω and a 3 Ω resistor are in parallel, with a 4 Ω in series, on a 12 V battery. Find the current from the battery.
+
+> [!answer]- Check
+> Parallel part: 2 Ω. Total: 6 Ω. **2.0 A**
+
+> [!question] 2.
+> In that circuit, the current in the 3 Ω resistor is
+> a) 0.67 A
+> b) 1.3 A
+> c) 2.0 A
+> d) 4.0 A
+
+> [!answer]- Check
+> **b) 1.3 A.** The pair has $2.0(2) = 4$ V. $\frac{4}{3}$. It takes twice as much as the 6 Ω does.
+
+> [!question] 3.
+> Two equal bulbs are in series. One is taken out of its socket. What happens to the other? And if they're in parallel?
+
+> [!answer]- Check
+> In series the path is broken, so it **goes out**. In parallel it has its own path, so it **stays just as bright**.
 === Unit 3 Circuits/Notes 2, Capacitors in Circuits
 > [!question] Warm up
 > Why does a camera's flash take a few seconds to be ready again?
@@ -1185,6 +1305,30 @@ That's why the time constant is $R \times C$.
 
 > [!answer]- Check
 > Full means it pushes back as hard as the battery: **no** current.
+
+## More practice
+
+> [!question] 1.
+> Find the total capacitance of 6 µF and 3 µF in series, and in parallel.
+
+> [!answer]- Check
+> Series: $\frac{6(3)}{9} =$ **2 µF**. Parallel: **9 µF**. (The reverse of resistors.)
+
+> [!question] 2.
+> An empty capacitor is connected to a battery through a resistor. At the very first moment, the capacitor acts like
+> a) a plain wire
+> b) a second battery
+> c) a big resistor
+> d) a broken wire
+
+> [!answer]- Check
+> **a) a plain wire.** It has no charge, so no voltage. After a long time it's full, and acts like a break.
+
+> [!question] 3.
+> How much energy is in a 100 µF capacitor at 50 V?
+
+> [!answer]- Check
+> $\frac{1}{2}(100 \times 10^{-6})(50)^2 =$ **0.13 J**
 === Unit 3 Circuits/Examples, Step by Step
 **In series, the current is the same. In parallel, the voltage is the same.** Nearly every circuit falls apart if you keep asking which one you've got.
 
@@ -1480,6 +1624,30 @@ Fingers east, curl to north, thumb **up**, out of the ground.
 
 > [!answer]- Check
 > It's **ferromagnetic**: it has small regions (domains) that line up with the field, and some stay lined up.
+
+## More practice
+
+> [!question] 1.
+> A proton goes east at $2.0 \times 10^6$ m/s, in a field of 0.50 T pointing north. Find the force.
+
+> [!answer]- Check
+> $1.6 \times 10^{-19}(2.0 \times 10^6)(0.50) =$ **$1.6 \times 10^{-13}$ N**. East × north: **up**, out of the ground.
+
+> [!question] 2.
+> A charge moves in a circle in a magnetic field. The field changes its
+> a) speed, but not its direction
+> b) speed and direction
+> c) mass
+> d) direction, but not its speed
+
+> [!answer]- Check
+> **d) direction, but not its speed.** The force is always at right angles to the motion, so it does no work.
+
+> [!question] 3.
+> Find the field 5.0 cm from a long wire carrying 10 A.
+
+> [!answer]- Check
+> $\frac{4\pi \times 10^{-7}(10)}{2\pi(0.050)} =$ **$4.0 \times 10^{-5}$ T**, about as strong as Earth's
 === Unit 4 Magnetism/Notes 2, Induction
 > [!question] Warm up
 > A magnet sits still inside a coil. How much current flows?
@@ -1546,6 +1714,30 @@ What counts is the *change in flux*: how many field lines go through the loop, a
 
 > [!answer]- Check
 > The moving magnet changes the flux in the copper, making currents whose field **pushes back**. Its energy turns into heat.
+
+## More practice
+
+> [!question] 1.
+> The flux through a 50-turn coil goes from 0.020 to 0 Wb in 0.10 s. Find the average emf.
+
+> [!answer]- Check
+> $50 \cdot \frac{0.020}{0.10} =$ **10 V**
+
+> [!question] 2.
+> A north pole moves toward a loop. The current in the loop makes
+> a) a field that helps it move closer
+> b) a south pole facing the magnet
+> c) no field
+> d) a north pole facing the magnet
+
+> [!answer]- Check
+> **d) a north pole facing the magnet.** The loop fights the change (Lenz). If it helped, you'd get energy from nothing.
+
+> [!question] 3.
+> A 0.40 m rod slides at 3.0 m/s across a 0.50 T field, on rails joined by 2.0 Ω. Find the current.
+
+> [!answer]- Check
+> $\varepsilon = 0.50(0.40)(3.0) = 0.60$ V: **0.30 A**
 === Unit 4 Magnetism/Examples, Step by Step
 In every problem do the **direction with your hand** first, and the size with a formula after.
 
@@ -1842,6 +2034,30 @@ Going from glass to air, light bends away from the normal. Make the angle bigger
 
 > [!answer]- Check
 > Its light bends **away** from the normal on leaving the water. Your eye traces the rays straight back, to a place that's too shallow.
+
+## More practice
+
+> [!question] 1.
+> Light goes from air into glass ($n = 1.5$) at 40° from the normal. Find the angle inside.
+
+> [!answer]- Check
+> $\sin\theta = \frac{\sin40°}{1.5} = 0.429$: **25°**
+
+> [!question] 2.
+> A diver looks up at more than the critical angle. The diver sees
+> a) the sky
+> b) the bottom of the pond, reflected
+> c) the sun
+> d) nothing at all
+
+> [!answer]- Check
+> **b) the bottom of the pond, reflected.** Past about 49° in water, all the light is reflected. The sky fits into a circle overhead.
+
+> [!question] 3.
+> How fast is light in a diamond, $n = 2.4$?
+
+> [!answer]- Check
+> $\frac{3.0 \times 10^8}{2.4} =$ **$1.3 \times 10^8$ m/s**
 === Unit 5 Geometric Optics/Notes 2, Lenses and Mirrors
 > [!question] Warm up
 > You use a magnifying glass to burn a leaf with sunlight. What's special about that distance?
@@ -1901,6 +2117,30 @@ A **real** image is a place where light really meets, so you can catch it on pap
 
 > [!answer]- Check
 > You see one in the mirror every morning. You just can't catch it on a **screen**.
+
+## More practice
+
+> [!question] 1.
+> A candle's 30 cm from a converging lens with $f = 10$ cm. Where's the image, and how big?
+
+> [!answer]- Check
+> $\frac{1}{10} - \frac{1}{30} = \frac{1}{15}$: **15 cm** on the other side. $m = -\frac{15}{30} = -\frac{1}{2}$: **half size, upside down, real**.
+
+> [!question] 2.
+> You use a converging lens as a magnifying glass by holding the object
+> a) closer than the focal point
+> b) at twice the focal length
+> c) very far away
+> d) exactly at the focal point
+
+> [!answer]- Check
+> **a) closer than the focal point.** Then the rays never meet, and your eye traces them back to a large, upright, virtual image.
+
+> [!question] 3.
+> A shop's security mirror is diverging, $f = -1.0$ m. You stand 4.0 m away. Where's your image?
+
+> [!answer]- Check
+> $\frac{1}{d_i} = -1 - \frac{1}{4} = -1.25$: **0.80 m behind the mirror**, upright and a fifth as tall
 === Unit 5 Geometric Optics/Examples, Step by Step
 Sketch **two rays** before you calculate. The sketch tells you which side the image is on, and the equation should agree.
 
@@ -2197,6 +2437,30 @@ A wave on a guitar string runs to the end, bounces and comes back, and meets the
 
 > [!answer]- Check
 > **Beats**: the sound gets loud and soft 3 times a second
+
+## More practice
+
+> [!question] 1.
+> A wave has a frequency of 50 Hz and a wavelength of 6.8 m. Find its speed. Could it be sound?
+
+> [!answer]- Check
+> **340 m/s**. **Yes**, in air.
+
+> [!question] 2.
+> An ambulance drives toward you. You hear a higher pitch because
+> a) the waves in front of it are squeezed together
+> b) the waves get louder
+> c) the siren changes
+> d) sound goes faster
+
+> [!answer]- Check
+> **a) the waves in front of it are squeezed together.** Each wave starts from closer to you. The speed of sound in air stays the same.
+
+> [!question] 3.
+> A string 0.60 m long, fixed at both ends, has waves that travel at 240 m/s. Find its first two frequencies.
+
+> [!answer]- Check
+> $\frac{240}{2(0.60)} =$ **200 Hz**, and **400 Hz**
 === Unit 6 Waves and Physical Optics/Notes 2, Light as a Wave
 > [!question] Warm up
 > You can hear someone around a corner, but not see them. Why?
@@ -2265,6 +2529,30 @@ $\frac{\lambda L}{d} = \frac{(600\times10^{-9})(2)}{2\times10^{-4}} =$ **6.0 mm*
 
 > [!answer]- Check
 > That it's a **transverse** wave. Sound can't be polarized.
+
+## More practice
+
+> [!question] 1.
+> Light of 600 nm goes through two slits 0.20 mm apart, to a screen 2.0 m away. How far apart are the bright bands?
+
+> [!answer]- Check
+> $\frac{6.0 \times 10^{-7}(2.0)}{2.0 \times 10^{-4}} =$ **6.0 mm**
+
+> [!question] 2.
+> You change to blue light. The bands
+> a) get farther apart
+> b) stay the same
+> c) vanish
+> d) get closer together
+
+> [!answer]- Check
+> **d) get closer together.** Shorter wavelength, smaller spacing.
+
+> [!question] 3.
+> What does polarization show about light?
+
+> [!answer]- Check
+> That it's a **transverse** wave. Sound can't be polarized, because it wiggles along the way it travels.
 === Unit 6 Waves and Physical Optics/Examples, Step by Step
 Two facts carry you far: **$v = f\lambda$**, and **the source sets $f$, while the material sets $v$**.
 
@@ -2573,6 +2861,30 @@ Think of a vending machine that only takes a whole dollar. Fifty pennies one at 
 
 > [!answer]- Check
 > $h$ is tiny $(6.63 \times10^{-34})$ and your $p$ is big, so $\lambda$ is far smaller than an atom. Electrons are light enough to make real **interference patterns**.
+
+## More practice
+
+> [!question] 1.
+> Light of 4.0 eV hits a metal with a work function of 2.5 eV. Find the electrons' greatest kinetic energy. If the light is twice as bright?
+
+> [!answer]- Check
+> **1.5 eV**. Brighter: **still 1.5 eV**, but twice as many electrons.
+
+> [!question] 2.
+> A hydrogen electron falls from −1.5 eV to −3.4 eV. It gives off a photon of
+> a) 1.5 eV
+> b) 1.9 eV
+> c) 3.4 eV
+> d) 4.9 eV
+
+> [!answer]- Check
+> **b) 1.9 eV.** The gap between levels. That's the red line of hydrogen, 656 nm.
+
+> [!question] 3.
+> Find the de Broglie wavelength of an electron at $2.0 \times 10^6$ m/s.
+
+> [!answer]- Check
+> $\frac{6.63 \times 10^{-34}}{9.11 \times 10^{-31}(2.0 \times 10^6)} =$ **$3.6 \times 10^{-10}$ m**, about the size of an atom, so crystals can diffract it
 === Unit 7 Modern Physics/Notes 2, Nuclei and Relativity
 > [!question] Warm up
 > Protons all push each other apart. What holds a nucleus together?
@@ -2641,6 +2953,30 @@ $238 - 4 = 234$ and $92 - 2 = 90$: **thorium-234**
 
 > [!answer]- Check
 > Its clock runs **slow**, and it's **shorter** along its motion. They say the same about you.
+
+## More practice
+
+> [!question] 1.
+> Radium-226 (Z = 88) gives off an alpha particle. What's left?
+
+> [!answer]- Check
+> $226 - 4 = 222$ and $88 - 2 = 86$: **radon-222**
+
+> [!question] 2.
+> A sample has 1/8 of its radioactive atoms left after 24 days. The half-life is
+> a) 3 days
+> b) 8 days
+> c) 12 days
+> d) 24 days
+
+> [!answer]- Check
+> **b) 8 days.** Three halvings, so $\frac{24}{3}$.
+
+> [!question] 3.
+> In a reaction, 0.0020 u of mass disappears. How much energy comes out?
+
+> [!answer]- Check
+> $0.0020(931) =$ **1.9 MeV**. A chemical reaction gives a few eV: a million times less.
 === Unit 7 Modern Physics/Examples, Step by Step
 One shortcut saves you most of the arithmetic: **$hc = 1240$ eV·nm**. So a photon's energy in eV is 1240 divided by its wavelength in nm.
 

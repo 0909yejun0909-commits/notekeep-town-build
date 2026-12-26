@@ -462,6 +462,30 @@ They're really different things. At the top of a throw, a ball's velocity is 0, 
 
 > [!answer]- Check
 > Only if its velocity is *positive*. If both are negative, it's speeding up, backward. Compare the **signs**: same means faster, opposite means slower.
+
+## More practice
+
+> [!question] 1.
+> You walk 60 m east in 40 s, then 20 m west in 10 s. Find your average speed and average velocity.
+
+> [!answer]- Check
+> Speed: $\frac{80}{50} =$ **1.6 m/s**. Velocity: $\frac{40}{50} =$ **0.80 m/s east**.
+
+> [!question] 2.
+> On a velocity–time graph, the area under the line is
+> a) acceleration
+> b) displacement
+> c) distance from home
+> d) speed
+
+> [!answer]- Check
+> **b) displacement.** Velocity times time is how far you've moved. The *slope* is the acceleration.
+
+> [!question] 3.
+> A car's velocity is −8 m/s and its acceleration is +2 m/s². Is it speeding up? When does it stop?
+
+> [!answer]- Check
+> Opposite signs: it's **slowing down**, and stops after **4 s**. After that it goes the other way, speeding up.
 === Unit 1 Motion/Notes 2, The Three Equations
 > [!question] Warm up
 > A car goes from 0 to 20 m/s in 5 s. What's its acceleration? Its average speed?
@@ -516,6 +540,30 @@ They're nothing but the velocity graph. With a steady acceleration, that's a str
 
 > [!answer]- Check
 > **It grows.** The first is always 10 m/s faster than the second, so it keeps pulling away.
+
+## More practice
+
+> [!question] 1.
+> A bike going 12 m/s brakes at 3.0 m/s². How far does it go before it stops?
+
+> [!answer]- Check
+> $0 = 12^2 - 2(3.0)d$, so $d =$ **24 m**
+
+> [!question] 2.
+> Twice the starting speed, with the same brakes, makes the stopping distance
+> a) the same
+> b) 4 times as long
+> c) 8 times as long
+> d) twice as long
+
+> [!answer]- Check
+> **b) 4 times as long.** It's $\frac{v^2}{2a}$. That's why a little speeding matters so much.
+
+> [!question] 3.
+> A stone falls from a bridge and hits the water after 2.5 s. How high is the bridge, and how fast does the stone hit?
+
+> [!answer]- Check
+> $\frac{1}{2}(10)(2.5)^2 =$ **31 m**, at $10(2.5) =$ **25 m/s**
 === Unit 1 Motion/Notes 3, Projectiles
 > [!question] Warm up
 > A bullet is fired level, and another is dropped from the same height at the same moment. Which lands first?
@@ -566,6 +614,30 @@ So really you have two separate problems happening at the same time: a car drivi
 
 > [!answer]- Check
 > Only the *upward part* is zero. It's still moving **sideways** at $v_{0} \cos\theta$.
+
+## More practice
+
+> [!question] 1.
+> A ball rolls off a 1.25 m table at 3.0 m/s. How far from the table does it land?
+
+> [!answer]- Check
+> Falling 1.25 m takes $\sqrt{\frac{2(1.25)}{10}} = 0.50$ s. $3.0(0.50) =$ **1.5 m**
+
+> [!question] 2.
+> At the top of its path, a thrown ball's acceleration is
+> a) forward
+> b) 10 m/s² down
+> c) 0
+> d) 10 m/s² up
+
+> [!answer]- Check
+> **b) 10 m/s² down.** Only its *vertical velocity* is 0 there. If the acceleration were 0, it'd never come down.
+
+> [!question] 3.
+> A ball is kicked at 20 m/s, 30° above level ground. Find its time in the air and its range.
+
+> [!answer]- Check
+> $v_y = 10$ m/s, so up for 1.0 s and down for 1.0 s: **2.0 s**. $17.3(2.0) =$ **35 m**
 === Unit 1 Motion/Examples, Step by Step
 Every one of these goes the same way: **what do I know, what do I want, which equation has only those?** Cover the lines below each problem, and uncover them one at a time.
 
@@ -868,6 +940,30 @@ Push a book across a table and let go: it stops. So it seems that moving things 
 
 > [!answer]- Check
 > **No.** Both act on the *book*. A pair is always "A on $B$" and "$B$ on A". The weight's partner is the book pulling up on the Earth.
+
+## More practice
+
+> [!question] 1.
+> A 1200 kg car speeds up at 2.5 m/s² while drag is 500 N. What force do the tires get from the road?
+
+> [!answer]- Check
+> $F - 500 = 1200(2.5)$, so **3500 N**
+
+> [!question] 2.
+> A truck hits a fly. The force on the fly is
+> a) there's no force on the truck
+> b) smaller
+> c) equal to the force on the truck
+> d) larger
+
+> [!answer]- Check
+> **c) equal to the force on the truck.** Same size, always. The *effect* differs because the fly has so little mass.
+
+> [!question] 3.
+> You stand on a scale in an elevator, and it reads less than your weight. What can you say about the motion?
+
+> [!answer]- Check
+> The acceleration is **down**. You could be moving down faster and faster, or *up* and slowing.
 === Unit 2 Forces/Notes 2, Friction, Ramps and Connected Objects
 > [!question] Warm up
 > You push a heavy box with 100 N, and it doesn't move. How big is the friction?
@@ -933,6 +1029,30 @@ Two blocks joined by a string that doesn't stretch **move together**: same speed
 
 > [!answer]- Check
 > $a = \frac{12}{3} = 4$. The rope pulling two blocks: **8 N**. The rope pulling one: **4 N**.
+
+## More practice
+
+> [!question] 1.
+> A 5.0 kg box is pulled at constant speed across a floor with 15 N. Find $\mu_k$.
+
+> [!answer]- Check
+> Constant speed: friction is 15 N too. $\frac{15}{50} =$ **0.30**
+
+> [!question] 2.
+> A block just starts to slide when the ramp reaches 35°. $\mu_s$ is
+> a) 0.35
+> b) 0.57
+> c) 0.70
+> d) 0.82
+
+> [!answer]- Check
+> **c) 0.70.** $\tan35°$. The mass cancels, so any block of that material slides at the same angle.
+
+> [!question] 3.
+> A 3.0 kg block on a smooth table is tied over a pulley to a 2.0 kg block that hangs. Find the acceleration and the tension.
+
+> [!answer]- Check
+> $a = \frac{2.0(10)}{5.0} =$ **4.0 m/s²**. The string pulls only the 3.0 kg: $T = 3.0(4.0) =$ **12 N**. (Less than 20 N, or it wouldn't fall.)
 === Unit 2 Forces/Notes 3, Circles and Gravity
 > [!question] Warm up
 > You swing a ball on a string in a circle, and let go. Which way does it fly?
@@ -1009,6 +1129,30 @@ Imagine the pull spreading out evenly in all directions, like light from a bulb.
 
 > [!answer]- Check
 > $\frac{GMm}{r^{2}} = \frac{mv^{2}}{r} \to v = \sqrt{\frac{GM}{r}}$: **half** as fast
+
+## More practice
+
+> [!question] 1.
+> A 1000 kg car goes around a flat curve, $r = 50$ m, at 15 m/s. What friction does it need?
+
+> [!answer]- Check
+> $\frac{1000(15)^2}{50} =$ **4500 N**, toward the center
+
+> [!question] 2.
+> At the top of a loop, the normal force on a rider can be 0 when
+> a) there's no gravity
+> b) the car is moving very fast
+> c) the car has stopped
+> d) gravity alone supplies the centripetal force
+
+> [!answer]- Check
+> **d) gravity alone supplies the centripetal force.** $mg = \frac{mv^2}{r}$, so $v = \sqrt{gr}$. Any slower and the car leaves the track.
+
+> [!question] 3.
+> A planet has twice Earth's mass and twice its radius. Find $g$ there.
+
+> [!answer]- Check
+> $\frac{2}{2^2} = \frac{1}{2}$: **5 m/s²**
 === Unit 2 Forces/Examples, Step by Step
 The recipe never changes: **1.** dot and arrows **2.** choose axes, with one along the acceleration **3.** $\sum F = ma$ for each direction **4.** solve. We use $g = 10$ m/s².
 
@@ -1292,6 +1436,30 @@ $-F(40) = 0 - \frac{1}{2}(1000)(400) \to F =$ **5000 N**
 
 > [!answer]- Check
 > **The same** kinetic energy: the same work. The **light** one is faster.
+
+## More practice
+
+> [!question] 1.
+> You pull a sled 20 m with 50 N, at 60° above the ground. How much work do you do?
+
+> [!answer]- Check
+> $50(20)\cos60° =$ **500 J**
+
+> [!question] 2.
+> A net force does 300 J of work on a 6.0 kg box at rest. Its speed becomes
+> a) 7.1 m/s
+> b) 10 m/s
+> c) 50 m/s
+> d) 100 m/s
+
+> [!answer]- Check
+> **b) 10 m/s.** $\frac{1}{2}(6.0)v^2 = 300$, so $v^2 = 100$.
+
+> [!question] 3.
+> A force on a cart goes from 0 to 12 N, in a straight line, over 4.0 m. Find the work.
+
+> [!answer]- Check
+> The area of the triangle: $\frac{1}{2}(4.0)(12) =$ **24 J**
 === Unit 3 Energy/Notes 2, Conservation and Power
 > [!question] Warm up
 > A roller coaster starts from rest on a 20 m hill. Can it get over a 25 m hill later on, without a motor?
@@ -1367,6 +1535,30 @@ Climb the stairs slowly or run up: you gain the same $mgh$. But running leaves y
 
 > [!answer]- Check
 > The work against gravity is **the same**, mgh. Running takes more *power*, because it's quicker.
+
+## More practice
+
+> [!question] 1.
+> A 0.50 kg ball on a spring ($k = 800$ N/m) squeezed 0.10 m is shot straight up. How high does it go?
+
+> [!answer]- Check
+> $\frac{1}{2}(800)(0.10)^2 = 4.0$ J $= 0.50(10)h$: **0.80 m**
+
+> [!question] 2.
+> A 2.0 kg block slides from a height of 5.0 m and reaches the bottom at 8.0 m/s. How much energy went to friction?
+
+> [!answer]- Check
+> $100 - 64 =$ **36 J**
+
+> [!question] 3.
+> A 60 kg student runs up 4.0 m of stairs in 3.0 s. Their power is
+> a) 80 W
+> b) 800 W
+> c) 2400 W
+> d) 7200 W
+
+> [!answer]- Check
+> **b) 800 W.** $\frac{60(10)(4.0)}{3.0}$. That's about one horsepower.
 === Unit 3 Energy/Examples, Step by Step
 First ask: **does the problem care about time?** If it only asks for speeds, heights and distances, use energy. Write *start = end*, and add the work done by friction or a push.
 
@@ -1625,6 +1817,30 @@ A slow truck and a fast ball can both be hard to stop. If you ask **how long** y
 
 > [!answer]- Check
 > **The same** momentum. The **light** one has more kinetic energy: it's faster, so it went farther while being pushed. ($K = \frac{p^{2}}{2m}$.)
+
+## More practice
+
+> [!question] 1.
+> A 0.15 kg baseball arrives at 40 m/s and leaves at 50 m/s the other way. The bat touches it for 1.0 ms. Find the average force.
+
+> [!answer]- Check
+> $\Delta p = 0.15(50 - (-40)) = 13.5$ kg·m/s. $\frac{13.5}{0.0010} =$ **13,500 N**
+
+> [!question] 2.
+> You bend your knees when you land from a jump. This
+> a) makes the impulse smaller
+> b) makes your momentum change less
+> c) makes you lighter
+> d) makes the stop last longer, so the force is smaller
+
+> [!answer]- Check
+> **d) makes the stop last longer, so the force is smaller.** The change in momentum is fixed: you were moving, and now you aren't.
+
+> [!question] 3.
+> A force–time graph is a triangle, 0.20 s wide and 600 N high. What speed does it give a 3.0 kg ball at rest?
+
+> [!answer]- Check
+> Impulse = area = $\frac{1}{2}(0.20)(600) = 60$ N·s. $\frac{60}{3.0} =$ **20 m/s**
 === Unit 4 Momentum/Notes 2, Collisions
 > [!question] Warm up
 > Two skaters at rest push off each other. The heavier one is twice the lighter one's mass. Compare their speeds.
@@ -1697,6 +1913,30 @@ The center of mass is the average position, with heavier parts counting more. Fo
 
 > [!answer]- Check
 > $4.0 = 2.0V \to V = 2.0$ m/s. Then $h = \frac{V^{2}}{2g} =$ **0.20 m**
+
+## More practice
+
+> [!question] 1.
+> A 2.0 kg cart at 6.0 m/s hits a 1.0 kg cart at rest, and they stick. Find the speed, and the energy lost.
+
+> [!answer]- Check
+> $\frac{12}{3.0} =$ **4.0 m/s**. $36 - 24 =$ **12 J**
+
+> [!question] 2.
+> In an inelastic collision with no outside forces, what's conserved?
+> a) momentum
+> b) both
+> c) kinetic energy
+> d) neither
+
+> [!answer]- Check
+> **a) momentum.** Some kinetic energy goes into heat, sound and bending. Momentum has nowhere to go.
+
+> [!question] 3.
+> A 50 kg skater and a 75 kg skater push off from rest. The first moves at 3.0 m/s. Find the other's speed.
+
+> [!answer]- Check
+> $50(3.0) = 75v$: **2.0 m/s**, the other way. The total is still zero.
 === Unit 4 Momentum/Examples, Step by Step
 Two questions decide everything: **is there a net outside force?** (No: momentum is kept.) **Do they bounce perfectly?** (Only then is kinetic energy kept as well.)
 
@@ -1993,6 +2233,30 @@ So I asks: how much mass, and how *far out*? That's why the distance is squared.
 
 > [!answer]- Check
 > Middle: $1 + 1 =$ **2.0 kg·m²**. End: $1(2^{2}) =$ **4.0 kg·m²**
+
+## More practice
+
+> [!question] 1.
+> A wheel goes from rest to 12 rad/s in 4.0 s. Find its angular acceleration, and how many times it turns.
+
+> [!answer]- Check
+> $\frac{12}{4.0} =$ **3.0 rad/s²**. $\frac{1}{2}(3.0)(4.0)^2 = 24$ rad $=$ **3.8 turns**
+
+> [!question] 2.
+> Two children sit on a merry-go-round, one twice as far out as the other. The outer one has
+> a) twice the speed and the same angular speed
+> b) the same speed
+> c) twice the angular speed
+> d) half the speed
+
+> [!answer]- Check
+> **a) twice the speed and the same angular speed.** They go round together, but the outer one has twice as far to go: $v = r\omega$.
+
+> [!question] 3.
+> A point 0.20 m from the center moves at 3.0 m/s. Find $\omega$ and its centripetal acceleration.
+
+> [!answer]- Check
+> $\frac{3.0}{0.20} =$ **15 rad/s**. $\frac{3.0^2}{0.20} =$ **45 m/s²**
 === Unit 5 Torque/Notes 2, Torque and Balance
 > [!question] Warm up
 > A bolt won't turn. Why does a longer wrench help?
@@ -2053,6 +2317,30 @@ $300(2.0) = 400d \to d =$ **1.5 m**, on the other side
 
 > [!answer]- Check
 > Two equal and opposite forces at *different places* add up to zero, but still turn it. You need **$\sum\tau= 0$ as well**.
+
+## More practice
+
+> [!question] 1.
+> You push on a door with 20 N, 0.80 m from the hinge, at a right angle. Find the torque. And at 30° to the door?
+
+> [!answer]- Check
+> **16 N·m**. $16\sin30° =$ **8.0 N·m**
+
+> [!question] 2.
+> A 30 kg child sits 2.0 m from the middle of a seesaw. Where does a 40 kg child have to sit?
+> a) 2.0 m
+> b) 1.0 m
+> c) 1.5 m from the middle
+> d) 2.7 m
+
+> [!answer]- Check
+> **c) 1.5 m from the middle.** $30(2.0) = 40x$. The $g$ cancels.
+
+> [!question] 3.
+> A torque of 6.0 N·m acts on a disk with $I = 0.50$ kg·m². Find its angular speed after 2.0 s, from rest.
+
+> [!answer]- Check
+> $\alpha = \frac{6.0}{0.50} = 12$ rad/s²: **24 rad/s**
 === Unit 5 Torque/Examples, Step by Step
 For anything that turns, first mark the **pivot**. Then for each force ask: *how far, and at what angle?*
 
@@ -2316,6 +2604,30 @@ Notice that size and mass don't come into it. A marble and a bowling ball tie.
 
 > [!answer]- Check
 > **The hoop.** At the same speed it has more energy, because more of its mass is spinning fast.
+
+## More practice
+
+> [!question] 1.
+> A solid ball ($I = \frac{2}{5}mr^2$) rolls from a height of 0.70 m. Find its speed at the bottom.
+
+> [!answer]- Check
+> $mgh = \frac{1}{2}mv^2 + \frac{1}{5}mv^2 = \frac{7}{10}mv^2$. $v = \sqrt{\frac{10(10)(0.70)}{7}} =$ **3.2 m/s**
+
+> [!question] 2.
+> A hoop and a disk with the same mass and radius roll down a ramp. First to arrive is
+> a) both together
+> b) the hoop
+> c) the disk
+> d) it depends on the mass
+
+> [!answer]- Check
+> **c) the disk.** The hoop has all its mass at the edge, so more of its energy goes into spinning, and less into moving.
+
+> [!question] 3.
+> Would a *sliding* block (no friction) beat both?
+
+> [!answer]- Check
+> **Yes.** It puts nothing into spinning: all of $mgh$ goes into moving.
 === Unit 6 Rotating Energy and Momentum/Notes 2, Angular Momentum
 > [!question] Warm up
 > You sit on a spinning stool with weights in your outstretched hands, and pull them in. What happens?
@@ -2363,6 +2675,30 @@ If that feels like a trick, look at one hand. It's moving around at some speed, 
 
 > [!answer]- Check
 > Not linear: the axle pushes on it. **Angular, yes**: the axle's push has no torque about itself. $L$ before is the child's mvr.
+
+## More practice
+
+> [!question] 1.
+> A skater spins at 2.0 rev/s with $I = 4.0$ kg·m², and pulls in to 1.6. Find the new rate.
+
+> [!answer]- Check
+> $\frac{4.0(2.0)}{1.6} =$ **5.0 rev/s**
+
+> [!question] 2.
+> In doing so, the skater's rotational kinetic energy
+> a) goes down
+> b) becomes zero
+> c) stays the same
+> d) goes up
+
+> [!answer]- Check
+> **d) goes up.** It's $\frac{L^2}{2I}$, with the same $L$ and a smaller $I$. The extra comes from the muscles pulling in.
+
+> [!question] 3.
+> A 20 kg child runs at 3.0 m/s and jumps onto the edge of a still merry-go-round, $r = 2.0$ m, $I = 160$ kg·m². Find $\omega$.
+
+> [!answer]- Check
+> $L = 20(3.0)(2.0) = 120$. $I_{total} = 160 + 20(2.0)^2 = 240$. **0.50 rad/s**
 === Unit 6 Rotating Energy and Momentum/Examples, Step by Step
 Rolling things have **two** kinds of motion energy. Spinning things with no outside torque keep their **angular momentum**.
 
@@ -2649,6 +2985,30 @@ Pull a mass to the side and let go. The spring pulls it back, hardest when it's 
 
 > [!answer]- Check
 > That's where the force is **greatest**. It's only stopped for an instant, and the force is turning it around.
+
+## More practice
+
+> [!question] 1.
+> A 0.40 kg mass on a spring with $k = 10$ N/m. Find the period.
+
+> [!answer]- Check
+> $2\pi\sqrt{\frac{0.40}{10}} =$ **1.3 s**
+
+> [!question] 2.
+> You take a pendulum to the Moon, where $g$ is $\frac{1}{6}$ of Earth's. Its period
+> a) gets longer, by about 2.4 times
+> b) gets 6 times longer
+> c) gets shorter
+> d) stays the same
+
+> [!answer]- Check
+> **a) gets longer, by about 2.4 times.** $T = 2\pi\sqrt{\frac{L}{g}}$, and $\sqrt{6} = 2.4$. A mass on a *spring* wouldn't change.
+
+> [!question] 3.
+> How long is a pendulum with a period of 2.0 s?
+
+> [!answer]- Check
+> $L = \frac{gT^2}{4\pi^2} = \frac{10(4.0)}{39.5} =$ **1.0 m**
 === Unit 7 Oscillations/Notes 2, Graphs and Equations
 > [!question] Warm up
 > On a graph of position against time for a swing, what's the time from one peak to the next?
@@ -2685,6 +3045,30 @@ Pull a mass to the side and let go. The spring pulls it back, hardest when it's 
 > [!answer]- Check
 > 1. Hang masses and measure the stretch: plot $mg$ against Δx, slope **$k$**
 > 2. Time the bouncing: $T^{2} = \left(\frac{4\pi^{2}}{k}\right)m$, so plot $T^{2}$ against m, slope **$\frac{4\pi^{2}}{k}$**. Time 10 bounces and divide by 10.
+
+## More practice
+
+> [!question] 1.
+> $x = 0.30\cos(4\pi t)$ m. Find the amplitude, the period and the greatest speed.
+
+> [!answer]- Check
+> **0.30 m**. $4\pi = \frac{2\pi}{T}$: **0.50 s**. $A\omega = 0.30(4\pi) =$ **3.8 m/s**
+
+> [!question] 2.
+> A mass on a spring is at its farthest point. There,
+> a) acceleration is 0
+> b) both are 0
+> c) speed is greatest
+> d) speed is 0 and acceleration is greatest
+
+> [!answer]- Check
+> **d) speed is 0 and acceleration is greatest.** The stretched spring pulls hardest there. In the middle it's the other way around.
+
+> [!question] 3.
+> A spring with $k = 200$ N/m swings with an amplitude of 0.10 m. Find the total energy, and the kinetic energy at $x = 0.060$ m.
+
+> [!answer]- Check
+> $\frac{1}{2}(200)(0.10)^2 =$ **1.0 J**. $1.0 - \frac{1}{2}(200)(0.060)^2 =$ **0.64 J**
 === Unit 7 Oscillations/Examples, Step by Step
 Learn these two tables by *thinking*, not by heart: at the ends it stops, and in the middle it's fastest.
 
@@ -2973,6 +3357,30 @@ How big is it? Imagine the object isn't there, and its place is filled with wate
 > **It falls.** In the boat, the stone pushed aside its *weight* in water. On the bottom, only its *volume*, which is less.
 
 ![[coin-mercury.jpg|A coin floats on mercury, which is denser than the metal]]
+
+## More practice
+
+> [!question] 1.
+> Find the extra pressure from the water at 12 m deep.
+
+> [!answer]- Check
+> $1000(10)(12) =$ **$1.2 \times 10^5$ Pa**, more than another whole atmosphere
+
+> [!question] 2.
+> A block floats with 80% of it under water. Its density is
+> a) 200 kg/m³
+> b) 800 kg/m³
+> c) 1000 kg/m³
+> d) 1250 kg/m³
+
+> [!answer]- Check
+> **b) 800 kg/m³.** It pushes away its own weight of water, so the part under equals the ratio of densities.
+
+> [!question] 3.
+> A 5.0 kg stone with a volume of $2.0 \times 10^{-3}$ m³ hangs in water from a string. Find the tension.
+
+> [!answer]- Check
+> Buoyant force: $1000(2.0 \times 10^{-3})(10) = 20$ N. $50 - 20 =$ **30 N**
 === Unit 8 Fluids/Notes 2, Moving Fluids
 > [!question] Warm up
 > You put your thumb over part of a hose's end. Why does the water shoot out faster?
@@ -3034,6 +3442,30 @@ The area is $\frac{1}{4}$, so the speed is 4 times: **8.0 m/s**
 
 > [!answer]- Check
 > The opposite. It **speeds up**, so the pressure goes *down*.
+
+## More practice
+
+> [!question] 1.
+> Water goes 2.0 m/s in a pipe of 6.0 cm². The pipe narrows to 1.5 cm². Find the new speed.
+
+> [!answer]- Check
+> $\frac{6.0(2.0)}{1.5} =$ **8.0 m/s**
+
+> [!question] 2.
+> In that narrow part (at the same height), the pressure is
+> a) higher
+> b) zero
+> c) the same
+> d) lower
+
+> [!answer]- Check
+> **d) lower.** The water speeds up, so something pushed it: higher pressure behind than in front.
+
+> [!question] 3.
+> Water shoots from a hole 1.8 m below the surface of a big tank. How fast?
+
+> [!answer]- Check
+> $\sqrt{2(10)(1.8)} =$ **6.0 m/s**, just as if it had fallen from the top
 === Unit 8 Fluids/Examples, Step by Step
 Three tools: **pressure** ($P = P_0 + \rho gh$), **buoyancy** (the weight of the water pushed aside), and for moving water **continuity, then Bernoulli**.
 

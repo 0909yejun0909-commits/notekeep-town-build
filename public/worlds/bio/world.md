@@ -429,6 +429,30 @@ Now and then a water molecule loses an H⁺ to another. pH counts how much H⁺ 
 
 > [!why] Why do living things care so much about pH?
 > Proteins are held in shape partly by + and − charges attracting each other. Extra H⁺ sticks to the negative parts and cancels them. Then the shape changes, and the protein stops working. So blood contains **buffers**, which soak up extra H⁺.
+
+## More practice
+
+> [!question] 1.
+> Ice floats. Why does that matter to a fish?
+
+> [!answer]- Check
+> Hydrogen bonds hold ice molecules farther apart, so it's **less dense**. It forms a lid on top, and the water below stays liquid all winter. If ice sank, ponds would freeze from the bottom up.
+
+> [!question] 2.
+> Olive oil doesn't dissolve in water because
+> a) it's lighter than water
+> b) it's too warm
+> c) it's nonpolar, and water sticks to itself
+> d) it has no atoms in common with water
+
+> [!answer]- Check
+> **c) it's nonpolar, and water sticks to itself.** Water isn't pushing oil away. It holds on to *other water* so well that the oil is left out.
+
+> [!question] 3.
+> How does water get to the top of a tall tree without a pump?
+
+> [!answer]- Check
+> Water leaves the leaves (transpiration) and pulls the next molecule up behind it (**cohesion**), while **adhesion** to the tube's walls keeps the column from slipping back.
 === Unit 1 Chemistry of Life/Notes 2, Building Big Molecules
 > [!question] Warm up
 > You eat a steak. Do its proteins become *your* proteins?
@@ -485,6 +509,30 @@ A fatty acid is a long chain of C and H. Those share electrons evenly, so there'
 
 > [!answer]- Check
 > 10 pieces need 9 joints: **9**
+
+## More practice
+
+> [!question] 1.
+> A chain of 10 glucose molecules is broken into single ones. How many water molecules are used?
+
+> [!answer]- Check
+> **9**, one for each bond. That's hydrolysis: *hydro*, water; *lysis*, splitting.
+
+> [!question] 2.
+> An animal stores energy for a long flight mostly as
+> a) fat
+> b) starch
+> c) protein
+> d) DNA
+
+> [!answer]- Check
+> **a) fat.** Fat holds more than twice the energy per gram, and doesn't hold water, so it's light to carry.
+
+> [!question] 3.
+> Why can phospholipids make a membrane, when triglycerides can't?
+
+> [!answer]- Check
+> A phospholipid has a **head that likes water** and tails that don't. So in water they line up in two layers, tails in. A triglyceride has nothing that likes water, so it just makes a drop.
 === Unit 1 Chemistry of Life/Notes 3, Proteins and DNA
 > [!question] Warm up
 > You fry an egg, and the clear part turns white and solid. Cool it down, and it stays that way. What changed?
@@ -540,6 +588,30 @@ The strands run in opposite directions (**antiparallel**), like two lanes of tra
 
 > [!answer]- Check
 > **G and C**: three hydrogen bonds for each pair instead of two
+
+## More practice
+
+> [!question] 1.
+> Which level of protein structure does an R group affect most, and how?
+
+> [!answer]- Check
+> **Tertiary**: R groups attract, repel or bond with each other, which folds the chain into its final shape.
+
+> [!question] 2.
+> How is RNA different from DNA?
+> a) it's always longer
+> b) it has ribose and U, and is usually one strand
+> c) it has no phosphate
+> d) it has deoxyribose and T
+
+> [!answer]- Check
+> **b) it has ribose and U, and is usually one strand.** Three differences: sugar, one base, and number of strands.
+
+> [!question] 3.
+> One protein is made of four chains that work together, and one chain is misshapen. Which level is that, and what could happen?
+
+> [!answer]- Check
+> **Quaternary**. The chains may not fit together, so the whole protein works badly, as in sickle cell hemoglobin.
 === Unit 1 Chemistry of Life/Practice
 > [!question] 1.
 > Why does a drop of water bead up on a waxed car?
@@ -780,6 +852,30 @@ About two billion years ago, one cell swallowed a bacterium and didn't digest it
 > **Cyanobacteria.** The most similar DNA means the most recent common ancestor, so chloroplasts descend from them.
 
 ![[chloroplasts.jpg|Moss leaf cells packed with chloroplasts]]
+
+## More practice
+
+> [!question] 1.
+> Follow a digestive enzyme from its gene to outside the cell.
+
+> [!answer]- Check
+> **Nucleus** (mRNA) → **ribosome on the rough ER** (made) → **ER** (folded) → **Golgi** (finished, sorted) → **vesicle** → **membrane** (released)
+
+> [!question] 2.
+> A heart muscle cell has far more ___ than a skin cell.
+> a) nuclei with different DNA
+> b) cell walls
+> c) mitochondria
+> d) chloroplasts
+
+> [!answer]- Check
+> **c) mitochondria.** It never stops working, so it always needs ATP.
+
+> [!question] 3.
+> Name one thing found in plant cells and not animal cells, and what it's for.
+
+> [!answer]- Check
+> Chloroplasts (make sugar from light), a cell wall (support, and stops bursting), or a large central vacuole (stores water, keeps the cell firm).
 === Unit 2 Cells/Notes 2, Crossing the Membrane
 > [!question] Warm up
 > Someone opens a perfume bottle in a corner. Soon the whole room smells of it. What pushed the perfume across?
@@ -824,6 +920,30 @@ So these need a **protein** to make a passage that suits them: a tunnel lined wi
 
 > [!answer]- Check
 > **The pump.** O₂ doesn't need energy. Later the Na⁺ gradient runs down, so **cotransport stops too**, even though it never used ATP itself.
+
+## More practice
+
+> [!question] 1.
+> Glucose enters a red blood cell through a channel-like protein, from high to low, with no ATP. What's this called? What would happen with more and more glucose?
+
+> [!answer]- Check
+> **Facilitated diffusion**. The rate goes up, then levels off when every carrier is busy.
+
+> [!question] 2.
+> The sodium-potassium pump moves
+> a) 3 Na⁺ out and 2 K⁺ in, using ATP
+> b) both out of the cell
+> c) both into the cell for free
+> d) 2 Na⁺ out and 3 K⁺ in, using ATP
+
+> [!answer]- Check
+> **a) 3 Na⁺ out and 2 K⁺ in, using ATP.** More positive charge goes out than comes in, so the inside becomes negative. Nerves use that.
+
+> [!question] 3.
+> Why does cholesterol matter to a membrane in the cold?
+
+> [!answer]- Check
+> It keeps the phospholipids from packing too tightly, so the membrane **stays fluid**. When it's warm it does the reverse, and holds them steady.
 === Unit 2 Cells/Notes 3, Water Moves Too
 > [!question] Warm up
 > You sprinkle salt on cucumber slices, and they get wet and floppy. Where did the water come from?
@@ -882,6 +1002,30 @@ Two things decide which way water goes: **solute**, which draws it in, and **pre
 
 > [!answer]- Check
 > It's **hypertonic** to your cells, so water leaves them. Your kidneys also need more water to flush out the salt than the seawater brought.
+
+## More practice
+
+> [!question] 1.
+> A cell with a water potential of −4 bars is put in a solution of −7 bars. Which way does water go?
+
+> [!answer]- Check
+> **Out** of the cell: from higher (−4) to lower (−7).
+
+> [!question] 2.
+> A plant cell has $\Psi_s = -8$ bars and $\Psi_p = 5$ bars. In pure water, open to the air, it will
+> a) lose water
+> b) stay the same
+> c) take in water
+> d) burst
+
+> [!answer]- Check
+> **c) take in water.** Its total is −3, and pure water is 0. Water goes in until the wall's pressure reaches 8.
+
+> [!question] 3.
+> Why does drinking seawater make you thirstier?
+
+> [!answer]- Check
+> It has more salt than your blood, so water leaves your cells **by osmosis**. Your kidneys then use even more water to get rid of the salt.
 === Unit 2 Cells/Notes 4, Why Cells Are Small
 > [!question] Warm up
 > Which cools faster, a cup of soup or a big pot of it?
@@ -914,6 +1058,30 @@ Everything a cell needs comes in through its **surface**. Everything it does hap
 
 > [!answer]- Check
 > The mouse has **much more surface for each gram**, so it loses heat faster. It has to burn more food per gram to stay warm.
+
+## More practice
+
+> [!question] 1.
+> Compare the surface area to volume ratio of cubes with sides 1 cm and 3 cm.
+
+> [!answer]- Check
+> $\frac{6}{1} =$ **6** and $\frac{54}{27} =$ **2**. The small one has three times as much surface for each bit of inside.
+
+> [!question] 2.
+> An elephant's large, thin ears help it most to
+> a) hear quiet sounds only
+> b) keep heat
+> c) lose heat
+> d) store fat
+
+> [!answer]- Check
+> **c) lose heat.** Big animals have little surface for their volume, so they heat up. The ears add surface.
+
+> [!question] 3.
+> Why are your lungs made of millions of tiny sacs, and not two big bags?
+
+> [!answer]- Check
+> For the same volume, tiny sacs have **far more surface** for gas to cross.
 === Unit 2 Cells/Practice
 > [!question] 1.
 > A red blood cell is put in pure water. What happens? Why doesn't it happen to a plant cell?
@@ -1138,6 +1306,30 @@ Notice what does *not* change: where you start and where you end. An enzyme can'
 
 > [!answer]- Check
 > It turns the first enzyme **off**, so the whole line stops. When the product is used up, it lets go and the line starts again. The cell **doesn't waste** material and energy. It's called feedback inhibition.
+
+## More practice
+
+> [!question] 1.
+> An enzyme works best at pH 2. Where in your body might it be, and what happens at pH 8?
+
+> [!answer]- Check
+> **The stomach** (pepsin). At pH 8 the charges on its R groups change, it loses its shape, and works slowly or not at all.
+
+> [!question] 2.
+> You keep adding substrate, and the rate stops rising. That's because
+> a) every active site is busy
+> b) the enzyme has been used up
+> c) the substrate has denatured it
+> d) the reaction is at 0 K
+
+> [!answer]- Check
+> **a) every active site is busy.** More customers don't help when every checkout is taken. Add *enzyme*, and it goes up again.
+
+> [!question] 3.
+> How could you test whether an inhibitor is competitive?
+
+> [!answer]- Check
+> Keep adding substrate. If the rate **gets back to the top speed**, it's competitive. If it levels off lower, it isn't.
 === Unit 3 Energy/Notes 2, ATP and Free Energy
 > [!question] Warm up
 > You can't pay for a snack with a gold bar. What do you do first?
@@ -1168,6 +1360,30 @@ An uphill reaction can happen if it's *tied to* a bigger downhill one. That's **
 
 > [!answer]- Check
 > **−15 kJ/mol. Yes.**
+
+## More practice
+
+> [!question] 1.
+> Why does breaking ATP into ADP release energy, if breaking bonds costs energy?
+
+> [!answer]- Check
+> Breaking the bond does cost a little. But the **new bonds** that form afterward (with water) release more, and the crowded negative phosphates get apart.
+
+> [!question] 2.
+> A reaction has ΔG = +15 kJ, and ATP breakdown gives −30 kJ. Together they are
+> a) −15 kJ, so they go
+> b) +45 kJ, so they don't go
+> c) +15 kJ, so they don't go
+> d) −45 kJ, so they go
+
+> [!answer]- Check
+> **a) −15 kJ, so they go.** Coupling adds them up. The sum just has to be negative.
+
+> [!question] 3.
+> You're a very orderly thing. Does life break the second law?
+
+> [!answer]- Check
+> No. You stay orderly by taking in food and **giving off heat and small molecules**, so the total disorder of you *and* your surroundings goes up.
 === Unit 3 Energy/Notes 3, Photosynthesis
 > [!question] Warm up
 > A tree grows from a seed to several tons. Where does most of that mass come from: soil, water or air?
@@ -1222,6 +1438,30 @@ So light has been turned into two things a cell can carry around: **NADPH** (ele
 
 > [!why] Why do plants suffer when it's hot and dry?
 > To save water, they shut the pores in their leaves (stomata). Then CO₂ can't get in and O₂ can't get out. Rubisco's active site can hold either, and now picks up O₂ by mistake, which wastes energy: **photorespiration**. Corn and cactus have ways to store up CO₂ for rubisco, so they do well in the heat.
+
+## More practice
+
+> [!question] 1.
+> What do the light reactions make that the Calvin cycle needs? What does the Calvin cycle send back?
+
+> [!answer]- Check
+> **ATP and NADPH**. It sends back ADP, phosphate and NADP⁺.
+
+> [!question] 2.
+> A plant is put in green light only. Its growth
+> a) speeds up
+> b) stops its respiration
+> c) stays the same
+> d) slows down a lot
+
+> [!answer]- Check
+> **d) slows down a lot.** Chlorophyll reflects most green light, which is why leaves look green. Light that bounces off does no work.
+
+> [!question] 3.
+> It's a hot, dry day and the leaves close their stomata. Why does photosynthesis slow down?
+
+> [!answer]- Check
+> **CO₂ can't get in**, and O₂ builds up. Then rubisco grabs O₂ by mistake (photorespiration), which wastes energy.
 === Unit 3 Energy/Notes 4, Cellular Respiration
 > [!question] Warm up
 > Why do you breathe? Not "to get oxygen". What does the oxygen *do*?
@@ -1277,6 +1517,30 @@ The chain is jammed, so NADH can't unload, and soon there's no empty NAD⁺. Eve
 
 > [!why] Why are photosynthesis and respiration so alike?
 > Both let electrons run down a chain, both pump H⁺ into a small space, and both make ATP with the same enzyme. It's one very old invention, used twice.
+
+## More practice
+
+> [!question] 1.
+> Where does each happen: glycolysis, the Krebs cycle, the electron transport chain?
+
+> [!answer]- Check
+> **Cytoplasm; the mitochondrial matrix; the inner membrane.** Glycolysis needs no mitochondria, so even bacteria do it.
+
+> [!question] 2.
+> The oxygen you breathe in ends up in
+> a) ATP
+> b) glucose
+> c) CO₂
+> d) water
+
+> [!answer]- Check
+> **d) water.** It waits at the end of the chain, and takes electrons and H⁺. The CO₂ you breathe out comes from food.
+
+> [!question] 3.
+> Newborns have brown fat, whose membranes leak H⁺ on purpose. What does this do?
+
+> [!answer]- Check
+> H⁺ goes back **without** passing through ATP synthase, so its energy comes out **as heat**. It keeps the baby warm.
 === Unit 3 Energy/Practice
 > [!question] 1.
 > An enzyme works at half speed with inhibitor X. A lot more substrate brings back full speed. What type is X?
@@ -1487,6 +1751,30 @@ A signal that never stops is useless. So cells have enzymes that destroy the mes
 > (a) **No response**, however much ligand there is. (b) Everything after it stays on **with no signal at all**. Many cancers start like this. (c) The response **lasts longer**. Caffeine does this.
 
 A rule for every such question: things *before* the broken part are normal. Things *after* it change.
+
+## More practice
+
+> [!question] 1.
+> Put in order: a protein is switched on by a phosphate; a ligand binds; a gene is turned on; a receptor changes shape.
+
+> [!answer]- Check
+> **Ligand binds → receptor changes shape → protein switched on → gene turned on.** Reception, transduction, response.
+
+> [!question] 2.
+> Cells talk to cells right next to them through
+> a) mitosis
+> b) the skeleton
+> c) hormones in the blood
+> d) gap junctions or plasmodesmata
+
+> [!answer]- Check
+> **d) gap junctions or plasmodesmata.** They're small tunnels from one cell to the next. Hormones are for long distances.
+
+> [!question] 3.
+> A poison keeps a G protein from switching itself off. What happens in the cell?
+
+> [!answer]- Check
+> The signal **doesn't stop**, so the response goes on and on. Cholera does this: gut cells keep pumping out salt, and water follows.
 === Unit 4 Signals and Cell Division/Notes 2, Feedback
 > [!question] Warm up
 > A room is cold, so the heater turns on. What makes it turn off?
@@ -1523,6 +1811,30 @@ Sometimes you don't want steady. You want something *over with*. In birth, the b
 
 > [!answer]- Check
 > Positive means it **adds to** the change, and negative that it **reverses** it. A fever that runs away is positive feedback too.
+
+## More practice
+
+> [!question] 1.
+> You run in the heat, your temperature goes up, and you sweat. Name the stimulus, the response, and the kind of feedback.
+
+> [!answer]- Check
+> Higher temperature; sweating; **negative**, because cooling removes what started it.
+
+> [!question] 2.
+> In type 1 diabetes the body makes no insulin. After a meal, blood sugar
+> a) stays the same
+> b) goes up and stays up
+> c) goes down
+> d) goes up, then falls as usual
+
+> [!answer]- Check
+> **b) goes up and stays up.** Insulin is the message that lets cells take in sugar. No message, no intake.
+
+> [!question] 3.
+> Fruit gives off ethylene as it ripens, and ethylene makes fruit ripen. What kind of feedback is it, and what does it have to do with one bad apple?
+
+> [!answer]- Check
+> **Positive**: ripening causes more ripening. The gas spreads, so one overripe apple speeds up the whole bowl.
 === Unit 4 Signals and Cell Division/Notes 3, The Cell Cycle
 > [!question] Warm up
 > You cut your finger, and a week later the skin is whole again. What did the cells around the cut have to do first, before splitting in two?
@@ -1584,6 +1896,30 @@ At three points the cell stops until things are right. In **G1**: am I big enoug
 
 > [!answer]- Check
 > In **metaphase**. Cancer cells divide all the time, so more of them are caught. (So are cells of your hair and gut, which is why hair falls out.)
+
+## More practice
+
+> [!question] 1.
+> A cell has 20 chromosomes. How many does each daughter have after mitosis? How many DNA molecules were there in G₂?
+
+> [!answer]- Check
+> **20** each. In G₂ each chromosome had been copied, so **40**.
+
+> [!question] 2.
+> At which checkpoint does the cell make sure every chromosome is held by spindle fibers?
+> a) M
+> b) S
+> c) G₂
+> d) G₁
+
+> [!answer]- Check
+> **a) M.** If one isn't attached, the daughters would get the wrong number.
+
+> [!question] 3.
+> Many cancer drugs also make hair fall out. Why?
+
+> [!answer]- Check
+> They hit **cells that divide quickly**. Tumor cells do, and so do the cells at the root of your hair, and in your gut.
 === Unit 4 Signals and Cell Division/Practice
 > [!question] 1.
 > Put in order: gene is turned on, receptor changes shape, ligand binds, kinases switch each other on.
@@ -1806,6 +2142,30 @@ While the partners lie side by side, three things mix the cards:
 
 > [!answer]- Check
 > In I: **all four wrong**, two with one extra and two with one missing. In II: only **two** are wrong, because the other cell divided normally. Fertilize one with an extra chromosome 21 and the child has Down syndrome.
+
+## More practice
+
+> [!question] 1.
+> How many different gametes can $2n = 6$ make by independent assortment alone?
+
+> [!answer]- Check
+> Three pairs, and two ways each: $2^3 =$ **8**. (For you it's $2^{23}$, over 8 million, before crossing over.)
+
+> [!question] 2.
+> Name three ways that sex makes offspring different from each other.
+
+> [!answer]- Check
+> **Crossing over, independent assortment, and random fertilization.**
+
+> [!question] 3.
+> Sister chromatids separate in
+> a) anaphase II
+> b) prophase II
+> c) metaphase I
+> d) anaphase I
+
+> [!answer]- Check
+> **a) anaphase II.** Meiosis II looks just like mitosis. The strange one is meiosis I, where *pairs* come apart.
 === Unit 5 Heredity/Notes 2, Mendel and Probability
 > [!question] Warm up
 > Two brown-eyed parents have a blue-eyed child. Where did the blue come from?
@@ -1855,6 +2215,30 @@ Three of four show A. That's **3:1**. It isn't a rule to remember. It's two coin
 
 > [!answer]- Check
 > The coins have no memory. **Every** child has a 1 in 4 chance, whatever came before.
+
+## More practice
+
+> [!question] 1.
+> Two carriers of a recessive condition have three children. What's the chance that **none** has it?
+
+> [!answer]- Check
+> $\left(\frac{3}{4}\right)^3 = \frac{27}{64} \approx$ **42%**
+
+> [!question] 2.
+> And the chance that **at least one** has it?
+> a) 3/4
+> b) 37/64
+> c) 1/4
+> d) 27/64
+
+> [!answer]- Check
+> **b) 37/64.** Everything except "none": $1 - \frac{27}{64}$. It's a lot faster than adding up the cases.
+
+> [!question] 3.
+> In AaBbCc × AaBbCc, what fraction are aabbcc?
+
+> [!answer]- Check
+> $\left(\frac{1}{4}\right)^3 =$ **$\frac{1}{64}$**
 === Unit 5 Heredity/Notes 3, When the Ratio Is Different
 > [!question] Warm up
 > Red snapdragons crossed with white ones give pink. Does it mean the genes blended like paint?
@@ -1915,6 +2299,30 @@ Ask in this order:
 
 > [!answer]- Check
 > **No.** She'd need a broken X from her father, and he'd have only that one, so he'd be affected.
+
+## More practice
+
+> [!question] 1.
+> A man with type AB blood and a woman with type O have a child. Which types are possible?
+
+> [!answer]- Check
+> He gives A or B, and she gives O: **A or B**. Never AB or O.
+
+> [!question] 2.
+> A trait passes from every affected mother to all of her children, and from no father. It's
+> a) Y-linked
+> b) X-linked recessive
+> c) autosomal dominant
+> d) mitochondrial
+
+> [!answer]- Check
+> **d) mitochondrial.** Mitochondria come from the egg only.
+
+> [!question] 3.
+> Why are far more boys than girls red-green color-blind?
+
+> [!answer]- Check
+> The gene is on the X. A boy has only one, so **one copy is enough**. A girl needs two.
 === Unit 5 Heredity/Notes 4, Chi-Square
 > [!question] Warm up
 > You flip a coin 10 times and get 6 heads. Is the coin unfair? What if you flip it 1000 times and get 600?
@@ -1968,6 +2376,30 @@ Results never match the prediction exactly, because chance is always there. So a
 
 > [!answer]- Check
 > You can't prove it. You only have **no reason to give it up**. Say "fail to reject".
+
+## More practice
+
+> [!question] 1.
+> You expect 1:1 and get 58 tall and 42 short. Find $\chi^2$, and say if you'd reject 1:1 (critical value 3.84).
+
+> [!answer]- Check
+> $\frac{8^2}{50} + \frac{8^2}{50} =$ **2.56**. Less than 3.84, so **don't reject**.
+
+> [!question] 2.
+> The same percentages come from 1,000 plants (580 and 420). Now $\chi^2$ is
+> a) 2.56, so don't reject
+> b) 0.256, so don't reject
+> c) 256, so reject
+> d) 25.6, so reject
+
+> [!answer]- Check
+> **d) 25.6, so reject.** Ten times the plants makes it ten times as large. Small differences matter more when the sample's big.
+
+> [!question] 3.
+> How many degrees of freedom does a 9:3:3:1 test have?
+
+> [!answer]- Check
+> Four groups, so **3**. If you know three of them and the total, the last one's fixed.
 === Unit 5 Heredity/Practice
 > [!question] 1.
 > How many different gametes can independent assortment alone make when 2n = 8?
@@ -2173,6 +2605,30 @@ Each strand holds all the information about its partner: A means T, G means C. S
 
 > [!answer]- Check
 > **All in the middle**: each molecule has one heavy strand and one light. This famous experiment showed how copying works.
+
+## More practice
+
+> [!question] 1.
+> What does each do: helicase, primase, DNA polymerase, ligase?
+
+> [!answer]- Check
+> **Unzips; lays a starter of RNA; adds bases and checks them; glues the pieces.**
+
+> [!question] 2.
+> In an experiment like Meselson and Stahl's, after **one** round of copying in light nitrogen, you'd see
+> a) two bands, heavy and light
+> b) one band, in the middle
+> c) one band, light
+> d) one band, heavy
+
+> [!answer]- Check
+> **b) one band, in the middle.** Every molecule has one old (heavy) and one new (light) strand. That ruled out the old DNA staying whole.
+
+> [!question] 3.
+> Why do chromosomes get shorter at the ends each time a cell divides?
+
+> [!answer]- Check
+> The last primer on the lagging strand **can't be replaced with DNA**, because there's nothing before it to build from. Telomeres are spare ends, so no genes are lost at first.
 === Unit 6 Genes/Notes 2, From Gene to Protein
 > [!question] Warm up
 > A library has one master copy of a cookbook that nobody may take out. How would you cook from it at home?
@@ -2232,6 +2688,30 @@ It starts at **AUG** and ends at a **stop** codon, which no tRNA fits.
 
 > [!answer]- Check
 > The *other* allele still makes the normal one. Usually they make **both**.
+
+## More practice
+
+> [!question] 1.
+> The template strand is 3'-TAC GGA ATT-5'. Write the mRNA, and say how many amino acids it codes for.
+
+> [!answer]- Check
+> **5'-AUG CCU UAA-3'**. AUG is Met, CCU is Pro, and UAA is stop: **two**.
+
+> [!question] 2.
+> In bacteria, translation can start before transcription ends. In your cells it can't, because
+> a) there's a nucleus in between
+> b) you use a different code
+> c) your mRNA has no codons
+> d) you have no ribosomes
+
+> [!answer]- Check
+> **a) there's a nucleus in between.** The mRNA has to be processed and leave the nucleus first.
+
+> [!question] 3.
+> One gene can give several proteins. How?
+
+> [!answer]- Check
+> **Alternative splicing**: different exons are kept, so one pre-mRNA becomes different mRNAs.
 === Unit 6 Genes/Notes 3, Turning Genes On and Off
 > [!question] Warm up
 > A nerve cell and a liver cell in you have the same DNA. Why are they so different?
@@ -2276,6 +2756,30 @@ Packing marks can be passed on when a cell divides, though no letter has changed
 
 > [!answer]- Check
 > **More**: the DNA stays loose
+
+## More practice
+
+> [!question] 1.
+> The *trp* operon makes an amino acid. Should it be on or off when there's lots of tryptophan? How does the cell know?
+
+> [!answer]- Check
+> **Off**: why make what you have? Tryptophan itself binds to the repressor, which then sits on the DNA.
+
+> [!question] 2.
+> A gene has an enhancer 10,000 bases away. It can still help since
+> a) it codes for the same protein
+> b) it slides along
+> c) it's copied into the mRNA
+> d) DNA bends, and brings the proteins on it to the promoter
+
+> [!answer]- Check
+> **d) DNA bends, and brings the proteins on it to the promoter.** Distance along the strand isn't distance in space.
+
+> [!question] 3.
+> Two identical twins eat differently for 40 years, and one gets diabetes. Their DNA sequence is the same. What could be different?
+
+> [!answer]- Check
+> **Epigenetic marks**, such as methyl groups. They change which genes are read, not what they say.
 === Unit 6 Genes/Notes 4, Working With DNA
 > [!question] Warm up
 > Police find one hair. That's far too little DNA to study. What do they do?
@@ -2307,6 +2811,30 @@ Packing marks can be passed on when a cell divides, though no letter has changed
 
 > [!answer]- Check
 > Each of the child's bands must come from a parent. The 5 isn't the mother's: **the first man**.
+
+## More practice
+
+> [!question] 1.
+> A circular plasmid of 6,000 bases is cut at 2 places, 1,000 apart. What sizes are on the gel?
+
+> [!answer]- Check
+> **1,000 and 5,000**. On a circle, two cuts make two pieces. (On a straight piece they'd make three.)
+
+> [!question] 2.
+> Suspect samples are compared at 13 places in the DNA. In PCR, 1 copy after 10 cycles becomes about
+> a) 10
+> b) 20
+> c) 100
+> d) 1,000
+
+> [!answer]- Check
+> **d) 1,000.** $2^{10} = 1024$. After 30 it's a billion, so one hair is enough.
+
+> [!question] 3.
+> CRISPR's guide RNA is 20 bases long. Why does it need to be that long?
+
+> [!answer]- Check
+> A short sequence would match **many places** by chance. $4^{20}$ is about a trillion, so 20 bases will usually match just one.
 === Unit 6 Genes/Practice
 > [!question] 1.
 > mRNA codon 5′-GAU-3′. What's the DNA template, 3′ to 5′?
@@ -2525,6 +3053,30 @@ Two habits that protect your points: never write *need*, *want*, *in order to* o
 
 > [!why] Why does the peacock keep that ridiculous tail?
 > It makes him easier for a tiger to catch. But females choose it, so he leaves more young anyway. What counts is young, not years.
+
+## More practice
+
+> [!question] 1.
+> What three things does natural selection need?
+
+> [!answer]- Check
+> **Variation**, that's **inherited**, and that changes how many **offspring** survive. Leave one out, and nothing evolves.
+
+> [!question] 2.
+> "Giraffes have long necks because they kept stretching." What's wrong?
+> a) it takes too few years
+> b) stretching isn't passed on
+> c) giraffes don't stretch
+> d) necks can't change
+
+> [!answer]- Check
+> **b) stretching isn't passed on.** The ones *born* with longer necks fed better and had more young.
+
+> [!question] 3.
+> The sickle cell allele is common where there's malaria. Why hasn't it vanished?
+
+> [!answer]- Check
+> People with **one copy** are protected from malaria and don't have the disease, so they do best. It's called heterozygote advantage.
 === Unit 7 Evolution/Notes 2, Chance and Hardy-Weinberg
 > [!question] Warm up
 > Flip a coin 1000 times and you'll get close to half heads. Flip it 4 times, and you might get none. What does it have to do with animals?
@@ -2582,6 +3134,30 @@ It's just the two coin flips from Unit 5, with a coin that isn't fair.
 > $p = (100 + 20)/200 = 0.6$. Expected: 36, 48, 16. There are **far fewer Aa** than expected: **no**. Maybe they choose mates like themselves.
 
 It holds only if there's no mutation, no selection, no migration, random mating and a huge population. That's never quite true, and that's the point. When a real population doesn't match, **something is going on**.
+
+## More practice
+
+> [!question] 1.
+> 16% of a population shows a recessive trait. How many of 1,000 are carriers?
+
+> [!answer]- Check
+> $q = 0.4$, $p = 0.6$, $2pq = 0.48$: **480**
+
+> [!question] 2.
+> Twelve people start a colony, and one carries a rare allele. Generations later it's common there. This is
+> a) gene flow
+> b) the founder effect
+> c) natural selection
+> d) convergent evolution
+
+> [!answer]- Check
+> **b) the founder effect.** The allele wasn't better. A small group just isn't a fair sample.
+
+> [!question] 3.
+> The allele frequencies in a population are $p = 0.7$ and $q = 0.3$, and 20% are heterozygous. Is it in equilibrium?
+
+> [!answer]- Check
+> You'd expect $2(0.7)(0.3) = 42\%$. It's far off, so **no**. Perhaps relatives are mating, or heterozygotes die more.
 === Unit 7 Evolution/Notes 3, Evidence and Family Trees
 > [!question] Warm up
 > Two students hand in essays with the same three spelling mistakes in the same places. What do you conclude?
@@ -2625,6 +3201,30 @@ Each fork is an ancestor that split in two. To compare two species, trace both b
 
 > [!answer]- Check
 > Both have been evolving for **the same time** since they split. Each is good at living its own life.
+
+## More practice
+
+> [!question] 1.
+> Whales have small hip bones with no legs. What are these called, and what do they suggest?
+
+> [!answer]- Check
+> **Vestigial structures**: whales come from animals that walked.
+
+> [!question] 2.
+> On a tree, humans and chimps branch from a point more recent than either's with mice. This means
+> a) mice are older than humans
+> b) humans and chimps share a more recent ancestor
+> c) chimps are more evolved than mice
+> d) humans came from chimps
+
+> [!answer]- Check
+> **b) humans and chimps share a more recent ancestor.** A tree shows *cousins*, not parents. Nothing living today is the ancestor of another.
+
+> [!question] 3.
+> Why use DNA, and not body shape, to build a tree?
+
+> [!answer]- Check
+> Similar shapes can evolve **separately** (sharks and dolphins). It's very unlikely that the same long sequence would.
 === Unit 7 Evolution/Notes 4, New Species
 > [!question] Warm up
 > A river changes course and cuts a forest in half. What might happen to its squirrels in a million years?
@@ -2657,6 +3257,30 @@ What keeps them apart after that?
 ## How life began: the best guesses
 
 Early Earth had no free oxygen, but plenty of energy. Experiments show that amino acids and other building blocks form by themselves in such conditions. Which came first, DNA or the proteins that copy it? Perhaps neither. **RNA** can store information *and* speed up reactions, so it could have done both jobs at the start: the **RNA world**.
+
+## More practice
+
+> [!question] 1.
+> A river changes course and splits a mouse population. What has to happen before they're two species?
+
+> [!answer]- Check
+> Different mutations, selection and drift add up, until they **can't have fertile young together** even if they meet again. That's allopatric speciation.
+
+> [!question] 2.
+> A plant's chromosomes double by mistake, and it can't breed with its parents. This is
+> a) stabilizing selection
+> b) sympatric speciation, in one generation
+> c) allopatric speciation
+> d) a bottleneck
+
+> [!answer]- Check
+> **b) sympatric speciation, in one generation.** No wall was needed. Much of our wheat came about this way.
+
+> [!question] 3.
+> Horses and donkeys make mules, which are sterile. Are they one species or two? Which barrier is this?
+
+> [!answer]- Check
+> **Two**. It's **postzygotic** (after the egg is fertilized).
 === Unit 7 Evolution/Practice
 > [!question] 1.
 > After a storm, 12 birds of 4000 survive by luck. What is this called, and what happens to variety?
@@ -2861,6 +3485,30 @@ So of 20,000 kJ in the grass, about 2000 is in rabbits, 200 in foxes, and 20 in 
 **Carbon** is the cycle to know: photosynthesis takes CO₂ out of the air, respiration and burning put it back. Coal and oil are carbon that was buried for 300 million years. Burn it in 200 years, and the air's CO₂ goes up. CO₂ lets sunlight in, but absorbs the heat going out.
 
 **Nitrogen** is all around you, but N₂ has a triple bond that plants can't break. Only certain bacteria can. That's why nitrogen so often limits how much grows, and why farmers buy fertilizer.
+
+## More practice
+
+> [!question] 1.
+> A field makes 24,000 kJ/m² (gross) and the plants use 14,000 for themselves. Find the net productivity, and what the mice could store.
+
+> [!answer]- Check
+> $24{,}000 - 14{,}000 =$ **10,000**. Mice store about 10%: **1,000 kJ/m²**.
+
+> [!question] 2.
+> Carbon goes from the air to living things by
+> a) decomposition
+> b) photosynthesis
+> c) respiration
+> d) burning
+
+> [!answer]- Check
+> **b) photosynthesis.** The other three put it back.
+
+> [!question] 3.
+> Farmers plant beans between years of corn. Why?
+
+> [!answer]- Check
+> Bacteria in bean roots **fix nitrogen** from the air into a form that plants can use. Corn takes it out of the soil, and beans put it back.
 === Unit 8 Ecology/Notes 2, Populations
 > [!question] Warm up
 > One bacterium that splits every 20 minutes could outweigh the Earth in two days. Why doesn't it?
@@ -2911,6 +3559,30 @@ $$\frac{dN}{dt} = r N \left(\frac{K - N}{K}\right)$$
 > The school: people are closer together. **Density-dependent.**
 
 **Two ways to live.** Weeds and mice have many young and give them little care, so they win when a place is empty. Elephants and people have few and look after them well, so they win when it's crowded.
+
+## More practice
+
+> [!question] 1.
+> 120 births and 80 deaths happen in a year in a population of 2,000. Find $r$.
+
+> [!answer]- Check
+> $\frac{120 - 80}{2000} =$ **0.02**
+
+> [!question] 2.
+> A dandelion makes thousands of seeds and gives them no care. It's best described as
+> a) endangered
+> b) K-selected
+> c) at carrying capacity
+> d) r-selected
+
+> [!answer]- Check
+> **d) r-selected.** Many cheap tickets in the lottery. Elephants buy one expensive ticket.
+
+> [!question] 3.
+> You mark 40 fish and let them go. Later you catch 50, and 10 are marked. Estimate the population.
+
+> [!answer]- Check
+> $\frac{40 \times 50}{10} =$ **200**. If a fifth of the catch is marked, you'd marked about a fifth of all.
 === Unit 8 Ecology/Notes 3, Communities
 > [!question] Warm up
 > Two stores on one street sell exactly the same things at the same price. What tends to happen?
@@ -2959,6 +3631,30 @@ It's the chance that two individuals picked at random are of **different** kinds
 
 > [!answer]- Check
 > A: 1 − (0.25 + 0.25) = **0.50**. B: 1 − (0.9025 + 0.0025) = **0.095**. The same two species, but in B you'd nearly always pick two daisies.
+
+## More practice
+
+> [!question] 1.
+> Two species of *Paramecium* live well alone. Together, one dies out. What's this principle?
+
+> [!answer]- Check
+> **Competitive exclusion**: two species can't use exactly the same niche for long.
+
+> [!question] 2.
+> A forest burns and plants return within a few years. This is ___ succession, since ___.
+> a) secondary; it's on bare rock
+> b) secondary; the soil's still there
+> c) primary; seeds remain
+> d) primary; the soil's gone
+
+> [!answer]- Check
+> **b) secondary; the soil's still there.** On new lava there's no soil, so lichens have to make it first. That takes centuries.
+
+> [!question] 3.
+> Harmless flies look like wasps. What's in it for the fly, and what happens if the flies become more common than the wasps?
+
+> [!answer]- Check
+> Predators **avoid** it (Batesian mimicry). With too many fakes, predators learn that stripes are usually safe, and it stops working.
 === Unit 8 Ecology/Notes 4, Disruption and Behavior
 > [!question] Warm up
 > A farmer puts fertilizer on a field, and it rains. Weeks later the fish in the lake die. How are the two connected?
@@ -2997,6 +3693,30 @@ Behavior is shaped by selection too: what helped leave more young got passed on.
 
 > [!answer]- Check
 > **Chi-square**, expecting 10 and 10: (64 + 64)/10 = 12.8. More than 3.84: reject the null. They prefer damp.
+
+## More practice
+
+> [!question] 1.
+> A pond holds DDT at 0.00001 parts per million, but the eagles have millions of times more. Why?
+
+> [!answer]- Check
+> It isn't broken down and stays in fat, so **each step of the food chain collects it** from everything it eats (biomagnification).
+
+> [!question] 2.
+> A snake arrives on an island where the birds have never met one. The likely result is
+> a) more bird species
+> b) nothing
+> c) many bird species decline
+> d) the snakes die at once
+
+> [!answer]- Check
+> **c) many bird species decline.** The birds have no defenses, and the snakes have no predators there. It happened on Guam.
+
+> [!question] 3.
+> Bees dance to show where food is. How could a scientist test that the *angle* of the dance matters?
+
+> [!answer]- Check
+> Record dances, and compare the angle with where other bees fly. Better: use a **robot bee** with an angle you choose, and see if they go where it points.
 === Unit 8 Ecology/Practice
 > [!question] 1.
 > A lake has 8000 kJ in its algae. About how much reaches the third-level consumers?
