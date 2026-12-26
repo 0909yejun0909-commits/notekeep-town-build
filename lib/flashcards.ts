@@ -161,6 +161,11 @@ export function extractCards(src: CardSource, md: string): Card[] {
     }
   }
   closeSection();
+  // The page's own title only stands in for a term when the note has little else to ask.
+  if (found.length > 3) {
+    const own = found.findIndex(([, front]) => front.toLowerCase() === src.title.toLowerCase());
+    if (own >= 0) found.splice(own, 1);
+  }
 
   const seen = new Set<string>();
   const cards: Card[] = [];

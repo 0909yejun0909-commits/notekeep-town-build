@@ -186,16 +186,16 @@
   position: absolute;
   width: 22.5%;
   padding: 4px 6px;
-  overflow: hidden;
   font-family: ui-monospace, Menlo, monospace;
   font-size: 14px;
   text-align: center;
-  text-overflow: ellipsis;
-  white-space: nowrap;
   color: #0c1410;
   background: #ffe066;
   border: 2px solid #3f2832;
   border-radius: 3px;
+  /* All of it: it has to be typed out. */
+  overflow-wrap: anywhere;
+  line-height: 1.25;
 }
 
 .ground {
