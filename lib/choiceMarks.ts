@@ -37,8 +37,8 @@ export function answerLetter(text: string, bold = ''): string | null {
   return letter.toLowerCase();
 }
 
-// A loop the way a quick hand draws one: it leans, wobbles, goes round once and a bit (or nearly
-// twice), misses its own start and flicks away at the end. The same seed always draws the same loop.
+// A loop the way a quick hand draws one: it leans, wobbles, and stops just short of where it
+// started, a little farther out, so it never quite closes. The same seed always draws the same loop.
 export function ringPath(w: number, h: number, seed = 1): string {
   let s = (seed * 2654435761) >>> 0 || 1;
   const rnd = (lo: number, hi: number) => {
@@ -50,14 +50,14 @@ export function ringPath(w: number, h: number, seed = 1): string {
     return lo + (s / 4294967296) * (hi - lo);
   };
   for (let i = 0; i < 4; i++) rnd(0, 1);
-  const turns = rnd(0, 1) < 0.55 ? rnd(1.12, 1.3) : rnd(1.75, 2.05);
+  const turns = rnd(0.86, 0.97);
   const lean = rnd(-0.42, -0.08);
   const start = rnd(-1.5, -0.7);
   const [p2, p3] = [rnd(0, 6.28), rnd(0, 6.28)];
   const [a2, a3] = [rnd(0.05, 0.1), rnd(0.025, 0.055)];
   const [driftX, driftY] = [rnd(-0.07, 0.07), rnd(-0.06, 0.08)];
   const grow = rnd(0.1, 0.2);
-  const n = Math.round(turns * 9);
+  const n = Math.round(turns * 11);
   const pts = Array.from({ length: n + 1 }, (_, i) => {
     const t = i / n;
     const angle = start - t * turns * 2 * Math.PI;
@@ -208,8 +208,8 @@ export function watchChoices(root: HTMLElement): () => void {
     const letter = linesOf(right.letter)[0];
     if (!letter) return;
     const l = box(letter);
-    // Around the letter alone; its bracket is left outside.
-    const size = l.h * 0.86;
+    // Centred on the letter alone, with room around it.
+    const size = l.h * 1.1;
     const ring = { x: l.x + l.w / 2 - size / 2, y: (inkMiddle(right.letter, letter, k) - o.top) / k - size / 2 };
     Object.assign(mark.style, { left: `${ring.x}px`, top: `${ring.y}px`, width: `${size}px`, height: `${size}px` });
 
