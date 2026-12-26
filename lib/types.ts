@@ -70,7 +70,8 @@ export type VaultHandle = {
   // `regionId` (or the vault's first region folder) and returns the re-parsed world.
   createHouse?: (regionId: string, name: string) => Promise<{ world: WorldModel; houseId: string }>;
   // Like createHouse, then copies `files` (paths inside a folder the player picked) into it.
-  importHouse?: (regionId: string, name: string, files: { path: string; file: File }[]) => Promise<{ world: WorldModel; houseId: string }>;
+  // `missed` are the ones that couldn't be read or are too big.
+  importHouse?: (regionId: string, name: string, files: { path: string; file: File }[]) => Promise<{ world: WorldModel; houseId: string; missed?: string[] }>;
   // Optional: absent means houses can't be renamed. Moves the house's folder to `name` in the
   // same region and returns the re-parsed world and the house's new id. Only houses
   // canRenameHouse() allows: in a folder from the player's own computer, the ones made in town.

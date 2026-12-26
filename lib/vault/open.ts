@@ -662,27 +662,39 @@ async function openFolder(
     importHouse: async (regionId, houseName, picked) => {
       const houseId = await createHouse(regionId, houseName);
       const added = new Map<string, string>();
+      const missed: string[] = [];
       for (const { path: rel, file } of picked) {
         const segs = rel.split('/').filter(Boolean);
-        if (segs.length === 0 || segs.some((seg) => seg.startsWith('.')) || file.size > MAX_IMPORT_BYTES) continue;
+        if (segs.length === 0 || segs.some((seg) => seg.startsWith('.'))) continue;
+        if (file.size > MAX_IMPORT_BYTES) {
+          missed.push(rel);
+          continue;
+        }
         const folder = [houseId, ...segs.slice(0, -1)].join('/');
         const path = `${folder}/${segs[segs.length - 1]}`;
         if (files.has(path)) continue;
-        const handle = await (await dirAt(folder, true)).getFileHandle(segs[segs.length - 1], { create: true });
-        await writeFile(handle, file);
-        files.set(path, handle);
-        paths.push(path);
-        addFolder(folder);
-        if (isNotePath(path)) {
-          const head = await file.slice(0, HEAD_BYTES).text();
-          heads.set(path, head);
-          added.set(path, head);
+        // One that can't be read (kept online only, moved since) mustn't stop the rest. It's read first,
+        // so it doesn't leave an empty note behind.
+        try {
+          const data = new Blob([await file.arrayBuffer()]);
+          const handle = await (await dirAt(folder, true)).getFileHandle(segs[segs.length - 1], { create: true });
+          await writeFile(handle, data);
+          files.set(path, handle);
+          paths.push(path);
+          addFolder(folder);
+          if (isNotePath(path)) {
+            const head = await data.slice(0, HEAD_BYTES).text();
+            heads.set(path, head);
+            added.set(path, head);
+          }
+        } catch {
+          missed.push(rel);
         }
       }
       resolve = makeLinkResolver(paths);
       // Bringing notes in isn't writing them: they count as already paid for.
       notesAdded(added);
-      return { world: await reparse(), houseId };
+      return { world: await reparse(), houseId, missed };
     },
     // Only houses made in town: renaming a folder of the player's own would change it in
     // Obsidian too.
@@ -822,18 +834,24 @@ export async function openDemoVault(): Promise<VaultHandle | null> {
     importHouse: async (regionId, houseName, picked) => {
       const houseId = createHouse(regionId, houseName);
       const added = new Map<string, string>();
+      const missed: string[] = [];
       for (const { path: rel, file } of picked) {
         const segs = rel.split('/').filter(Boolean);
         const path = [houseId, ...segs].join('/');
         if (!isNotePath(path) || files[path] !== undefined || segs.some((seg) => seg.startsWith('.'))) continue;
-        files[path] = await file.text();
+        const text = await file.text().catch(() => null);
+        if (text === null) {
+          missed.push(rel);
+          continue;
+        }
+        files[path] = text;
         paths.push(path);
         addFolder(path.slice(0, path.lastIndexOf('/')));
         added.set(path, files[path]);
       }
       resolve = makeLinkResolver(paths);
       notesAdded(added);
-      return { world: await reparse(), houseId };
+      return { world: await reparse(), houseId, missed };
     },
     canRenameHouse: (houseId) => houseId.split('/').length === 2 && folders.includes(houseId),
     renameHouse: async (houseId, houseName) => {

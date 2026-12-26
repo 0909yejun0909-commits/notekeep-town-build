@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import type { WorldModel } from '@/lib/types';
 import { bus } from '@/game/bus';
 import Coin from './Coin';
 import styles from './TownEditor.module.css';
@@ -111,7 +112,7 @@ export default function TownEditor() {
 
   useEffect(() => {
     if (!note) return;
-    const t = setTimeout(() => setNote(null), 3500);
+    const t = setTimeout(() => setNote(null), Math.max(3500, note.length * 80));
     return () => clearTimeout(t);
   }, [note]);
 
@@ -123,7 +124,7 @@ export default function TownEditor() {
       if (!p || !vault?.createHouse) return;
       setAdding(true);
       try {
-        const { world, houseId } = p.files && vault.importHouse
+        const { world, houseId, missed = [] }: { world: WorldModel; houseId: string; missed?: string[] } = p.files && vault.importHouse
           ? await vault.importHouse(regionId, p.name, p.files.map((f) => ({ path: f.webkitRelativePath.split('/').slice(1).join('/'), file: f })))
           : await vault.createHouse(regionId, p.name);
         bus.emit('pin-houses', { houseId, gx, gy });
@@ -131,7 +132,9 @@ export default function TownEditor() {
         setHouseName('');
         setVault({ ...vault, world });
         replaceWorld(world);
-        done();
+        if (missed.length === 0) return done();
+        const some = missed.slice(0, 3).map((m) => m.split('/').pop()).join(', ');
+        setNote(`"${p.name}" is built, but ${missed.length} ${missed.length === 1 ? 'file' : 'files'} couldn't be read: ${some}${missed.length > 3 ? '...' : ''}. If they're online only, download them first.`);
       } catch (err) {
         setNote(err instanceof Error ? err.message : "Couldn't build that house.");
         cancelPlacing();
