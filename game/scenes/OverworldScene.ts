@@ -17,6 +17,7 @@ import {
   DEFAULT_MATERIAL, DEFAULT_WALL_COLOR, HOUSE_DOOR, HOUSE_FOOTPRINT, HOUSE_VARIANTS, ROOF_COLORS, STARTER_HOUSE_VARIANT, houseTextureKey,
 } from '@/lib/houseCatalog';
 import { arrangeHouses, decorateTown, ownedRing, regionCells } from '@/game/decorate';
+import { onOtherTab } from '@/lib/otherTabs';
 import { houseFits, spotForShape, treesInTheWay } from '@/game/housePlacement';
 import { key, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
 import { buildGround, GID_WATER, retileRoads, type Ground as GroundTiles } from '@/game/ground';
@@ -487,6 +488,18 @@ export default class OverworldScene extends Phaser.Scene {
     bus.on('commit-exterior-variant', this.onCommitExterior);
     bus.on('close-exterior-editor', this.onCloseExteriorEditor);
     bus.on('world-updated', this.onWorldUpdated);
+    // Built on in another tab: shown here too, unless something is being built here.
+    let soon: ReturnType<typeof setTimeout> | undefined;
+    const offTabs = onOtherTab((key) => {
+      const fp = this.fingerprint;
+      if (!fp || this.building || this.placing || !(key === `town:${fp}` || key.startsWith(`exterior:${fp}:`))) return;
+      clearTimeout(soon);
+      soon = setTimeout(() => this.onWorldUpdated({ exteriorChanged: true }), 100);
+    });
+    this.events.once('shutdown', () => {
+      clearTimeout(soon);
+      offTabs();
+    });
     bus.on('teleport-out', this.onTeleportOut);
     bus.on('teleport-in', this.onTeleportIn);
     bus.on('open-town-editor', this.onOpenTownEditor);

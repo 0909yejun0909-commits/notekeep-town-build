@@ -1,3 +1,4 @@
+import { onOtherTab } from './otherTabs';
 import { ACHIEVEMENTS } from './achievements';
 import {
   bump, bumpDistinct, bumpMax, emptyState, parseState, waiting,
@@ -59,6 +60,15 @@ function flush() {
     // Storage full or unavailable (private browsing) — progress just won't persist.
   }
 }
+
+// Won or collected in another tab: it can't be collected a second time here.
+onOtherTab((key) => {
+  if (!session?.key || session.key !== key) return;
+  if (saveTimer) clearTimeout(saveTimer);
+  saveTimer = null;
+  session.state = load(key);
+  publish(view.toasts);
+});
 
 function saveSoon() {
   if (saveTimer || !session?.key) return;

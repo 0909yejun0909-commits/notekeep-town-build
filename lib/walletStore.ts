@@ -7,6 +7,7 @@ import {
   settleStudy, unlockPrice, withStreak, wordCount, type Inventory, type WalletData,
 } from './wallet';
 import { DEFAULT_APPEARANCE } from './characterCatalog';
+import { onOtherTab } from './otherTabs';
 import { movedPath } from './vault/paths';
 
 export type Notice = { id: number; amount: number; text: string };
@@ -77,6 +78,14 @@ function load(key: string): WalletData | null {
     return null;
   }
 }
+
+// Coins earned or spent on this wallet in another tab.
+onOtherTab((key) => {
+  const data = session?.key === key ? load(key) : null;
+  if (!session || !data) return;
+  session.data = data;
+  publish();
+});
 
 function publish(notice?: Notice | null) {
   if (!session) {

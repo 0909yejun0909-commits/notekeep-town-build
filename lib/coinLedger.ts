@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { onOtherTab } from './otherTabs';
 
 // Every coin a player has ever been given, over all their towns, whatever became of it: spending
 // never takes it down. And the leaderboard made of it: them, and the players they've met by
@@ -38,6 +39,13 @@ function read(): Ledger {
   }
   return (ledger = out);
 }
+
+onOtherTab((key) => {
+  if (key !== LEDGER_KEY) return;
+  ledger = null;
+  version++;
+  listeners.forEach((l) => l());
+});
 
 function save(next: Ledger) {
   ledger = next;
