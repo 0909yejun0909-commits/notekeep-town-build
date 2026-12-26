@@ -80,6 +80,67 @@ Most "explain" points go to people who don't skip a step: **change → what it d
 > The point is for answering *this* question about *this* organism. A lovely paragraph on mitochondria in general doesn't say what happened to the yeast.
 
 Label (a), (b), (c). No introduction. If you write two answers and one is wrong, you can lose the point, so choose.
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-biology-equations-and-formulas-sheet.pdf). A simple calculator is allowed. The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Statistics
+
+| Formula | What it says |
+|---|---|
+| $\bar{x} = \frac{1}{n}\sum x_i$ | The mean |
+| $s = \sqrt{\frac{\sum(x_i - \bar{x})^2}{n - 1}}$ | How spread out the data is |
+| $SE_{\bar{x}} = \frac{s}{\sqrt{n}}$ | How sure we are of the *mean*. Error bars are usually $\pm2SE$. |
+| $\chi^2 = \sum\frac{(o - e)^2}{e}$ | Do the counts fit what we expected? |
+
+**The chi-square table.** Degrees of freedom are the number of *kinds* of outcome, minus 1.
+
+| $p$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| 0.05 | 3.84 | 5.99 | 7.81 | 9.49 | 11.07 | 12.59 | 14.07 | 15.51 |
+| 0.01 | 6.63 | 9.21 | 11.34 | 13.28 | 15.09 | 16.81 | 18.48 | 20.09 |
+
+> [!key] Reading it
+> $\chi^2$ **bigger** than the 0.05 number: **reject** the null hypothesis. The difference is too big for chance.
+
+## Genes and populations
+
+| Formula | What it says |
+|---|---|
+| $P(\text{A or B}) = P(A) + P(B)$ | If they can't both happen |
+| $P(\text{A and B}) = P(A) \times P(B)$ | If they don't affect each other. For crosses with two or more genes. |
+| $p + q = 1$ | The two versions of a gene |
+| $p^2 + 2pq + q^2 = 1$ | Hardy-Weinberg. **Start with $q^2$**, the ones who show the recessive trait. |
+
+## Growth and diversity
+
+| Formula | What it says |
+|---|---|
+| $\frac{dY}{dt}$ | Any rate: change divided by time, a *slope* |
+| $\frac{dN}{dt} = B - D$ | Births minus deaths |
+| $\frac{dN}{dt} = r_{max}N$ | Nothing in the way: a J curve |
+| $\frac{dN}{dt} = r_{max}N\left(\frac{K - N}{K}\right)$ | With a limit: an S curve, fastest at $\frac{K}{2}$ |
+| Diversity $= 1 - \sum\left(\frac{n}{N}\right)^2$ | Nearer 1 is more diverse |
+
+## Water, and size
+
+| Formula | What it says |
+|---|---|
+| $\Psi = \Psi_P + \Psi_S$ | Water moves toward **lower** $\Psi$ |
+| $\Psi_S = -iCRT$ | $i = 1$ for sugar, 2 for salt. $R = 0.0831$, $T$ in kelvins. |
+| Open container: $\Psi_P = 0$ | So $\Psi = \Psi_S$ |
+| Cube: $SA = 6s^2$, $V = s^3$ | Sphere: $4\pi r^2$ and $\frac{4}{3}\pi r^3$ |
+| Box: $SA = 2lh + 2lw + 2wh$, $V = lwh$ | Cylinder: $2\pi rh + 2\pi r^2$ and $\pi r^2h$ |
+
+## Not on the sheet, so learn it
+
+- Percent change: $\frac{\text{new} - \text{old}}{\text{old}} \times 100$
+- About **10%** of the energy reaches the next level
+- Expected ratios: 3:1, 1:1 and 9:3:3:1
+- Map distance: recombinants divided by all offspring, times 100
+- Magnification: size in the picture divided by real size
 === The Exam/Experiments and Graphs
 This skill is on *every* free response.
 

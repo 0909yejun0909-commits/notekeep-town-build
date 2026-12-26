@@ -75,6 +75,101 @@ Four questions, about 24 minutes each. In Physics C the calculus itself is rarel
 > It takes ten seconds. At $t = 0$ your answer must give $v_0$, and after a long time 0. If it doesn't, you've caught the mistake before the grader does.
 
 **Stuck on a part?** Write the law and the integral you *would* do. That's often half the points. Then use a letter for the answer and go on.
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-physics-c-mechanics-equations-sheet.pdf). The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Motion and forces
+
+| Formula | What it says |
+|---|---|
+| $v_x = v_{x0} + a_xt$ | Speed after a time. Only for constant $a$. |
+| $x = x_0 + v_{x0}t + \frac{1}{2}a_xt^2$ | Place after a time. Only for constant $a$. |
+| $v_x^2 = v_{x0}^2 + 2a_x(x - x_0)$ | When nobody mentions time |
+| $\Delta x = \int v_x\,dt$, $\Delta v_x = \int a_x\,dt$ | When $a$ *isn't* constant |
+| $\vec{x}_{cm} = \frac{\sum m_i\vec{x}_i}{\sum m_i}$, $\vec{r}_{cm} = \frac{\int\vec{r}\,dm}{\int dm}$ | Pieces, and solid shapes |
+
+## Motion and forces, continued
+
+| Formula | What it says |
+|---|---|
+| $\lambda = \frac{d}{d\ell}m(\ell)$ | So $dm = \lambda\,d\ell$ |
+| $\vec{a}_{sys} = \frac{\sum\vec{F}}{m_{sys}}$ | The second law |
+| $|\vec{F}_g| = G\frac{m_1m_2}{r^2}$, $|\vec{F}_f| \le |\mu\vec{F}_N|$ | Gravity and friction |
+| $\vec{F}_s = -k\Delta\vec{x}$, $a_c = \frac{v^2}{r} = r\omega^2$ | Springs and circles |
+
+## Energy and momentum
+
+| Formula | What it says |
+|---|---|
+| $K = \frac{1}{2}mv^2$, $W = \int_a^b\vec{F}\cdot d\vec{r}$ | Work, when the force changes on the way |
+| $\Delta K = \sum W_i$ | Work and energy |
+| $\Delta U = -\int_a^b\vec{F}_{cf}\cdot d\vec{r}$, $F_x = -\frac{dU}{dx}$ | From force to $U$, and back |
+| $U_s = \frac{1}{2}k(\Delta x)^2$, $U_G = -\frac{Gm_1m_2}{r}$, $\Delta U_g = mg\Delta y$ | Spring, space, near the ground |
+| $P_{avg} = \frac{\Delta E}{\Delta t}$, $P_{inst} = \frac{dW}{dt}$ | Power |
+| $\vec{F}_{net} = \frac{d\vec{p}}{dt}$, $\vec{J} = \int\vec{F}_{net}\,dt = \Delta\vec{p}$ | Momentum and impulse |
+| $\vec{v}_{cm} = \frac{\sum\vec{p}_i}{\sum m_i}$ | Can't change from inside |
+
+## Turning and swinging
+
+| Formula | What it says |
+|---|---|
+| $\omega = \frac{d\theta}{dt}$, $\alpha = \frac{d\omega}{dt}$ | The ladder, for angles |
+| $\omega = \omega_0 + \alpha t$ | The same three again, for turning |
+| $\theta = \theta_0 + \omega_0t + \frac{1}{2}\alpha t^2$ | Angle after a time |
+| $\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0)$ | When nobody mentions time |
+| $v = r\omega$, $a_T = r\alpha$, $\Delta x_{cm} = r\Delta\theta$ | From turning to moving. The last one only when it rolls *without slipping*. |
+| $\vec{\tau} = \vec{r} \times \vec{F}$, $\alpha_{sys} = \frac{\sum\tau}{I_{sys}}$ | Torque and what it does |
+
+## Turning and swinging, continued
+
+| Formula | What it says |
+|---|---|
+| $I = \sum m_ir_i^2 = \int r^2\,dm$, $I' = I_{cm} + Md^2$ | Inertia, and the parallel axis |
+| $K_{rot} = \frac{1}{2}I\omega^2$, $W = \int\tau\,d\theta$ | Energy |
+| $\vec{L} = \vec{r} \times \vec{p} = I\vec{\omega}$, $\Delta L = \int\tau\,dt$ | Angular momentum |
+| $T = \frac{2\pi}{\omega} = \frac{1}{f}$ | Period |
+| $T_s = 2\pi\sqrt{\frac{m}{k}}$, $T_p = 2\pi\sqrt{\frac{\ell}{g}}$, $T_{phys} = 2\pi\sqrt{\frac{I}{mgd}}$ | Spring, simple and physical pendulum |
+| $x = x_{max}\cos(\omega t + \phi)$ | The motion itself |
+
+## Math on the sheet
+
+| Formula | What it says |
+|---|---|
+| $\vec{A}\cdot\vec{B} = AB\cos\theta$, $|\vec{A} \times \vec{B}| = AB\sin\theta$ | Dot for work and flux, cross for torque and magnetism |
+| $\frac{df}{dx} = \frac{df}{du}\frac{du}{dx}$ | Chain rule |
+| $\frac{d}{dx}x^n = nx^{n-1}$, $\frac{d}{dx}e^{ax} = ae^{ax}$, $\frac{d}{dx}\ln ax = \frac{1}{x}$ | Derivatives |
+| $\frac{d}{dx}\sin ax = a\cos ax$, $\frac{d}{dx}\cos ax = -a\sin ax$ | And these |
+| $\int x^n\,dx = \frac{x^{n+1}}{n+1}$, $\int e^{ax}\,dx = \frac{1}{a}e^{ax}$, $\int\frac{dx}{x + a} = \ln|x + a|$ | Integrals. The last one is behind every $e^{-t/\tau}$. |
+
+## Math on the sheet, continued
+
+| Formula | What it says |
+|---|---|
+| $\int\cos ax\,dx = \frac{1}{a}\sin ax$, $\int\sin ax\,dx = -\frac{1}{a}\cos ax$ | And these |
+| $\sin^2\theta + \cos^2\theta = 1$, $\sin2\theta = 2\sin\theta\cos\theta$ | Identities |
+| $A = \frac{1}{2}bh$, $A = \pi r^2$, $C = 2\pi r$, $s = r\theta$ | Triangle, circle, and the length of an arc |
+| $V = \pi r^2\ell$, $S = 2\pi r\ell + 2\pi r^2$ | Cylinder |
+| $V = \frac{4}{3}\pi r^3$, $S = 4\pi r^2$ | Sphere |
+
+## Angles you can use without a calculator
+
+| | $30^\circ$ | $37^\circ$ | $45^\circ$ | $53^\circ$ | $60^\circ$ |
+|---|---|---|---|---|---|
+| $\sin$ | $\frac{1}{2}$ | $\frac{3}{5}$ | $\frac{\sqrt{2}}{2}$ | $\frac{4}{5}$ | $\frac{\sqrt{3}}{2}$ |
+| $\cos$ | $\frac{\sqrt{3}}{2}$ | $\frac{4}{5}$ | $\frac{\sqrt{2}}{2}$ | $\frac{3}{5}$ | $\frac{1}{2}$ |
+| $\tan$ | $\frac{\sqrt{3}}{3}$ | $\frac{3}{4}$ | 1 | $\frac{4}{3}$ | $\sqrt{3}$ |
+
+## Not on the sheet, so learn it
+
+- $a = v\frac{dv}{dx}$, for a force that depends on place
+- Drag: $mg - bv = m\frac{dv}{dt}$, so $v = v_T\left(1 - e^{-bt/m}\right)$
+- Inertia: disk $\frac{1}{2}MR^2$, ball $\frac{2}{5}MR^2$, hoop $MR^2$, rod $\frac{1}{12}ML^2$ (middle), $\frac{1}{3}ML^2$ (end). Usually given, but good to know.
+- Elastic, head on: they separate as fast as they came together
+- If $a = -(\text{something})x$, then $\omega^2 = $ something
+- Orbit: $v = \sqrt{\frac{GM}{r}}$, $E = -\frac{GMm}{2r}$, escape $\sqrt{\frac{2GM}{R}}$
 === The Exam/The Lab Question
 You'll plan an experiment and work with data. The trick is nearly always the same: **get a straight line**.
 

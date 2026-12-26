@@ -82,6 +82,84 @@ A direction without a reason earns half at most. Use three steps: *the flux poin
 - **Qualitative and quantitative:** words, then algebra, then point at the *part of the equation* that proves your words
 
 **Stuck?** Write the law with its integral, name the surface, and use a letter for the answer in the next part.
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-physics-c-electricity-and-magnetism-equations-sheet.pdf). (It repeats the whole Mechanics page too.) The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Fields and potential
+
+| Formula | What it says |
+|---|---|
+| $|\vec{F}_E| = \frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2}$, $\vec{E} = \frac{\vec{F}_E}{q}$ | Point charges |
+| $\vec{E} = \frac{1}{4\pi\varepsilon_0}\int\frac{dq}{r^2}\hat{r}$ | Rings, arcs, rods: slice it |
+| $\Phi_E = \int\vec{E}\cdot d\vec{A}$, $\oint\vec{E}\cdot d\vec{A} = \frac{q_{enc}}{\varepsilon_0}$ | Gauss: balls, long cylinders, big sheets |
+| $Q_{total} = \int\rho(r)\,dV$ | When the charge isn't even |
+| $U_E = \frac{1}{4\pi\varepsilon_0}\frac{q_1q_2}{r}$, $V = \frac{1}{4\pi\varepsilon_0}\int\frac{dq}{r}$ | No directions, so often easier |
+| $\Delta V = -\int_a^b\vec{E}\cdot d\vec{r}$, $E_x = -\frac{dV}{dx}$ | From $E$ to $V$, and back |
+| $\Delta U_E = q\Delta V$ | Energy of a moved charge |
+
+## Capacitors and circuits
+
+| Formula | What it says |
+|---|---|
+| $C = \frac{Q}{\Delta V}$, $C = \frac{\kappa\varepsilon_0A}{d}$, $\kappa = \frac{\varepsilon}{\varepsilon_0}$ | Any capacitor, and flat plates |
+| $U_C = \frac{1}{2}Q\Delta V$ | Also $\frac{Q^2}{2C}$ and $\frac{1}{2}C(\Delta V)^2$ |
+| $I = \frac{dq}{dt} = \int\vec{J}\cdot d\vec{A}$, $\vec{E} = \rho\vec{J}$ | Current, and what drives it |
+| $R = \frac{\rho\ell}{A}$, $I = \frac{\Delta V}{R}$, $P = I\Delta V$ | Resistors |
+| $R_s = \sum R_i$, $\frac{1}{R_p} = \sum\frac{1}{R_i}$ | In a row, side by side |
+| $\frac{1}{C_s} = \sum\frac{1}{C_i}$, $C_p = \sum C_i$ | The other way round |
+| $\tau = R_{eq}C_{eq}$ | $R_{eq}$ as seen *from the capacitor* |
+
+## Magnetism and induction
+
+| Formula | What it says |
+|---|---|
+| $\oint\vec{B}\cdot d\vec{A} = 0$ | Field lines never end: no single poles |
+| $\vec{F}_B = q(\vec{v} \times \vec{B})$, $\vec{F}_B = \int I(d\vec{\ell} \times \vec{B})$ | On a charge, on a wire |
+| $d\vec{B} = \frac{\mu_0}{4\pi}\frac{I(d\vec{\ell} \times \hat{r})}{r^2}$ | Biot-Savart: arcs and short pieces |
+| $\oint\vec{B}\cdot d\vec{\ell} = \mu_0I_{enc}$ | Ampere: long wires, thick wires, coils |
+| $B_{sol} = \mu_0nI$ | $n$ is turns on each **meter** |
+
+## Magnetism and induction, continued
+
+| Formula | What it says |
+|---|---|
+| $\Phi_B = \int\vec{B}\cdot d\vec{A}$ | Slice the loop if $B$ changes across it |
+| $\mathcal{E} = \oint\vec{E}\cdot d\vec{\ell} = -\frac{d\Phi_B}{dt}$, $|\mathcal{E}_{sol}| = N\left|\frac{d\Phi_B}{dt}\right|$ | Faraday. The minus is Lenz. |
+| $L_{sol} = \frac{\mu_{core}N^2A}{\ell}$, $U_L = \frac{1}{2}LI^2$ | A coil, and its energy |
+| $\mathcal{E} = -L\frac{dI}{dt}$, $\tau = \frac{L}{R_{eq}}$ | It fights *changes* of current |
+| $\omega_{LC} = \frac{1}{\sqrt{LC}}$ | Charge swinging back and forth |
+
+## Math on the sheet
+
+| Formula | What it says |
+|---|---|
+| $\vec{A}\cdot\vec{B} = AB\cos\theta$, $|\vec{A} \times \vec{B}| = AB\sin\theta$ | Dot for work and flux, cross for torque and magnetism |
+| $\frac{df}{dx} = \frac{df}{du}\frac{du}{dx}$ | Chain rule |
+| $\frac{d}{dx}x^n = nx^{n-1}$, $\frac{d}{dx}e^{ax} = ae^{ax}$, $\frac{d}{dx}\ln ax = \frac{1}{x}$ | Derivatives |
+| $\frac{d}{dx}\sin ax = a\cos ax$, $\frac{d}{dx}\cos ax = -a\sin ax$ | And these |
+| $\int x^n\,dx = \frac{x^{n+1}}{n+1}$, $\int e^{ax}\,dx = \frac{1}{a}e^{ax}$, $\int\frac{dx}{x + a} = \ln|x + a|$ | Integrals. The last one is behind every $e^{-t/\tau}$. |
+
+## Math on the sheet, continued
+
+| Formula | What it says |
+|---|---|
+| $\int\cos ax\,dx = \frac{1}{a}\sin ax$, $\int\sin ax\,dx = -\frac{1}{a}\cos ax$ | And these |
+| $\sin^2\theta + \cos^2\theta = 1$, $\sin2\theta = 2\sin\theta\cos\theta$ | Identities |
+| $A = \frac{1}{2}bh$, $A = \pi r^2$, $C = 2\pi r$, $s = r\theta$ | Triangle, circle, and the length of an arc |
+| $V = \pi r^2\ell$, $S = 2\pi r\ell + 2\pi r^2$ | Cylinder |
+| $V = \frac{4}{3}\pi r^3$, $S = 4\pi r^2$ | Sphere |
+
+## Not on the sheet, so learn it
+
+- Results you may have to *derive*: wire $\frac{\lambda}{2\pi\varepsilon_0r}$, sheet $\frac{\sigma}{2\varepsilon_0}$, inside an even ball $\frac{kQr}{R^3}$
+- Long wire $B = \frac{\mu_0I}{2\pi r}$, center of a loop $\frac{\mu_0I}{2R}$
+- Charging: $1 - e^{-t/\tau}$. Dying away: $e^{-t/\tau}$.
+- Moving bar: $\mathcal{E} = B\ell v$. Circling charge: $r = \frac{mv}{qB}$.
+- Energy in each cubic meter: $\frac{1}{2}\varepsilon_0E^2$ and $\frac{B^2}{2\mu_0}$
+- Inside a conductor at rest, $E = 0$
 === The Exam/The Lab Question
 The trick is nearly always the same: **get a straight line**, then say what its slope means.
 

@@ -83,6 +83,98 @@ What, with which tool, what's kept the same, several values. Then make a straigh
 3. **Compared with what?** "Brighter" than *before*, or than *bulb B*? Say it.
 
 **Time:** about 24 minutes each. If you can't do (a), make up a value, say so, and use it in (b).
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-physics-2-equations-sheet.pdf). (It repeats the whole Physics 1 page too.) The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Heat and gases
+
+| Formula | What it says |
+|---|---|
+| $P = \frac{F_{\perp}}{A}$ | Pressure on a wall or piston |
+| $K_{avg} = \frac{3}{2}k_BT = \frac{1}{2}mv_{rms}^2$ | Temperature *is* the average energy of a molecule |
+| $PV = nRT = Nk_BT$ | $n$ moles or $N$ molecules, $T$ in kelvins |
+| $U = \frac{3}{2}nRT$ | Internal energy depends **only** on $T$ |
+| $W = -P\Delta V$ | Work done **on** the gas, at constant pressure |
+| $\Delta U = Q + W$ | The first law. Expanding: $W$ is negative. |
+| $Q = mc\Delta T$ | Warming something up |
+| $\frac{Q}{\Delta t} = \frac{kA\Delta T}{L}$ | Heat through a wall |
+
+## Charges and fields
+
+| Formula | What it says |
+|---|---|
+| $|\vec{F}_E| = \frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2} = k\frac{|q_1q_2|}{r^2}$ | Size only. Find the direction with a sketch. |
+| $\vec{E} = \frac{\vec{F}_E}{q}$, $|\vec{E}| = k\frac{|q|}{r^2}$ | Force for each coulomb, and the field of a point |
+| $U_E = k\frac{q_1q_2}{r}$, $V = k\sum\frac{q_i}{r_i}$ | **Keep the signs**, no directions |
+| $\Delta U_E = q\Delta V$ | For anything sped up by a voltage |
+| $|\vec{E}| = \left|\frac{\Delta V}{\Delta r}\right|$ | Closer lines, stronger field |
+
+## Circuits
+
+| Formula | What it says |
+|---|---|
+| $C = \frac{Q}{\Delta V}$, $C = \kappa\varepsilon_0\frac{A}{d}$ | What it holds, and how it's built |
+| $E_C = \frac{Q}{\kappa\varepsilon_0A}$, $U_C = \frac{1}{2}Q\Delta V$ | Field and energy inside |
+| $I = \frac{\Delta q}{\Delta t}$, $R = \frac{\rho\ell}{A}$ | Long and thin means more resistance |
+| $I = \frac{\Delta V}{R}$, $P = I\Delta V$ | Ohm, and power |
+| $R_s = \sum R_i$, $\frac{1}{R_p} = \sum\frac{1}{R_i}$ | Resistors |
+| $\frac{1}{C_s} = \sum\frac{1}{C_i}$, $C_p = \sum C_i$ | Capacitors: the other way round |
+| $\tau = R_{eq}C_{eq}$ | After one $\tau$, 63% of the way |
+
+## Magnetism
+
+| Formula | What it says |
+|---|---|
+| $F_B = qvB\sin\theta$, $F_B = I\ell B\sin\theta$ | On a charge, and on a wire. Zero along the field. |
+| $B = \frac{\mu_0I}{2\pi r}$ | Around a long wire |
+| $\Phi_B = BA\cos\theta$ | $\theta$ is from the *normal* of the loop |
+| $|\mathcal{E}| = \left|\frac{\Delta\Phi_B}{\Delta t}\right|$, $\mathcal{E} = B\ell v$ | A changing flux, and a moving bar |
+
+## Waves and light
+
+| Formula | What it says |
+|---|---|
+| $\lambda = \frac{v}{f}$, $n = \frac{c}{v}$ | $f$ never changes at a border |
+| $n_1\sin\theta_1 = n_2\sin\theta_2$ | Angles from the normal |
+| $\frac{1}{s_i} + \frac{1}{s_o} = \frac{1}{f}$, $|M| = \left|\frac{h_i}{h_o}\right| = \left|\frac{s_i}{s_o}\right|$ | Lenses and mirrors |
+| $\Delta D = m\lambda$ | Extra path of whole waves: bright |
+| $d\left(\frac{y_{max}}{L}\right) \approx m\lambda$ | Two slits: **bright** places |
+
+## Waves and light, continued
+
+| Formula | What it says |
+|---|---|
+| $a\left(\frac{y_{min}}{L}\right) \approx m\lambda$ | One slit: **dark** places |
+| $v_{string} = \sqrt{\frac{F_T}{m/\ell}}$ | Tighter or lighter is faster |
+| $|f_{beat}| = |f_1 - f_2|$ | Beats |
+| $y = A\cos\left(2\pi\frac{x}{\lambda}\right)$ | A snapshot of a wave |
+
+## Modern physics
+
+| Formula | What it says |
+|---|---|
+| $E = hf$, $\lambda = \frac{h}{p}$ | A photon's energy, a particle's wave |
+| $K_{max} = hf - \phi$ | Photoelectric effect |
+| $\lambda_{max} = \frac{b}{T}$, $P = A\sigma T^4$ | Hotter: bluer, and *much* brighter |
+| $\Delta\lambda = \frac{h}{m_ec}(1 - \cos\theta)$ | A photon that bounced off an electron |
+| $E = mc^2$ | Mass that's missing |
+| $N = N_0e^{-\lambda t}$, $\lambda = \frac{\ln2}{t_{1/2}}$ | Decay |
+
+## Constants worth recognizing
+
+$hc = 1240$ eV·nm, $k = 9.0 \times 10^9$ N·m²/C², $e = 1.6 \times 10^{-19}$ C, $c = 3.0 \times 10^8$ m/s, $1$ u $= 931$ MeV/$c^2$. The rest are printed too.
+
+## Not on the sheet, so learn it
+
+- Radius of a circling charge: $r = \frac{mv}{qB}$
+- Signs for lenses and mirrors: $f > 0$ if it converges, $s_i < 0$ if virtual
+- Strings and open pipes: $\lambda = \frac{2L}{n}$. One closed end: $\lambda = \frac{4L}{n}$, $n$ odd.
+- Thin films: count the flips (a flip going into *higher* $n$)
+- The names: isothermal, adiabatic, isobaric, isochoric
+- What an empty and a full capacitor do in a circuit
 === The Exam/The Lab Question
 The trick is nearly always the same: **get a straight line**, then say what its slope means.
 

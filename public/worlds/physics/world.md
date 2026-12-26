@@ -79,6 +79,94 @@ First words, then algebra, then the link between them.
 "**Because** the net force is zero...", "**since** the system has no outside force...", "**therefore** the final speed is less". And name the system: *the two carts*, *the block and the Earth*.
 
 **Time:** about 24 minutes each. Read all four first, and do your best kind first. If (a) beats you, make up an answer, write "using $v = 5$ m/s", and go on. You can still earn the rest.
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-physics-1-equations-sheet.pdf). The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Motion and forces
+
+| Formula | What it says |
+|---|---|
+| $v_x = v_{x0} + a_xt$ | Speed after a time. Only for constant $a$. |
+| $x = x_0 + v_{x0}t + \frac{1}{2}a_xt^2$ | Place after a time. Only for constant $a$. |
+| $v_x^2 = v_{x0}^2 + 2a_x(x - x_0)$ | When nobody mentions time |
+| $\vec{x}_{cm} = \frac{\sum m_i\vec{x}_i}{\sum m_i}$ | The balance point |
+| $\vec{a}_{sys} = \frac{\sum\vec{F}}{m_{sys}}$ | Newton's second law. Start most force problems here. |
+
+## Motion and forces, continued
+
+| Formula | What it says |
+|---|---|
+| $|\vec{F}_g| = G\frac{m_1m_2}{r^2}$ | Gravity between two bodies, center to center |
+| $|\vec{F}_f| \le |\mu\vec{F}_N|$ | Friction. **Equal** only when sliding, or just about to. |
+| $\vec{F}_s = -k\Delta\vec{x}$ | A spring pulls back toward rest |
+| $a_c = \frac{v^2}{r}$ | Toward the center, for anything on a circle |
+
+## Energy and momentum
+
+| Formula | What it says |
+|---|---|
+| $K = \frac{1}{2}mv^2$ | Energy of motion |
+| $W = F_{\parallel}d = Fd\cos\theta$ | Only the part of the force *along* the motion counts |
+| $\Delta K = \sum W_i$ | Work changes the kinetic energy. For speeds when there's no time. |
+| $U_s = \frac{1}{2}k(\Delta x)^2$, $\Delta U_g = mg\Delta y$ | Spring, and gravity near the ground |
+| $U_G = -\frac{Gm_1m_2}{r}$ | Gravity in space. Zero far away, negative closer in. |
+| $P_{avg} = \frac{\Delta E}{\Delta t}$, $P_{inst} = Fv\cos\theta$ | Power over a while, and at one moment |
+| $\vec{p} = m\vec{v}$, $\vec{J} = \vec{F}_{avg}\Delta t = \Delta\vec{p}$ | Impulse changes momentum. For hits and pushes over time. |
+| $\vec{v}_{cm} = \frac{\sum\vec{p}_i}{\sum m_i}$ | It can't change without an outside force |
+
+## Turning
+
+| Formula | What it says |
+|---|---|
+| $\omega = \omega_0 + \alpha t$ | The same three again, for turning |
+| $\theta = \theta_0 + \omega_0t + \frac{1}{2}\alpha t^2$ | Angle after a time |
+| $\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0)$ | When nobody mentions time |
+| $v = r\omega$, $a_T = r\alpha$, $\Delta x_{cm} = r\Delta\theta$ | From turning to moving. The last one only when it rolls *without slipping*. |
+| $\tau = r_{\perp}F = rF\sin\theta$ | Torque: how far out, and how square on |
+
+## Turning, continued
+
+| Formula | What it says |
+|---|---|
+| $I = \sum m_ir_i^2$, $I' = I_{cm} + Md^2$ | Points added up, and the parallel axis |
+| $\alpha_{sys} = \frac{\sum\tau}{I_{sys}}$ | The second law, for turning |
+| $K = \frac{1}{2}I\omega^2$, $W = \tau\Delta\theta$ | Spinning energy, and the work of a torque |
+| $L = I\omega$, $L = rmv\sin\theta$ | Angular momentum: spinning, and passing by a point |
+| $\Delta L = \tau\Delta t$ | No outside torque: $L$ stays |
+
+## Swinging and fluids
+
+| Formula | What it says |
+|---|---|
+| $T = \frac{1}{f}$ | Period and frequency |
+| $T_s = 2\pi\sqrt{\frac{m}{k}}$, $T_p = 2\pi\sqrt{\frac{\ell}{g}}$ | No amplitude in either, and no mass in the second |
+| $x = A\cos(2\pi ft)$ or $A\sin(2\pi ft)$ | Cosine if it starts at the end, sine if it starts in the middle |
+| $\rho = \frac{m}{V}$, $P = \frac{F_{\perp}}{A}$ | Density and pressure |
+| $P = P_0 + \rho gh$, $P_{gauge} = \rho gh$ | With the air on top, and without |
+| $F_b = \rho Vg$ | $\rho$ of the **fluid**, $V$ of the part **under** it |
+| $A_1v_1 = A_2v_2$ | What flows in flows out |
+| $P_1 + \rho gy_1 + \frac{1}{2}\rho v_1^2 = P_2 + \rho gy_2 + \frac{1}{2}\rho v_2^2$ | Bernoulli: energy for each cubic meter |
+
+## Angles you can use without a calculator
+
+| | $30^\circ$ | $37^\circ$ | $45^\circ$ | $53^\circ$ | $60^\circ$ |
+|---|---|---|---|---|---|
+| $\sin$ | $\frac{1}{2}$ | $\frac{3}{5}$ | $\frac{\sqrt{2}}{2}$ | $\frac{4}{5}$ | $\frac{\sqrt{3}}{2}$ |
+| $\cos$ | $\frac{\sqrt{3}}{2}$ | $\frac{4}{5}$ | $\frac{\sqrt{2}}{2}$ | $\frac{3}{5}$ | $\frac{1}{2}$ |
+| $\tan$ | $\frac{\sqrt{3}}{3}$ | $\frac{3}{4}$ | 1 | $\frac{4}{3}$ | $\sqrt{3}$ |
+
+## Not on the sheet, so learn it
+
+- $F_c = \frac{mv^2}{r}$ is $\vec{a}_{sys}$ and $a_c$ put together
+- On a ramp: $mg\sin\theta$ along it, $mg\cos\theta$ into it
+- Area under $v$ against $t$, $F$ against $t$, $F$ against $x$: displacement, impulse, work
+- Which laws hold: momentum in *every* collision, kinetic energy only in elastic ones
+- Orbit: $v = \sqrt{\frac{GM}{r}}$. Hole in a tank: $v = \sqrt{2gh}$.
+- Inertia of a disk, ball or rod is **given** in the question when you need it
+- The sheet uses $g = 9.8$ m/s², and you may use 10
 === The Exam/The Lab Question
 ## Design an experiment
 

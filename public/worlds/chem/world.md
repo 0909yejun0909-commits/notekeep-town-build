@@ -79,6 +79,76 @@ For **ionic** solids: compare the *charges*, then the *sizes*. For **atoms**: *w
 ## Drawing particles
 
 Count them. If 4 molecules go in, 4 molecules' worth of atoms come out. Leftover reactant must be in the picture. Water turns its **O** toward a positive ion, and its **H** toward a negative one.
+=== The Exam/Formula Sheet
+Everything here is printed on the sheet you get in the exam, checked against the [official one](https://apcentral.collegeboard.org/media/pdf/ap-chemistry-equations-sheet.pdf). You also get a periodic table. The right column is ours: what each line *means*, and when to reach for it.
+
+> [!why] Why study a sheet you're given?
+> Because it has no labels saying which formula solves your problem. If you already know the sheet, you glance at it for a detail. If you don't, you lose ten minutes hunting. **Print it, and do every practice problem with it beside you.**
+
+## Atoms
+
+| Formula | What it says |
+|---|---|
+| $E = h\nu$ | Energy of one photon |
+| $c = \lambda\nu$ | Long waves, low frequency |
+| $F_{coulombic} \propto \frac{q_1q_2}{r^2}$ | The most useful line for *explaining*: more charge or closer means a stronger pull |
+
+## Gases and solutions
+
+| Formula | What it says |
+|---|---|
+| $PV = nRT$ | $T$ in kelvins. $R = 0.08206$ with atm and liters. |
+| $\frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2}$ | The same gas, before and after |
+| $P_A = P_{total} \times X_A$, $X_A = \frac{\text{moles A}}{\text{total moles}}$ | Each gas takes its share |
+| $P_{total} = P_A + P_B + \dots$ | Collected over water? Subtract the water's. |
+| $n = \frac{m}{\mathbf{M}}$, $D = \frac{m}{V}$ | Bold M is *molar mass* |
+| $KE = \frac{1}{2}mv^2$ | Same $T$, same average KE, so light molecules are faster |
+| $M = \frac{n_{solute}}{L_{solution}}$ | Plain M is *molarity* |
+| $A = \varepsilon bc$ | Double the concentration, double the absorbance |
+
+## Kinetics
+
+| Formula | What it says |
+|---|---|
+| $[A]_t - [A]_0 = -kt$ | Zero order: [A] is a straight line |
+| $\ln[A]_t - \ln[A]_0 = -kt$ | First order: ln[A] is |
+| $\frac{1}{[A]_t} - \frac{1}{[A]_0} = kt$ | Second order: 1/[A] is, going *up* |
+| $t_{1/2} = \frac{0.693}{k}$ | **First order only** |
+
+## Equilibrium, acids and bases
+
+| Formula | What it says |
+|---|---|
+| $K_c = \frac{[C]^c[D]^d}{[A]^a[B]^b}$ | Products over reactants. No solids, no pure liquids. |
+| $K_p = \frac{(P_C)^c(P_D)^d}{(P_A)^a(P_B)^b}$ | The same with pressures |
+| $K_w = [\text{H}_3\text{O}^+][\text{OH}^-] = 1.0 \times 10^{-14}$ | At 25 °C |
+| $\text{pH} = -\log[\text{H}_3\text{O}^+]$, $\text{pOH} = -\log[\text{OH}^-]$, $14 = \text{pH} + \text{pOH}$ | One step of pH is ten times |
+| $K_a = \frac{[\text{H}_3\text{O}^+][\text{A}^-]}{[\text{HA}]}$, $K_b = \frac{[\text{OH}^-][\text{HB}^+]}{[B]}$ | Weak acids and bases |
+| $K_w = K_a \times K_b$, $\text{p}K_a = -\log K_a$ | For an acid and *its own* partner |
+| $\text{pH} = \text{p}K_a + \log\frac{[\text{A}^-]}{[\text{HA}]}$ | Buffers. Equal amounts: $\text{pH} = \text{p}K_a$. |
+
+## Heat and electricity
+
+| Formula | What it says |
+|---|---|
+| $q = mc\Delta T$ | Watch the sign: the water gains what the reaction loses |
+| $\Delta H^\circ = \sum\Delta H_f^\circ(\text{products}) - \sum\Delta H_f^\circ(\text{reactants})$ | The same pattern for $\Delta S^\circ$ and $\Delta G^\circ$ |
+| $\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ$ | Turn J into kJ first! |
+| $\Delta G^\circ = -RT\ln K$ | $R = 8.314$ here. $K > 1$ means $\Delta G^\circ < 0$. |
+| $\Delta G^\circ = -nFE^\circ$ | Positive volts, runs by itself |
+| $I = \frac{q}{t}$ | Then $F = 96{,}485$ coulombs for each mole of electrons |
+| $E_{cell} = E^\circ_{cell} - \frac{RT}{nF}\ln Q$ | More product, less voltage |
+
+## Not on the sheet, so learn it
+
+- **Bond energies:** $\Delta H$ = broken minus formed. (Formation values are products minus reactants, the *other* way.)
+- $E^\circ_{cell} = E^\circ_{cathode} - E^\circ_{anode}$
+- Diluting: $M_1V_1 = M_2V_2$
+- Rate $= k[A]^m[B]^n$, and the units of $k$
+- $q = n\Delta H$ for melting and boiling, where the temperature stands still
+- Solubility rules: salts of Na⁺, K⁺, NH₄⁺ and NO₃⁻ dissolve
+- Strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄
+- The ions with more than one atom, with their charges
 === The Exam/What Loses Points
 Straight from the College Board's report on the 2025 exam.
 

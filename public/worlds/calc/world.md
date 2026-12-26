@@ -116,6 +116,9 @@ From the College Board's own report on the 2025 exam, by the person in charge of
 - Part (c) usually doesn't need (b)'s answer. If you're stuck, go on. If it does, make up a sensible answer to (b) and use it.
 - Cross out neatly, don't erase. Crossed-out work isn't graded, so don't cross it out unless you've replaced it.
 === The Exam/Formulas on One Page
+> [!mistake] There's no formula sheet in AP Calculus
+> Unlike physics or chemistry, the exam gives you **nothing**. Everything on this page has to be in your head. Start in January, five a day.
+
 Cover the right side and say it aloud. These also work as flashcards.
 
 - **Definition of the derivative:** $\lim_{h\to0} \frac{f(x + h) - f(x)}{h}$
