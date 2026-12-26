@@ -110,3 +110,25 @@ test('a frame over the relay limit is refused locally instead of killing the soc
   guest.close();
   await relay.close();
 });
+
+test('after the relay restarts, the host opens its room again and the guest finds it', { timeout: 20000 }, async () => {
+  const relay = await createRelay({ port: 0 });
+  const url = `ws://127.0.0.1:${relay.port}`;
+  const key = await generateRoomKey();
+  const host = await Room.create(url, key, 'HHHHHHHHHHHHHHHHHHHHHH');
+  const guest = await Room.join(url, host.roomId, key);
+  await guest.send('host', { t: 'chat', text: 'before' });
+  const back = Promise.all([host, guest].map((r) => nextEvent(r, (e) => e.kind === 'reconnected')));
+  const left = nextEvent(host, (e) => e.kind === 'peer-left');
+  await relay.close();
+  const again = await createRelay({ port: relay.port });
+  await back;
+  await left;
+  assert.equal(guest.hostId, host.selfId);
+  const heard = nextEvent(host, (e) => e.kind === 'message');
+  await guest.send('host', { t: 'chat', text: 'after' });
+  assert.deepEqual(await heard, { kind: 'message', from: guest.selfId, msg: { t: 'chat', text: 'after' } });
+  host.close();
+  guest.close();
+  await again.close();
+});

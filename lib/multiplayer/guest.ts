@@ -307,7 +307,9 @@ async function enter(
 
   // Listen before anything is sent: the host's presence arrives right after we join.
   const offRoom = room.on((e) => {
+    if (e.kind === 'dropped' && joined) bus.emit('visit-notice', { text: 'The connection dropped. Getting it back...' });
     if (e.kind === 'reconnected') hello();
+    if (e.kind === 'reconnected' && joined) bus.emit('visit-notice', { text: 'Connected again.' });
     if (e.kind === 'closed' && !joined) failed(e.reason);
     if (e.kind === 'undecryptable' && e.from === room.hostId && !joined) failed('broken-link');
     if (e.kind !== 'message' || e.from !== room.hostId) return;

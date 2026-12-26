@@ -1,8 +1,8 @@
 import { openMessage, sealMessage } from './crypto.ts';
 import { parseAppMessage, type AppMessage } from './protocol.ts';
 
-// One encrypted connection to a relay room. Guests quietly retry a dropped
-// connection a few times; a host's room cannot outlive its socket, so hosts don't.
+// One encrypted connection to a relay room. A dropped connection is retried a few times. A host's room
+// doesn't outlive its socket, so the host opens it again under the same id, and guests wait for that.
 
 export type EndReason =
   | 'host-left'
@@ -27,13 +27,14 @@ export type RoomEvent =
   | { kind: 'peer-left'; peerId: string }
   | { kind: 'message'; from: string; msg: AppMessage }
   | { kind: 'undecryptable'; from: string }
+  | { kind: 'dropped' }
   | { kind: 'reconnected'; selfId: string }
   | { kind: 'closed'; reason: EndReason };
 
 type Welcome = { peerId: string; roomId: string; hostId: string };
 
 const MAX_FRAME = 8 * 1024 * 1024 - 1024;
-const RECONNECT_DELAYS = [1000, 2000, 4000];
+const RECONNECT_DELAYS = [1000, 1000, 1500, 2000, 2000, 2500, 3000, 3000];
 
 function reasonFor(code: number): EndReason {
   if (code === 4001) return 'host-left';
@@ -99,7 +100,7 @@ function connect(relayUrl: string, room: string, id?: string): Promise<{ ws: Web
 export class Room {
   selfId: string;
   readonly roomId: string;
-  readonly hostId: string;
+  hostId: string;
   readonly isHost: boolean;
   private relayUrl: string;
   private key: CryptoKey;
@@ -108,6 +109,7 @@ export class Room {
   private outbox: Promise<unknown> = Promise.resolve();
   private inbox: Promise<unknown> = Promise.resolve();
   private closing = false;
+  private peers = new Set<string>();
 
   // `roomId` asks the relay for that id (a world code's, lib/multiplayer/worldCode.ts), so
   // visitors who know the code find the room; without it the relay makes one up.
@@ -150,6 +152,7 @@ export class Room {
 
   close() {
     this.closing = true;
+    if (this.ws.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify({ leave: true }));
     this.ws.close(1000);
   }
 
@@ -170,6 +173,8 @@ export class Room {
       } catch {
         return;
       }
+      if (msg.type === 'peer-joined' && msg.peerId) this.peers.add(msg.peerId);
+      if (msg.type === 'peer-left' && msg.peerId) this.peers.delete(msg.peerId);
       if (msg.type === 'peer-joined' && msg.peerId) this.emit({ kind: 'peer-joined', peerId: msg.peerId });
       else if (msg.type === 'peer-left' && msg.peerId) this.emit({ kind: 'peer-left', peerId: msg.peerId });
       else if (msg.type === 'msg' && msg.from && typeof msg.data === 'string') {
@@ -195,22 +200,31 @@ export class Room {
   private async dropped(code: number) {
     if (this.closing) return;
     const reason = reasonFor(code);
-    if (!this.isHost && reason === 'connection-lost') {
+    if (reason === 'connection-lost') {
+      this.emit({ kind: 'dropped' });
+      let last: EndReason = reason;
       for (const delay of RECONNECT_DELAYS) {
         await new Promise((r) => setTimeout(r, delay));
         if (this.closing) return;
         try {
-          const { ws, welcome } = await connect(this.relayUrl, this.roomId);
+          const { ws, welcome } = this.isHost ? await connect(this.relayUrl, 'new', this.roomId) : await connect(this.relayUrl, this.roomId);
+          if (this.closing) return ws.close(1000);
           this.selfId = welcome.peerId;
+          this.hostId = welcome.hostId;
+          // Everyone who was here comes back, if they do, as someone new.
+          for (const peerId of this.peers) this.emit({ kind: 'peer-left', peerId });
+          this.peers.clear();
           this.attach(ws);
           this.emit({ kind: 'reconnected', selfId: this.selfId });
           return;
         } catch (err) {
-          const r = err instanceof RoomError ? err.reason : 'connection-lost';
-          if (r === 'room-not-found') return this.finish('host-left');
-          if (r !== 'connection-lost' && r !== 'relay-unreachable') return this.finish(r);
+          last = err instanceof RoomError ? err.reason : 'connection-lost';
+          // The host isn't back yet; or, for the host, the relay hasn't noticed it left.
+          const wait = last === 'connection-lost' || last === 'relay-unreachable' || last === (this.isHost ? 'room-taken' : 'room-not-found');
+          if (!wait) return this.finish(last);
         }
       }
+      if (last === 'room-not-found') return this.finish('host-left');
     }
     this.finish(reason);
   }

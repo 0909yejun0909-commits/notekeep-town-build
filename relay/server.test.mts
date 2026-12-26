@@ -200,3 +200,15 @@ test('junk is ignored and never stops the relay', T, async () => {
   host.ws.close();
   await relay.close();
 });
+
+test('guests can tell a host that left from one whose connection dropped', T, async () => {
+  const gone = await room({}, 1);
+  gone.host.ws.send(JSON.stringify({ leave: true }));
+  gone.host.ws.close(1000);
+  assert.equal(await gone.guests[0].closed, 4001);
+  await gone.relay.close();
+  const lost = await room({}, 1);
+  lost.host.ws.terminate();
+  assert.equal(await lost.guests[0].closed, 4010);
+  await lost.relay.close();
+});

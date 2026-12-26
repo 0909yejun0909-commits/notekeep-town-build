@@ -300,6 +300,8 @@ export async function openWorld(vault: VaultHandle, onWorld: (world: WorldModel)
   };
 
   const offRoom = room.on(async (e) => {
+    if (e.kind === 'dropped') bus.emit('visit-notice', { text: 'The connection dropped. Getting it back...' });
+    if (e.kind === 'reconnected') bus.emit('visit-notice', { text: 'Your world is open to visitors again.' });
     if (e.kind === 'peer-left') {
       const playerId = peers.get(e.peerId);
       peers.delete(e.peerId);

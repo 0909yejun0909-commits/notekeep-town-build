@@ -117,7 +117,10 @@ export async function toTitle(hosting: boolean, picker = false) {
   };
   if (state.phase !== 'idle') return;
   if (TEST_MODE || hosting || !showTown || !game?.registry?.get('world') || getSession().status === 'live') {
+    if (!(await saveOpenWork())) return;
     endTutorial();
+    // Visitors are told at once, instead of waiting for a host whose line seems to have dropped.
+    if (hosting) endSession(null);
     return reload();
   }
   if (!(await saveOpenWork())) return;

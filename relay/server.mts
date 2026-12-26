@@ -8,6 +8,7 @@ import { WebSocketServer, type RawData, type WebSocket } from 'ws';
 // forwarded unread (clients encrypt end to end), and a room dies with its host.
 
 export const CLOSE_ROOM_CLOSED = 4001;
+export const CLOSE_HOST_LOST = 4010;
 export const CLOSE_ROOM_FULL = 4003;
 export const CLOSE_ROOM_NOT_FOUND = 4004;
 export const CLOSE_TOO_MANY = 4029;
@@ -28,7 +29,7 @@ export type RelayOptions = {
   ipHeader?: string;
 };
 
-type Peer = { id: string; ws: WebSocket; alive: boolean; windowStart: number; sent: number };
+type Peer = { id: string; ws: WebSocket; alive: boolean; leaving?: boolean; windowStart: number; sent: number };
 type Room = { id: string; host: Peer; peers: Map<string, Peer> };
 
 function send(peer: Peer, msg: object) {
@@ -118,10 +119,15 @@ export async function createRelay(opts: RelayOptions = {}) {
         return;
       }
 
-      let msg: { to?: unknown; data?: unknown } | null;
+      let msg: { to?: unknown; data?: unknown; leave?: unknown } | null;
       try {
         msg = JSON.parse(raw.toString());
       } catch {
+        return;
+      }
+      // Said just before going: a page that's reloading can't always close its socket politely.
+      if (msg?.leave === true) {
+        peer.leaving = true;
         return;
       }
       if (typeof msg?.to !== 'string' || typeof msg.data !== 'string') return;
@@ -134,7 +140,7 @@ export async function createRelay(opts: RelayOptions = {}) {
       }
     });
 
-    ws.on('close', () => {
+    ws.on('close', (code: number) => {
       if (!room.peers.delete(peer.id)) return;
       if (room.host === peer) {
         rooms.delete(room.id);
@@ -142,7 +148,8 @@ export async function createRelay(opts: RelayOptions = {}) {
         room.peers.clear();
         for (const other of rest) {
           send(other, { type: 'room-closed' });
-          other.ws.close(CLOSE_ROOM_CLOSED);
+          // A host that closed the room said goodbye. One whose connection dropped may be right back.
+          other.ws.close(peer.leaving || code === 1000 || code === 1005 ? CLOSE_ROOM_CLOSED : CLOSE_HOST_LOST);
         }
       } else {
         for (const other of room.peers.values()) send(other, { type: 'peer-left', peerId: peer.id });
