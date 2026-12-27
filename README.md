@@ -53,6 +53,9 @@ and chats, and guests can open the host's notes. It needs one small relay server
 never sees note or chat contents — everything is end-to-end encrypted, and the key only
 exists in the invite link's `#fragment`, which browsers never send to any server.
 
+With someone else in the world, **Quiz battle** at the top of the screen challenges everyone there to
+the same timed questions, made from the town's notes.
+
 ```bash
 npm run relay                                          # ws://localhost:8787
 echo 'NEXT_PUBLIC_RELAY_URL=ws://localhost:8787' > .env.local

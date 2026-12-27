@@ -12,6 +12,8 @@ export type Card = {
   kind: 'pair' | 'cloze';
   front: string;
   back: string;
+  // A heading with the first sentence under it: something to read back, but seldom a term and its meaning.
+  loose?: boolean;
 };
 
 export type CardSource = { id: string; title: string; roomId: string };
@@ -102,7 +104,7 @@ function clozes(line: string): Array<[string, string]> {
 }
 
 export function extractCards(src: CardSource, md: string): Card[] {
-  const found: Array<['pair' | 'cloze', string, string]> = [];
+  const found: Array<['pair' | 'cloze', string, string, boolean?]> = [];
   math = [];
   const lines = body(md).map(setAside);
   let section: { heading: string; cards: number; para: string[]; paraDone: boolean } | null = null;
@@ -112,7 +114,7 @@ export function extractCards(src: CardSource, md: string): Card[] {
       const sentence = firstSentence(clean(section.para.join(' ')));
       // "Order of tests to try:" only introduces the list below it.
       const pair = sentence.endsWith(':') || sentence.length < 8 ? null : pairOf(section.heading, sentence);
-      if (pair) found.push(['pair', ...pair]);
+      if (pair) found.push(['pair', ...pair, true]);
     }
   };
   const add = (kind: 'pair' | 'cloze', pair: [string, string] | null) => {
@@ -169,11 +171,11 @@ export function extractCards(src: CardSource, md: string): Card[] {
 
   const seen = new Set<string>();
   const cards: Card[] = [];
-  for (const [kind, front, back] of found) {
+  for (const [kind, front, back, loose] of found) {
     const key = front.toLowerCase();
     if (seen.has(key)) continue;
     seen.add(key);
-    cards.push({ id: `${src.id}#${cards.length}`, noteId: src.id, noteTitle: src.title, roomId: src.roomId, kind, front, back });
+    cards.push({ id: `${src.id}#${cards.length}`, noteId: src.id, noteTitle: src.title, roomId: src.roomId, kind, front, back, ...(loose ? { loose } : {}) });
   }
   return cards;
 }

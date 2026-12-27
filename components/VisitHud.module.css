@@ -23,7 +23,14 @@
   font-weight: inherit;
 }
 .link {
-  padding-right: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 4px 0 0;
+  color: inherit;
+  background: none;
+  border: 0;
+  font: inherit;
   cursor: pointer;
 }
 .link:hover {

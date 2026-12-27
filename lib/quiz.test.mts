@@ -79,3 +79,12 @@ test('an answer made of symbols is only right as itself', () => {
   assert.equal(isRight(q, ' + '), true);
   assert.equal(isRight(q, '-'), false);
 });
+
+test('sentences from under headings sit a quiz out once there are enough real terms', () => {
+  const card = (i: number, loose?: boolean) => ({ id: `${i}`, noteId: 'n', noteTitle: 'n', roomId: 'r', kind: 'pair' as const, front: `f${i}`, back: `b${i}${loose ? 'loose' : ''}`, ...(loose ? { loose } : {}) });
+  const terms = Array.from({ length: 8 }, (_, i) => card(i));
+  const loose = Array.from({ length: 20 }, (_, i) => card(100 + i, true));
+  const shown = JSON.stringify(buildQuiz([...loose, ...terms], Math.random, 50).map((q) => (q.kind === 'choice' ? q.options : q.prompt)));
+  assert.ok(!shown.includes('loose'));
+  assert.equal(buildQuiz([...loose, ...terms.slice(0, 5)], Math.random, 50).length, 25);
+});

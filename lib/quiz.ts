@@ -28,7 +28,7 @@ function distractors(card: Card, pool: Card[], rng: () => number): string[] {
   const taken = new Set([card.back.toLowerCase()]);
   const out: string[] = [];
   const others = shuffle(pool.filter((c) => c.kind === 'pair' && c !== card), rng);
-  others.sort((a, b) => Number(b.roomId === card.roomId) - Number(a.roomId === card.roomId));
+  others.sort((a, b) => Number(!!a.loose) - Number(!!b.loose) || Number(b.roomId === card.roomId) - Number(a.roomId === card.roomId));
   for (const c of others) {
     const key = c.back.toLowerCase();
     if (taken.has(key)) continue;
@@ -39,8 +39,15 @@ function distractors(card: Card, pool: Card[], rng: () => number): string[] {
   return out;
 }
 
-export function buildQuiz(cards: Card[], rng: () => number = Math.random, n = QUIZ_LENGTH): Question[] {
-  return shuffle(cards, rng).slice(0, n).map((card): Question => {
+// With this many proper terms, the loose cards sit the quiz out: they give themselves away as choices.
+const ENOUGH_TERMS = 8;
+
+export function buildQuiz(all: Card[], rng: () => number = Math.random, n = QUIZ_LENGTH): Question[] {
+  const terms = all.filter((c) => !c.loose);
+  const cards = terms.length >= ENOUGH_TERMS ? terms : all;
+  // With fewer, the terms are asked about first.
+  const asked = shuffle(cards, rng).sort((a, b) => Number(!!a.loose) - Number(!!b.loose)).slice(0, n);
+  return shuffle(asked, rng).map((card): Question => {
     if (card.kind === 'cloze') return { card, kind: 'type', prompt: card.front, answer: plainMath(card.back) };
     const wrong = distractors(card, cards, rng);
     if (wrong.length < 3) return { card, kind: 'type', prompt: card.back, answer: plainMath(card.front) };

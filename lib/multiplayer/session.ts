@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from 'react';
 import type { Direction } from '@/game/gridMovement';
-import { MAX_CHAT, NO_PERMS, cleanName, type HostOp, type HostResult, type Perms, type Presence, type SceneId, type ShareMode } from './protocol.ts';
+import { MAX_CHAT, NO_PERMS, cleanName, type BattleMessage, type HostOp, type HostResult, type Perms, type Presence, type SceneId, type ShareMode } from './protocol.ts';
 import type { EndReason, Room, RoomEvent } from './room.ts';
 
 // The one store for a shared world: yours with visitors in it, or someone else's you're
@@ -150,6 +150,9 @@ function handleRoomEvent(e: RoomEvent) {
         upsertPresence(e.from, p);
       } else if (e.msg.t === 'chat') {
         addChat(e.from, presences.get(e.from)?.name ?? 'Someone', e.msg.text);
+      } else if (e.msg.t === 'battle') {
+        const { t: _t, ...m } = e.msg;
+        battleListeners.forEach((l) => l(e.from, m as BattleMessage));
       }
       break;
     case 'closed':
@@ -224,6 +227,16 @@ export function sendChat(text: string) {
   if (!clean || !room || state.status !== 'live' || !state.selfId) return;
   room.send('all', { t: 'chat', text: clean }).catch(() => {});
   addChat(state.selfId, state.name, clean);
+}
+
+// Quiz battles (lib/multiplayer/battle.ts).
+const battleListeners = new Set<(from: string, m: BattleMessage) => void>();
+export function onBattle(cb: (from: string, m: BattleMessage) => void): () => void {
+  battleListeners.add(cb);
+  return () => void battleListeners.delete(cb);
+}
+export function sendBattle(to: string, m: BattleMessage) {
+  if (room && state.status === 'live') room.send(to, { t: 'battle', ...m }).catch(() => {});
 }
 
 export function setSelfPresence(p: { scene: SceneId; gx: number; gy: number; facing: Direction }) {

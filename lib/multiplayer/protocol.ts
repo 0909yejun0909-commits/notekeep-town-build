@@ -64,7 +64,24 @@ export type HostResult = { ok: true; noteId?: string } | { ok: false; error: str
 // A player's place on another's leaderboard (lib/coinLedger.ts). Absent from an older game.
 export type Standing = { id: string; total: number };
 
+export type BattlePlayer = { id: string; name: string };
+export type BattleScore = BattlePlayer & { score: number; right: number; gain: number };
+// A quiz battle (lib/multiplayer/battle.ts). Whoever starts it is its quizmaster: they hold the answers, ask
+// each question, and keep the score. The others only ever say which choice they picked.
+export type BattleMessage =
+  | { k: 'invite'; id: string; title: string; count: number }
+  | { k: 'join'; id: string }
+  | { k: 'leave'; id: string }
+  | { k: 'lobby'; id: string; players: BattlePlayer[] }
+  | { k: 'ask'; id: string; n: number; of: number; seconds: number; prompt: string; options: string[] }
+  | { k: 'pick'; id: string; n: number; choice: number; ms: number }
+  | { k: 'picked'; id: string; n: number; who: string[] }
+  | { k: 'reveal'; id: string; n: number; answer: number; scores: BattleScore[] }
+  | { k: 'end'; id: string; scores: BattleScore[] }
+  | { k: 'cancel'; id: string };
+
 export type AppMessage =
+  | ({ t: 'battle' } & BattleMessage)
   // A visitor introduces itself to the host: who it is, and what's in its own purse.
   | { t: 'hello'; playerId: string; name: string; coins: number | null; board?: Standing }
   | ({ t: 'world' } & WorldPayload)
@@ -154,6 +171,57 @@ function parseOp(m: Record<string, any>): HostOp | null {
   }
 }
 
+const MAX_PLAYERS = 16;
+const whole = (v: unknown, max: number): v is number => Number.isInteger(v) && (v as number) >= 0 && (v as number) <= max;
+const short = (v: unknown, max: number): v is string => typeof v === 'string' && v.length <= max;
+
+function parsePlayers(v: unknown): BattlePlayer[] | null {
+  if (!Array.isArray(v) || v.length > MAX_PLAYERS || !v.every((p) => p && short(p.id, 40) && typeof p.name === 'string')) return null;
+  return v.map((p) => ({ id: p.id, name: cleanName(p.name) }));
+}
+
+function parseScores(v: unknown): BattleScore[] | null {
+  const players = parsePlayers(v);
+  if (!players || !(v as any[]).every((p) => whole(p.score, 1e6) && whole(p.right, 100) && whole(p.gain, 1000))) return null;
+  return players.map((p, i) => ({ ...p, score: (v as any[])[i].score, right: (v as any[])[i].right, gain: (v as any[])[i].gain }));
+}
+
+function parseBattle(m: Record<string, any>): BattleMessage | null {
+  if (!short(m.id, 40) || !m.id) return null;
+  const { id, n } = m;
+  switch (m.k) {
+    case 'invite':
+      return short(m.title, 200) && whole(m.count, 50) ? { k: 'invite', id, title: m.title, count: m.count } : null;
+    case 'join':
+    case 'leave':
+    case 'cancel':
+      return { k: m.k, id };
+    case 'lobby': {
+      const players = parsePlayers(m.players);
+      return players && { k: 'lobby', id, players };
+    }
+    case 'ask':
+      return whole(n, 50) && whole(m.of, 50) && whole(m.seconds, 120) && m.seconds > 0 && short(m.prompt, 1000) &&
+        Array.isArray(m.options) && m.options.length >= 2 && m.options.length <= 6 && m.options.every((o: unknown) => short(o, 1000))
+        ? { k: 'ask', id, n, of: m.of, seconds: m.seconds, prompt: m.prompt, options: m.options }
+        : null;
+    case 'pick':
+      return whole(n, 50) && whole(m.choice, 5) && whole(m.ms, 600_000) ? { k: 'pick', id, n, choice: m.choice, ms: m.ms } : null;
+    case 'picked':
+      return whole(n, 50) && Array.isArray(m.who) && m.who.length <= MAX_PLAYERS && m.who.every((w: unknown) => short(w, 40)) ? { k: 'picked', id, n, who: m.who } : null;
+    case 'reveal': {
+      const scores = parseScores(m.scores);
+      return scores && whole(n, 50) && whole(m.answer, 5) ? { k: 'reveal', id, n, answer: m.answer, scores } : null;
+    }
+    case 'end': {
+      const scores = parseScores(m.scores);
+      return scores && { k: 'end', id, scores };
+    }
+    default:
+      return null;
+  }
+}
+
 export function parseAppMessage(raw: string): AppMessage | null {
   let m: Record<string, any>;
   try {
@@ -200,6 +268,10 @@ export function parseAppMessage(raw: string): AppMessage | null {
         return null;
       }
       return { t: 'presence', name: cleanName(m.name), scene: m.scene, gx: m.gx, gy: m.gy, facing: m.facing };
+    }
+    case 'battle': {
+      const b = parseBattle(m);
+      return b && { t: 'battle', ...b };
     }
     case 'chat': {
       const text = typeof m.text === 'string' ? m.text.trim().slice(0, MAX_CHAT) : '';

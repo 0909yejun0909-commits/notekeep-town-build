@@ -6,6 +6,7 @@ import { openWorld, worldWanted } from '@/lib/multiplayer/host';
 import { PERM_INFO, openVisitors } from '@/lib/multiplayer/visitors';
 import { END_MESSAGES, RELAY_URL, dismissEnd, useSession } from '@/lib/multiplayer/session';
 import { travelHome } from '@/lib/multiplayer/travel';
+import { inBattle, useBattle } from '@/lib/multiplayer/battle';
 import { replaceWorld, useVault } from '@/lib/vault/open';
 import type { WorldModel } from '@/lib/types';
 import styles from './VisitHud.module.css';
@@ -20,6 +21,7 @@ export default function VisitHud({ onVisitors }: { onVisitors: () => void }) {
   const vaultRef = useRef(vault);
   vaultRef.current = vault;
   const guest = session.role === 'guest';
+  const battling = !!useBattle() && inBattle();
 
   // The owner's visitor list, and the world itself if it was left open, once the town is up.
   const opened = useRef(false);
@@ -83,6 +85,11 @@ export default function VisitHud({ onVisitors }: { onVisitors: () => void }) {
     );
   }
 
+  const challenge = session.peers.length > 0 && !battling && (
+    <button className={styles.btn} title="Race everyone here through the same questions" onClick={() => bus.emit('open-quiz-battle', undefined)}>
+      Quiz battle
+    </button>
+  );
   const allowed = PERM_INFO.filter((p) => session.perms[p.id]);
   return (
     <>
@@ -94,16 +101,20 @@ export default function VisitHud({ onVisitors }: { onVisitors: () => void }) {
           <span className={styles.may} title={allowed.length ? allowed.map((p) => p.guest).join('. ') : 'You can look around.'}>
             {allowed.length ? allowed.map((p) => p.short).join(' + ') : 'Look around'}
           </span>
+          {challenge}
           <button className={styles.btn} onClick={() => void travelHome()}>
             Leave
           </button>
         </div>
       )}
       {session.status === 'live' && !guest && session.peers.length > 0 && (
-        <button className={`${styles.pill} ${styles.link}`} data-hud onClick={onVisitors}>
-          <span className={styles.dot} />
-          {session.peers.length === 1 ? `${session.peers[0].name} is here` : `${session.peers.length} visitors here`}
-        </button>
+        <div className={styles.pill} data-hud>
+          <button className={styles.link} title="Who's here" onClick={onVisitors}>
+            <span className={styles.dot} />
+            {session.peers.length === 1 ? `${session.peers[0].name} is here` : `${session.peers.length} visitors here`}
+          </button>
+          {challenge}
+        </div>
       )}
       {notice && (
         <div className={styles.notice} role="status" onClick={() => setNotice(null)}>
