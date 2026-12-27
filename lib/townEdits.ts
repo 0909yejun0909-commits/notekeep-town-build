@@ -12,8 +12,11 @@ export type TownProp = { item: TownPropId; gx: number; gy: number };
 export type TownTool =
   | { kind: 'prop'; item: TownPropId }
   | { kind: 'ground'; paint: GroundPaint }
-  | { kind: 'cut' }
-  | { kind: 'remove' };
+  | { kind: 'cut' } // the axe: trees
+  | { kind: 'remove' } // picking up decorations
+  | { kind: 'clear' }; // anything at all
+
+export type StoredHouse = { id: string; name: string; notes: number };
 
 export type TownEdits = {
   // Anchor tiles ("x,y") of trees cut down with the axe.
@@ -28,6 +31,15 @@ export type TownEdits = {
   props: TownProp[];
   // Decorations picked back up: placed again for free.
   bag: Partial<Record<TownPropId, number>>;
+  // The town's own scenery taken away (lamps, barrels, benches, the fountain...), by its first tile.
+  cleared: string[];
+  // Tiles of the square's stone taken up.
+  unpaved: string[];
+  // The square's top-left tile, once anything there or any house is taken away: it's otherwise laid out in the
+  // middle of the houses, and would move.
+  square?: [number, number];
+  // Houses put away: out of the town and everywhere else, their notes untouched (lib/storedHouses.ts).
+  stored: StoredHouse[];
   // The town's size in plots when a house last changed shape: it never gets smaller than this, or a house
   // near its edge would end up out under the clouds.
   size?: [number, number];
@@ -80,7 +92,7 @@ export const PLOT_PRICE = 15;
 // town's roads, which need at least two tiles across to look right.
 export const BRUSH = 2;
 
-export const emptyTownEdits = (): TownEdits => ({ cut: [], plots: [], houses: {}, ground: {}, props: [], bag: {}, v: 2 });
+export const emptyTownEdits = (): TownEdits => ({ cut: [], plots: [], houses: {}, ground: {}, props: [], bag: {}, cleared: [], unpaved: [], stored: [], v: 2 });
 
 const PAINTS = new Set<string>(GROUND_KINDS.map((k) => k.id));
 const TILE_KEY = /^-?\d+,-?\d+$/;
@@ -92,6 +104,15 @@ export function parseTownEdits(raw: unknown): TownEdits {
   const r = raw as Record<string, unknown>;
   if (Array.isArray(r.cut)) out.cut = r.cut.filter((k): k is string => typeof k === 'string' && TILE_KEY.test(k));
   if (Array.isArray(r.plots)) out.plots = r.plots.filter((k): k is string => typeof k === 'string' && TILE_KEY.test(k));
+  const tiles = (v: unknown) => (Array.isArray(v) ? v.filter((k): k is string => typeof k === 'string' && TILE_KEY.test(k)) : []);
+  out.cleared = tiles(r.cleared);
+  out.unpaved = tiles(r.unpaved);
+  if (Array.isArray(r.square) && r.square.length === 2 && r.square.every((n) => Number.isInteger(n))) out.square = [r.square[0], r.square[1]];
+  if (Array.isArray(r.stored)) {
+    out.stored = r.stored
+      .filter((h): h is StoredHouse => typeof h?.id === 'string' && typeof h.name === 'string' && Number.isInteger(h.notes))
+      .map(({ id, name, notes }) => ({ id, name, notes }));
+  }
   if (typeof r.houses === 'object' && r.houses !== null) {
     for (const [id, at] of Object.entries(r.houses)) {
       if (Array.isArray(at) && at.length === 2 && at.every((n) => Number.isInteger(n))) out.houses[id] = [at[0], at[1]];

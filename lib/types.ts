@@ -57,6 +57,8 @@ export type VaultHandle = {
   world: WorldModel;
   readNote: (id: string) => Promise<string>;
   readBinary: (path: string) => Promise<Blob>;
+  // Optional: the world read again, for when houses were put away or back (lib/storedHouses.ts).
+  reload?: () => Promise<WorldModel>;
   // Optional: absent means the vault is read-only.
   writeNote?: (id: string, content: string) => Promise<void>;
   // Optional: absent means notes can't be added (read-only vault, multiplayer guest). Creates

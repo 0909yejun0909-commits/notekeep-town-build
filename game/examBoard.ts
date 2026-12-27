@@ -71,7 +71,7 @@ function paint(c: CanvasRenderingContext2D, exam: ApExam, biome: TownBiome) {
   }
 }
 
-export type ExamBoard = { exam: ApExam; x: number; y: number; inFront: (gx: number, gy: number) => boolean };
+export type ExamBoard = { exam: ApExam; image: Phaser.GameObjects.Image; x: number; y: number; inFront: (gx: number, gy: number) => boolean };
 
 // `plaza` is the square's top-left tile; the board stands on its top row, on tiles 2 to 5.
 export function standExamBoard(scene: Phaser.Scene, plaza: { x: number; y: number }, exam: ApExam, biome: TownBiome, open: () => void): ExamBoard {
@@ -81,7 +81,7 @@ export function standExamBoard(scene: Phaser.Scene, plaza: { x: number; y: numbe
   texture.refresh();
   const x = (plaza.x + 4) * TILE;
   const y = (plaza.y + 1) * TILE;
-  scene.add
+  const image = scene.add
     .image(x, y, KEY)
     .setOrigin(0.5, 1)
     .setDepth(y - 1)
@@ -101,5 +101,5 @@ export function standExamBoard(scene: Phaser.Scene, plaza: { x: number; y: numbe
       texture.refresh();
     },
   });
-  return { exam, x, y: y - H, inFront: (gx, gy) => gx >= plaza.x + 1 && gx <= plaza.x + 6 && gy >= plaza.y + 1 && gy <= plaza.y + 2 };
+  return { exam, image, x, y: y - H, inFront: (gx, gy) => gx >= plaza.x + 1 && gx <= plaza.x + 6 && gy >= plaza.y + 1 && gy <= plaza.y + 2 };
 }

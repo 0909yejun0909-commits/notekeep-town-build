@@ -1,6 +1,6 @@
 import type { ShelfLook } from '@/lib/catalog';
 import type { InteriorLayout, MaterialId, NoteRef, RoofColor, WallColor } from '@/lib/types';
-import type { TownPropId, TownTool } from '@/lib/townEdits';
+import type { StoredHouse, TownPropId, TownTool } from '@/lib/townEdits';
 
 type BusEvents = {
   'assets-missing': { files: string[] };
@@ -66,7 +66,7 @@ type BusEvents = {
   'close-town-editor': undefined;
   'town-tool': { tool: TownTool | null };
   'town-message': { text: string };
-  'town-edited': { bag: Partial<Record<TownPropId, number>> };
+  'town-edited': { bag: Partial<Record<TownPropId, number>>; stored: StoredHouse[]; cleared: number };
   // The land plot under the pointer (screen px of its middle), or null. `state`: 'buy' it can
   // be bought now, 'poor' not enough coins, 'far' land next to it must be bought first.
   'plot-hover': { x: number; y: number; price: number; state: 'buy' | 'poor' | 'far' } | null;
@@ -74,6 +74,13 @@ type BusEvents = {
   // go and says where it was put), then pinning every house where it stands.
   'place-house': { name: string };
   'cancel-place-house': undefined;
+  // Taking a house out of town (Build, Clear, Remove): the scene asks, the bar has the player say so, and the
+  // scene puts it away, or back.
+  'ask-store-house': { houseId: string; name: string; notes: number };
+  'store-house': { houseId: string; name: string; notes: number };
+  'unstore-house': { houseId: string };
+  // The town's own scenery and stone, all back where it was.
+  'restore-scenery': undefined;
   'house-spot': { gx: number; gy: number; regionId: string };
   'pin-houses': { houseId: string; gx: number; gy: number };
   // A house's folder was renamed (components/ExteriorEditor.tsx): the town keeps it where it stands.

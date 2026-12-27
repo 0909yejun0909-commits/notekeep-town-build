@@ -183,3 +183,48 @@
   opacity: 0.5;
   cursor: default;
 }
+
+/* What was taken away and can come back. */
+.back {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  gap: 6px;
+  max-height: 104px;
+  margin-left: 8px;
+  padding-left: 16px;
+  overflow-y: auto;
+  border-left: 3px solid #1f1418;
+}
+.backTitle {
+  color: #ffe066;
+  font-size: 16px;
+}
+
+.ask {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-height: 90px;
+  font-size: 18px;
+  line-height: 24px;
+}
+.ask p {
+  flex: 1;
+  margin: 0;
+}
+.ask b {
+  color: #ffe066;
+  font-weight: inherit;
+}
+.danger,
+.danger:hover {
+  flex: none;
+  color: #fff7e6;
+  background: #b8434f;
+}
+.ask .done {
+  flex: none;
+}

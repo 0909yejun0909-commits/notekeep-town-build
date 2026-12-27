@@ -1,7 +1,7 @@
 import Phaser from 'phaser';
 import type { BiomeId } from '@/lib/types';
 import { fbm, mix, pick, rand01 } from '@/game/noise';
-import { areaAt, isFree, key, nearHouse, ringDistance, TILE, type WorldGrid } from '@/game/worldGrid';
+import { putUp, areaAt, isFree, key, nearHouse, ringDistance, TILE, type WorldGrid } from '@/game/worldGrid';
 import { desertTree, BARREL_CACTUS, DESERT_DECOR, desertDecorFrame } from '@/game/desertArt';
 import { SNOWMAN, WINTER_DECOR, winterDecorFrame } from '@/game/winterArt';
 import { paintsTile } from '@/game/artCoverage';
@@ -162,18 +162,22 @@ export function buildGroundCover(scene: Phaser.Scene, g: WorldGrid) {
   const decor = g.skin('decor');
   // A pebble too small to read as an obstacle lies flat on the grass and you walk over it.
   const solid = (x: number, y: number, frame: number, wide = false) => {
-    for (const [cx, f] of wide ? [[x, frame], [x + 1, frame + 1]] : [[x, frame]]) {
-      const blocks = paintsTile(scene, decor, f, cx * TILE, y * TILE, cx, y);
-      scene.add.image(cx * TILE, (y + 1) * TILE, decor, f).setOrigin(0, 1).setDepth(blocks ? (y + 1) * TILE - 1 : -600);
-      if (blocks) g.blocked.add(key(cx, y));
-      g.used.add(key(cx, y));
-    }
+    const parts = wide ? [[x, frame], [x + 1, frame + 1]] : [[x, frame]];
+    putUp(g, parts.map(([cx]) => key(cx, y)), () =>
+      parts.map(([cx, f]) => {
+        const blocks = paintsTile(scene, decor, f, cx * TILE, y * TILE, cx, y);
+        if (blocks) g.blocked.add(key(cx, y));
+        g.used.add(key(cx, y));
+        return scene.add.image(cx * TILE, (y + 1) * TILE, decor, f).setOrigin(0, 1).setDepth(blocks ? (y + 1) * TILE - 1 : -600);
+      }));
   };
   // A bush's tile, blocked the same in every biome, holding a snowman or barrel cactus instead.
   const standIn = (x: number, y: number, texture: string) => {
-    scene.add.image(x * TILE + TILE / 2, (y + 1) * TILE, texture).setOrigin(0.5, 1).setDepth((y + 1) * TILE - 1);
-    g.blocked.add(key(x, y));
-    g.used.add(key(x, y));
+    putUp(g, [key(x, y)], () => {
+      g.blocked.add(key(x, y));
+      g.used.add(key(x, y));
+      return [scene.add.image(x * TILE + TILE / 2, (y + 1) * TILE, texture).setOrigin(0.5, 1).setDepth((y + 1) * TILE - 1)];
+    });
   };
   // Non-blocking scatter is free to differ per biome: snow drifts, or desert pebbles and blooms.
   const flat = (x: number, y: number, texture: string, frame: number) => {
@@ -182,8 +186,10 @@ export function buildGroundCover(scene: Phaser.Scene, g: WorldGrid) {
       g.biome === 'snow' ? [WINTER_DECOR, winterDecorFrame(roll)]
       : g.biome === 'desert' && texture === 'decor' ? [DESERT_DECOR, desertDecorFrame(roll)]
       : [g.skin(texture), frame];
-    scene.add.image(x * TILE + TILE / 2, y * TILE + TILE / 2, tex, f).setDepth(-600);
-    g.used.add(key(x, y));
+    putUp(g, [key(x, y)], () => {
+      g.used.add(key(x, y));
+      return [scene.add.image(x * TILE + TILE / 2, y * TILE + TILE / 2, tex, f).setDepth(-600)];
+    });
   };
   const sway = (x: number, y: number, texture: string, anim: string, frames: number) => {
     // Nothing blooms in the snow: flowers become drifts, flowering grass plain frosted grass.
@@ -191,11 +197,15 @@ export function buildGroundCover(scene: Phaser.Scene, g: WorldGrid) {
     if (g.biome === 'snow' && texture.startsWith('flower-grass')) {
       texture = anim = `grass-anim-${1 + (mix(seed ^ 16, x, y) % 3)}`;
     }
-    scene.add
-      .sprite(x * TILE + TILE / 2, y * TILE + TILE / 2, g.skin(texture))
-      .setDepth(-590)
-      .play({ key: g.skinAnim(anim), startFrame: mix(seed ^ 9, x, y) % frames });
-    g.used.add(key(x, y));
+    putUp(g, [key(x, y)], () => {
+      g.used.add(key(x, y));
+      return [
+        scene.add
+          .sprite(x * TILE + TILE / 2, y * TILE + TILE / 2, g.skin(texture))
+          .setDepth(-590)
+          .play({ key: g.skinAnim(anim), startFrame: mix(seed ^ 9, x, y) % frames }),
+      ];
+    });
   };
 
   for (let y = 0; y < g.h; y++) {

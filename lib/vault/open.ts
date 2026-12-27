@@ -18,6 +18,7 @@ import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, 
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
+import { withoutStored } from '@/lib/storedHouses';
 import { HOME, TOWN_NAME, homeName, ownWorldByCode, setOpenedOwnWorld, townKey, type OwnWorld } from '@/lib/ownWorlds';
 
 
@@ -594,7 +595,12 @@ async function openFolder(
     heads.set(p, head);
     return head;
   }, folders, houses);
-  const reparse = async () => (current = await parseVault(name, paths, async (p) => heads.get(p) ?? '', folders, houses));
+  // `current` is every house there is; the town is shown without the ones put away.
+  const show = () => withoutStored(current, fingerprint);
+  const reparse = async () => {
+    current = await parseVault(name, paths, async (p) => heads.get(p) ?? '', folders, houses);
+    return show();
+  };
   const houseIds = current.regions.flatMap((r) => r.houses.map((h) => h.id));
   startAchievements(key, true);
   startWallet(key, true, heads, grant, !preset && !another);
@@ -603,7 +609,7 @@ async function openFolder(
     preset.furnish(fingerprint);
     giveUnlocks(preset.unlocks);
   }
-  publishWorld(current, fingerprint);
+  publishWorld(show(), fingerprint);
 
   const createHouse = async (regionId: string, houseName: string) => {
     const path = newHousePath(houseRegion(current, regionId), houseName, paths, folders);
@@ -625,7 +631,8 @@ async function openFolder(
   };
 
   return {
-    world: current,
+    world: show(),
+    reload: reparse,
     readNote: async (id) => (await getFile(id)).text(),
     readBinary: (path) => getFile(path),
     writeNote: async (id, content) => {
@@ -702,7 +709,7 @@ async function openFolder(
     renameHouse: async (houseId, houseName) => {
       if (!houses.includes(houseId)) throw new Error("This house is a folder of your own, so it can't be renamed here.");
       const to = renamedHousePath(houseId, houseName, paths, folders);
-      if (to === houseId) return { world: current, houseId };
+      if (to === houseId) return { world: show(), houseId };
       await ensureWritable(dir);
       // A name that only changes case would be the same folder on most computers: go by way
       // of a temporary one.

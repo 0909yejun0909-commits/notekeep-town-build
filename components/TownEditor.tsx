@@ -10,19 +10,23 @@ import styles from './TownEditor.module.css';
 import { useWallet } from '@/lib/walletStore';
 import { replaceWorld, useVault } from '@/lib/vault/open';
 import {
-  BRUSH, GROUND_KINDS, TOWN_PROPS, type TownPropId, type TownPropSpec, type TownTool,
+  BRUSH, GROUND_KINDS, TOWN_PROPS, type StoredHouse, type TownPropId, type TownPropSpec, type TownTool,
 } from '@/lib/townEdits';
 
-type Tab = 'decorate' | 'ground' | 'trees' | 'houses' | 'theme' | 'remove';
+type Tab = 'decorate' | 'ground' | 'houses' | 'theme' | 'clear';
 const TABS: Array<[Tab, string]> = [
   ['decorate', 'Decorate'],
   ['ground', 'Ground'],
-  ['trees', 'Trees'],
   ['houses', 'Houses'],
   ['theme', 'Theme'],
-  ['remove', 'Pick up'],
+  ['clear', 'Clear'],
 ];
-
+// The three ways of taking things away.
+const CLEARERS = [
+  { kind: 'cut', icon: 'axe', name: 'Axe', about: 'Trees' },
+  { kind: 'remove', icon: 'bag', name: 'Pick up', about: 'Decorations' },
+  { kind: 'clear', icon: 'cross', name: 'Remove', about: 'Anything' },
+] as const;
 
 const GROUND_SWATCH: Record<string, string> = { path: '#e4a672', tall: '#265c42', water: '#0095e9', grass: '#3e8948' };
 
@@ -37,6 +41,10 @@ const ICONS = {
   bag: {
     rows: ['...OOO...', '..O...O..', '.OOOOOOO.', '.OYYYYYO.', '.OYYYYYO.', '.OYYYYYO.', '.OYYYYYO.', '..OOOOO..', '.........'],
     palette: { O: '#1f1418', Y: '#c8964f' } as Record<string, string>,
+  },
+  cross: {
+    rows: ['.........', '.RR...RR.', '.RRR.RRR.', '..RRRRR..', '...RRR...', '..RRRRR..', '.RRR.RRR.', '.RR...RR.', '.........'],
+    palette: { R: '#e43b44' } as Record<string, string>,
   },
   house: {
     rows: ['....R....', '...RRR...', '..RRRRR..', '.RRRRRRR.', 'RRRRRRRRR', '.WWWWWWW.', '.WDDWWNW.', '.WDDWWWW.', '.WDDWWWW.'],
@@ -83,6 +91,10 @@ export default function TownEditor() {
   const [tab, setTab] = useState<Tab>('decorate');
   const [tool, setTool] = useState<TownTool | null>(null);
   const [bag, setBag] = useState<Partial<Record<TownPropId, number>>>({});
+  const [stored, setStored] = useState<StoredHouse[]>([]);
+  const [cleared, setCleared] = useState(0);
+  // A house the player pointed Remove at, until they say yes or no.
+  const [asking, setAsking] = useState<{ houseId: string; name: string; notes: number } | null>(null);
   const [note, setNote] = useState<string | null>(null);
   const wallet = useWallet();
   // How someone else's town looks is theirs to pick.
@@ -103,15 +115,25 @@ export default function TownEditor() {
       setTool(null);
       setNote(null);
     };
-    const onEdited = ({ bag: next }: { bag: Partial<Record<TownPropId, number>> }) => setBag({ ...next });
+    const onEdited = (next: { bag: Partial<Record<TownPropId, number>>; stored: StoredHouse[]; cleared: number }) => {
+      setBag({ ...next.bag });
+      setStored([...next.stored]);
+      setCleared(next.cleared);
+    };
     const onMessage = ({ text }: { text: string }) => setNote(text);
     bus.on('open-town-editor', onOpen);
     bus.on('town-edited', onEdited);
     bus.on('town-message', onMessage);
+    const onAsk = (h: { houseId: string; name: string; notes: number }) => {
+      setNote(null);
+      setAsking(h);
+    };
+    bus.on('ask-store-house', onAsk);
     return () => {
       bus.off('open-town-editor', onOpen);
       bus.off('town-edited', onEdited);
       bus.off('town-message', onMessage);
+      bus.off('ask-store-house', onAsk);
     };
   }, []);
 
@@ -158,6 +180,7 @@ export default function TownEditor() {
       if (e.key !== 'Escape') return;
       e.preventDefault();
       if (placingRef.current) cancelPlacing();
+      else if (asking) setAsking(null);
       else done();
     };
     window.addEventListener('keydown', onKey);
@@ -170,6 +193,7 @@ export default function TownEditor() {
     const t = sameTool(tool, next) ? null : next;
     setTool(t);
     setNote(null);
+    setAsking(null);
     bus.emit('town-tool', { tool: t });
   }
 
@@ -179,7 +203,29 @@ export default function TownEditor() {
     bus.emit('cancel-place-house', undefined);
   }
 
+  // Houses put away or back: the town and everything else read the world again.
+  async function reread() {
+    const world = await vault?.reload?.();
+    if (!vault || !world) return;
+    setVault({ ...vault, world });
+    replaceWorld(world);
+    bus.emit('world-updated', { exteriorChanged: true });
+  }
+  function storeHouse() {
+    if (!asking) return;
+    bus.emit('store-house', asking);
+    setAsking(null);
+    setNote(`"${asking.name}" is put away with its notes. It's under Put back whenever you want it.`);
+    void reread();
+  }
+  function unstoreHouse(h: StoredHouse) {
+    bus.emit('unstore-house', { houseId: h.id });
+    setNote(`"${h.name}" is back.`);
+    void reread();
+  }
+
   function done() {
+    setAsking(null);
     cancelPlacing();
     setOpen(false);
     setTool(null);
@@ -192,10 +238,12 @@ export default function TownEditor() {
     placing ? `Click the town where "${placing.name}" should go. It turns red where something's in the way: trees have to be cut down first. Esc to cancel.`
     : tab === 'houses' ? 'Houses are free. Start an empty one to write in, or bring in a folder of notes from your computer.'
     : tab === 'theme' ? 'Change how your whole town looks. Everything stays where it is.'
+    : tab === 'clear' && !tool ? 'The axe cuts trees, Pick up puts your decorations back in your bag, and Remove takes away anything at all.'
     : !tool ? 'Pick something below, then click the town. Walk with the arrow keys to reach other spots.'
     : tool.kind === 'cut' ? 'Click a tree to cut it down. Houses need the land under them cleared first.'
     : tool.kind === 'prop' ? 'Click the town to place it. Green tiles are free.'
     : tool.kind === 'ground' ? `Click or drag to paint ${BRUSH}x${BRUSH} tiles at a time.`
+    : tool.kind === 'clear' ? 'Click or drag over anything: trees, lamps, benches, paths, ponds. Houses too, but it asks first.'
     : 'Click a decoration you placed to put it back in your bag. Placing it again is free.';
 
   // A new house is a new folder. First it's placed: the town shows it under the pointer.
@@ -242,15 +290,9 @@ export default function TownEditor() {
             onClick={() => {
               cancelPlacing();
               setTab(id);
-              // One tool each, in hand as soon as the tab opens (and still, if clicked again).
-              if (id === 'remove' || id === 'trees') {
-                const only: TownTool = { kind: id === 'trees' ? 'cut' : 'remove' };
-                if (!sameTool(tool, only)) pick(only);
-              }
-              // Neither houses nor themes are painted or placed like decorations: put the tool down.
-              else if (id === 'houses' || id === 'theme') {
-                if (tool) pick(tool);
-              } else if (tool && (tool.kind === 'remove' || tool.kind === 'cut')) pick(tool);
+              // A tool belongs to its tab: it's put down on the way to another.
+              if (id !== tab && tool) pick(tool);
+              setAsking(null);
             }}
           >
             {label}
@@ -302,20 +344,6 @@ export default function TownEditor() {
               </button>
             );
           })}
-
-        {tab === 'trees' && (
-          <button
-            className={`${styles.item} ${tool?.kind === 'cut' ? styles.picked : ''}`}
-            onMouseDown={keep}
-            onClick={() => pick({ kind: 'cut' })}
-          >
-            <span className={styles.art}>
-              <PixelIcon name="axe" />
-            </span>
-            <span className={styles.name}>Axe</span>
-            <span className={styles.price}>Free</span>
-          </button>
-        )}
 
         {tab === 'houses' && (
           <div className={styles.houses}>
@@ -378,18 +406,48 @@ export default function TownEditor() {
 
         {tab === 'theme' && <ThemeTab say={setNote} />}
 
-        {tab === 'remove' && (
-          <button
-            className={`${styles.item} ${tool?.kind === 'remove' ? styles.picked : ''}`}
-            onMouseDown={keep}
-            onClick={() => pick({ kind: 'remove' })}
-          >
-            <span className={styles.art}>
-              <PixelIcon name="bag" />
-            </span>
-            <span className={styles.name}>Pick up</span>
-            <span className={styles.price}>Free</span>
-          </button>
+        {tab === 'clear' && !asking && (
+          <>
+            {CLEARERS.map((c) => (
+              <button
+                key={c.kind}
+                data-tour={`clear-${c.kind}`}
+                className={`${styles.item} ${tool?.kind === c.kind ? styles.picked : ''}`}
+                onMouseDown={keep}
+                onClick={() => pick({ kind: c.kind })}
+              >
+                <span className={styles.art}>
+                  <PixelIcon name={c.icon} />
+                </span>
+                <span className={styles.name}>{c.name}</span>
+                <span className={styles.price}>{c.about}</span>
+              </button>
+            ))}
+            {(stored.length > 0 || cleared > 0) && (
+              <div className={styles.back} role="group" aria-label="Put back">
+                <span className={styles.backTitle}>Put back</span>
+                {stored.map((h) => (
+                  <button key={h.id} className={styles.btn} onMouseDown={keep} onClick={() => unstoreHouse(h)}>
+                    {h.name} ({h.notes} {h.notes === 1 ? 'note' : 'notes'})
+                  </button>
+                ))}
+                {cleared > 0 && (
+                  <button className={styles.btn} title="Lamps, benches, flowers and stone the town came with" onMouseDown={keep} onClick={() => bus.emit('restore-scenery', undefined)}>
+                    The town&apos;s own scenery
+                  </button>
+                )}
+              </div>
+            )}
+          </>
+        )}
+        {tab === 'clear' && asking && (
+          <div className={styles.ask} role="alertdialog" aria-label="Take a house away">
+            <p>
+              Take away <b>{asking.name}</b>{asking.notes > 0 && <> and its {asking.notes} {asking.notes === 1 ? 'note' : 'notes'}</>}? Nothing is deleted: you can put it back here any time.
+            </p>
+            <button className={`${styles.btn} ${styles.danger}`} onMouseDown={keep} onClick={storeHouse}>Remove house</button>
+            <button className={`${styles.btn} ${styles.done}`} onMouseDown={keep} onClick={() => setAsking(null)}>Keep it</button>
+          </div>
         )}
       </div>
     </div>

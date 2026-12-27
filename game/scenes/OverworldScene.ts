@@ -22,10 +22,10 @@ import {
 import { arrangeHouses, decorateTown, ownedRing, regionCells } from '@/game/decorate';
 import { onOtherTab } from '@/lib/otherTabs';
 import { houseFits, spotForShape, treesInTheWay } from '@/game/housePlacement';
-import { key, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
+import { key, putUp, type Scenery, type TreeRecord, type WorldGrid } from '@/game/worldGrid';
 import { buildGround, GID_WATER, retileRoads, type Ground as GroundTiles } from '@/game/ground';
 import { placePonds, renderWater } from '@/game/water';
-import { placePlazas, renderPlazas, renderYards } from '@/game/townProps';
+import { placePlazas, postsOf, renderPlazas, renderYards } from '@/game/townProps';
 import { buildForestBorder, buildGroundCover, buildGroves } from '@/game/nature';
 import { attachDaylight } from '@/game/daylight';
 import { attachAmbience } from '@/game/ambience';
@@ -42,7 +42,7 @@ import { askHost, currentPresences, mayBuild, setSelfPresence } from '@/lib/mult
 import { beamIn, beamOut } from '@/game/teleport';
 import {
   BRUSH, GROUND_PRICE, PLOT, PLOT_MARGIN, PLOT_PRICE, TOWN_PROP_BY_ID, emptyTownEdits, loadTownEdits, parseTownEdits, saveTownEdits, takeUndecorated,
-  type TownEdits, type TownProp, type TownTool,
+  type GroundPaint, type TownEdits, type TownProp, type TownTool,
 } from '@/lib/townEdits';
 import {
   buildable, claimProp, cutTrees, drawProp, fellTree, treeAt, paintWater, waterable, drawTallGrass, paintable, paintRoads, placeProps, propCells,
@@ -282,6 +282,8 @@ export default class OverworldScene extends Phaser.Scene {
       lights: [],
       trees: [],
       edgeBushes: new Map(),
+      scenery: [],
+      cleared: new Set(this.town.cleared),
       biome,
       skin: (k) => skin(this, biome, k),
       skinAnim: (k) => skinAnim(this, biome, k),
@@ -362,7 +364,15 @@ export default class OverworldScene extends Phaser.Scene {
       const id = this.plotAtTile(x, y);
       return id !== '' && !owned.has(id);
     };
-    const { plazas, anchors, wells } = placePlazas(grid);
+    const { plazas, anchors, wells } = placePlazas(grid, this.town.square);
+    this.square = plazas[0] ? [plazas[0].x, plazas[0].y] : null;
+    // Where a house was put away the lot stays open: no pond or grove springs up on it, or by it.
+    for (const h of this.town.stored) {
+      const pin = this.town.houses[h.id];
+      if (!pin) continue;
+      const [w, high] = HOUSE_FOOTPRINT[this.shapeOf(h.id)] ?? HOUSE_FOOTPRINT[0];
+      for (let y = pin[1] - 3; y < pin[1] + high + 3; y++) for (let x = pin[0] - 3; x < pin[0] + w + 3; x++) grid.used.add(key(x, y));
+    }
     placePonds(grid);
     // The player's own village edits, each slotted in where it can't move anything else
     // (game/townEdits.ts).
@@ -371,6 +381,8 @@ export default class OverworldScene extends Phaser.Scene {
     const cut = new Set(this.town.cut);
     cutTrees(grid, cut, true);
     paintRoads(grid, this.town);
+    // The square's stone the player took up.
+    for (const k of this.town.unpaved) if (grid.plaza.delete(k)) grid.road.delete(k);
     if (undecorated) {
       decorateTown(grid, this.town);
       this.saveTown();
@@ -388,9 +400,12 @@ export default class OverworldScene extends Phaser.Scene {
     this.examBoard = null;
     if (exam && plazas[0]) {
       const at = plazas[0];
-      this.examBoard = standExamBoard(this, at, exam, biome, () => this.openExamBoard());
-      for (const dx of [3, 4]) blocked.add(key(at.x + dx, at.y));
-      grid.lights.push({ x: (at.x + 4) * TILE, y: at.y * TILE - 12, scale: 1.6 });
+      putUp(grid, postsOf(at), () => {
+        this.examBoard = standExamBoard(this, at, exam, biome, () => this.openExamBoard());
+        for (const dx of [3, 4]) blocked.add(key(at.x + dx, at.y));
+        grid.lights.push({ x: (at.x + 4) * TILE, y: at.y * TILE - 12, scale: 1.6 });
+        return [this.examBoard.image];
+      });
     }
     renderYards(this, grid);
     buildGroves(this, grid);
@@ -424,8 +439,13 @@ export default class OverworldScene extends Phaser.Scene {
     }
     this.plotHover = this.add.graphics().setDepth(1e6 - 1);
     // Rebuilt after buying land while building: carry on building.
-    if (this.game.registry.get('resumeBuilding')) this.onOpenTownEditor();
+    if (this.game.registry.get('resumeBuilding')) {
+      this.onOpenTownEditor();
+      // The same tool still in hand.
+      this.tool = (this.game.registry.get('resumeTool') as TownTool | null) ?? null;
+    }
     this.game.registry.remove('resumeBuilding');
+    this.game.registry.remove('resumeTool');
     this.grid = grid;
     if (this.placeNewHouses(grid)) return;
 
@@ -531,6 +551,9 @@ export default class OverworldScene extends Phaser.Scene {
     bus.on('place-house', this.onPlaceHouse);
     bus.on('cancel-place-house', this.endPlacing);
     bus.on('pin-houses', this.onPinHouses);
+    bus.on('store-house', this.onStoreHouse);
+    bus.on('unstore-house', this.onUnstoreHouse);
+    bus.on('restore-scenery', this.onRestoreScenery);
     bus.on('house-renamed', this.onHouseRenamed);
     this.input.on(Phaser.Input.Events.POINTER_MOVE, this.onPlacePointer);
     this.input.on(Phaser.Input.Events.POINTER_DOWN, this.onPlacePointer);
@@ -555,6 +578,9 @@ export default class OverworldScene extends Phaser.Scene {
       bus.off('place-house', this.onPlaceHouse);
       bus.off('cancel-place-house', this.endPlacing);
       bus.off('pin-houses', this.onPinHouses);
+      bus.off('store-house', this.onStoreHouse);
+      bus.off('unstore-house', this.onUnstoreHouse);
+      bus.off('restore-scenery', this.onRestoreScenery);
       bus.off('house-renamed', this.onHouseRenamed);
       this.placing = null;
     });
@@ -662,7 +688,7 @@ export default class OverworldScene extends Phaser.Scene {
   private onOpenTownEditor = () => {
     this.building = true;
     this.hover ??= this.add.graphics().setDepth(1e6);
-    bus.emit('town-edited', { bag: this.town.bag });
+    this.tellBar();
   };
 
   // Everything is saved as it's made; rebuild so painted ground gets proper edges and the
@@ -691,6 +717,7 @@ export default class OverworldScene extends Phaser.Scene {
   // The end of a brush stroke that changed water: redraw the town so ponds get their shores,
   // and carry on building.
   private onStrokeEnd = () => {
+    this.sweep = null;
     if (!this.waterChanged) return;
     this.waterChanged = false;
     this.rebuildKeepingBuild();
@@ -702,6 +729,7 @@ export default class OverworldScene extends Phaser.Scene {
       this.game.registry.set('returnTile', { gx, gy });
     }
     this.game.registry.set('resumeBuilding', this.building);
+    this.game.registry.set('resumeTool', this.tool);
     this.scene.restart();
   }
 
@@ -773,7 +801,7 @@ export default class OverworldScene extends Phaser.Scene {
         else [best, far] = [[gx, gy], d];
       }
     }
-    if (!best) return this.message(wooded ? 'Every spot has trees on it. Cut some down with the axe, under Trees.' : "There's no room left. Buy more land, or pick some decorations up.");
+    if (!best) return this.message(wooded ? 'Every spot has trees on it. Cut some down with the axe, under Clear.' : "There's no room left. Buy more land, or pick some decorations up.");
     if (seen(best[0], best[1])) {
       this.placing.ghost.setPosition(best[0] * TILE, best[1] * TILE).setVisible(true);
       this.placing.outline.fillStyle(0x63c74d, 0.25).fillRect(best[0] * TILE, best[1] * TILE, w * TILE, h * TILE);
@@ -818,7 +846,7 @@ export default class OverworldScene extends Phaser.Scene {
     this.placing.at = ok ? { gx, gy } : null;
     if (!p.isDown || p.event.type === 'pointermove' || p.event.type === 'mousemove') return;
     if (trees.length > 0) {
-      return this.message(`Cut down the ${trees.length === 1 ? 'tree' : `${trees.length} trees`} in the way first, with the axe under Trees.`);
+      return this.message(`Cut down the ${trees.length === 1 ? 'tree' : `${trees.length} trees`} in the way first, with the axe under Clear.`);
     }
     if (!ok) return this.message("Something's in the way there. Find a spot where the house isn't red.");
     // The region it went in: the one under it, or the nearest.
@@ -890,6 +918,7 @@ export default class OverworldScene extends Phaser.Scene {
       taken.push({ gx: spot[0], gy: spot[1], w: house.w, h: house.h });
     }
     this.saveTown();
+    this.game.registry.set('resumeBuilding', this.building);
     this.scene.restart();
     return true;
   }
@@ -957,14 +986,20 @@ export default class OverworldScene extends Phaser.Scene {
       this.game.registry.set('sessionTown', structuredClone(this.town));
       bus.emit('guest-town-edited', undefined);
     }
-    bus.emit('town-edited', { bag: this.town.bag });
+    this.tellBar();
+  }
+
+  // What the building bar shows: what's in the bag, and what can be put back.
+  private tellBar() {
+    const { bag, stored, cleared, unpaved } = this.town;
+    bus.emit('town-edited', { bag, stored, cleared: cleared.length + unpaved.length });
   }
 
   // The tile under the pointer; for the ground brush, the brush's top-left tile with the
   // pointer at its middle.
   private tileAt(p: Phaser.Input.Pointer) {
     const w = this.cameras.main.getWorldPoint(p.x, p.y);
-    if (this.tool?.kind === 'ground') {
+    if (this.tool?.kind === 'ground' || this.tool?.kind === 'clear') {
       return { gx: Math.round(w.x / TILE - BRUSH / 2), gy: Math.round(w.y / TILE - BRUSH / 2) };
     }
     return { gx: Math.floor(w.x / TILE), gy: Math.floor(w.y / TILE) };
@@ -1006,6 +1041,7 @@ export default class OverworldScene extends Phaser.Scene {
       return;
     }
     const { gx, gy } = this.tileAt(p);
+    if (this.tool.kind === 'clear') return this.onClearPointer(p, gx, gy);
     const { cells, ok } = this.toolCells(gx, gy);
     this.hover.clear();
     this.hover.fillStyle(ok ? 0x63c74d : 0xe43b44, 0.35).lineStyle(1, ok ? 0xb8f28c : 0xff8a8a, 1);
@@ -1044,21 +1080,26 @@ export default class OverworldScene extends Phaser.Scene {
     if (tool.kind === 'remove') {
       const prop = this.propAt(k);
       if (!prop) return this.message('Click a decoration you placed to pick it up.');
-      this.propObjects.get(prop)?.forEach((o) => o.destroy());
-      this.propObjects.delete(prop);
-      releaseProp(g, prop);
-      this.town.props = this.town.props.filter((p) => p !== prop);
-      this.town.bag[prop.item] = (this.town.bag[prop.item] ?? 0) + 1;
+      this.pickUp(prop);
       this.saveTown();
       return;
     }
 
-
     if (tool.kind !== 'ground') return;
-    // Ground: only tiles that would change, and only what's paintable, are paid for.
-    const paint = tool.paint;
-    const cells: string[] = [];
-    for (let dy = 0; dy < BRUSH; dy++) for (let dx = 0; dx < BRUSH; dx++) cells.push(key(gx + dx, gy + dy));
+    this.paintGround(this.toolCells(gx, gy).cells, tool.paint);
+  }
+
+  private pickUp(prop: TownProp) {
+    this.propObjects.get(prop)?.forEach((o) => o.destroy());
+    this.propObjects.delete(prop);
+    releaseProp(this.grid!, prop);
+    this.town.props = this.town.props.filter((p) => p !== prop);
+    this.town.bag[prop.item] = (this.town.bag[prop.item] ?? 0) + 1;
+  }
+
+  // Only tiles that would change, and only what's paintable, are paid for.
+  private paintGround(cells: string[], paint: GroundPaint) {
+    const g = this.grid!;
     const current = (c: string) => (g.water.has(c) ? 'water' : this.town.ground[c] ?? (g.road.has(c) ? 'path' : 'grass'));
     // Never water under the player's feet, which would leave them stranded in a pond.
     const here = this.player ? worldToTile(this.player.x, this.player.y) : null;
@@ -1092,6 +1133,148 @@ export default class OverworldScene extends Phaser.Scene {
     if (this.ground) retileRoads(g, this.ground, change);
     this.saveTown();
   }
+
+  // ------------------------------------------------------------ taking anything away
+
+  // What a stroke is taking: the things standing there, or, started where nothing stands, the ground. Fixed when
+  // the button goes down, so clearing lamps along a path doesn't take up the path.
+  private sweep: 'things' | 'ground' | null = null;
+  // Where the town square is.
+  private square: [number, number] | null = null;
+
+  // From now on the square stays where it is, whatever's taken away around it.
+  private keepSquare() {
+    if (this.square) this.town.square = this.square;
+  }
+
+  private onClearPointer(p: Phaser.Input.Pointer, gx: number, gy: number) {
+    const g = this.grid!;
+    const w = this.cameras.main.getWorldPoint(p.x, p.y);
+    const [px, py] = [Math.floor(w.x / TILE), Math.floor(w.y / TILE)];
+    let cells: string[] = [];
+    for (let dy = 0; dy < BRUSH; dy++) for (let dx = 0; dx < BRUSH; dx++) if (!this.clouded(gx + dx, gy + dy)) cells.push(key(gx + dx, gy + dy));
+    // Pointing right at something means that, not its neighbours too; dragging sweeps the whole brush.
+    const here = key(px, py);
+    const pointing = !p.isDown || p.event.type === 'pointerdown' || p.event.type === 'mousedown';
+    if (pointing && !this.clouded(px, py) && (this.propAt(here) || g.scenery.some((s) => s.cells.includes(here)) || this.treeUnder(p))) cells = [here];
+    const has = (own: string[]) => own.some((k) => cells.includes(k));
+
+    const under = this.treeUnder(p);
+    const trees = g.trees.filter((t) => t === under || (!t.cut && has(t.cells) && t.cells.every((k) => !this.clouded(...(k.split(',').map(Number) as [number, number])))));
+    const props = [...this.propObjects.keys()].filter((o) => has(propCells(o)));
+    const scenery = g.scenery.filter((s) => has(s.cells));
+    const things = trees.length + props.length + scenery.length > 0;
+    const house = things ? undefined : g.houses.find((h) => px >= h.gx && px < h.gx + h.w && py >= h.gy && py < h.gy + h.h);
+    const ground = cells.filter((k) => g.plaza.has(k) || (paintable(g, k) && (g.water.has(k) || g.road.has(k) || this.town.ground[k] === 'tall')));
+
+    this.markTrees(trees);
+    this.hover!.clear().fillStyle(0xe43b44, 0.35).lineStyle(1, 0xff8a8a, 1);
+    if (house) this.hover!.fillRect(house.gx * TILE, house.gy * TILE, house.w * TILE, (house.h - 1) * TILE).strokeRect(house.gx * TILE, house.gy * TILE, house.w * TILE, (house.h - 1) * TILE);
+    else {
+      for (const k of things ? [...new Set([...props.flatMap(propCells), ...scenery.flatMap((s) => s.cells)])] : ground.length ? ground : cells) {
+        const [x, y] = k.split(',').map(Number);
+        this.hover!.fillRect(x * TILE, y * TILE, TILE, TILE);
+      }
+    }
+
+    if (!p.isDown) return;
+    if (p.event.type === 'pointerdown' || p.event.type === 'mousedown') {
+      if (house) return this.askAboutHouse(house.houseId);
+      // From bare grass, it takes whatever it's dragged over.
+      this.sweep = things || ground.length === 0 ? 'things' : 'ground';
+      if (!things && ground.length === 0) return this.message('Nothing to take away there. Drag over things to sweep them up.');
+    }
+    if (this.sweep === 'things' && things) this.takeAway(trees, props, scenery);
+    else if (this.sweep === 'ground' && !things && ground.length > 0) this.takeUp(ground);
+  }
+
+  private takeAway(trees: TreeRecord[], props: TownProp[], scenery: Scenery[]) {
+    const g = this.grid!;
+    this.markTrees([]);
+    this.hover?.clear();
+    for (const t of trees) {
+      fellTree(this, g, t);
+      this.town.cut.push(t.id);
+    }
+    for (const o of props) this.pickUp(o);
+    if (scenery.length > 0) this.keepSquare();
+    for (const s of scenery) {
+      s.objects.forEach((o) => o.destroy());
+      for (const k of s.cells) g.blocked.delete(k);
+      this.town.cleared.push(s.cells[0]);
+      if (this.examBoard && s.objects.includes(this.examBoard.image)) {
+        for (let dx = 1; dx < 3; dx++) g.blocked.delete(key(Number(s.cells[0].split(',')[0]) + dx, Number(s.cells[0].split(',')[1])));
+        this.examBoard = null;
+      }
+    }
+    g.scenery = g.scenery.filter((s) => !scenery.includes(s));
+    sfx(trees.length ? 'chop' : 'close');
+    this.saveTown();
+  }
+
+  // Paths, ponds, tall grass and the square's stone, back to plain grass.
+  private takeUp(ground: string[]) {
+    const g = this.grid!;
+    const stone = ground.filter((k) => g.plaza.has(k));
+    for (const k of stone) {
+      g.plaza.delete(k);
+      g.road.delete(k);
+      this.town.unpaved.push(k);
+    }
+    // The stone's edges are drawn with the town: it's redrawn when the button comes up.
+    if (stone.length > 0) {
+      this.keepSquare();
+      this.waterChanged = true;
+      if (this.ground) retileRoads(g, this.ground, stone);
+    }
+    this.paintGround(ground.filter((k) => !stone.includes(k)), 'grass');
+    this.saveTown();
+  }
+
+  // A house holds notes, so it's never taken by a stroke of the brush: the player is asked.
+  private askAboutHouse(houseId: string) {
+    const world = this.game.registry.get('world') as WorldModel | undefined;
+    const houses = world?.regions.flatMap((r) => r.houses) ?? [];
+    const house = houses.find((h) => h.id === houseId);
+    if (!house) return;
+    if (this.game.registry.get('role') === 'guest') return this.message("Only this town's owner can take a house away.");
+    if (!this.fingerprint) return this.message('Houses stay put in the tutorial.');
+    if (houses.length < 2) return this.message('A town needs at least one house. Build another first.');
+    bus.emit('ask-store-house', { houseId, name: house.name, notes: house.rooms.reduce((n, r) => n + r.notes.length, 0) });
+  }
+
+  // Put away: the town remembers it and where it stood, and no other house moves. components/TownEditor.tsx
+  // then has the world read again without it.
+  private onStoreHouse = ({ houseId, name, notes }: { houseId: string; name: string; notes: number }) => {
+    if (this.town.stored.some((h) => h.id === houseId)) return;
+    for (const r of this.grid?.houses ?? []) this.town.houses[r.houseId] ??= [r.gx, r.gy];
+    this.town.size = [...this.plotSize];
+    this.keepSquare();
+    this.town.stored.push({ id: houseId, name, notes });
+    this.saveTown();
+  };
+
+  // Back where it stood, or, with something else there now, wherever there's room (placeNewHouses).
+  private onUnstoreHouse = ({ houseId }: { houseId: string }) => {
+    this.town.stored = this.town.stored.filter((h) => h.id !== houseId);
+    const pin = this.town.houses[houseId];
+    const variant = this.shapeOf(houseId);
+    const fixed = new Set([...this.town.props.flatMap(propCells), ...this.paintedWater()]);
+    if (pin && this.grid && !houseFits({ ...this.grid, plaza: new Set() }, variant, pin[0], pin[1], fixed)) delete this.town.houses[houseId];
+    this.saveTown();
+  };
+
+  // The shape of a house that isn't in the world just now.
+  private shapeOf(houseId: string): number {
+    return (this.fingerprint ? getExteriorOverride(this.fingerprint, houseId)?.variant : undefined) ?? STARTER_HOUSE_VARIANT;
+  }
+
+  private onRestoreScenery = () => {
+    this.town.cleared = [];
+    this.town.unpaved = [];
+    this.saveTown();
+    this.rebuildKeepingBuild();
+  };
 
   private openExteriorEditor(house: House) {
     if (this.editingExterior || this.building || !mayBuild()) return;

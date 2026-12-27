@@ -62,6 +62,8 @@ export function mergeTown(host: TownEdits, guest: TownEdits): TownEdits {
     plots: [...new Set([...host.plots, ...guest.plots])],
     cut: [...new Set([...host.cut, ...guest.cut])],
     houses: host.houses,
+    // Putting a house away is its owner's to do.
+    stored: host.stored,
     size: host.size,
   };
 }

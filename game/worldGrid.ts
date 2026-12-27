@@ -34,6 +34,10 @@ export type WorldGrid = {
   used: Set<string>;
   areas: RegionArea[];
   houses: HouseRect[];
+  // The town's own lamps, barrels, benches, flowers...: each one's tiles and pictures. The first tile names it.
+  scenery: Scenery[];
+  // The names of those the player took away.
+  cleared: Set<string>;
   // World-pixel points that glow at night (lamp heads, doors).
   lights: { x: number; y: number; scale: number }[];
   trees: TreeRecord[];
@@ -45,6 +49,22 @@ export type WorldGrid = {
   skin: (key: string) => string;
   skinAnim: (key: string) => string;
 };
+
+export type Scenery = { cells: string[]; objects: Phaser.GameObjects.GameObject[] };
+
+// Puts up a piece of the town's own scenery, unless the player took it away: then its tiles are left open, and
+// nothing else springs up there. False if it isn't there.
+export function putUp(g: WorldGrid, cells: string[], draw: () => Phaser.GameObjects.GameObject[]): boolean {
+  if (g.cleared.has(cells[0])) {
+    for (const k of cells) {
+      g.blocked.delete(k);
+      g.used.add(k);
+    }
+    return false;
+  }
+  g.scenery.push({ cells, objects: draw() });
+  return true;
+}
 
 export function inBounds(g: WorldGrid, x: number, y: number) {
   return x >= 0 && y >= 0 && x < g.w && y < g.h;

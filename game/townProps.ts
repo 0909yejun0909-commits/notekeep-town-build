@@ -1,7 +1,7 @@
 import Phaser from 'phaser';
 import { mix } from '@/game/noise';
 import type { Entry } from '@/game/tilemap';
-import { isFree, key, nearHouse, TILE, type WorldGrid } from '@/game/worldGrid';
+import { isFree, key, nearHouse, putUp, TILE, type WorldGrid } from '@/game/worldGrid';
 import { CANDY_CANE, FIRE_GLOW, FIRE_PIT, FIRE_PIT_ANIM, PRESENTS, XMAS_TREE, XMAS_TREE_ORIGIN } from '@/game/winterArt';
 import { AMPHORA, POTTED_CACTUS } from '@/game/desertArt';
 import { paintsTile } from '@/game/artCoverage';
@@ -16,7 +16,7 @@ type Well = { x: number; y: number };
 // as it fits. Plaza tiles join the road network (they are passed to buildRoads as road), and
 // the square's bottom-centre is returned as an extra road anchor so paths lead into it. Every
 // other region gets a well on the green near its houses.
-export function placePlazas(g: WorldGrid): { plazas: Plaza[]; anchors: Entry[]; wells: Well[] } {
+export function placePlazas(g: WorldGrid, kept?: [number, number]): { plazas: Plaza[]; anchors: Entry[]; wells: Well[] } {
   const plazas: Plaza[] = [];
   const anchors: Entry[] = [];
   const wells: Well[] = [];
@@ -29,7 +29,10 @@ export function placePlazas(g: WorldGrid): { plazas: Plaza[]; anchors: Entry[]; 
     const [pw, ph] = a === biggest ? [PW, PH] : [2, 2];
 
     let best: { x: number; y: number; d: number } | null = null;
-    for (let y = a.originGy + 1; y + ph < a.originGy + a.height; y++) {
+    // Kept where it was, as long as nothing's been built there.
+    const stay = a === biggest && kept && rectClear(g, kept[0], kept[1], pw, ph) ? kept : null;
+    if (stay) best = { x: stay[0], y: stay[1], d: 0 };
+    else for (let y = a.originGy + 1; y + ph < a.originGy + a.height; y++) {
       for (let x = a.originGx + 1; x + pw < a.originGx + a.width; x++) {
         if (!rectClear(g, x, y, pw, ph)) continue;
         const d = Math.hypot(x + pw / 2 - cx, y + ph / 2 - cy);
@@ -75,63 +78,61 @@ function rectClear(g: WorldGrid, x0: number, y0: number, pw: number, ph: number)
 }
 
 function lampAt(scene: Phaser.Scene, g: WorldGrid, x: number, y: number) {
-  scene.add
+  const lamp = scene.add
     .sprite(x * TILE + TILE / 2, (y + 1) * TILE, g.skin('lamp-posts'))
     .setOrigin(0.5, 1)
     .setDepth((y + 1) * TILE - 1)
     .play({ key: g.skinAnim('lamp-flicker'), startFrame: mix(g.seed, x, y) % 6 });
   g.lights.push({ x: x * TILE + TILE / 2 + 1, y: (y + 1) * TILE - 38, scale: 1 });
+  return [lamp];
 }
+
+const square = (x: number, y: number) => [key(x, y), key(x + 1, y), key(x, y + 1), key(x + 1, y + 1)];
+// The two posts at the top of the square, which bunting or a billboard hangs on.
+export const postsOf = (p: Plaza) => [key(p.x + 2, p.y), key(p.x + 5, p.y)];
 
 // `bunting` false: something else hangs on the square's two posts.
 export function renderPlazas(scene: Phaser.Scene, g: WorldGrid, plazas: Plaza[], wells: Well[], bunting = true) {
   for (const w of wells) {
     const x = (w.x + 1) * TILE;
     const y = (w.y + 2) * TILE;
-    if (g.biome === 'snow') {
-      // A campfire on the well's 2x2 tiles, glowing all day and brighter at night.
-      scene.add.image(x, y - TILE, FIRE_GLOW).setDepth(-400);
-      scene.add.sprite(w.x * TILE, w.y * TILE, FIRE_PIT).setOrigin(0, 0).setDepth(y - 1).play(FIRE_PIT_ANIM);
-      g.lights.push({ x, y: y - TILE, scale: 1.3 });
-      continue;
-    }
-    scene.add.image(x, y - 1, g.skin('well')).setOrigin(0.5, 47 / 48).setDepth(y - 1);
+    putUp(g, square(w.x, w.y), () => {
+      if (g.biome === 'snow') {
+        // A campfire on the well's 2x2 tiles, glowing all day and brighter at night.
+        g.lights.push({ x, y: y - TILE, scale: 1.3 });
+        return [
+          scene.add.image(x, y - TILE, FIRE_GLOW).setDepth(-400),
+          scene.add.sprite(w.x * TILE, w.y * TILE, FIRE_PIT).setOrigin(0, 0).setDepth(y - 1).play(FIRE_PIT_ANIM),
+        ];
+      }
+      return [scene.add.image(x, y - 1, g.skin('well')).setOrigin(0.5, 47 / 48).setDepth(y - 1)];
+    });
   }
 
   for (const p of plazas) {
     const at = (dx: number, dy: number) => ({ x: (p.x + dx) * TILE, y: (p.y + dy) * TILE });
 
     const base = at(4, 4);
-    if (g.biome === 'snow' && scene.textures.exists(XMAS_TREE)) {
-      // The town Christmas tree stands where the fountain would, trunk on the same blocked tiles.
-      scene.add
-        .image(base.x, base.y - 2, XMAS_TREE)
-        .setOrigin(...XMAS_TREE_ORIGIN)
-        .setDepth(base.y - 1);
-    } else {
-      scene.add
-        .sprite(base.x, base.y - 2, g.skin('fountain'))
-        .setOrigin(0.5, 46 / 48)
-        .setDepth(base.y - 1)
-        .play(g.skinAnim('fountain-flow'));
-    }
+    // The town Christmas tree stands where the fountain would, trunk on the same blocked tiles.
+    putUp(g, square(p.x + 3, p.y + 2), () => [
+      g.biome === 'snow' && scene.textures.exists(XMAS_TREE)
+        ? scene.add.image(base.x, base.y - 2, XMAS_TREE).setOrigin(...XMAS_TREE_ORIGIN).setDepth(base.y - 1)
+        : scene.add.sprite(base.x, base.y - 2, g.skin('fountain')).setOrigin(0.5, 46 / 48).setDepth(base.y - 1).play(g.skinAnim('fountain-flow')),
+    ]);
 
     for (const dx of [0, 6]) {
       const b = at(dx, 4);
-      scene.add.image(b.x, b.y, g.skin('benches'), 1).setOrigin(0, 28 / 32).setDepth(b.y - 1);
+      putUp(g, [key(p.x + dx, p.y + 3), key(p.x + dx + 1, p.y + 3)], () => [scene.add.image(b.x, b.y, g.skin('benches'), 1).setOrigin(0, 28 / 32).setDepth(b.y - 1)]);
     }
 
     if (bunting) {
       const flags = at(2, 1);
-      scene.add
-        .sprite(flags.x, flags.y, g.skin('bunting'))
-        .setOrigin(0, 1)
-        .setDepth(flags.y - 1)
-        .play(g.skinAnim('bunting-wave'));
+      putUp(g, postsOf(p), () => [
+        scene.add.sprite(flags.x, flags.y, g.skin('bunting')).setOrigin(0, 1).setDepth(flags.y - 1).play(g.skinAnim('bunting-wave')),
+      ]);
     }
 
-    lampAt(scene, g, p.x, p.y);
-    lampAt(scene, g, p.x + 7, p.y);
+    for (const x of [p.x, p.x + 7]) putUp(g, [key(x, p.y)], () => lampAt(scene, g, x, p.y));
   }
 }
 
@@ -154,10 +155,13 @@ export function renderYards(scene: Phaser.Scene, g: WorldGrid) {
       // Nudged up against the wall: the sprite's bottom row is mostly empty porch.
       const [texture, lift] =
         g.biome === 'snow' ? [CANDY_CANE, 0] : g.biome === 'desert' ? [POTTED_CACTUS, 4] : ['flowers', 6];
+      // Taken away by the player.
+      if (!putUp(g, [key(x, front)], () => [])) continue;
       const img = scene.add
         .image(x * TILE + TILE / 2, (front + 1) * TILE - lift, texture, g.biome === 'forest' ? frame : undefined)
         .setOrigin(0.5, 1)
         .setDepth((front + 1) * TILE - 1);
+      g.scenery[g.scenery.length - 1].objects.push(img);
       // Mostly up on the wall, the tile below reads as open ground: leave it walkable.
       const b = img.getBounds();
       if (paintsTile(scene, img.texture.key, img.frame.name, b.x, b.y, x, front)) {
@@ -174,14 +178,17 @@ export function renderYards(scene: Phaser.Scene, g: WorldGrid) {
     for (const x of sides) {
       if (!isFree(g, x, front)) continue;
       if (!lampDone) {
-        lampAt(scene, g, x, front);
         lampDone = true;
+        if (!putUp(g, [key(x, front)], () => lampAt(scene, g, x, front))) continue;
       } else {
         const stack = g.biome === 'snow' ? PRESENTS : g.biome === 'desert' ? AMPHORA : null;
-        scene.add
-          .image(x * TILE + TILE / 2, (front + 1) * TILE, stack ?? 'barrels', stack ? undefined : 7 + ((r >>> 5) % 5))
-          .setOrigin(0.5, 1)
-          .setDepth((front + 1) * TILE - 1);
+        const up = putUp(g, [key(x, front)], () => [
+          scene.add
+            .image(x * TILE + TILE / 2, (front + 1) * TILE, stack ?? 'barrels', stack ? undefined : 7 + ((r >>> 5) % 5))
+            .setOrigin(0.5, 1)
+            .setDepth((front + 1) * TILE - 1),
+        ]);
+        if (!up) continue;
       }
       claim(x, front);
     }
@@ -198,8 +205,7 @@ export function renderYards(scene: Phaser.Scene, g: WorldGrid) {
       if (!isFree(g, lx, ly) || nearHouse(g, lx, ly, 1, 0, 1)) continue;
       if (lamps.some(([ax, ay]) => Math.max(Math.abs(ax - lx), Math.abs(ay - ly)) < 14)) continue;
       if (g.lights.some((l) => Math.hypot(l.x / TILE - lx, l.y / TILE - ly) < 6)) continue;
-      lampAt(scene, g, lx, ly);
-      claim(lx, ly);
+      if (putUp(g, [key(lx, ly)], () => lampAt(scene, g, lx, ly))) claim(lx, ly);
       lamps.push([lx, ly]);
       break;
     }
