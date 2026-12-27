@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { footstep } from '@/game/audio/sfx';
+import { doorStep } from '@/game/doorAssist';
 
 export const TILE = 16;
 
@@ -44,6 +45,8 @@ type Key = Phaser.Input.Keyboard.Key;
 export class GridMovement {
   enabled = true;
   onStep: ((gx: number, gy: number, facing: Direction) => void) | null = null;
+  // Doorways, and how far off one can be and still be walked into (game/doorAssist.ts).
+  doors: { at: Walkable; reach: number; step?: boolean } | null = null;
 
   private scene: Phaser.Scene;
   private sprite: Phaser.GameObjects.Sprite;
@@ -107,6 +110,12 @@ export class GridMovement {
     return key.isDown;
   }
 
+  // Whether the key for that way is being pressed (not one held since before the scene began).
+  pressing(dir: 'up' | 'down'): boolean {
+    const keys = dir === 'up' ? [this.cursors.up, this.wasd.W] : [this.cursors.down, this.wasd.S];
+    return keys.some((k) => this.held(k));
+  }
+
   // -1, 0 or 1 along one axis, and when that key went down. With both ways held, the newer
   // press wins.
   private axis(neg: Key[], pos: Key[]): { d: number; at: number } {
@@ -145,7 +154,8 @@ export class GridMovement {
       h.d === 0 || v.d === 0 ? [[h.d, v.d]]
       : h.at >= v.at ? [[h.d, v.d], [h.d, 0], [0, v.d]]
       : [[h.d, v.d], [0, v.d], [h.d, 0]];
-    const step = tries.find(([dx, dy]) => open(dx, dy) && (dx === 0 || dy === 0 || (open(dx, 0) && open(0, dy))));
+    const doors = this.doors;
+    const step = (doors && doorStep(h.d, v.d, open, (dx, dy) => doors.at(gx + dx, gy + dy), doors.reach, doors.step)) ?? tries.find(([dx, dy]) => open(dx, dy) && (dx === 0 || dy === 0 || (open(dx, 0) && open(0, dy))));
 
     const [dx, dy] = step ?? [0, 0];
     // Blocked every way: turn toward the newer of the held directions, as one key would.

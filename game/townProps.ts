@@ -83,7 +83,8 @@ function lampAt(scene: Phaser.Scene, g: WorldGrid, x: number, y: number) {
   g.lights.push({ x: x * TILE + TILE / 2 + 1, y: (y + 1) * TILE - 38, scale: 1 });
 }
 
-export function renderPlazas(scene: Phaser.Scene, g: WorldGrid, plazas: Plaza[], wells: Well[]) {
+// `bunting` false: something else hangs on the square's two posts.
+export function renderPlazas(scene: Phaser.Scene, g: WorldGrid, plazas: Plaza[], wells: Well[], bunting = true) {
   for (const w of wells) {
     const x = (w.x + 1) * TILE;
     const y = (w.y + 2) * TILE;
@@ -120,12 +121,14 @@ export function renderPlazas(scene: Phaser.Scene, g: WorldGrid, plazas: Plaza[],
       scene.add.image(b.x, b.y, g.skin('benches'), 1).setOrigin(0, 28 / 32).setDepth(b.y - 1);
     }
 
-    const flags = at(2, 1);
-    scene.add
-      .sprite(flags.x, flags.y, g.skin('bunting'))
-      .setOrigin(0, 1)
-      .setDepth(flags.y - 1)
-      .play(g.skinAnim('bunting-wave'));
+    if (bunting) {
+      const flags = at(2, 1);
+      scene.add
+        .sprite(flags.x, flags.y, g.skin('bunting'))
+        .setOrigin(0, 1)
+        .setDepth(flags.y - 1)
+        .play(g.skinAnim('bunting-wave'));
+    }
 
     lampAt(scene, g, p.x, p.y);
     lampAt(scene, g, p.x + 7, p.y);

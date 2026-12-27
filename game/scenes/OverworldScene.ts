@@ -8,7 +8,10 @@ import { dressPlayer } from '@/game/playerSprite';
 import { spawnPet } from '@/game/pet';
 import { trackMovement } from '@/game/achievementHooks';
 import { getEquipped } from '@/lib/achievementStore';
-import { spawnNpcs, type NpcSpawnArea } from '@/game/npc';
+import { npcInReach, spawnNpcs, type NpcSpawnArea } from '@/game/npc';
+import { standExamBoard, type ExamBoard } from '@/game/examBoard';
+import { AP_EXAMS } from '@/lib/apExams';
+import { PRESETS } from '@/lib/presets/worlds';
 import { applyExteriorOverride, getExteriorOverride, saveExteriorOverride } from '@/lib/exteriorStore';
 import { bus } from '@/game/bus';
 import { attachRemotePlayers } from '@/game/remotePlayers';
@@ -58,6 +61,8 @@ export default class OverworldScene extends Phaser.Scene {
   private doors = new Map<string, string>();
   private lastDoorKey: string | null = null;
   private fingerprint: string | undefined;
+  private examBoard: ExamBoard | null = null;
+  private npcPrompt: (() => SceneLabel[]) | null = null;
   private editingExterior = false;
   private houseLabels: { id: string; text: string; x: number; y: number; w: number }[] = [];
 
@@ -375,7 +380,16 @@ export default class OverworldScene extends Phaser.Scene {
     const ground = buildGround(this, grid);
     this.ground = ground;
     renderWater(this, grid, ground.map, GID_WATER);
-    renderPlazas(this, grid, plazas, wells);
+    const course = PRESETS.find((p) => p.name === world.name);
+    const exam = AP_EXAMS.find((e) => e.id === course?.id);
+    renderPlazas(this, grid, plazas, wells, !exam);
+    this.examBoard = null;
+    if (exam && plazas[0]) {
+      const at = plazas[0];
+      this.examBoard = standExamBoard(this, at, exam, biome, () => this.openExamBoard());
+      for (const dx of [3, 4]) blocked.add(key(at.x + dx, at.y));
+      grid.lights.push({ x: (at.x + 4) * TILE, y: at.y * TILE - 12, scale: 1.6 });
+    }
     renderYards(this, grid);
     buildGroves(this, grid);
     buildGroundCover(this, grid);
@@ -450,6 +464,7 @@ export default class OverworldScene extends Phaser.Scene {
     };
 
     this.movement = new GridMovement(this, player, isWalkable);
+    this.movement.doors = { at: (gx, gy) => !this.building && this.doors.has(key(gx, gy)), reach: 2, step: true };
     this.movement.onStep = (gx, gy, facing) => setSelfPresence({ scene: 'overworld', gx, gy, facing });
     trackMovement(this, this.movement);
     setSelfPresence({ scene: 'overworld', gx: spawnGx, gy: spawnGy, facing: 'down' });
@@ -481,7 +496,13 @@ export default class OverworldScene extends Phaser.Scene {
     this.events.once('shutdown', () => this.scale.off(Phaser.Scale.Events.RESIZE, fit));
     cam.startFollow(player, true);
 
+    this.npcPrompt = getLabelSource();
     setLabelSource(this.projectLabels);
+    const readBoard = () => {
+      if (this.player && this.boardInReach()) this.openExamBoard();
+    };
+    this.input.keyboard?.on('keydown-SPACE', readBoard);
+    this.events.once('shutdown', () => this.input.keyboard?.off('keydown-SPACE', readBoard));
     const minimap = this.minimapSource(world, grid, player);
     setMinimapSource(minimap);
 
@@ -545,7 +566,11 @@ export default class OverworldScene extends Phaser.Scene {
     const rect = this.game.canvas.getBoundingClientRect();
     const px = rect.width / this.scale.width;
     const k = cam.zoom * px;
-    return this.houseLabels
+    const board = this.examBoard;
+    const read: SceneLabel[] = board && this.boardInReach()
+      ? [{ id: 'exam-board', text: 'Exam countdown', suffix: ' [Space]', x: rect.left + (board.x - view.x) * k, y: rect.top + (board.y - 2 - view.y) * k, ox: 0.5, oy: 1, px, color: '#ffe066' }]
+      : [];
+    const names = this.houseLabels
       .filter((l) => l.x + l.w / 2 > view.x && l.x - l.w / 2 < view.right && l.y > view.y && l.y - TILE < view.bottom)
       .map((l) => ({
         id: l.id,
@@ -557,7 +582,18 @@ export default class OverworldScene extends Phaser.Scene {
         px,
         maxWidth: (l.w + TILE) * k,
       }));
+    return [...names, ...read, ...(this.npcPrompt?.() ?? [])];
   };
+
+  private boardInReach(): boolean {
+    if (!this.examBoard || !this.player || this.building || this.placing || this.game.registry.get('panelOpen')) return false;
+    const { gx, gy } = worldToTile(this.player.x, this.player.y);
+    return this.examBoard.inFront(gx, gy) && !npcInReach(this, this.player);
+  }
+
+  private openExamBoard() {
+    if (this.examBoard && !this.building && !this.placing && !this.editingExterior) bus.emit('open-exam-board', { examId: this.examBoard.exam.id });
+  }
 
   // The whole world, and which of it is the player's: the little map is cropped to that, the
   // big one shades out the rest (components/Minimap.tsx).
@@ -1075,7 +1111,10 @@ export default class OverworldScene extends Phaser.Scene {
     if (!this.movement || !this.player) return;
     if (this.editingExterior) return;
     // Talking an NPC through a recap or a quiz (components/NpcDialogue.tsx): the arrow keys are the menu's.
-    if (this.game.registry.get('npcConversation')) return;
+    if (this.game.registry.get('npcConversation') || this.game.registry.get('panelOpen')) return;
+    // On a doorstep with Up held, in: asked before the next step is taken, or a second key held (walking
+    // diagonally) would carry the player straight over it.
+    if (!this.building && !this.movement.isMoving() && this.movement.pressing('up') && this.enterAt(worldToTile(this.player.x, this.player.y))) return;
     this.movement.update();
 
     const player = this.player;
@@ -1087,15 +1126,17 @@ export default class OverworldScene extends Phaser.Scene {
     // While building you can walk the town, but not through a door.
     if (this.building) return;
 
-    if (this.doors.has(key) && !this.movement.isMoving()) {
-      if (this.lastDoorKey !== key) {
-        this.lastDoorKey = key;
-        this.game.registry.set('returnTile', { gx, gy: gy + 1 });
-        bus.emit('enter-house', { houseId: this.doors.get(key)! });
-        return;
-      }
-    } else if (!this.doors.has(key)) {
-      this.lastDoorKey = null;
-    }
+    if (!this.doors.has(key)) this.lastDoorKey = null;
+    else if (!this.movement.isMoving()) this.enterAt({ gx, gy });
+  }
+
+  private enterAt({ gx, gy }: { gx: number; gy: number }): boolean {
+    const at = `${gx},${gy}`;
+    const houseId = this.doors.get(at);
+    if (!houseId || this.lastDoorKey === at) return false;
+    this.lastDoorKey = at;
+    this.game.registry.set('returnTile', { gx, gy: gy + 1 });
+    bus.emit('enter-house', { houseId });
+    return true;
   }
 }

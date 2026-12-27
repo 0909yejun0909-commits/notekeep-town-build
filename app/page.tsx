@@ -30,6 +30,7 @@ import Wardrobe from '@/components/Wardrobe';
 import StudyDesk from '@/components/StudyDesk';
 import Computer from '@/components/Computer';
 import Arcade from '@/components/Arcade';
+import ExamBoard from '@/components/ExamBoard';
 import ChoiceMenu from '@/components/ChoiceMenu';
 import BiomePicker from '@/components/BiomePicker';
 import MissingArtBanner from '@/components/MissingArtBanner';
@@ -141,6 +142,7 @@ function Game() {
       <StudyDesk />
       <Computer />
       <Arcade />
+      <ExamBoard />
       <ChoiceMenu />
       <BiomePicker />
       <Settings onVisitors={() => setVisitors(true)} />

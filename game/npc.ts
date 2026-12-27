@@ -63,6 +63,11 @@ function isWalkable(scene: Phaser.Scene, gx: number, gy: number): boolean {
   return fn ? fn(gx, gy) : true;
 }
 
+// Whether a townsperson is close enough to talk to: Space is theirs then.
+export function npcInReach(scene: Phaser.Scene, player: Phaser.GameObjects.Sprite): boolean {
+  return (liveNpcs.get(scene) ?? []).some((npc) => Phaser.Math.Distance.Between(player.x, player.y, npc.sprite.x, npc.sprite.y) < TALK_RANGE);
+}
+
 function ensureTalkHandler(scene: Phaser.Scene): LiveNpc[] {
   const existing = liveNpcs.get(scene);
   if (existing) return existing;

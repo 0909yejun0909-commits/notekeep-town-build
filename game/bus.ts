@@ -28,6 +28,8 @@ type BusEvents = {
   'close-wardrobe': undefined;
   'open-study': { houseId: string; mode: 'flashcards' | 'quiz' };
   'close-study': undefined;
+  // The exam countdown in an AP town's square (game/examBoard.ts).
+  'open-exam-board': { examId: string };
   'open-computer': { houseId: string };
   'close-computer': undefined;
   'open-arcade': { houseId: string };

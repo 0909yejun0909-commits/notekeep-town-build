@@ -2,7 +2,7 @@ import type { Region, TownBiome } from '@/lib/types';
 import { HOUSE_FOOTPRINT, HOUSE_DOOR, houseTextureKey } from '@/lib/houseCatalog';
 import { skin } from '@/game/biomeArt';
 import { WREATH } from '@/game/winterArt';
-import { paintsTile } from '@/game/artCoverage';
+import { artWings, paintsTile } from '@/game/artCoverage';
 
 const TILE = 16;
 
@@ -45,6 +45,17 @@ export function buildHouses(
       .setOrigin(0, 0)
       .setDepth((gy + h) * TILE);
     houseImages.set(house.id, img);
+    // A wing set back from the front of the house is its own piece, as deep as it stands: someone in the
+    // corner in front of it was drawn behind it, all but their legs.
+    const parts = artWings(scene, img.texture.key);
+    const front = Math.max(...parts.map((p) => p.bottom));
+    const main = parts.filter((p) => p.bottom === front).sort((a, b) => b.w - a.w)[0];
+    if (parts.length > 1) {
+      for (const p of parts) {
+        const piece = p === main ? img : scene.add.image(img.x, img.y, img.texture.key).setOrigin(0, 0);
+        piece.setCrop(p.x, 0, p.w, img.height).setDepth(p.bottom === front ? img.depth : gy * TILE + p.bottom - 1);
+      }
+    }
     if (biome === 'snow') {
       // Hung on the upper of the two door tiles.
       scene.add

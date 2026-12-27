@@ -1,0 +1,150 @@
+.screen {
+  position: absolute;
+  inset: 0;
+  z-index: 56;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(24, 20, 37, 0.55);
+}
+
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(640px, 100%);
+  max-height: calc(100vh - 32px);
+}
+
+.close {
+  position: absolute;
+  top: -8px;
+  right: -4px;
+  width: 34px;
+  height: 34px;
+  color: #9a6149;
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+.close:hover {
+  color: #3f2832;
+}
+
+.title {
+  margin: 0 30px 10px;
+  font-size: 28px;
+  font-weight: inherit;
+  line-height: 34px;
+  text-align: center;
+}
+
+.clock {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.part {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 104px;
+  padding: 6px 0 8px;
+  background: #3f2832;
+  color: #e4a672;
+  font-size: 18px;
+  line-height: 20px;
+}
+.part b {
+  color: #ffe066;
+  font-size: 42px;
+  font-weight: inherit;
+  line-height: 44px;
+  font-variant-numeric: tabular-nums;
+}
+.word {
+  margin: 0;
+  color: #b8434f;
+  font-size: 40px;
+  line-height: 48px;
+  text-align: center;
+}
+.when,
+.plan {
+  margin: 10px 0 0;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: center;
+}
+.plan {
+  margin-top: 4px;
+  color: #9a4a2a;
+}
+
+.list {
+  min-height: 80px;
+  margin: 14px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  border-top: 3px solid #d9905f;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 130px 90px;
+  width: 100%;
+  padding: 3px 10px;
+  color: inherit;
+  background: none;
+  border: 0;
+  font: inherit;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: left;
+}
+button.row {
+  cursor: pointer;
+}
+button.row:hover {
+  background: #fff7e6;
+}
+.here {
+  background: #3f2832;
+  color: #ffe066;
+}
+.date {
+  color: #9a6149;
+}
+.here .date {
+  color: #e4a672;
+}
+.days {
+  text-align: right;
+}
+.source {
+  margin: 10px 0 0;
+  color: #9a6149;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .part {
+    width: 72px;
+    font-size: 15px;
+  }
+  .part b {
+    font-size: 30px;
+  }
+  .row {
+    grid-template-columns: 1fr 74px;
+  }
+  .date {
+    display: none;
+  }
+}

@@ -378,6 +378,14 @@ export default class InteriorScene extends Phaser.Scene {
         : { text: 'CUSTOMIZE', color: '#ffe066', onClick: () => this.openEditor(), tour: 'customize' },
     });
 
+    // The house's flashcards and quiz, without having to know that a desk opens them.
+    if (noteCount > 0) {
+      this.label(3, h * TILE - 2, '', 0, 1, {
+        bare: true,
+        action: { text: 'STUDY', color: '#9fe08a', onClick: () => this.openMenu('Study this house', this.studyOptions()), tour: 'study' },
+      });
+    }
+
     for (const door of this.doors.values()) this.drawDoorLabel(door);
 
     const allNotes = house.rooms.flatMap((r) => r.notes);
@@ -419,6 +427,7 @@ export default class InteriorScene extends Phaser.Scene {
     this.stopPet = spawnPet(this, this.player, getEquipped().pet, () => 9.9);
 
     this.movement = new GridMovement(this, this.player, isWalkable);
+    this.movement.doors = { at: (gx, gy) => (gx === this.doorGx && gy === this.doorGy) || this.doors.has(`${gx},${gy}`), reach: 1 };
     // Back from a room you're often still holding the key that walked you out, and a bottom-wall
     // doorway is right behind you.
     if (back) this.movement.ignoreHeldKeys();
@@ -625,12 +634,16 @@ export default class InteriorScene extends Phaser.Scene {
     this.scene.restart({ houseId: this.houseId, roomId });
   }
 
+  private studyOptions(): Array<[string, () => void]> {
+    return [['Flashcards', () => this.openStudy('flashcards')], ['Quiz', () => this.openStudy('quiz')]];
+  }
+
   private optionsFor(piece: PieceAction): Array<[string, () => void]> {
     switch (piece.action) {
       case 'sit': return [['Sit down', () => this.takePose(piece, 'sit')]];
       case 'lie': return [['Lie down', () => this.takePose(piece, 'lie')]];
       case 'wardrobe': return [['Change outfit', () => this.openWardrobe()]];
-      case 'study': return [['Flashcards', () => this.openStudy('flashcards')], ['Quiz', () => this.openStudy('quiz')]];
+      case 'study': return this.studyOptions();
       case 'computer': return [['Use computer', () => this.openApp('open-computer')]];
       case 'arcade': return [['Play games', () => this.openApp('open-arcade')]];
       case 'listen': return [[piece.entry.category === 'noise_machine' ? 'Play sounds' : 'Play music', () => this.openSoundPlayer(piece.entry)]];
@@ -747,7 +760,8 @@ export default class InteriorScene extends Phaser.Scene {
 
   update() {
     if (!this.player || !this.movement) return;
-    if (this.overlayOpen() || this.exiting) return;
+    // A quiz battle is going on over the room (components/QuizBattle.tsx).
+    if (this.overlayOpen() || this.exiting || this.game.registry.get('panelOpen')) return;
 
     if (this.pose) {
       if (this.wantsToStand()) this.standUp();
@@ -758,10 +772,13 @@ export default class InteriorScene extends Phaser.Scene {
 
     const { gx, gy } = worldToTile(this.player.x, this.player.y);
 
-    if (gx !== this.prevGx || gy !== this.prevGy) {
+    // Just in, you're standing in the doorway: walking on out of it leaves again.
+    const onExit = gx === this.doorGx && gy === this.doorGy;
+    const leaving = onExit && !this.movement.isMoving() && this.movement.pressing('down');
+    if (gx !== this.prevGx || gy !== this.prevGy || leaving) {
       this.prevGx = gx;
       this.prevGy = gy;
-      if (gx === this.doorGx && gy === this.doorGy) {
+      if (onExit) {
         this.exiting = true;
         if (this.isEntrance) bus.emit('exit-house', undefined);
         else {

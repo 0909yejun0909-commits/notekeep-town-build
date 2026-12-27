@@ -52,3 +52,32 @@ export function tileCoverage(
 }
 
 export const paintsTile = (...args: Parameters<typeof tileCoverage>) => tileCoverage(...args) >= SOLID_SHARE;
+
+export type Wing = { x: number; w: number; bottom: number };
+
+// A building's drawing cut into upright strips by how far down each one comes, to the next tile edge: an
+// L-shaped house has a front part and a wing set back from it. One strip for a plain one.
+export function wingsOf(alpha: Uint8ClampedArray, w: number, h: number): Wing[] {
+  const out: Wing[] = [];
+  for (let x = 0; x < w; x++) {
+    let y = h - 1;
+    while (y >= 0 && alpha[(y * w + x) * 4 + 3] < 128) y--;
+    if (y < 0) continue; // nothing drawn in this column
+    const bottom = Math.ceil((y + 1) / TILE) * TILE;
+    const last = out[out.length - 1];
+    if (last && last.bottom === bottom) last.w = x + 1 - last.x;
+    else out.push({ x, w: 1, bottom });
+  }
+  return out;
+}
+
+const wings = new Map<string, Wing[]>();
+export function artWings(scene: Phaser.Scene, key: string): Wing[] {
+  let out = wings.get(key);
+  if (!out) {
+    const src = scene.textures.exists(key) ? alphaOf(scene, key) : null;
+    out = src ? wingsOf(src.a, src.w, src.h) : [];
+    wings.set(key, out);
+  }
+  return out;
+}
