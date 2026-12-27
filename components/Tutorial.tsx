@@ -159,7 +159,7 @@ function buyCheapest() {
 
 const SAMPLE_NOTE =
   'Today I explored Notekeep Town. Every house is a folder and every book on a shelf is a note. ' +
-  'Writing a note of thirty words or more earns coins, which buy furniture, house upgrades, outfits and new biomes.';
+  'Writing a note of thirty words or more earns coins, which buy furniture, house upgrades, outfits and new looks for your town.';
 
 // ------------------------------------------------------------ the steps
 
@@ -432,8 +432,8 @@ const STEPS: Step[] = [
   },
   {
     id: 'more',
-    text: <p>Down here, coins also unlock new town biomes. New clothes, characters and pets are under Your hero on the title screen, or at a wardrobe in any house.</p>,
-    target: () => rectOf('[aria-label="Town biome"]'),
+    text: <p>Build is also where coins turn your whole town snowy or sandy, under Theme. New clothes, characters and pets are under Your hero on the title screen, or at a wardrobe in any house.</p>,
+    target: () => rectOf('[data-tour="build"]'),
   },
   {
     id: 'travel',

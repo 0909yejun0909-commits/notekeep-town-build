@@ -1,0 +1,64 @@
+.themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.theme {
+  display: flex;
+  flex-direction: column;
+  width: 186px;
+  padding: 0;
+  overflow: hidden;
+  font: inherit;
+  font-size: 18px;
+  line-height: 22px;
+  color: #f4e4c1;
+  background: #6d483b;
+  border: 3px solid #1f1418;
+  cursor: pointer;
+}
+.theme:hover {
+  background: #7d5545;
+}
+.theme:focus-visible {
+  outline: none;
+  border-color: #e69c69;
+}
+
+.postcard {
+  display: block;
+  width: 180px;
+  height: 100px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px 6px;
+}
+.state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #e4a672;
+  font-size: 16px;
+}
+
+.on,
+.on:hover {
+  color: #3f2832;
+  background: #f4e4c1;
+  border-color: #ffe066;
+  cursor: default;
+}
+.on .state {
+  color: #9a6149;
+}
+.asking {
+  border-color: #ffe066;
+}
+.asking .state {
+  color: #ffe066;
+}

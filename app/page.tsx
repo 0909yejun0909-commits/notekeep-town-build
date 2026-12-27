@@ -33,7 +33,7 @@ import Arcade from '@/components/Arcade';
 import ExamBoard from '@/components/ExamBoard';
 import QuizBattle from '@/components/QuizBattle';
 import ChoiceMenu from '@/components/ChoiceMenu';
-import BiomePicker from '@/components/BiomePicker';
+import BuildButton from '@/components/BuildButton';
 import MissingArtBanner from '@/components/MissingArtBanner';
 import Settings from '@/components/Settings';
 import SoundPlayer from '@/components/SoundPlayer';
@@ -146,7 +146,7 @@ function Game() {
       <ExamBoard />
       <QuizBattle />
       <ChoiceMenu />
-      <BiomePicker />
+      <BuildButton />
       <Settings onVisitors={() => setVisitors(true)} />
       <NowPlaying />
       <SoundPlayer />

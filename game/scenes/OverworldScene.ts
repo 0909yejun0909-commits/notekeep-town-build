@@ -178,8 +178,10 @@ export default class OverworldScene extends Phaser.Scene {
     this.scene.restart();
   };
 
-  // components/BiomePicker.tsx writes the registry; rebuild the town in place around the player.
+  // The town's look changed (lib/biome.ts applyTownBiome), usually from the building bar: rebuild it in place
+  // around the player, and carry on building.
   private onBiomeChange = () => {
+    if (this.building) return this.rebuildKeepingBuild();
     if (this.player) {
       const { gx, gy } = worldToTile(this.player.x, this.player.y);
       this.game.registry.set('returnTile', { gx, gy });

@@ -3,7 +3,7 @@
 .launcher {
   position: absolute;
   right: 16px;
-  /* Sits on top of the biome picker, which owns the bottom-right corner. */
+  /* On top of the Build button, which has the bottom-right corner. */
   bottom: 78px;
   z-index: 30;
   display: flex;

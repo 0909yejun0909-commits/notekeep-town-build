@@ -1,3 +1,4 @@
+import { trackDistinct } from './achievementStore';
 import type { TownBiome } from './types';
 
 export const TOWN_BIOMES: readonly TownBiome[] = ['forest', 'snow', 'desert'];
@@ -32,4 +33,13 @@ export function saveTownBiome(biome: TownBiome): void {
   } catch {
     // Private browsing / storage disabled — the choice just won't persist across reloads.
   }
+}
+
+// Changes how the town looks, now and from now on. It's standing state, so it goes through the registry
+// (which BootScene seeds) rather than the bus: the town and the title screen redraw on its changedata event.
+export function applyTownBiome(next: TownBiome): void {
+  trackDistinct('biomesTried', loadTownBiome());
+  trackDistinct('biomesTried', next);
+  saveTownBiome(next);
+  (window as any).__game?.registry.set('townBiome', next);
 }

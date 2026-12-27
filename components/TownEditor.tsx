@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import type { WorldModel } from '@/lib/types';
 import { bus } from '@/game/bus';
 import Coin from './Coin';
+import ThemeTab from './ThemeTab';
+import { useSession } from '@/lib/multiplayer/session';
 import styles from './TownEditor.module.css';
 import { useWallet } from '@/lib/walletStore';
 import { replaceWorld, useVault } from '@/lib/vault/open';
@@ -11,12 +13,13 @@ import {
   BRUSH, GROUND_KINDS, TOWN_PROPS, type TownPropId, type TownPropSpec, type TownTool,
 } from '@/lib/townEdits';
 
-type Tab = 'decorate' | 'ground' | 'trees' | 'houses' | 'remove';
+type Tab = 'decorate' | 'ground' | 'trees' | 'houses' | 'theme' | 'remove';
 const TABS: Array<[Tab, string]> = [
   ['decorate', 'Decorate'],
   ['ground', 'Ground'],
   ['trees', 'Trees'],
   ['houses', 'Houses'],
+  ['theme', 'Theme'],
   ['remove', 'Pick up'],
 ];
 
@@ -74,7 +77,7 @@ function Thumb({ spec }: { spec: TownPropSpec }) {
 }
 
 // The building bar: pick a decoration, a ground to paint, the axe or pick-up, then click the
-// town (OverworldScene does the placing and charges the coins). Opened from the biome plank.
+// town (OverworldScene does the placing and charges the coins). Opened from components/BuildButton.tsx.
 export default function TownEditor() {
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<Tab>('decorate');
@@ -82,6 +85,8 @@ export default function TownEditor() {
   const [bag, setBag] = useState<Partial<Record<TownPropId, number>>>({});
   const [note, setNote] = useState<string | null>(null);
   const wallet = useWallet();
+  // How someone else's town looks is theirs to pick.
+  const visiting = useSession().role === 'guest';
   const { vault, setVault } = useVault();
   const [houseName, setHouseName] = useState('');
   const [adding, setAdding] = useState(false);
@@ -186,6 +191,7 @@ export default function TownEditor() {
   const hint =
     placing ? `Click the town where "${placing.name}" should go. It turns red where something's in the way: trees have to be cut down first. Esc to cancel.`
     : tab === 'houses' ? 'Houses are free. Start an empty one to write in, or bring in a folder of notes from your computer.'
+    : tab === 'theme' ? 'Change how your whole town looks. Everything stays where it is.'
     : !tool ? 'Pick something below, then click the town. Walk with the arrow keys to reach other spots.'
     : tool.kind === 'cut' ? 'Click a tree to cut it down. Houses need the land under them cleared first.'
     : tool.kind === 'prop' ? 'Click the town to place it. Green tiles are free.'
@@ -227,7 +233,7 @@ export default function TownEditor() {
       </div>
 
       <div className={styles.tabs}>
-        {TABS.map(([id, label]) => (
+        {TABS.filter(([id]) => id !== 'theme' || !visiting).map(([id, label]) => (
           <button
             key={id}
             data-tour={`build-tab-${id}`}
@@ -241,8 +247,8 @@ export default function TownEditor() {
                 const only: TownTool = { kind: id === 'trees' ? 'cut' : 'remove' };
                 if (!sameTool(tool, only)) pick(only);
               }
-              // Houses aren't painted or placed like decorations: put the tool down.
-              else if (id === 'houses') {
+              // Neither houses nor themes are painted or placed like decorations: put the tool down.
+              else if (id === 'houses' || id === 'theme') {
                 if (tool) pick(tool);
               } else if (tool && (tool.kind === 'remove' || tool.kind === 'cut')) pick(tool);
             }}
@@ -369,6 +375,8 @@ export default function TownEditor() {
             )}
           </div>
         )}
+
+        {tab === 'theme' && <ThemeTab say={setNote} />}
 
         {tab === 'remove' && (
           <button
