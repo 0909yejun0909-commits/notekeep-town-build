@@ -14,6 +14,8 @@ export type Card = {
   back: string;
   // A heading with the first sentence under it: something to read back, but seldom a term and its meaning.
   loose?: boolean;
+  // Written as a term on purpose: in bold, or as "term :: meaning". The best thing to be quizzed on.
+  term?: boolean;
 };
 
 export type CardSource = { id: string; title: string; roomId: string };
@@ -80,6 +82,8 @@ function pairOf(front: string, back: string): [string, string] | null {
 // Labels in a list that aren't terms to learn.
 const LABEL = /^(answer|why|why it.?s remembered|works well|could be better|check|note|tip|hint|example|for example|start|end|after|before|then|first|second|third|next|finally|step \d+|part [a-d]|source|sources|remember|warning|common mistakes?|yes|no|true|false|so|up|down|inside|outside|[a-e]|\d+)$/i;
 
+const BOLD_TERM = /^(\*\*|__)[^*_]+(:\1|\1:)\s/;
+
 function bulletPair(line: string): [string, string] | null {
   if (!LIST.test(line) || TASK.test(line)) return null;
   // "**Term:** meaning" is the same as "**Term**: meaning".
@@ -104,7 +108,7 @@ function clozes(line: string): Array<[string, string]> {
 }
 
 export function extractCards(src: CardSource, md: string): Card[] {
-  const found: Array<['pair' | 'cloze', string, string, boolean?]> = [];
+  const found: Array<['pair' | 'cloze', string, string, ('loose' | 'term')?]> = [];
   math = [];
   const lines = body(md).map(setAside);
   let section: { heading: string; cards: number; para: string[]; paraDone: boolean } | null = null;
@@ -114,12 +118,12 @@ export function extractCards(src: CardSource, md: string): Card[] {
       const sentence = firstSentence(clean(section.para.join(' ')));
       // "Order of tests to try:" only introduces the list below it.
       const pair = sentence.endsWith(':') || sentence.length < 8 ? null : pairOf(section.heading, sentence);
-      if (pair) found.push(['pair', ...pair, true]);
+      if (pair) found.push(['pair', ...pair, 'loose']);
     }
   };
-  const add = (kind: 'pair' | 'cloze', pair: [string, string] | null) => {
+  const add = (kind: 'pair' | 'cloze', pair: [string, string] | null, term = false) => {
     if (!pair) return false;
-    found.push([kind, ...pair]);
+    found.push([kind, ...pair, term ? 'term' : undefined]);
     if (section) section.cards++;
     return true;
   };
@@ -141,7 +145,7 @@ export function extractCards(src: CardSource, md: string): Card[] {
     }
 
     const colon = line.replace(LIST, '').match(/^(.+?)\s*::\s*(.+)$/);
-    if (colon && add('pair', pairOf(colon[1], colon[2]))) continue;
+    if (colon && add('pair', pairOf(colon[1], colon[2]), true)) continue;
 
     const q = line.replace(LIST, '').match(/^Q:\s*(.+)$/i);
     const a = lines[i + 1]?.trim().replace(LIST, '').match(/^A:\s*(.+)$/i);
@@ -150,7 +154,7 @@ export function extractCards(src: CardSource, md: string): Card[] {
       continue;
     }
 
-    if (add('pair', bulletPair(line))) continue;
+    if (add('pair', bulletPair(line), BOLD_TERM.test(line.replace(LIST, '')))) continue;
 
     const cl = clozes(line);
     if (cl.length > 0) {
@@ -171,11 +175,11 @@ export function extractCards(src: CardSource, md: string): Card[] {
 
   const seen = new Set<string>();
   const cards: Card[] = [];
-  for (const [kind, front, back, loose] of found) {
+  for (const [kind, front, back, how] of found) {
     const key = front.toLowerCase();
     if (seen.has(key)) continue;
     seen.add(key);
-    cards.push({ id: `${src.id}#${cards.length}`, noteId: src.id, noteTitle: src.title, roomId: src.roomId, kind, front, back, ...(loose ? { loose } : {}) });
+    cards.push({ id: `${src.id}#${cards.length}`, noteId: src.id, noteTitle: src.title, roomId: src.roomId, kind, front, back, ...(how ? { [how]: true } : {}) });
   }
   return cards;
 }

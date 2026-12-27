@@ -23,7 +23,7 @@
   margin: 0;
 }
 .narrow {
-  width: min(520px, 100%);
+  width: min(600px, 100%);
 }
 .title,
 .big {
@@ -101,7 +101,12 @@
 }
 .lengths {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 8px;
+}
+.lengths button {
+  padding-inline: 13px;
 }
 
 /* The challenge, beside whatever you were doing. */

@@ -30,8 +30,8 @@ type BusEvents = {
   'close-study': undefined;
   // The exam countdown in an AP town's square (game/examBoard.ts).
   'open-exam-board': { examId: string };
-  // Setting up a quiz battle with whoever else is in the world (components/QuizBattle.tsx).
-  'open-quiz-battle': undefined;
+  // Setting up a quiz battle (components/QuizBattle.tsx): against a townsperson, or whoever else is in the world.
+  'open-quiz-battle': { rival: string } | undefined;
   'open-computer': { houseId: string };
   'close-computer': undefined;
   'open-arcade': { houseId: string };

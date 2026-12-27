@@ -3,14 +3,15 @@
 import { useSyncExternalStore } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { dayKey } from '@/lib/chill';
-import { loadHouseCards } from '@/lib/houseCards';
+import { MIX, loadCards } from '@/lib/houseCards';
+import { RIVALS, levelOf, rivalAnswer, type LevelId } from '@/lib/rivals';
 import { saveOpenWork } from '@/lib/displayPrefs';
-import { buildQuiz, passed, shuffle } from '@/lib/quiz';
+import { buildQuiz, passed } from '@/lib/quiz';
 import { reward, studyPassed } from '@/lib/walletStore';
 import type { VaultHandle } from '@/lib/types';
 import type { BattleMessage, BattlePlayer, BattleScore } from './protocol.ts';
 import { Quizmaster, type BattleQuestion } from './quizmaster.ts';
-import { getSession, onBattle, sendBattle, subscribeSession } from './session.ts';
+import { getSession, onBattle, playerName, sendBattle, subscribeSession } from './session.ts';
 
 // Quiz battles between the people in a shared world, seen from one player's side. Whoever starts one also
 // runs it (quizmaster.ts); their own copy is told everything just as the others are.
@@ -31,6 +32,8 @@ export type Battle = {
   // At the end: coins won, and why it stopped if it was cut short.
   coins: number;
   why: string | null;
+  // Against townspeople, on this computer alone: who, and how good they are.
+  solo: { rivals: string[]; level: LevelId } | null;
 };
 
 let battle: Battle | null = null;
@@ -54,23 +57,20 @@ export function useBattle(): Battle | null {
   );
 }
 
-const me = () => getSession().selfId ?? '';
+// Your id in a battle with townspeople: they need no connection.
+const YOU = 'you';
+const me = () => (battle?.solo ? YOU : getSession().selfId ?? '');
 const nameOf = (id: string) => (id === me() ? getSession().name : getSession().peers.find((p) => p.id === id)?.name ?? 'Someone');
 export const inBattle = () => !!battle && ['lobby', 'ask', 'reveal'].includes(battle.phase);
 
 // ---- Starting one ----
 
 export const BATTLE_LENGTHS = [5, 10, 15];
-export const MIX = '';
-const MIX_HOUSES = 4;
+export { MIX };
 
 // Questions with four choices from a house's notes, or from a few houses picked at random.
 export async function battleQuestions(vault: VaultHandle, houseId: string, count: number): Promise<BattleQuestion[]> {
-  const houses = vault.world.regions.flatMap((r) => r.houses);
-  const from = houseId === MIX ? shuffle(houses).slice(0, MIX_HOUSES).map((h) => h.id) : [houseId];
-  const cards = [];
-  // One house at a time: a visitor's notes come from the host, who can only send so many at once.
-  for (const id of from) cards.push(...((await loadHouseCards(vault, id))?.cards ?? []));
+  const cards = await loadCards(vault, houseId);
   return buildQuiz(cards.filter((c) => c.kind === 'pair'), Math.random, 400)
     .flatMap((q) => (q.kind === 'choice' && q.prompt.length <= 1000 && q.options.every((o) => o.length <= 1000) ? [{ prompt: q.prompt, options: q.options, answer: q.answer }] : []))
     .slice(0, count);
@@ -96,8 +96,44 @@ export async function startBattle(title: string, questions: BattleQuestion[]) {
 }
 
 const fresh = (id: string, title: string, count: number, master: string, phase: Battle['phase']): Battle => ({
-  id, title, count, master, masterName: nameOf(master), phase, players: [], question: null, picked: [], choice: null, answer: null, scores: [], coins: 0, why: null,
+  id, title, count, master, masterName: nameOf(master), phase, players: [], question: null, picked: [], choice: null, answer: null, scores: [], coins: 0, why: null, solo: null,
 });
+
+// Against townspeople. They're told each question as anyone would be, and answer when they've thought about it.
+export function startSoloBattle(title: string, questions: BattleQuestion[], rivals: string[], level: LevelId) {
+  if (inBattle() || rivals.length === 0) return;
+  const id = `solo-${Date.now()}`;
+  const thinking = new Set<ReturnType<typeof setTimeout>>();
+  const master = new Quizmaster(id, questions, {
+    tell: (_, m) => {
+      // The battle this belongs to was left: nothing more is thought about or shown.
+      if (quizmaster !== master) return;
+      if (m.k === 'ask') {
+        for (const r of rivals) {
+          const { choice, ms } = rivalAnswer(r, level, questions[m.n]);
+          const t = setTimeout(() => {
+            thinking.delete(t);
+            if (quizmaster === master) master.pick(r, m.n, choice, ms);
+          }, ms);
+          thinking.add(t);
+        }
+      } else if (m.k === 'reveal' || m.k === 'end') {
+        thinking.forEach(clearTimeout);
+        thinking.clear();
+      }
+      heard(YOU, m);
+    },
+    after: (ms, fn) => {
+      const t = setTimeout(fn, ms);
+      return () => clearTimeout(t);
+    },
+  });
+  quizmaster = master;
+  set({ ...fresh(id, title, questions.length, YOU, 'lobby'), solo: { rivals, level } });
+  master.join(YOU, playerName());
+  for (const r of rivals) master.join(r, RIVALS[r]?.name ?? r);
+  master.start();
+}
 
 // Everyone who has joined plays; the ones who haven't by now don't.
 export function beginBattle() {
@@ -137,6 +173,7 @@ export function leaveBattle() {
     const q = quizmaster;
     quizmaster = null;
     set(null);
+    if (b.solo) return q?.cancel();
     if (inPlay(b)) for (const p of q?.players ?? []) if (p.id !== me()) sendBattle(p.id, { k: 'cancel', id: b.id });
     if (b.phase === 'lobby') sendBattle('all', { k: 'cancel', id: b.id });
     q?.cancel();
@@ -202,7 +239,7 @@ function finish(scores: BattleScore[], why: string | null) {
     // Seven in ten right is studying, the same as at a desk: once a day, and it keeps the streak.
     if (passed(mine.right, battle.count)) coins += studyPassed();
     const won = scores.length > 1 && mine.score > 0 && scores.every((s) => s === mine || s.score < mine.score);
-    if (won) coins += payWin();
+    if (won) coins += payWin(winCoins(battle));
   }
   patch({ phase: 'end', scores, coins, why });
 }
@@ -211,7 +248,9 @@ function finish(scores: BattleScore[], why: string | null) {
 export const WIN_COINS = 10;
 export const PAID_WINS = 3;
 const WINS_KEY = 'notekeep-town:battle-wins';
-function payWin(): number {
+// Beating the townspeople pays by how good they were.
+export const winCoins = (b: Battle) => (b.solo ? levelOf(b.solo.level).coins : WIN_COINS);
+function payWin(coins: number): number {
   const today = dayKey(new Date());
   let used = 0;
   try {
@@ -222,8 +261,8 @@ function payWin(): number {
   } catch {
     // Storage unavailable: today's limit just won't be remembered.
   }
-  reward(WIN_COINS, 'You won a quiz battle!');
-  return WIN_COINS;
+  reward(coins, 'You won a quiz battle!');
+  return coins;
 }
 
 // ---- People coming and going ----
@@ -231,7 +270,7 @@ function payWin(): number {
 if (typeof window !== 'undefined') {
   onBattle(heard);
   subscribeSession(() => {
-    if (!battle) return;
+    if (!battle || battle.solo) return;
     const s = getSession();
     const here = (id: string) => id === s.selfId || s.peers.some((p) => p.id === id);
     if (s.status !== 'live') {

@@ -6,7 +6,8 @@ export type NpcHelp = { greeting: string; summary: string[]; quiz: QuizQuestion[
 
 // A conversation is a run of pages: a line, and either choices or a way on.
 export type NpcOption = { label: string; pick: () => void };
-export type NpcPage = { line: string; options?: NpcOption[]; next?: () => void };
+// `wait`: more is coming by itself; `left` is told if the player goes first.
+export type NpcPage = { line: string; options?: NpcOption[]; next?: () => void; wait?: boolean; left?: () => void };
 
 // The tutorial town's notes never change, so its NPCs' answers are written out here. A real
 // vault's would come from a model (not wired up yet), which is why this is behind helpFor().

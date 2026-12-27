@@ -5,9 +5,10 @@ import { bus } from '@/game/bus';
 import { MIN_CARDS } from '@/lib/quiz';
 import { useVault } from '@/lib/vault/open';
 import {
-  BATTLE_LENGTHS, MIX, PAID_WINS, WIN_COINS, battleQuestions, beginBattle, inBattle, joinBattle, leaveBattle, pickChoice, startBattle, useBattle, type Battle,
+  BATTLE_LENGTHS, MIX, PAID_WINS, battleQuestions, beginBattle, inBattle, joinBattle, leaveBattle, pickChoice, startBattle, startSoloBattle, useBattle, winCoins, type Battle,
 } from '@/lib/multiplayer/battle';
 import { useSession } from '@/lib/multiplayer/session';
+import { LEVELS, RIVALS, levelOf, rivalLevel, setRivalLevel } from '@/lib/rivals';
 import Coin from './Coin';
 import MathText from './MathText';
 import styles from './QuizBattle.module.css';
@@ -26,16 +27,17 @@ function houseHere(ids: string[]): string | null {
 export default function QuizBattle() {
   const battle = useBattle();
   const session = useSession();
-  const [setup, setSetup] = useState(false);
-  const covering = setup || (!!battle && battle.phase !== 'invited');
+  // Being set up: against a townsperson, or (no rival) whoever is in the world.
+  const [setup, setSetup] = useState<{ rival?: string } | null>(null);
+  const covering = !!setup || (!!battle && battle.phase !== 'invited');
 
   useEffect(() => {
-    const open = () => setSetup(true);
+    const open = (o: { rival: string } | undefined) => setSetup(o ?? {});
     bus.on('open-quiz-battle', open);
     return () => bus.off('open-quiz-battle', open);
   }, []);
   useEffect(() => {
-    if (session.status !== 'live') setSetup(false);
+    if (session.status !== 'live') setSetup((s) => (s?.rival ? s : null));
   }, [session.status]);
 
   // The town holds still underneath, and none of the keys reach it.
@@ -51,7 +53,7 @@ export default function QuizBattle() {
       const typing = e.target instanceof HTMLSelectElement || e.target instanceof HTMLButtonElement;
       e.stopPropagation();
       if (e.key === 'Escape') {
-        if (setup) setSetup(false);
+        if (setup) setSetup(null);
         // In the middle of one, Esc is too easy to hit by accident: there's a button for leaving.
         else if (battle?.phase === 'end' || battle?.phase === 'lobby') leaveBattle();
       } else if (/^[1-6]$/.test(e.key) && !e.repeat) pickChoice(Number(e.key) - 1);
@@ -61,17 +63,17 @@ export default function QuizBattle() {
     return () => window.removeEventListener('keydown', onKey, true);
   });
 
-  if (session.status !== 'live') return null;
+  if (session.status !== 'live' && !setup?.rival && !battle?.solo) return null;
   if (battle?.phase === 'invited' && !setup) return <Invitation battle={battle} />;
-  if (setup && !inBattle()) return <Setup onClose={() => setSetup(false)} />;
+  if (setup && !inBattle()) return <Setup key={setup.rival ?? ''} rival={setup.rival} onClose={() => setSetup(null)} />;
   if (!battle || battle.phase === 'invited') return null;
 
   return (
     <div className={styles.screen}>
       <div className={`${pixel.parchment} ${styles.panel}`} data-panel="quiz-battle" role="dialog" aria-label="Quiz battle">
         {battle.phase === 'lobby' ? <Lobby battle={battle} me={session.selfId} alone={session.peers.length === 0} />
-          : battle.phase === 'end' ? <Results battle={battle} me={session.selfId} />
-          : <Round battle={battle} me={session.selfId} />}
+          : battle.phase === 'end' ? <Results battle={battle} me={battle.solo ? battle.master : session.selfId} />
+          : <Round battle={battle} me={battle.solo ? battle.master : session.selfId} />}
       </div>
     </div>
   );
@@ -94,12 +96,14 @@ function Invitation({ battle }: { battle: Battle }) {
   );
 }
 
-function Setup({ onClose }: { onClose: () => void }) {
+function Setup({ rival, onClose }: { rival?: string; onClose: () => void }) {
   const { vault } = useVault();
   const session = useSession();
   const houses = vault?.world.regions.flatMap((r) => r.houses).filter((h) => h.rooms.some((r) => r.notes.length > 0)) ?? [];
   const [houseId, setHouseId] = useState(() => houseHere(houses.map((h) => h.id)) ?? MIX);
   const [count, setCount] = useState(BATTLE_LENGTHS[1]);
+  const [level, setLevel] = useState(rivalLevel);
+  const [rivals, setRivals] = useState(rival ? [rival] : []);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const live = useRef(true);
@@ -121,7 +125,8 @@ function Setup({ onClose }: { onClose: () => void }) {
       return setError(houseId === MIX ? "There aren't enough key terms in this world's notes yet." : "There aren't enough key terms in that house yet. Try another, or everything.");
     }
     const title = `${vault.world.name}${houseId === MIX ? '' : `, ${houses.find((h) => h.id === houseId)?.name}`}`;
-    await startBattle(title, questions);
+    if (rival) startSoloBattle(title, questions, rivals, level);
+    else await startBattle(title, questions);
     onClose();
   };
 
@@ -131,7 +136,7 @@ function Setup({ onClose }: { onClose: () => void }) {
         <h2 className={styles.title}>Quiz battle</h2>
         <p className={styles.soft}>Everyone gets the same questions. Right answers score, and quick ones score more.</p>
         {shut ? (
-          <p className={styles.error}>{session.hostName || 'The owner'} hasn&apos;t let you read the notes here, so ask them to start the battle.</p>
+          <p className={styles.error}>{session.hostName || 'The owner'} hasn&apos;t let you read the notes here,{rival ? ' so there is nothing to battle on.' : ' so ask them to start the battle.'}</p>
         ) : (
           <>
             <label className={styles.field}>
@@ -151,13 +156,43 @@ function Setup({ onClose }: { onClose: () => void }) {
                 ))}
               </span>
             </div>
+            {rival && (
+              <>
+                <div className={styles.field}>
+                  Against
+                  <span className={styles.lengths}>
+                    {Object.entries(RIVALS).map(([id, r]) => {
+                      const on = rivals.includes(id);
+                      return (
+                        <button key={id} className={on ? styles.on : styles.plain} aria-pressed={on} onClick={() => setRivals(on && rivals.length > 1 ? rivals.filter((x) => x !== id) : [...new Set([...rivals, id])])}>
+                          {r.name}
+                        </button>
+                      );
+                    })}
+                  </span>
+                </div>
+                <div className={styles.field}>
+                  Skill
+                  <span className={styles.lengths}>
+                    {LEVELS.map((l) => (
+                      <button key={l.id} className={l.id === level ? styles.on : styles.plain} aria-pressed={l.id === level} onClick={() => { setLevel(l.id); setRivalLevel(l.id); }}>
+                        {l.label}
+                      </button>
+                    ))}
+                  </span>
+                </div>
+                <p className={styles.small}>
+                  {levelOf(level).label}: {levelOf(level).about}. Winning pays {levelOf(level).coins} coins.
+                </p>
+              </>
+            )}
             {error && <p className={styles.error} role="alert">{error}</p>}
           </>
         )}
         <div className={styles.buttons}>
           {!shut && (
             <button className={styles.main} disabled={busy} onClick={() => void go()} data-battle-invite-all>
-              {busy ? 'Writing questions...' : session.peers.length === 1 ? `Challenge ${session.peers[0].name}` : 'Challenge everyone'}
+              {busy ? 'Writing questions...' : rival ? 'Start' : session.peers.length === 1 ? `Challenge ${session.peers[0].name}` : 'Challenge everyone'}
             </button>
           )}
           <button className={styles.plain} onClick={onClose}>{shut ? 'OK' : 'Cancel'}</button>
@@ -274,9 +309,9 @@ function Results({ battle, me }: { battle: Battle; me: string | null }) {
           <Coin size={18} /> +{battle.coins} coins
         </p>
       )}
-      <p className={styles.small}>Winning pays {WIN_COINS} coins, up to {PAID_WINS} times a day. Getting 7 in 10 right counts as studying today.</p>
+      <p className={styles.small}>Winning pays {winCoins(battle)} coins, up to {PAID_WINS} times a day. Getting 7 in 10 right counts as studying today.</p>
       <div className={styles.buttons}>
-        <button className={styles.main} onClick={() => { leaveBattle(); bus.emit('open-quiz-battle', undefined); }}>Play again</button>
+        <button className={styles.main} onClick={() => { leaveBattle(); bus.emit('open-quiz-battle', battle.solo ? { rival: battle.solo.rivals[0] } : undefined); }}>Play again</button>
         <button className={styles.plain} onClick={leaveBattle}>Close</button>
       </div>
     </>

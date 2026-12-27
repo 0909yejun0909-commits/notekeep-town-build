@@ -3,6 +3,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { bus } from '@/game/bus';
 import { conversation, helpFor, type NpcPage } from '@/lib/npcHelp';
+import { courseConversation, courseGreeting } from '@/lib/npcQuiz';
+import { MIX, loadCards } from '@/lib/houseCards';
+import { PRESETS } from '@/lib/presets/worlds';
+import { rivalLevel, setRivalLevel } from '@/lib/rivals';
+import { useVault } from '@/lib/vault/open';
+import { studyPassed } from '@/lib/walletStore';
+import MathText from './MathText';
 import styles from './NpcDialogue.module.css';
 import pixel from './pixelUi.module.css';
 
@@ -20,6 +27,9 @@ const registry = () => (window as any).__game?.registry;
 // or a click. An NPC that can help with your notes (lib/npcHelp.ts) offers choices under its
 // line instead, picked with Up/Down and Enter or Space, and holds you there until you're done.
 export default function NpcDialogue() {
+  const { vault } = useVault();
+  const vaultNow = useRef(vault);
+  vaultNow.current = vault;
   const [talk, setTalk] = useState<Talk | null>(null);
   const [shown, setShown] = useState(0);
   const [cursor, setCursor] = useState(0);
@@ -32,11 +42,25 @@ export default function NpcDialogue() {
       if (live.current.talk) return;
       const say = (page: NpcPage) => {
         setTalk({ npcId, page });
-        setShown(0);
+        // A formula can't be typed out letter by letter.
+        setShown(page.line.includes('$') ? page.line.length : 0);
         setCursor(0);
       };
-      const help = helpFor(npcId, registry()?.get('world')?.name);
-      say(help ? conversation(help, say, () => setTalk(null)) : { line });
+      const end = () => setTalk(null);
+      const world = registry()?.get('world')?.name as string | undefined;
+      const help = helpFor(npcId, world);
+      // In an AP town they quiz you on its notes, and take you on in a quiz battle.
+      const course = PRESETS.some((p) => p.group === 'course' && p.name === world);
+      say(help ? conversation(help, say, end)
+        : course ? courseConversation({
+          greeting: courseGreeting(npcId),
+          cards: async () => (vaultNow.current ? loadCards(vaultNow.current, MIX) : []),
+          level: rivalLevel,
+          setLevel: setRivalLevel,
+          battle: () => bus.emit('open-quiz-battle', { rival: npcId }),
+          passed: studyPassed,
+        }, say, end)
+        : { line });
     };
     const close = () => setTalk(null);
     bus.on('talk-npc', onTalk);
@@ -51,7 +75,13 @@ export default function NpcDialogue() {
 
   // A conversation (choices, or more to come) keeps the player still: the arrow keys are
   // the menu's (OverworldScene.update()).
-  const holding = !!talk && !!(talk.page.options || talk.page.next);
+  const holding = !!talk && !!(talk.page.options || talk.page.next || talk.page.wait);
+  // Whoever was waiting to say more is told once they've been left.
+  const waiting = useRef<NpcPage | null>(null);
+  useEffect(() => {
+    if (!talk) waiting.current?.left?.();
+    waiting.current = talk?.page.wait ? talk.page : null;
+  }, [talk]);
   useEffect(() => {
     registry()?.set('npcTalking', !!talk);
     registry()?.set('npcConversation', holding);
@@ -108,7 +138,7 @@ export default function NpcDialogue() {
     if (n < t.page.line.length) return setShown(t.page.line.length);
     if (t.page.options) return t.page.options[c]?.pick();
     if (t.page.next) return t.page.next();
-    setTalk(null);
+    if (!t.page.wait) setTalk(null);
   }
 
   if (!talk) return null;
@@ -120,9 +150,9 @@ export default function NpcDialogue() {
       <div className={`${pixel.parchment} ${styles.box}`} onClick={() => (!done || !page.options) && advance()}>
         <span className={styles.name}>{NAMES[talk.npcId] ?? talk.npcId}</span>
         <p className={styles.line}>
-          {page.line.slice(0, shown)}
+          {page.line.includes('$') ? <MathText text={page.line} /> : page.line.slice(0, shown)}
           {/* The rest, invisible, so the box is its final size from the first letter. */}
-          <span className={styles.unshown}>{page.line.slice(shown)}</span>
+          {!page.line.includes('$') && <span className={styles.unshown}>{page.line.slice(shown)}</span>}
         </p>
         {page.options && (
           <ul role="menu" className={`${styles.options} ${done ? '' : styles.unshown}`}>
@@ -140,13 +170,13 @@ export default function NpcDialogue() {
                   }}
                 >
                   <span className={`${pixel.cursor} ${i === cursor ? '' : pixel.cursorIdle}`} />
-                  {o.label}
+                  <span><MathText text={o.label} /></span>
                 </button>
               </li>
             ))}
           </ul>
         )}
-        {!page.options && (
+        {!page.options && !page.wait && (
           <span className={styles.more}>
             {done ? 'Space' : ''}
             <span className={`${pixel.cursor} ${styles.next} ${done ? '' : pixel.cursorIdle}`} />

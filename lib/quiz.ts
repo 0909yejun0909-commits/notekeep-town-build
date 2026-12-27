@@ -43,7 +43,8 @@ function distractors(card: Card, pool: Card[], rng: () => number): string[] {
 const ENOUGH_TERMS = 8;
 
 export function buildQuiz(all: Card[], rng: () => number = Math.random, n = QUIZ_LENGTH): Question[] {
-  const terms = all.filter((c) => !c.loose);
+  const named = all.filter((c) => c.term || c.kind === 'cloze');
+  const terms = named.length >= ENOUGH_TERMS ? named : all.filter((c) => !c.loose);
   const cards = terms.length >= ENOUGH_TERMS ? terms : all;
   // With fewer, the terms are asked about first.
   const asked = shuffle(cards, rng).sort((a, b) => Number(!!a.loose) - Number(!!b.loose)).slice(0, n);
