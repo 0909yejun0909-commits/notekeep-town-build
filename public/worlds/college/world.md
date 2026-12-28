@@ -381,7 +381,7 @@ Group similar questions across colleges and write one strong version of each. **
 > "I'd like to find the 1890 map of my own town in your map library, because our street isn't on ours. Then I'd take it to the class on borders, and ask who decided."
 
 **Tonight:** 20 minutes on "a small thing that makes me angry". Don't stop, and don't reread until tomorrow.
-=== Unit 4 Real Essays, Identity/What the Book's Introduction Says
+=== Unit 4 Essay Lessons, Identity/What the Book's Introduction Says
 The notes in this house and the next two are lessons on fourteen essays from ***50 Successful Harvard Application Essays***, edited by the staff of *The Harvard Crimson*. Each was written by a student who got in.
 
 **These notes don't contain the essays.** They explain, in our own words, what each essay does and what the editors said about it. Get the book from a library or a bookstore, and read each essay *next to* its note.
@@ -414,7 +414,7 @@ The book gives a page of them. These are the ones they come down to:
 
 > [!answer]- What good ones look like
 > They're *things*, not ideas. "My bus pass", "the word my aunt always gets wrong" and "the chair nobody sits in" all work. "Perseverance" doesn't, because nobody can see it.
-=== Unit 4 Real Essays, Identity/The Opinions Editor With No Opinion
+=== Unit 4 Essay Lessons, Identity/The Opinions Editor With No Opinion
 **Chapter in the book:** Identity and Self-Reflection
 
 ## What it's about
@@ -446,7 +446,7 @@ A student becomes Opinions Editor of the school paper, the only junior to get an
 
 > [!answer]- One way
 > At the end you're teaching your little brother to ride a bike. He falls, looks up, and you hear yourself say it. The first time it was an order. Now it's kind.
-=== Unit 4 Real Essays, Identity/The Name That Meant One
+=== Unit 4 Essay Lessons, Identity/The Name That Meant One
 **Chapter in the book:** Identity and Self-Reflection
 
 ## What it's about
@@ -479,7 +479,7 @@ The writer's name means "one", and as a small child she wrote it on everything, 
 
 > [!answer]- Two ideas
 > The green tint in their hair every summer, and what people ask about it. Or the fact that they count everything in 25s, even stairs. Both get to the pool, and neither starts with "I've been swimming since I was six".
-=== Unit 4 Real Essays, Identity/A First Haircut at Seventeen
+=== Unit 4 Essay Lessons, Identity/A First Haircut at Seventeen
 **Chapter in the book:** Identity and Self-Reflection
 
 ## What it's about
@@ -511,7 +511,7 @@ A Sikh student who has stopped believing still keeps the uncut hair that his fai
 
 > [!answer]- A few
 > Being home alone at nine. The neighbor who has the spare. The old key you never gave back after moving. Now **pick one**. The editors' advice here was that three is too many.
-=== Unit 4 Real Essays, Identity/The Loaded Question
+=== Unit 4 Essay Lessons, Identity/The Loaded Question
 **Chapter in the book:** Identity and Self-Reflection
 
 ## What it's about
@@ -543,7 +543,7 @@ People keep asking the writer whether he's Muslim. The answer is yes, and it's n
 
 > [!answer]- Take it further
 > Write the **exact words**, who said them last, and where you were standing. That's the detail the editors were asking for.
-=== Unit 4 Real Essays, Identity/When Gymnastics Ended
+=== Unit 4 Essay Lessons, Identity/When Gymnastics Ended
 **Chapter in the book:** Turning Adversity into Opportunity
 
 ## What it's about
@@ -575,7 +575,7 @@ From the age of two, gymnastics was the writer's whole life: state titles, 14 ho
 
 > [!answer]- Two made-up ones
 > "I could order in three languages before I could tie my shoes." "I could find the fuse box before I could reach it." Each one is a whole childhood in a line.
-=== Unit 4 Real Essays, Identity/Flowers by the Highway
+=== Unit 4 Essay Lessons, Identity/Flowers by the Highway
 **Chapter in the book:** Turning Adversity into Opportunity
 
 *This one is about losing a parent. Skip it if today isn't the day.*
@@ -611,7 +611,7 @@ The writer's mother is suddenly in the hospital, and doesn't live. He drives hou
 
 > [!answer]- What to do with it
 > Put it in the first paragraph, *without explaining it*. Bring it back at the end. If you need a sentence to say what it means, try cutting that sentence.
-=== Unit 5 Real Essays, Curiosity/A Train Ride for One Book
+=== Unit 5 Essay Lessons, Curiosity/A Train Ride for One Book
 **Chapter in the book:** Intellectual Desires
 
 ## What it's about
@@ -643,7 +643,7 @@ A science and math student who never liked reading is handed *The Catcher in the
 
 > [!answer]- One way
 > Move the college part to that college's "Why us?" answer. Then end on the train home, or on telling the teacher what you read.
-=== Unit 5 Real Essays, Curiosity/The 3-30 Alarm
+=== Unit 5 Essay Lessons, Curiosity/The 3-30 Alarm
 **Chapter in the book:** Intellectual Desires
 
 ## What it's about
@@ -676,7 +676,7 @@ On a dark plane, an alarm goes off: the theme song from a TV show, at an hour wh
 
 > [!answer]- Check
 > **B.** The other two are already on another page of your application. If a prize matters to the *story*, give it half a sentence.
-=== Unit 5 Real Essays, Curiosity/The Library of Every Book
+=== Unit 5 Essay Lessons, Curiosity/The Library of Every Book
 **Chapter in the book:** Intellectual Desires
 
 ## What it's about
@@ -708,7 +708,7 @@ In 1941 the writer Jorge Luis Borges imagined a library holding every book that 
 
 > [!answer]- One way
 > "There are more possible chess games than atoms in the universe, and I've lost the same eleven-move one to my uncle since I was seven." Now we want to know about you *and* your uncle.
-=== Unit 5 Real Essays, Curiosity/Potions, Mud and Cake
+=== Unit 5 Essay Lessons, Curiosity/Potions, Mud and Cake
 **Chapter in the book:** Intellectual Desires
 
 ## What it's about
@@ -742,7 +742,7 @@ A ladder. Each step is **the same wish with a better material**:
 
 > [!answer]- One answer
 > Making things findable, or perhaps calm. So the essay isn't about spreadsheets. Start with the candy, and ask **why** a mess bothers them so much. The best rung is the newest one, so give it the most space.
-=== Unit 6 Real Essays, People and Passions/A Grandfather and a Basketball Poem
+=== Unit 6 Essay Lessons, People and Passions/A Grandfather and a Basketball Poem
 **Chapter in the book:** Influential Figures
 
 ## What it's about
@@ -774,7 +774,7 @@ The writer hardly knew her grandfather in Beijing. She remembers one front tooth
 
 > [!answer]- Check
 > Keep her best moment (3 or 4 sentences). Then turn: what do *you* do differently because of her? By the end it should be about half you or more, and in the last paragraph, mostly you.
-=== Unit 6 Real Essays, People and Passions/Raised on Musicals
+=== Unit 6 Essay Lessons, People and Passions/Raised on Musicals
 **Chapter in the book:** Influential Figures
 
 ## What it's about
@@ -806,7 +806,7 @@ As a child, the writer played *Sweeney Todd* at recess, meat pies and all. In he
 
 > [!answer]- A made-up one
 > "At eight, I thought the board game was about getting rich. At sixteen, I noticed that my cousin, who always went last, had never once won it." You could go straight from there to an interest in economics, and nobody would feel a bump.
-=== Unit 6 Real Essays, People and Passions/Dancing on Paper
+=== Unit 6 Essay Lessons, People and Passions/Dancing on Paper
 **Chapter in the book:** Passions
 
 ## What it's about
@@ -839,7 +839,7 @@ A little girl adores a storybook mouse who does ballet, and wants to tell storie
 
 > [!answer]- One way
 > "I let the problem simmer. I taste it at midnight: too much algebra. By morning it has boiled down to one line, and I scrape the pan." Once is fun. All the way through takes care: stop when it gets in the way.
-=== Unit 6 Real Essays, People and Passions/Cookies That Never Match
+=== Unit 6 Essay Lessons, People and Passions/Cookies That Never Match
 **Chapter in the book:** Passions
 
 ## What it's about
@@ -871,7 +871,7 @@ The first batch, made on a snowy day, was perfect. The writer has never managed 
 
 > [!answer]- One way
 > First you time it, like a race: when does it squeak, and for how long? Then you learn that Korean has different words for different squeaks, and realize there are *two* of them. We now know three things about you, and it's still about a door.
-=== Unit 6 Real Essays, People and Passions/Patterns in All Fourteen
+=== Unit 6 Essay Lessons, People and Passions/Patterns in All Fourteen
 Read a few reviews, and you see that the editors keep saying the same things.
 
 ## What they praised
@@ -907,7 +907,7 @@ Read a few reviews, and you see that the editors keep saying the same things.
 
 > [!answer]- How to find out
 > Give a friend only your **last paragraph**. Can they tell it was written by you, and not by anyone in your class? If they can't, start there.
-=== Unit 6 Real Essays, People and Passions/Practice, Be the Reviewer
+=== Unit 6 Essay Lessons, People and Passions/Practice, Be the Reviewer
 Do what the editors do. For each made-up opening, say **what works**, **what to improve**, and **what you'd remember**.
 
 ## 1

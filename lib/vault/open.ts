@@ -19,6 +19,7 @@ import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
 import type { TownEdits } from '@/lib/townEdits';
 import { withoutStored } from '@/lib/storedHouses';
+import { moveHouseSaves } from '@/lib/houseRename';
 import { HOME, TOWN_NAME, homeName, ownWorldByCode, setOpenedOwnWorld, townKey, type OwnWorld } from '@/lib/ownWorlds';
 
 
@@ -293,7 +294,12 @@ async function updatePreset(preset: Preset, stored: FileSystemDirectoryHandle, f
   const next = new Map<string, string | Blob>(Object.entries(files));
   for (const [path, blob] of pictures) if (blob) next.set(path, blob);
   const units = unitsOf(files);
-  const before = new Set([...had.keys()].map(parentOf));
+  // A house whose name was changed in the rewrite is the same house, under its new name.
+  const now = (path: string) => {
+    for (const [from, to] of Object.entries(preset.renamed ?? {})) path = movedPath(path, `${preset.name}/${from}`, `${preset.name}/${to}`);
+    return path;
+  };
+  const before = new Set([...had.keys()].map((path) => now(parentOf(path))));
 
   const read = async (path: string) => {
     let at = dir;
@@ -302,7 +308,7 @@ async function updatePreset(preset: Preset, stored: FileSystemDirectoryHandle, f
   };
   // The player's own notes in a house that's gone get a house of their own.
   const saved = new Map<string, Blob>();
-  for (const path of mine) saved.set(units.includes(parentOf(path)) || !before.has(parentOf(path)) ? path : `${preset.name}/${OLD_NOTES}/${baseName(path)}`, new Blob([await (await read(path)).arrayBuffer()]));
+  for (const path of mine) saved.set(units.includes(now(parentOf(path))) || !before.has(now(parentOf(path))) ? now(path) : `${preset.name}/${OLD_NOTES}/${baseName(path)}`, new Blob([await (await read(path)).arrayBuffer()]));
 
   // New files first and the old ones after, so stopping halfway never loses anything.
   for (const [path, data] of saved) await put(path, data);
@@ -316,7 +322,7 @@ async function updatePreset(preset: Preset, stored: FileSystemDirectoryHandle, f
     await at.removeEntry(baseName(path));
   }
   // Folders left with nothing in them, deepest first.
-  const folders = new Set([...before].flatMap((p) => p.split('/').map((_, i, all) => all.slice(0, i + 1).join('/'))));
+  const folders = new Set([...had.keys()].map(parentOf).flatMap((p) => p.split('/').map((_, i, all) => all.slice(0, i + 1).join('/'))));
   for (const folder of [...folders].sort((x, y) => y.length - x.length)) {
     if (!folder || [...wanted].some((w) => w === folder || w.startsWith(`${folder}/`))) continue;
     let at = dir;
@@ -373,6 +379,8 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
   if (update && units.length > 0) {
     const put = async (path: string, data: string | Blob) => writeFile(await (await folder(parentOf(path))).getFileHandle(baseName(path), { create: true }), data);
     furnished = await updatePreset(preset, stored, files, put, pictures);
+    const fingerprint = localStorage.getItem(`fingerprint:${presetKey(preset)}`);
+    for (const [from, to] of Object.entries(preset.renamed ?? {})) if (fingerprint) moveHouseSaves(fingerprint, `${preset.name}/${from}`, `${preset.name}/${to}`);
     try {
       localStorage.setItem(versionKey(preset), String(WORLDS_VERSION));
     } catch {

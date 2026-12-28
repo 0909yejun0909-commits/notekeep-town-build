@@ -42,11 +42,13 @@ export function moveHouseSaves(fingerprint: string, from: string, to: string) {
     // Storage unavailable: the house keeps its notes and loses only its saved looks.
   }
   const town = loadTownEdits(fingerprint);
-  if (town.houses[from]) {
-    town.houses[to] = town.houses[from];
-    delete town.houses[from];
-    saveTownEdits(fingerprint, town);
-  }
+  const away = town.stored.find((h) => h.id === from);
+  if (!town.houses[from] && !away) return;
+  if (town.houses[from]) town.houses[to] = town.houses[from];
+  delete town.houses[from];
+  // One that's put away is known by its name too.
+  if (away) Object.assign(away, { id: to, name: to.slice(to.lastIndexOf('/') + 1) });
+  saveTownEdits(fingerprint, town);
 }
 
 // A note renamed: furniture holding it, in any saved room, holds it under its new path.

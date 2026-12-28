@@ -18,6 +18,8 @@ export type Preset = {
   biome: TownBiome;
   // The room each unit's house is furnished as, in order.
   rooms: RoomTheme[];
+  // Houses given another name since: old name to new. A player's copy keeps their looks, places and changed notes.
+  renamed?: Record<string, string>;
   // Which run of house looks the town uses.
   style: keyof typeof STYLES;
 };
@@ -64,8 +66,13 @@ export const PRESETS: Preset[] = [
   },
   {
     id: 'college', code: 'COLLEGE', name: 'College Apps', group: 'activity', biome: 'snow', style: 'village',
-    blurb: 'Your list, activities, essays, fourteen real ones explained, tests, interviews, paying for it and choosing.',
+    blurb: 'Your list, activities, essays, fourteen lessons from ones that worked, tests, interviews, paying for it and choosing.',
     rooms: ['lounge', 'clubroom', 'library', 'museum', 'library', 'theater', 'study', 'cafe', 'bank'],
+    renamed: {
+      'Unit 4 Real Essays, Identity': 'Unit 4 Essay Lessons, Identity',
+      'Unit 5 Real Essays, Curiosity': 'Unit 5 Essay Lessons, Curiosity',
+      'Unit 6 Real Essays, People and Passions': 'Unit 6 Essay Lessons, People and Passions',
+    },
   },
   {
     id: 'calc', code: 'AP-CALC', name: 'AP Calculus', group: 'course', biome: 'desert', style: 'campus',
@@ -147,7 +154,7 @@ export const isHomeCode = (code: string) => plain(code) === HOME_CODE;
 
 // Raised when the worlds' notes are rewritten: an older copy takes in the new notes as it's opened
 // (lib/vault/open.ts), keeping any the player changed or added.
-export const WORLDS_VERSION = 35;
+export const WORLDS_VERSION = 36;
 
 export const worldFile = (preset: Preset, name: string) => `/worlds/${preset.id}/${name}`;
 
