@@ -1,0 +1,91 @@
+# Unit 1 Kinematics
+If $x(t) = 2t^3$, what is the velocity at $t = 1$ s? | 6 m/s | 2 m/s | 12 m/s | 3 m/s
+What is acceleration in terms of position? | The second derivative with respect to time | The first derivative with respect to time | The integral over time | The square of the velocity
+If $a(t) = 6t$ and the object starts from rest, what is $v(t)$? | $3t^2$ | $6t^2$ | $6$ | $t^3$
+How do you find displacement from $v(t)$? | Integrate over time | Differentiate with respect to time | Multiply by mass | Divide by time squared
+When can you not use $v = v_0 + at$? | When acceleration changes with time | When the object starts from rest | When the object moves left | When velocity is negative
+An object's velocity is $v = 4 - 2t$. When does it change direction? | $t = 2$ s | $t = 4$ s | $t = 0$ | Never
+For uniform circular motion, what is the acceleration? | $\frac{v^2}{r}$ toward the center | Zero | $\frac{v}{r}$ along the motion | $v^2 r$ outward
+A ball is thrown horizontally at 10 m/s from a 20 m cliff. How far does it land? ($g$ = 10 m/s²) | 20 m | 10 m | 40 m | 200 m
+What does a straight, sloped velocity-time graph mean? | Constant acceleration | Constant velocity | Changing acceleration | No motion
+A boat moves at 4 m/s across a river flowing at 3 m/s. What is its speed seen from the bank? | 5 m/s | 7 m/s | 1 m/s | 12 m/s
+If $\vec{r}(t) = 3t\hat{i} + 4t\hat{j}$, what is the speed? | 5 | 7 | 12 | $5t$
+What is the velocity of a ball at the top of a straight vertical throw? | Zero | $g$ | Its starting speed | Maximum
+# Unit 2 Forces
+Newton's second law in terms of momentum is what? | $\vec{F} = \frac{d\vec{p}}{dt}$ | $\vec{F} = m\vec{v}$ | $\vec{F} = \int \vec{p}\,dt$ | $\vec{F} = \frac{d\vec{v}}{dx}$
+An object falls with drag force $bv$. What is its terminal speed? | $\frac{mg}{b}$ | $\frac{b}{mg}$ | $mgb$ | $\sqrt{gb}$
+At terminal speed, what is the net force? | Zero | $mg$ | $bv$ upward only | It is increasing
+A mass $m$ hangs from a cord tied to an equal mass on a frictionless table. What is the acceleration? | $\frac{g}{2}$ | $g$ | $2g$ | $\frac{g}{4}$
+What provides the centripetal force for a car on a flat curve? | Static friction | The normal force | The engine's weight | Kinetic friction only
+At the top of a loop, what is the smallest speed that keeps a ball on the track? | $\sqrt{gr}$ | $\sqrt{2gr}$ | $gr$ | Zero
+A block just starts to slide on a ramp at angle $\theta$. What is $\mu_s$? | $\tan\theta$ | $\sin\theta$ | $\cos\theta$ | $\frac{1}{\tan\theta}$
+What does a free-body diagram show? | Only the forces acting on one object | Every force in the system | The object's path | The forces the object exerts
+How does gravity inside a uniform planet change with distance from the center? | It is proportional to the distance | It is constant | It follows an inverse square | It is infinite at the center
+If velocity with drag is $v = v_T(1 - e^{-t/\tau})$, what fraction of $v_T$ is reached at $t = \tau$? | About 63% | About 37% | 50% | 100%
+Two blocks are pushed together by one force on a smooth floor. What do they share? | The same acceleration | The same net force | The same mass | The same contact force as the push
+An object moves at constant velocity with a force $F$ applied. What is the friction? | Equal to $F$ | Zero | Larger than $F$ | Equal to the weight
+# Unit 3 Energy
+How do you find the work done by a changing force? | $\int F\,dx$ | $\frac{dF}{dx}$ | $F\,t$ | $\int F\,dt$
+How is a conservative force found from potential energy? | $F = -\frac{dU}{dx}$ | $F = \frac{dU}{dt}$ | $F = \int U\,dx$ | $F = Ux$
+If $U(x) = 3x^2$, what is the force at $x = 2$? | -12 N | 12 N | -6 N | 6 N
+Where is a stable equilibrium on a potential energy graph? | At a minimum | At a maximum | Where the slope is steepest | Where $U = 0$
+What is the work done by a force $F = 4x$ from $x = 0$ to $x = 3$ m? | 18 J | 12 J | 36 J | 6 J
+What is instantaneous power? | $\vec{F} \cdot \vec{v}$ | $\vec{F} \times \vec{v}$ | $\frac{F}{v}$ | $Fvt$
+What is the work done by a conservative force around a closed path? | Zero | $2U$ | $mgh$ | It depends on the path
+What is the gravitational potential energy of two masses far apart, with $U = 0$ at infinity? | $-\frac{GMm}{r}$ | $\frac{GMm}{r^2}$ | $mgr$ | $-\frac{GMm}{r^2}$
+What is the escape speed from a planet? | $\sqrt{\frac{2GM}{R}}$ | $\sqrt{\frac{GM}{R}}$ | $\frac{GM}{R}$ | $\sqrt{2gR^2}$
+A particle's total energy equals $U$ at a point. What is it doing there? | It is at rest, turning around | It is moving fastest | It has left the system | It has negative mass
+A spring with $k$ = 200 N/m is compressed 0.1 m. How much energy does it store? | 1 J | 2 J | 10 J | 20 J
+A 2 kg block slides to rest after losing 30 J to friction. What was its starting kinetic energy? | 30 J | 60 J | 15 J | 0
+# Unit 4 Momentum
+What is impulse for a changing force? | $\int F\,dt$ | $\int F\,dx$ | $\frac{dF}{dt}$ | $F\,v$
+How is the center of mass of a rod with changing density found? | $\frac{\int x\,dm}{\int dm}$ | $\int x\,dx$ | $\frac{L}{2}$ always | $\int \frac{dm}{x}$
+Masses of 1 kg at $x = 0$ and 3 kg at $x = 4$ m. Where is the center of mass? | 3 m | 2 m | 1 m | 4 m
+A bullet hits a hanging block and sticks in it. Which idea applies during the hit? | Conservation of momentum | Conservation of kinetic energy | Constant velocity | Conservation of mass only
+A block hanging on a string is hit by a bullet and swings up. Which idea applies during the swing? | Conservation of mechanical energy | Conservation of its momentum | Constant speed | Zero net force
+Equal masses collide head-on elastically, one at rest. What happens? | They swap velocities | They stick together | Both stop | Both move at half speed
+A firework explodes in midair. How does its center of mass move? | Along the original path | Straight down | It stops | Straight up
+A force $F = 6t$ acts from 0 to 2 s. What is the impulse? | 12 N·s | 24 N·s | 6 N·s | 3 N·s
+A 60 kg skater at rest throws a 2 kg ball at 15 m/s. How fast does the skater recoil? | 0.5 m/s | 15 m/s | 2 m/s | 0.25 m/s
+What fraction of kinetic energy is lost when a cart hits and sticks to an equal cart at rest? | One half | None | One fourth | All of it
+In two dimensions, how is momentum conserved? | Separately in each direction | Only along $x$ | Only its size | Only if masses are equal
+What does the net external force on a system equal? | $M\vec{a}_{cm}$ | $M\vec{v}_{cm}$ | The sum of internal forces | Zero always
+# Unit 5 Torque
+How is torque defined as a vector? | $\vec{r} \times \vec{F}$ | $\vec{F} \times \vec{r}$ | $\vec{r} \cdot \vec{F}$ | $\vec{r} + \vec{F}$
+What is the rotational inertia of a uniform rod about its center? | $\frac{1}{12}ML^2$ | $\frac{1}{3}ML^2$ | $ML^2$ | $\frac{1}{2}ML^2$
+What is the rotational inertia of a uniform rod about one end? | $\frac{1}{3}ML^2$ | $\frac{1}{12}ML^2$ | $ML^2$ | $\frac{1}{2}ML^2$
+What does the parallel axis theorem say? | $I = I_{cm} + Md^2$ | $I = I_{cm} - Md^2$ | $I = I_{cm}Md$ | $I = Md^2$
+What is the general definition of rotational inertia? | $\int r^2\,dm$ | $\int r\,dm$ | $\int m\,dr$ | $\frac{dm}{dr}$
+What is the rotational inertia of a solid disk about its center? | $\frac{1}{2}MR^2$ | $MR^2$ | $\frac{2}{5}MR^2$ | $\frac{1}{4}MR^2$
+If $\theta(t) = 3t^2$, what is the angular acceleration? | 6 rad/s² | $6t$ rad/s² | 3 rad/s² | 0
+A uniform rod is released from horizontal, hinged at one end. What is its starting angular acceleration? | $\frac{3g}{2L}$ | $\frac{g}{L}$ | $\frac{2g}{3L}$ | $\frac{g}{2L}$
+Why do the tensions differ on two sides of a pulley with mass? | A net torque is needed to spin it | The cord stretches | Gravity changes | The masses are equal
+A net torque of 8 N·m acts on a wheel with $I$ = 2 kg·m². What is its angular acceleration? | 4 rad/s² | 16 rad/s² | 10 rad/s² | 0.25 rad/s²
+For static equilibrium of a beam, what must be zero? | Net force and net torque | Only net force | Only net torque | Its weight
+Which point makes a torque problem easiest to solve? | One where an unknown force acts | The center, always | The heaviest point | One outside the object
+# Unit 6 Rotating Energy and Momentum
+What is the angular momentum of a particle? | $\vec{r} \times \vec{p}$ | $\vec{r} \cdot \vec{p}$ | $m\vec{v}$ | $\vec{p} \times \vec{F}$
+What is the rotational form of Newton's second law with angular momentum? | $\vec{\tau} = \frac{d\vec{L}}{dt}$ | $\vec{\tau} = \vec{L}t$ | $\vec{\tau} = \int \vec{L}\,dt$ | $\vec{\tau} = \frac{d\vec{p}}{dt}$
+What is the work done by a torque? | $\int \tau\,d\theta$ | $\int \tau\,dt$ | $\tau\omega$ | $\frac{d\tau}{d\theta}$
+What is rotational power? | $\tau\omega$ | $\tau\theta$ | $I\omega$ | $\frac{\tau}{\omega}$
+A solid sphere ($I = \frac{2}{5}MR^2$) rolls without slipping. What is its total kinetic energy? | $\frac{7}{10}Mv^2$ | $\frac{1}{2}Mv^2$ | $\frac{2}{5}Mv^2$ | $Mv^2$
+A disk with $I$ spinning at $\omega$ is joined by an equal disk at rest. What is the final angular speed? | $\frac{\omega}{2}$ | $\omega$ | $2\omega$ | $\frac{\omega}{4}$
+A spinning disk is joined by an identical disk at rest. What happens to the kinetic energy? | Half of it is lost | It is conserved | It doubles | All of it is lost
+Can a particle moving in a straight line have angular momentum? | Yes, about a point off its line | No, never | Only if it is charged | Only if it slows down
+What is the angular momentum of a planet in an elliptical orbit? | Constant | Largest when closest | Largest when farthest | Zero
+A hoop rolls without slipping. What share of its kinetic energy is rotational? | One half | One third | Two sevenths | None
+A skater's rotational inertia drops to one third. What happens to rotational kinetic energy? | It triples | It stays the same | It drops to one third | It becomes 9 times larger
+When a spinning skater pulls in the arms, where does the added kinetic energy come from? | Work done by the skater's muscles | Gravity | Friction with the ice | Air pressure
+# Unit 7 Oscillations
+Which equation describes simple harmonic motion? | $\frac{d^2x}{dt^2} = -\omega^2 x$ | $\frac{dx}{dt} = -\omega x$ | $\frac{d^2x}{dt^2} = \omega^2 x$ | $x = \omega t$
+What is $\omega$ for a mass on a spring? | $\sqrt{\frac{k}{m}}$ | $\sqrt{\frac{m}{k}}$ | $\frac{k}{m}$ | $2\pi\sqrt{\frac{m}{k}}$
+What is the period of a simple pendulum at small angles? | $2\pi\sqrt{\frac{L}{g}}$ | $2\pi\sqrt{\frac{g}{L}}$ | $\sqrt{\frac{L}{g}}$ | $2\pi\frac{L}{g}$
+If $x = A\cos(\omega t)$, what is the maximum speed? | $A\omega$ | $A\omega^2$ | $A$ | $\frac{A}{\omega}$
+If $x = A\cos(\omega t)$, what is the maximum acceleration? | $A\omega^2$ | $A\omega$ | $A^2\omega$ | $\omega^2$
+What is the period of a physical pendulum? | $2\pi\sqrt{\frac{I}{mgd}}$ | $2\pi\sqrt{\frac{mgd}{I}}$ | $2\pi\sqrt{\frac{L}{g}}$ always | $2\pi\frac{I}{mgd}$
+At what displacement are kinetic and potential energy equal? | $\frac{A}{\sqrt{2}}$ | $\frac{A}{2}$ | $A$ | $\frac{A}{4}$
+What is the total energy of a spring oscillator? | $\frac{1}{2}kA^2$ | $kA$ | $\frac{1}{2}mA^2$ | $kA^2$
+Two identical springs hold a mass side by side, in parallel. How does $\omega$ compare to one spring? | $\sqrt{2}$ times larger | 2 times larger | The same | $\sqrt{2}$ times smaller
+A mass hangs from a vertical spring. What does gravity change? | The equilibrium position only | The period | The spring constant | The amplitude every cycle
+Why does the pendulum formula need small angles? | Because $\sin\theta \approx \theta$ only then | Because air slows large swings | Because the string stretches | Because gravity changes
+At equilibrium, what is the acceleration of an oscillator? | Zero | Maximum | $g$ | $A\omega^2$

@@ -1,0 +1,117 @@
+# Unit 1 Limits and Continuity
+Find $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$. | 6 | 0 | 3 | It does not exist
+Find $\lim_{x \to 0} \frac{\sin x}{x}$. | 1 | 0 | Infinity | It does not exist
+Find $\lim_{x \to \infty} \frac{3x^2 + 1}{x^2 - 5}$. | 3 | 0 | Infinity | -5
+When does a two-sided limit exist? | When the left and right limits are equal | When the function is defined there | When the function is positive | When the graph has a hole
+What must be true for $f$ to be continuous at $x = a$? | $\lim_{x \to a} f(x) = f(a)$ | $f(a) = 0$ | $f'(a) = 0$ | $f$ is increasing at $a$
+What kind of discontinuity does $\frac{1}{x}$ have at $x = 0$? | An infinite discontinuity | A hole | A jump | It is continuous
+What does the Intermediate Value Theorem need? | A function continuous on a closed interval | A function with no zeros | A function that is always increasing | A derivative of zero
+If $f(1) = -2$, $f(4) = 5$ and $f$ is continuous, what must be true? | $f$ has a zero between 1 and 4 | $f$ is increasing on [1, 4] | $f(2) = 0$ | $f$ has exactly one zero
+Find $\lim_{x \to \infty} \frac{5x}{x^2 + 1}$. | 0 | 5 | Infinity | 1
+What is the horizontal asymptote of $y = \frac{2x + 1}{x - 4}$? | $y = 2$ | $y = 4$ | $y = 0$ | $x = 4$
+Find $\lim_{x \to 2} (x^2 + 3x)$. | 10 | 7 | 5 | 0
+If $g(x) \le f(x) \le h(x)$ and both $g$ and $h$ approach 4, what does $f$ approach? | 4 | 0 | 8 | It cannot be known
+# Unit 2 Derivatives
+What does $f'(a)$ give? | The slope of the tangent line at $x = a$ | The height of the graph at $x = a$ | The area under the graph up to $a$ | The average of $f$ near $a$
+What is the derivative of $x^5$? | $5x^4$ | $x^4$ | $5x^5$ | $\frac{x^6}{6}$
+What is the derivative of $\sin x$? | $\cos x$ | $-\cos x$ | $-\sin x$ | $\tan x$
+What is the derivative of $\cos x$? | $-\sin x$ | $\sin x$ | $-\cos x$ | $\sec x$
+What is the derivative of $e^x$? | $e^x$ | $xe^{x-1}$ | $\ln x$ | $\frac{1}{x}$
+What is the derivative of $\ln x$? | $\frac{1}{x}$ | $e^x$ | $x$ | $-\frac{1}{x^2}$
+If $y = uv$, what is $y'$? | $u'v + uv'$ | $u'v'$ | $u'v - uv'$ | $\frac{u'v}{v'}$
+What is the derivative of $7x - 3$? | 7 | 4 | $7x$ | -3
+Where is $f(x) = \lvert x - 2 \rvert$ not differentiable? | $x = 2$ | $x = 0$ | $x = -2$ | Nowhere
+If a function is differentiable at a point, what else must it be there? | Continuous | Increasing | Positive | Equal to zero
+What is the derivative of $\frac{1}{x}$? | $-\frac{1}{x^2}$ | $\frac{1}{x^2}$ | $\ln x$ | $-\frac{1}{x}$
+Find the slope of $y = x^2$ at $x = 3$. | 6 | 9 | 3 | 2
+# Unit 3 Chain, Inverse and Implicit
+What is the derivative of $\sin(3x)$? | $3\cos(3x)$ | $\cos(3x)$ | $-3\cos(3x)$ | $3\sin(3x)$
+What is the derivative of $(x^2 + 1)^4$? | $8x(x^2 + 1)^3$ | $4(x^2 + 1)^3$ | $4x(x^2 + 1)^3$ | $8x(x^2 + 1)^4$
+What is the derivative of $e^{2x}$? | $2e^{2x}$ | $e^{2x}$ | $2xe^{2x-1}$ | $\frac{e^{2x}}{2}$
+For $x^2 + y^2 = 25$, what is $\frac{dy}{dx}$? | $-\frac{x}{y}$ | $\frac{x}{y}$ | $-\frac{y}{x}$ | $2x + 2y$
+What is the derivative of $\arctan x$? | $\frac{1}{1 + x^2}$ | $\frac{1}{\sqrt{1 - x^2}}$ | $\sec^2 x$ | $-\frac{1}{1 + x^2}$
+If $f(2) = 5$ and $f'(2) = 4$, what is $(f^{-1})'(5)$? | $\frac{1}{4}$ | 4 | $\frac{1}{5}$ | $-4$
+What is the derivative of $\ln(5x)$? | $\frac{1}{x}$ | $\frac{5}{x}$ | $\frac{1}{5x}$ | $5\ln x$
+What is the second derivative of $x^3$? | $6x$ | $3x^2$ | $6$ | $x$
+If $y^2 = x$, what is $\frac{dy}{dx}$? | $\frac{1}{2y}$ | $2y$ | $\frac{1}{y}$ | $\frac{x}{2y}$
+What is the derivative of $\sqrt{x}$? | $\frac{1}{2\sqrt{x}}$ | $2\sqrt{x}$ | $\frac{1}{\sqrt{x}}$ | $\frac{\sqrt{x}}{2}$
+What is the derivative of $\cos^2 x$? | $-2\sin x\cos x$ | $2\cos x$ | $-\sin^2 x$ | $2\sin x\cos x$
+What is the derivative of $\arcsin x$? | $\frac{1}{\sqrt{1 - x^2}}$ | $\frac{1}{1 + x^2}$ | $\cos x$ | $-\frac{1}{\sqrt{1 - x^2}}$
+# Unit 4 Using Derivatives
+If $f'(x) > 0$ on an interval, what is $f$ doing? | Increasing | Decreasing | Curving upward | Staying positive
+What does $f''(x) < 0$ tell you about the graph? | It is concave down | It is concave up | It is decreasing | It is below the x-axis
+At a local maximum of a smooth function, what is $f'$? | 0 | Positive | Negative | Undefined always
+How does $f'$ change at a local minimum? | From negative to positive | From positive to negative | It stays positive | It stays negative
+What is an inflection point? | Where concavity changes | Where the graph crosses the x-axis | Where $f' = 0$ | The highest point on the graph
+A position is $s(t) = t^2 - 4t$. When is the object at rest? | $t = 2$ | $t = 4$ | $t = 0$ | Never
+What does the Mean Value Theorem guarantee? | A point where the tangent slope equals the average slope | A point where $f = 0$ | A maximum inside the interval | A constant derivative
+Use L'Hospital's Rule: $\lim_{x \to 0} \frac{e^x - 1}{x}$. | 1 | 0 | $e$ | It does not exist
+When is an object speeding up? | When velocity and acceleration have the same sign | When acceleration is positive | When velocity is positive | When velocity is zero
+Two positive numbers add to 20. What is their greatest product? | 100 | 96 | 75 | 200
+A circle's radius grows at 2 cm/s. How fast does its area grow when $r = 5$ cm? | $20\pi$ cm²/s | $10\pi$ cm²/s | $25\pi$ cm²/s | $4\pi$ cm²/s
+Where can the absolute maximum of a continuous function on [a, b] occur? | At a critical point or an endpoint | Only where $f' = 0$ | Only at the endpoints | Only at inflection points
+# Unit 5 Integration
+What is $\int x^2\,dx$? | $\frac{x^3}{3} + C$ | $2x + C$ | $x^3 + C$ | $\frac{x^2}{2} + C$
+What is $\int_0^2 3x^2\,dx$? | 8 | 12 | 6 | 4
+What does the Fundamental Theorem say $\frac{d}{dx}\int_0^x f(t)\,dt$ equals? | $f(x)$ | $f'(x)$ | $f(x) - f(0)$ | $\int f(x)\,dx$
+What is $\int \frac{1}{x}\,dx$? | $\ln \lvert x \rvert + C$ | $-\frac{1}{x^2} + C$ | $x + C$ | $e^x + C$
+What is $\int \cos x\,dx$? | $\sin x + C$ | $-\sin x + C$ | $\cos x + C$ | $-\cos x + C$
+What is $\int_a^a f(x)\,dx$? | 0 | $f(a)$ | 1 | $2f(a)$
+For an increasing function, what does a left Riemann sum do? | Underestimates the area | Overestimates the area | Gives the exact area | Gives a negative number
+Which substitution helps with $\int 2x(x^2 + 1)^5\,dx$? | $u = x^2 + 1$ | $u = 2x$ | $u = x^5$ | $u = (x^2 + 1)^5$
+If $\int_0^5 f\,dx = 7$, what is $\int_5^0 f\,dx$? | -7 | 7 | 0 | 14
+What does the definite integral of velocity give? | Displacement | Acceleration | Total distance in every case | Average speed
+What is $\int e^{3x}\,dx$? | $\frac{e^{3x}}{3} + C$ | $3e^{3x} + C$ | $e^{3x} + C$ | $\frac{e^{3x}}{x} + C$
+What is $\int_0^{\pi} \sin x\,dx$? | 2 | 0 | 1 | $\pi$
+# Unit 6 Using Integrals
+How do you find the average value of $f$ on [a, b]? | $\frac{1}{b - a}\int_a^b f(x)\,dx$ | $\int_a^b f(x)\,dx$ | $\frac{f(a) + f(b)}{2}$ | $\frac{f(b) - f(a)}{b - a}$
+What is the area between $y = x$ and $y = x^2$ from 0 to 1? | $\frac{1}{6}$ | $\frac{1}{2}$ | $\frac{1}{3}$ | $\frac{5}{6}$
+Which integral gives the volume when $y = f(x)$ spins around the x-axis? | $\pi\int_a^b [f(x)]^2\,dx$ | $2\pi\int_a^b f(x)\,dx$ | $\int_a^b [f(x)]^2\,dx$ | $\pi\int_a^b f(x)\,dx$
+When do you use the washer method? | When the spun region leaves a hole | When the function is negative | When the slices are square | When there is no axis
+How do you find total distance from velocity? | Integrate $\lvert v(t) \rvert$ | Integrate $v(t)$ | Differentiate $v(t)$ | Integrate $a(t)$
+Slices of a solid are squares with side $s(x)$. What is its volume? | $\int_a^b [s(x)]^2\,dx$ | $\int_a^b s(x)\,dx$ | $\pi\int_a^b [s(x)]^2\,dx$ | $4\int_a^b s(x)\,dx$
+What is the average value of $f(x) = 2x$ on [0, 4]? | 4 | 8 | 2 | 16
+Water enters a tank at $r(t)$ gallons per minute. What does $\int_0^{10} r(t)\,dt$ mean? | Gallons added in the first 10 minutes | The rate at 10 minutes | The average rate | The time to fill the tank
+To find the area between two curves, what do you integrate? | The top function minus the bottom one | The sum of the functions | The product of the functions | The larger function only
+The line $y = 3$ from $x = 0$ to $x = 2$ spins around the x-axis. What is the volume? | $18\pi$ | $6\pi$ | $9\pi$ | $12\pi$
+What is the total area between $y = \sin x$ and the x-axis on $[0, 2\pi]$? | 4 | 0 | 2 | $2\pi$
+What do slices perpendicular to the x-axis have for thickness? | $dx$ | $dy$ | $r$ | $\pi$
+# Unit 7 Differential Equations
+What does a slope field show? | Small line segments with the slope at each point | The exact area under a curve | The roots of an equation | Only one solution
+What is the general solution of $\frac{dy}{dx} = ky$? | $y = Ce^{kx}$ | $y = kx + C$ | $y = Cx^k$ | $y = \ln(kx) + C$
+How do you solve $\frac{dy}{dx} = xy$ first? | Put all $y$ terms with $dy$ and all $x$ terms with $dx$ | Differentiate both sides | Set $y = 0$ | Integrate only the right side
+Solve $\frac{dy}{dx} = 2x$ with $y(0) = 3$. | $y = x^2 + 3$ | $y = 2x + 3$ | $y = x^2 - 3$ | $y = 3x^2$
+What does an initial condition let you find? | The value of the constant $C$ | The slope at every point | The variable to separate | The order of the equation
+A population triples every 5 years. What type of growth is this? | Exponential | Linear | Quadratic | Logistic at its limit
+In the logistic equation $\frac{dP}{dt} = kP\left(1 - \frac{P}{M}\right)$, what is $M$? | The carrying capacity | The starting population | The growth rate | The time to double
+When does a logistic population grow fastest? | At half the carrying capacity | At the carrying capacity | At the start | When it reaches zero
+What does Euler's method do? | Approximates a solution with short tangent steps | Finds the exact solution | Draws the slope field | Calculates a limit
+If $\frac{dy}{dx} = 0$ along a horizontal line in a slope field, what do the segments look like? | Flat | Vertical | Slanting up | Slanting down
+Use one Euler step of size 0.5 for $\frac{dy}{dx} = 4$ starting at $y = 1$. What is the new $y$? | 3 | 5 | 2 | 4.5
+Which equation is separable? | $\frac{dy}{dx} = x^2 y$ | $\frac{dy}{dx} = x + y$ | $\frac{dy}{dx} = \sin(x + y)$ | $\frac{dy}{dx} = x - y$
+# Unit 8 Infinite Series (BC)
+When does the geometric series $\sum ar^n$ converge? | When $\lvert r \rvert < 1$ | When $r > 1$ | When $a < 1$ | Always
+What is the sum $1 + \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots$? | 2 | 1 | $\frac{3}{2}$ | It diverges
+What does the harmonic series $\sum \frac{1}{n}$ do? | Diverges | Converges to 1 | Converges to 2 | Converges to 0
+When does the p-series $\sum \frac{1}{n^p}$ converge? | When $p > 1$ | When $p < 1$ | When $p = 1$ | For every $p$
+If the terms of a series do not approach 0, what happens? | The series diverges | The series converges | The test is inconclusive | The sum is 0
+In the ratio test, what does a limit of 1 tell you? | Nothing either way | The series converges | The series diverges | The sum is 1
+What is the Maclaurin series of $e^x$? | $\sum \frac{x^n}{n!}$ | $\sum x^n$ | $\sum \frac{x^n}{n}$ | $\sum n!\,x^n$
+What function does $\sum_{n=0}^{\infty} x^n$ equal for $\lvert x \rvert < 1$? | $\frac{1}{1 - x}$ | $\frac{1}{1 + x}$ | $e^x$ | $\ln(1 - x)$
+What does conditional convergence mean? | It converges, but not when all terms are made positive | It converges only for positive terms | It converges for one value of $x$ | It sometimes diverges
+What bounds the error of a convergent alternating series? | The first omitted term | The last term used | The sum of the series | The ratio of terms
+What are the first two nonzero terms of the series for $\sin x$? | $x - \frac{x^3}{6}$ | $1 - \frac{x^2}{2}$ | $x + \frac{x^3}{6}$ | $x - \frac{x^2}{2}$
+What is the radius of convergence of $\sum \frac{x^n}{3^n}$? | 3 | $\frac{1}{3}$ | 1 | Infinity
+# Unit 9 Parametric, Polar, Vectors (BC)
+For parametric curves, what is $\frac{dy}{dx}$? | $\frac{dy/dt}{dx/dt}$ | $\frac{dx/dt}{dy/dt}$ | $\frac{dy}{dt} \cdot \frac{dx}{dt}$ | $\frac{dy}{dt} - \frac{dx}{dt}$
+If $x = t^2$ and $y = t^3$, what is $\frac{dy}{dx}$? | $\frac{3t}{2}$ | $\frac{2}{3t}$ | $3t^2$ | $6t^3$
+What is the speed of a particle with velocity $\langle 3, 4 \rangle$? | 5 | 7 | 12 | 25
+Which integral gives the area inside a polar curve? | $\frac{1}{2}\int r^2\,d\theta$ | $\int r\,d\theta$ | $\pi\int r^2\,d\theta$ | $\int r^2\,d\theta$
+What is $x$ in polar coordinates? | $r\cos\theta$ | $r\sin\theta$ | $\theta\cos r$ | $r^2$
+What does the polar equation $r = 3$ describe? | A circle of radius 3 | A horizontal line | A line through the origin | A spiral
+What is the arc length of a parametric curve? | $\int \sqrt{(dx/dt)^2 + (dy/dt)^2}\,dt$ | $\int (dx/dt + dy/dt)\,dt$ | $\int \sqrt{x^2 + y^2}\,dt$ | $\int \frac{dy}{dx}\,dt$
+If the position is $\langle t^2, 5t \rangle$, what is the velocity? | $\langle 2t, 5 \rangle$ | $\langle 2, 0 \rangle$ | $\langle t^2, 5 \rangle$ | $\langle 2t, 5t \rangle$
+When does a parametric curve have a vertical tangent? | When $dx/dt = 0$ and $dy/dt \neq 0$ | When $dy/dt = 0$ and $dx/dt \neq 0$ | When $t = 0$ | When $x = y$
+What is $x^2 + y^2$ in polar form? | $r^2$ | $r$ | $\theta^2$ | $2r\cos\theta$
+What does integrating a velocity vector give? | Displacement | Acceleration | Speed | Arc length
+What does the polar equation $\theta = \frac{\pi}{4}$ describe? | A line through the origin | A circle | A spiral | A point

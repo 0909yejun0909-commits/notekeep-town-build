@@ -1,0 +1,91 @@
+# Unit 1 Thermodynamics
+What does temperature measure in an ideal gas? | The average kinetic energy of its molecules | The total mass of the gas | The size of its molecules | The total potential energy of its molecules
+At constant temperature, what happens to pressure if volume doubles? | It is halved | It doubles | It stays the same | It becomes one fourth
+What does the first law of thermodynamics express? | Conservation of energy | Entropy always increases | Heat flows from cold to hot | Pressure is constant
+In an adiabatic process, what is zero? | The heat exchanged | The work done | The change in temperature | The pressure
+In an isothermal process for an ideal gas, what stays the same? | Internal energy | Pressure and volume both | Pressure | Entropy
+What work is done by a gas at constant volume? | None | The maximum possible | $PV$ | It depends on the heat
+What does the area under a curve on a PV diagram show? | Work | Temperature | Heat | Entropy
+What does the second law say about an isolated system? | Its entropy never decreases | Its energy increases | Its temperature falls | Its volume stays the same
+Which method of heat transfer can cross empty space? | Radiation | Conduction | Convection | Evaporation
+A gas absorbs 100 J of heat and does 40 J of work. What is its change in internal energy? | +60 J | +140 J | -60 J | +40 J
+Why can no heat engine be 100% efficient? | Some heat must go to a cold reservoir | Engines are always rusty | Energy is destroyed | Energy is destroyed in every cycle
+A gas at 300 K is heated to 600 K at constant volume. What happens to its pressure? | It doubles | It halves | It stays the same | It becomes 4 times larger
+# Unit 2 Electric Force, Field and Potential
+What do two negative charges do? | Repel each other | Attract each other | Cancel each other | Have no effect
+If the distance between two charges is halved, what happens to the force? | It becomes 4 times larger | It doubles | It is halved | It becomes one fourth
+Which way does the electric field point around a positive charge? | Away from it | Toward it | In circles around it | There is no field
+What is the electric field inside a conductor in electrostatic equilibrium? | Zero | Very large | Equal to that at the surface | It points outward
+What is a 2 C charge's force in a 5 N/C field? | 10 N | 2.5 N | 7 N | 0.4 N
+How are equipotential lines related to field lines? | They are perpendicular | They are parallel | They are the same lines | They never meet
+What does electric potential measure? | Potential energy per unit charge | Force per unit charge | Force on a charge times its speed | Energy per second
+How much work is needed to move a charge along an equipotential line? | None | The maximum | $qE$ | It depends on the speed
+What happens to an electron released in an electric field? | It accelerates opposite to the field | It accelerates along the field | It stays still | It moves in a circle
+What happens to capacitance when the plates are moved apart? | It decreases | It increases | It stays the same | It becomes infinite
+What does charging by induction require? | Bringing a charged object near without touching | Rubbing two objects | Touching a charged object | Touching a neutral object with a charged one
+What does conservation of charge mean? | Total charge stays the same in an isolated system | Every object is neutral | Charge can be created by friction | The number of protons equals the number of electrons
+# Unit 3 Circuits
+What does Ohm's law state? | $V = IR$ | $V = \frac{I}{R}$ | $P = IR$ | $I = VR$
+A 12 V battery is connected to a 4 Ω resistor. What is the current? | 3 A | 48 A | 8 A | 0.33 A
+What is the total resistance of 3 Ω and 6 Ω in series? | 9 Ω | 2 Ω | 18 Ω | 3 Ω
+What is the total resistance of 3 Ω and 6 Ω in parallel? | 2 Ω | 9 Ω | 4.5 Ω | 0.5 Ω
+What is the same for resistors in series? | Current | Voltage | Power | Resistance
+What is the same for resistors in parallel? | Voltage | Current | Power | Charge
+What does Kirchhoff's junction rule express? | Conservation of charge | Conservation of energy | Conservation of mass | Ohm's law
+What does Kirchhoff's loop rule express? | Conservation of energy | Conservation of charge | Conservation of momentum | The speed of electrons
+If one bulb in a series circuit burns out, what happens to the others? | They go out | They get brighter | They stay the same | They get dimmer but stay lit
+How much power does a device use at 120 V and 2 A? | 240 W | 60 W | 122 W | 480 W
+Long after a capacitor is connected to a battery, how does it act? | Like a break in the circuit | Like a plain wire | Like a second battery in series | Like a light bulb
+How does the resistance of a wire change if its length doubles? | It doubles | It halves | It stays the same | It becomes 4 times larger
+# Unit 4 Magnetism
+What creates a magnetic field? | Moving charges | Charges at rest | Mass | Heat
+When does a magnetic field exert no force on a moving charge? | When it moves parallel to the field | When it moves perpendicular to the field | When it moves fast | When it is negative
+What path does a charge take when moving perpendicular to a uniform magnetic field? | A circle | A straight line | A parabola | It stops
+What shape are the field lines around a long straight wire? | Circles around the wire | Lines along the wire | Lines pointing away from it | Squares around the wire
+Two parallel wires carry current in the same direction. What do they do? | Attract each other | Repel each other | Have no effect | Spin around each other
+What does Faraday's law say induces an emf? | A changing magnetic flux | A strong, steady magnetic field | A static charge | A constant current
+What does Lenz's law tell you? | The induced current opposes the change that caused it | The induced current is always clockwise | The induced current always flows in the direction of the field | The current is always constant
+How much work does a magnetic force do on a moving charge? | None | $qvB$ | It depends on the field | It doubles the energy
+What happens to a magnet cut in half? | Each half has a north and a south pole | One half is north and one is south | Both halves lose their magnetism | The halves repel forever
+What does a generator do? | Turns motion into electrical energy | Turns electricity into motion | Turns chemical energy into motion | Lowers voltage
+A loop sits still in a steady magnetic field. What is the induced current? | Zero | Maximum | It reverses every second | It grows steadily
+If a charge's speed doubles in a magnetic field, what happens to the radius of its circle? | It doubles | It halves | It stays the same | It becomes 4 times larger
+# Unit 5 Geometric Optics
+What does the law of reflection state? | The angle of incidence equals the angle of reflection | Light bends toward the normal | The angle of refraction equals the angle of incidence | The angles add to 90°
+Why does light bend when it enters glass? | Its speed changes | Its color changes | It loses all its energy | It turns into heat
+What is the speed of light in a material with index 1.5? | $2.0 \times 10^8$ m/s | $3.0 \times 10^8$ m/s | $4.5 \times 10^8$ m/s | $1.5 \times 10^8$ m/s
+Going from air into water, which way does light bend? | Toward the normal | Away from the normal | It does not bend | Back into the air
+When can total internal reflection happen? | When light goes from a higher to a lower index | When light goes from air into glass | When light meets a surface at exactly 90 degrees | Only in mirrors
+What type of image does a plane mirror form? | Virtual and upright | Real and inverted | Real and upright | Virtual and inverted
+Which lens brings parallel light to a focus? | A converging lens | A diverging lens | A flat pane of glass | A prism
+What image does a diverging lens form of a real object? | Virtual, upright and smaller | Real, inverted and larger | Real and upright | Virtual and larger
+An object is placed at twice the focal length of a converging lens. How big is the image? | The same size as the object | Twice as big | Twice as tall as the object is | No image forms
+What does a negative magnification mean? | The image is inverted | The image is smaller | The image is virtual | There is no image
+Where is a real image formed? | Where light rays actually meet | Behind a plane mirror | Inside the object | Where rays only seem to meet
+Which lens corrects nearsightedness? | A diverging lens | A converging lens | A flat lens | A magnifying glass
+# Unit 6 Waves and Physical Optics
+What equation links wave speed, frequency and wavelength? | $v = f\lambda$ | $v = \frac{f}{\lambda}$ | $v = f + \lambda$ | $v = \frac{\lambda}{f}$
+A wave has frequency 5 Hz and wavelength 2 m. What is its speed? | 10 m/s | 2.5 m/s | 7 m/s | 0.4 m/s
+What kind of wave is light? | Transverse | Longitudinal | Both at once | A sound wave
+What happens when two crests meet? | Constructive interference | Destructive interference | Refraction | Polarization
+What is diffraction? | Waves spreading as they pass through an opening | Waves changing speed in a new material | Waves bouncing back | Waves adding together to make a larger wave
+In a double-slit experiment, what causes a dark fringe? | Path difference of half a wavelength | Path difference of a whole wavelength | One slit being blocked | A weak light source
+What happens to double-slit fringes if the slits are moved closer together? | They spread farther apart | They move closer together | They disappear | They do not change
+What does polarization prove about light? | It is a transverse wave | It is made of particles | It travels in straight lines | It has mass
+What happens to the pitch of a siren moving toward you? | It sounds higher | It sounds lower | It does not change | It stops
+Which electromagnetic wave has the highest frequency? | Gamma rays | Radio waves | Visible light | Microwaves
+What stays the same when light passes from air to glass? | Frequency | Speed | Wavelength | Direction always
+What is the distance between two neighboring nodes of a standing wave? | Half a wavelength | One wavelength | A quarter of a wavelength | Two wavelengths
+# Unit 7 Modern Physics
+What does the photoelectric effect show? | Light carries energy in packets | Light slows down inside metals | Electrons have no charge | Atoms cannot absorb light
+In the photoelectric effect, what does brighter light of the same color do? | Ejects more electrons | Ejects faster electrons | Stops electrons | Changes the work function
+What does a photon's energy depend on? | Its frequency | Its speed | Its mass | The brightness of the light
+When does an atom give off a photon? | When an electron drops to a lower level | When an electron jumps to a higher level | When it gains a proton | When it cools to zero
+What is an alpha particle? | A helium nucleus | An electron | A fast-moving electron | A neutron
+What happens to a nucleus in beta-minus decay? | A neutron becomes a proton and an electron is emitted | It loses two protons and two neutrons | A proton becomes a neutron and an alpha particle is emitted | It only gives off light
+A sample has a half-life of 3 days. What fraction is left after 9 days? | 1/8 | 1/3 | 1/6 | 1/9
+What does $E = mc^2$ say? | Mass and energy are equivalent | Light speeds up as it loses energy | Energy is always lost | Speed has no limit
+What is nuclear fission? | A heavy nucleus splitting | Two light nuclei joining | An electron leaving an atom | A chemical reaction
+What powers the Sun? | Fusion of hydrogen | Fission of uranium | Burning of gas | Radioactive decay of carbon
+What does de Broglie's idea say about matter? | Particles have a wavelength | Particles have no energy | Waves have no speed | Electrons are at rest
+Which has the longest de Broglie wavelength at the same speed? | An electron | A proton | A neutron | An alpha particle

@@ -15,19 +15,21 @@ const SPEEDUP = 0.92;
 type Round = { definition: string; answer: string; terms: string[] };
 
 // The term is typed against the clock, so short ones without a formula, if there are enough.
+// (For a question from a world's bank, that's its answer.)
+const termOf = (c: GameProps['cards'][number]) => (c.wrong ? c.back : c.front);
 const typeable = (cards: GameProps['cards']) => {
-  const easy = cards.filter((c) => c.front.length <= 28 && !c.front.includes('$') && normalizeAnswer(c.front) !== '');
-  return easy.length >= 6 ? easy : cards.filter((c) => normalizeAnswer(plainMath(c.front)) !== '');
+  const easy = cards.filter((c) => termOf(c).length <= 28 && !termOf(c).includes('$') && normalizeAnswer(termOf(c)) !== '');
+  return easy.length >= 6 ? easy : cards.filter((c) => normalizeAnswer(plainMath(termOf(c))) !== '');
 };
 
 function makeRound(all: GameProps['cards']): Round {
   const cards = typeable(all);
   const [card, ...others] = shuffle(cards);
-  const wrong = shuffle(others.filter((c) => c.front.toLowerCase() !== card.front.toLowerCase()))
+  const wrong = card.wrong?.map(plainMath) ?? shuffle(others.filter((c) => !c.wrong && c.front.toLowerCase() !== card.front.toLowerCase()))
     .slice(0, 3)
     .map((c) => plainMath(c.front));
-  const answer = plainMath(card.front);
-  return { definition: card.back, answer, terms: shuffle([answer, ...wrong]) };
+  const answer = plainMath(termOf(card));
+  return { definition: card.wrong ? card.front : card.back, answer, terms: shuffle([answer, ...wrong]) };
 }
 
 // A definition sits at the bottom; four terms fall. Type the right one before it lands.

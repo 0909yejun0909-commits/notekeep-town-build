@@ -1,0 +1,117 @@
+# Unit 1 Atoms
+How many particles are in one mole? | $6.022 \times 10^{23}$ | $3.00 \times 10^{8}$ | $6.626 \times 10^{-34}$ | $9.11 \times 10^{-31}$
+How do isotopes of an element differ? | In their number of neutrons | In their number of protons | In their chemical symbol | In the charge of the nucleus
+What is the mass of 2.0 mol of water (18 g/mol)? | 36 g | 9.0 g | 18 g | 20 g
+What happens to atomic radius going left to right across a period? | It decreases | It increases | It stays the same | It doubles each step
+Why does ionization energy fall going down a group? | The outer electrons are farther from the nucleus | The outer electrons are pulled harder by more protons | The atoms lose their electrons | The nucleus becomes negative
+What is the ground-state electron configuration of oxygen (8 electrons)? | $1s^2 2s^2 2p^4$ | $1s^2 2s^2 2p^6$ | $1s^2 2s^4 2p^2$ | $1s^2 2p^6$
+What does the position of a peak in a photoelectron spectrum show? | The energy needed to remove those electrons | The number of neutrons | The number of protons found in the nucleus | The temperature of the sample
+A very large jump between the second and third ionization energies suggests how many valence electrons? | 2 | 3 | 1 | 8
+Which element is most electronegative? | Fluorine | Cesium | Carbon | Sodium
+What does a mass spectrum of an element show? | The mass and abundance of its isotopes | The color of its light | The energy levels of its outermost electrons | The shape of its orbitals
+What is the empirical formula of a compound with molecular formula $C_6H_{12}O_6$? | $CH_2O$ | $C_2H_4O_2$ | $C_3H_6O_3$ | $C_6H_{12}O_6$
+What charge does a magnesium ion usually have? | 2+ | 1+ | 2- | 3+
+# Unit 2 Bonding and Shape
+What holds an ionic solid together? | Attraction between oppositely charged ions | Shared pairs of electrons | A sea of free electrons | Weak attractions between neutral molecules
+Which bond is the most polar? | H-F | H-H | C-H | Cl-Cl
+What is the shape of a $CO_2$ molecule? | Linear | Bent | Tetrahedral | Trigonal planar
+What is the shape of an $NH_3$ molecule? | Trigonal pyramidal | Trigonal planar | Tetrahedral | Bent
+Why is $CO_2$ nonpolar even though its bonds are polar? | The bond dipoles cancel | Carbon has no electrons | It is a gas | Its bonds are ionic
+What is the bond angle in methane, $CH_4$? | 109.5° | 90° | 120° | 180°
+What is the hybridization of carbon in $CH_4$? | $sp^3$ | $sp^2$ | $sp$ | $s$ only
+Which bond between two carbon atoms is shortest? | Triple bond | Double bond | Single bond | All are equal
+Why do metals conduct electricity? | Their valence electrons move freely | Their ions flow through the solid | They have no electrons | They are always liquid inside
+What does resonance mean? | The real structure is an average of several Lewis structures | A molecule switches quickly between shapes | Bonds vibrate at one frequency | Electrons jump back and forth between two different molecules
+A double bond is made of which bonds? | One sigma and one pi | Two sigma | Two pi | One ionic and one covalent
+Which ionic compound has the strongest attraction between its ions? | MgO | NaCl | KBr | CsI
+# Unit 3 Matter Between Molecules
+Which force is present between all molecules? | London dispersion forces | Hydrogen bonding | Ion-dipole forces | Hydrogen bonds between molecules
+Why does water boil at a much higher temperature than $H_2S$? | Water has hydrogen bonding | Water is heavier | $H_2S$ is ionic | Water has stronger dispersion forces
+What happens to gas pressure if volume is halved at constant temperature? | It doubles | It halves | It stays the same | It becomes four times larger
+Which gas behaves most ideally? | Helium at high temperature and low pressure | Water vapor near its boiling point | Ammonia at low temperature and high pressure | Carbon dioxide at low temperature
+What is the molarity of 0.50 mol of solute in 2.0 L of solution? | 0.25 M | 1.0 M | 4.0 M | 2.5 M
+At the same temperature, which gas has the fastest average speed? | $H_2$ | $O_2$ | $N_2$ | $CO_2$
+What does temperature measure? | The average kinetic energy of particles | The total mass of particles | The total energy stored in chemical bonds | The pressure of a gas
+Which substance dissolves best in hexane, a nonpolar liquid? | Iodine, $I_2$ | Sodium chloride | Water | Potassium nitrate
+What is the purpose of paper chromatography? | To separate substances by their attractions | To measure the mass of ions | To heat a mixture evenly | To find out how fast a reaction takes place
+According to Beer's law, what happens to absorbance when concentration doubles? | It doubles | It halves | It stays the same | It becomes four times larger
+What does distillation use to separate liquids? | Differences in boiling point | Differences in density | Differences in particle size | Differences in charge
+At a higher temperature, what happens to a liquid's vapor pressure? | It rises | It falls | It stays constant | It drops to zero
+# Unit 4 Reactions
+What is oxidation? | Loss of electrons | Gain of electrons | Gain of protons | Loss of neutrons
+Which type of reaction is $HCl + NaOH \rightarrow NaCl + H_2O$? | Acid-base neutralization | Oxidation-reduction reaction | Decomposition | Precipitation
+What forms in a precipitation reaction? | An insoluble solid | A strong acid | A colorless gas | A pure metal
+What is the limiting reactant? | The one that runs out first | The one with the smaller mass | The one with the larger coefficient | The one left over at the end
+What is the oxidation number of oxygen in most compounds? | -2 | 0 | +2 | -1
+What are spectator ions? | Ions that do not change in the reaction | Ions that form the precipitate | Ions that are added to start the reaction | Ions found only in acids
+For $2H_2 + O_2 \rightarrow 2H_2O$, how many moles of water form from 3 mol of $H_2$ with excess oxygen? | 3 | 1.5 | 6 | 2
+Which compound is insoluble in water? | AgCl | $NaNO_3$ | KCl | $NH_4NO_3$
+What is the product of complete combustion of a hydrocarbon? | Carbon dioxide and water | Carbon and hydrogen | Carbon monoxide and oxygen | An acid and a base
+At the equivalence point of a titration, what is true? | Moles of acid and base have reacted exactly | The volumes of acid and base must be equal | All the water is gone | The indicator has been used up
+What is a Brønsted-Lowry acid? | A proton donor | A proton acceptor | An electron donor | A hydroxide producer only
+Which change is physical rather than chemical? | Ice melting | Iron rusting | Wood burning | Milk souring
+# Unit 5 Kinetics
+What does a catalyst do? | Gives a path with lower activation energy | Raises the energy of the products | Shifts the equilibrium to products | Gives the reacting particles more energy to collide
+Why does raising the temperature speed up a reaction? | More collisions have enough energy | The activation energy falls | The molecules get bigger | The reactants become products without colliding
+For a first-order reaction, what happens to the rate when concentration doubles? | It doubles | It stays the same | It quadruples | It halves
+For a reaction second order in A, what happens to the rate when [A] triples? | It becomes 9 times larger | It becomes 3 times larger | It becomes 6 times larger | It stays the same
+How is a rate law's order found? | By experiment | From the balanced equation's coefficients | From the molar masses | From the enthalpy change
+What is the rate-determining step? | The slowest step of a mechanism | The first step of a mechanism | The step that makes the most heat | The final step of a mechanism
+What is a reaction intermediate? | A species made in one step and used in a later one | A catalyst added at the start | The activated complex | The highest-energy arrangement reached during a collision
+For a first-order reaction, what is true of the half-life? | It is constant | It doubles each time | It depends on the starting concentration | It is always one minute
+Which graph is a straight line for a first-order reaction? | ln[A] against time | [A] against time | 1/[A] against time | $[A]^2$ against time
+What must happen for a collision to cause a reaction? | Enough energy and the right orientation | Equal masses | A catalyst present | The same temperature for both molecules only
+How does grinding a solid affect its reaction rate? | It increases surface area and speeds the reaction | It lowers the temperature | It changes the products | It gives each particle more energy when it collides
+After two half-lives, what fraction of a reactant is left? | 1/4 | 1/2 | 1/8 | None
+# Unit 6 Heat
+What is true of an exothermic reaction? | It releases heat to the surroundings | It absorbs heat from the surroundings | It always needs a catalyst | It has a positive $\Delta H$
+What is the sign of $\Delta H$ when ice melts? | Positive | Negative | Zero | It depends on the mass
+Which equation finds the heat needed to warm a substance? | $q = mc\Delta T$ | $PV = nRT$ | $E = h\nu$ | $K = C - 273$
+What happens to temperature while a pure substance boils? | It stays constant | It rises steadily | It falls | It doubles
+Breaking a chemical bond does what? | Absorbs energy | Releases energy | Neither absorbs nor releases energy | Creates matter
+What does a high specific heat mean? | A lot of energy is needed to raise the temperature | The substance heats up quickly | The substance gives off a lot of energy when it burns | The substance conducts heat well
+What does Hess's law say? | Enthalpy changes add up regardless of the path | Heat always flows to hot objects | A reaction's enthalpy depends on the number of steps | Reactions stop at equilibrium
+How does heat flow between two objects in contact? | From the hotter to the colder | From the larger to the smaller | From the colder to the hotter | Only when both are solids
+What is the standard enthalpy of formation of $O_2$ gas? | Zero | 498 kJ/mol | -286 kJ/mol | It cannot be known
+If a reaction's bonds formed are stronger than those broken, the reaction is what? | Exothermic | Endothermic | Impossible | At equilibrium
+How much heat raises 10 g of water by 5 °C? (c = 4.18 J/g·°C) | 209 J | 20.9 J | 50 J | 836 J
+What does a calorimeter measure? | Heat released or absorbed | The mass of a gas | The speed of a reaction | The pH of a solution
+# Unit 7 Equilibrium
+What is true at chemical equilibrium? | Forward and reverse rates are equal | All reactants are used up | The reaction has stopped | Reactant and product amounts must be equal
+What does a very large value of K mean? | Products are favored | Reactants are favored | The reaction is fast | The reaction needs heat
+What happens if Q is less than K? | The reaction shifts toward products | The reaction shifts toward reactants | Nothing changes | K becomes smaller
+What is the only change that alters the value of K? | Temperature | Pressure | Concentration | Adding a catalyst
+For an exothermic reaction, what does heating do? | Shifts it toward reactants | Shifts it toward products | Has no effect | Raises the value of K
+Which substances are left out of an equilibrium expression? | Pure solids and liquids | Dissolved ions and gases | Dissolved ions | All products
+If a reaction is reversed, what is the new K? | The reciprocal of the old K | The same as the old K | The negative of the old K | The square of the old K
+What does adding more reactant do to a system at equilibrium? | Shifts it toward products | Shifts it toward reactants | Stops the reaction | Changes K
+For $N_2 + 3H_2 \rightleftharpoons 2NH_3$, what does raising the pressure by shrinking the volume favor? | Ammonia | Nitrogen and hydrogen | Neither side | Only nitrogen
+What does $K_{sp}$ describe? | How much of a slightly soluble salt dissolves | The speed of dissolving | The strength of an acid | How much heat is given off as a salt dissolves
+What does the common ion effect do to solubility? | Lowers it | Raises it | Leaves it unchanged | Makes it infinite
+How does a catalyst affect an equilibrium mixture? | It reaches equilibrium sooner with the same amounts | It makes more product at equilibrium | It shifts the mixture to the side with fewer gas moles | It removes the reactants
+# Unit 8 Acids and Bases
+What is the pH of a 0.010 M solution of HCl? | 2 | 1 | 12 | 7
+What makes an acid strong? | It ionizes completely in water | It is highly concentrated | It has many hydrogen atoms | It burns the skin
+At 25 °C, what is pH + pOH? | 14 | 7 | 1 | 0
+Which is a weak acid? | $CH_3COOH$ | HCl | $HNO_3$ | HBr
+What is the conjugate base of $NH_4^+$? | $NH_3$ | $NH_2^-$ | $NH_5$ | $N^{3-}$
+What is a buffer made of? | A weak acid and its conjugate base | A strong acid and a strong base | Two strong acids | Pure water and a salt
+At the half-equivalence point of a weak acid titration, pH equals what? | $pK_a$ | 7 | $pK_w$ | $pOH$
+If pH falls from 5 to 3, how does $[H^+]$ change? | It becomes 100 times larger | It becomes 2 times larger | It becomes 20 times larger | It becomes 100 times smaller
+Titrating a weak acid with a strong base gives what pH at the equivalence point? | Above 7 | Below 7 | Exactly 7 | Exactly 0
+Which acid is stronger? | One with $pK_a$ = 2 | One with $pK_a$ = 5 | One with $pK_a$ = 9 | One with $pK_a$ = 12
+What kind of solution does sodium acetate make in water? | Basic | Acidic | Neutral | It does not dissolve
+How should an indicator be chosen for a titration? | Its color change should be near the equivalence pH | It should always change at pH 7 | It should have the same color before and after the endpoint | It should be colorless at all pH values
+# Unit 9 Thermodynamics and Cells
+What does entropy measure? | How spread out matter and energy are | How much energy is stored in bonds | The speed of particles | The mass of a system
+Which change increases entropy? | Liquid water becoming steam | Gas condensing to a liquid | Water freezing | Ions forming a solid
+What does a negative $\Delta G$ mean? | The process is thermodynamically favored | The process happens quickly without a catalyst | The process absorbs heat | The process is at equilibrium
+Which equation links free energy, enthalpy and entropy? | $\Delta G = \Delta H - T\Delta S$ | $\Delta G = \Delta H + T\Delta S$ | $\Delta G = T\Delta H - \Delta S$ | $\Delta G = \Delta S - \Delta H$
+When is a reaction favored at every temperature? | $\Delta H$ is negative and $\Delta S$ is positive | $\Delta H$ is positive and $\Delta S$ is negative | Both are positive | Both are negative
+Where does oxidation take place in any electrochemical cell? | The anode | The cathode | The salt bridge | The voltmeter
+What does the salt bridge do in a galvanic cell? | Keeps the charge balanced | Carries electrons between electrodes | Supplies the voltage | Speeds up oxidation
+What sign does the cell potential have for a favored reaction? | Positive | Negative | Zero | Either sign
+Which cell needs an outside source of electricity? | An electrolytic cell | A galvanic cell | A dry battery in use | A fuel cell
+In a galvanic cell, which way do electrons flow through the wire? | From anode to cathode | From cathode to anode | Through the salt bridge | In both directions equally
+If K is greater than 1, what is the sign of $\Delta G^\circ$? | Negative | Positive | Zero | It depends on mass
+A favored reaction that happens too slowly to notice is under what kind of control? | Kinetic control | Thermodynamic control | Nuclear control | Equilibrium control

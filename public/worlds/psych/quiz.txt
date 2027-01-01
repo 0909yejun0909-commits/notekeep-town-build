@@ -1,0 +1,78 @@
+# Unit 1 Biological Bases
+Which part of a neuron receives messages? | Dendrites | Axon | Myelin sheath | Terminal buttons
+What does myelin do? | Speeds up neural signals | Makes neurotransmitters | Stores memories | Receives light
+What happens during an action potential? | An electrical charge travels down the axon | Neurotransmitters are taken back into the axon | Dendrites release hormones | The cell divides
+Which neurotransmitter is most linked to reward and movement? | Dopamine | GABA | Acetylcholine | Endorphins
+What does the amygdala mainly process? | Emotions such as fear | Balance | Planning and decisions | Breathing rate
+Damage to the hippocampus most affects what? | Forming new memories | Coordination | Recognizing familiar faces | Breathing
+Which lobe processes visual information? | Occipital | Frontal | Temporal | Parietal
+Broca's area is needed for what? | Producing speech | Understanding faces | Keeping balance | Feeling touch
+What does the sympathetic nervous system do? | Prepares the body for action | Calms the body | Controls voluntary movement only | Stores energy during sleep
+In which stage of sleep do most vivid dreams happen? | REM sleep | NREM stage 1 | NREM stage 2 | NREM stage 3
+Why do researchers study identical twins raised apart? | To separate the effects of genes and environment | To see how memory works | To find twins who have the same personality traits | To compare brain size with age
+What is a sensory threshold of detection 50% of the time called? | Absolute threshold | Difference threshold | Sensory adaptation | Weber's constant
+# Unit 2 Cognition
+What is a schema? | A mental framework that organizes information | A type of brain scan | A memory from early childhood that is never lost | A conditioned response
+What is the availability heuristic? | Judging likelihood by how easily examples come to mind | Judging by how well something fits a stereotype | Sticking with the first number heard | Trying every solution in order
+What is confirmation bias? | Looking for evidence that supports what we believe | Believing we knew it all along | Forgetting where we learned something | Changing our beliefs whenever new evidence comes up
+About how many items can short-term memory hold, in the classic view? | 7, plus or minus 2 | 20, plus or minus 5 | 20 | No limit
+Which memory system holds facts such as capital cities? | Semantic | Episodic | Procedural | Sensory
+What is the serial position effect? | Better recall of first and last items | Better recall of items seen once | Forgetting everything in order | Recalling items by color
+What is retroactive interference? | New learning makes old information harder to recall | Old learning blocks new learning | A false memory from a dream | Old habits make it harder to learn something new
+What did Elizabeth Loftus show about memory? | Wording can change what people recall | Memory works like a video camera | Children never forget | Only sleep improves memory
+What does the spacing effect recommend? | Studying in short sessions spread over time | Studying everything the night before | Studying with music | Rereading without breaks
+What is functional fixedness? | Seeing an object only for its usual use | Using a mental shortcut to solve a problem | Repeating the same word | Forgetting a familiar face
+What does it mean for a test to be reliable? | It gives consistent results | It measures what it claims to measure | It is easy to take | It has many questions
+What does perceptual constancy allow us to do? | See objects as unchanged while the image on the eye changes | Notice a small change in brightness when the light is very low | Hear only one voice in a crowd | Judge depth with one eye
+# Unit 3 Development and Learning
+Who proposed stages of cognitive development in children? | Jean Piaget | B. F. Skinner | Ivan Pavlov | Carl Rogers
+What does a child with object permanence understand? | Things exist even when out of sight | Other people have different views | Amount stays the same when shape changes | Words have several meanings
+What is Vygotsky's zone of proximal development? | What a learner can do with help | What a learner can already do alone | The age when speech begins | The bond between parent and child
+In classical conditioning, what is the conditioned stimulus? | A once neutral event that now triggers a response | The natural response to food | An event that triggers a response without any learning | The behavior being punished
+Giving a child a treat for cleaning up is an example of what? | Positive reinforcement | Negative reinforcement | Positive punishment | Negative punishment
+Taking painkillers to end a headache shows what? | Negative reinforcement | Positive punishment | Positive reinforcement | Extinction
+Which reinforcement schedule makes behavior hardest to extinguish? | Variable ratio | Fixed interval | Fixed ratio | Continuous
+What did Bandura's Bobo doll study show? | Children imitate behavior they observe | Children learn only from rewards | Aggression is entirely inherited | Punishment always works
+What did Harlow's monkey studies suggest about attachment? | Comfort matters more than food | Food matters more than comfort | Attachment forms only after age two | Isolation has no effect
+Which parenting style combines warmth with clear rules? | Authoritative | Authoritarian | Permissive | Neglectful
+What is extinction in classical conditioning? | The learned response fades when the pairing stops | The animal forgets how to eat | The learned response returns suddenly after a long rest | The response spreads to similar stimuli
+What is Erikson's main challenge of adolescence? | Identity versus role confusion | Trust versus mistrust | Intimacy versus isolation | Integrity versus despair
+# Unit 4 Social and Personality
+What is the fundamental attribution error? | Blaming others' behavior on character, not the situation | Blaming ourselves for everything | Believing that other people share our own opinions and habits | Assuming everyone agrees with us
+What did Asch's line study measure? | Conformity | Obedience | Memory | Aggression
+What did Milgram's study test? | Obedience to authority | Conformity within a group | Helping strangers | Moral reasoning
+What is the bystander effect? | People help less when others are present | People help more in large groups | People copy the actions of leaders | People forget events they witness
+What is cognitive dissonance? | Discomfort when beliefs and actions conflict | Confusion after an injury | Fear of social groups | Believing two different stories about the past
+What is groupthink? | Wanting harmony so much that bad ideas go unchallenged | Splitting into rival teams that refuse to listen to each other | Solving problems by voting | Sharing credit for success
+What is social loafing? | Putting in less effort in a group | Working harder when others are watching | Learning by watching others | Acting differently online
+Which Big Five trait describes being organized and dependable? | Conscientiousness | Openness | Extraversion | Agreeableness
+What is a self-fulfilling prophecy? | A belief that causes itself to come true | A dream about the future | A test of personality | A goal that is written down and shared
+According to Freud, which part follows the pleasure principle? | The id | The ego | The superego | The conscience
+What is the foot-in-the-door technique? | Starting with a small request before a larger one | Starting with a huge request that will be refused | Offering a free gift first | Repeating a request many times
+What does self-efficacy mean? | Belief in one's ability to succeed at a task | General liking of oneself | The need for approval | Confidence that other people will offer help
+# Unit 5 Health
+What does the general adaptation syndrome describe? | The body's stages of response to stress | Steps in learning a language | The steps people take when they form habits | The growth of a friendship
+What are the three stages of the general adaptation syndrome, in order? | Alarm, resistance, exhaustion | Shock, anger, acceptance | Trust, control, identity | Alarm, recovery, resistance
+Which disorder involves unwanted thoughts and repeated rituals? | Obsessive-compulsive disorder | Panic disorder | Generalized anxiety disorder | Bipolar disorder
+Which disorder swings between depression and mania? | Bipolar disorder | Major depressive disorder | Generalized anxiety disorder | Specific phobia
+Hallucinations are a symptom most linked to which disorder? | Schizophrenia | A specific phobia | Social anxiety disorder | Insomnia
+What does the diathesis-stress model say? | Disorders come from vulnerability combined with stress | Disorders come only from genes | Disorders are learned by watching the behavior of parents | Childhood alone decides mental health
+What is the main idea of cognitive therapy? | Changing harmful patterns of thinking | Uncovering childhood dreams | Rewarding every action | Rewarding patients for healthy behavior
+What does exposure therapy treat? | Phobias and anxiety | Memory loss | Hearing problems | Low intelligence
+Who developed client-centered therapy? | Carl Rogers | Sigmund Freud | Aaron Beck | Ivan Pavlov
+What do SSRIs do? | Keep more serotonin available between neurons | Block the receptors that respond to dopamine | Increase blood pressure | Cause sleep at once
+What is problem-focused coping? | Acting to change the source of stress | Waiting for a stressful event to pass | Calming feelings by talking | Blaming someone else
+What do positive psychologists study? | Strengths and well-being | Only mental illness | Animal behavior | The causes of mental illness
+# Unit 6 Research
+Which method can show cause and effect? | An experiment | A survey | A case study | Naturalistic observation
+What is the independent variable? | The one the researcher changes | The one the researcher measures | The one kept the same | The one that cannot be known
+Why use random assignment? | To make groups similar before the study | To get a sample that represents the population | To save time | To keep results secret
+What does a correlation of -0.85 mean? | A strong negative relationship | A weak negative relationship | No relationship | A strong positive relationship
+What is a double-blind study? | Neither participants nor researchers know who gets the treatment | Two separate research teams run the same experiment at the same time | Two researchers watch each person | The results are never published
+What is a confounding variable? | An outside factor that could explain the results | The variable that the researcher measures at the end | A rule for choosing people | A statistical average
+What is an operational definition? | A description of exactly how something is measured | A prediction about how two variables are related | A guess about the results | The title of a study
+What must researchers tell people after using deception? | The true purpose, in a debriefing | Nothing | Only their scores | The names of other participants
+Which average is most affected by one extreme score? | The mean | The median | The mode | The range is not affected
+What does a p value below 0.05 suggest? | The results are unlikely to be due to chance alone | The results are certainly true | The effect is very large | There is a 95% chance that the theory being tested is true
+What does random sampling help with? | Applying results to the wider population | Showing that one variable causes another | Making the study shorter | Removing the control group
+What is a case study's main weakness? | Its findings may not apply to others | It gives too little detail about the person | It needs thousands of people | It is always unethical

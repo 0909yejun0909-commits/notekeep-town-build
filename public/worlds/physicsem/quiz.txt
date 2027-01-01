@@ -1,0 +1,78 @@
+# Unit 1 Fields and Gauss's Law
+What does Gauss's law relate? | Electric flux through a closed surface and the charge inside | Magnetic flux through a loop and the current that flows in it | Magnetic field and time | Potential and distance
+What is the net flux through a closed surface with no charge inside? | Zero | $\frac{q}{\epsilon_0}$ | Infinite | It depends on the shape
+How does the field of a long charged line fall off with distance? | As $\frac{1}{r}$ | As $\frac{1}{r^2}$ | It is constant | As $\frac{1}{r^3}$
+How does the field of a large charged sheet change with distance? | It is constant nearby | It falls to zero nearby | As $\frac{1}{r^2}$ | It grows
+What is the field inside a hollow charged conducting sphere? | Zero | $\frac{kQ}{R}$ | $\frac{kQ}{R^2}$ | It is largest at the center
+Which Gaussian surface suits a long charged wire? | A cylinder around it | A cube beside it | A sphere at one end | A flat disk
+Inside a uniformly charged solid sphere, how does the field vary with $r$? | It is proportional to $r$ | It is zero | As one over the distance | It is constant
+Outside a charged sphere, what does the field look like? | That of a point charge at its center | That of a flat sheet | That of two equal and opposite charges | That of a long wire
+How do you find the field of a charged rod at a point? | Integrate $\frac{k\,dq}{r^2}$ by components | Multiply charge by length | Use Gauss's law with a sphere around the rod | Differentiate the charge
+What is the field at the center of a uniformly charged ring? | Zero | $\frac{kQ}{R^2}$ | Maximum | $\frac{kQ}{R}$
+What is electric flux for a uniform field through a flat area? | $EA\cos\theta$ | $EA\sin\theta$ | $\frac{E}{A}$ | $E + A$
+If the charge inside a closed surface doubles, what happens to the flux? | It doubles | It stays the same | It becomes 4 times larger | It halves
+# Unit 2 Electric Potential
+How is the electric field found from potential? | $E = -\frac{dV}{dr}$ | $E = \frac{dV}{dt}$ | $E = Vr$ | $E = \int V\,dr$
+What is the potential of a point charge, with zero at infinity? | $\frac{kq}{r}$ | $\frac{kq}{r^2}$ | $kqr$ | $-\frac{kq}{r^2}$
+What is true of the potential throughout a conductor in equilibrium? | It is the same everywhere | It is zero everywhere | It is largest at the center | It drops toward the center
+Two equal and opposite charges: what is the potential halfway between them? | Zero | Maximum | $\frac{2kq}{r}$ | It is infinite
+What is the field halfway between two equal and opposite charges? | Not zero, pointing to the negative charge | Zero, because the two charges cancel exactly | Infinite | Pointing to the positive charge
+Why is potential often easier to add than field? | It is a scalar | It is always positive | It has no units | It never changes
+How much energy does a charge $q$ gain moving through a potential difference $V$? | $qV$ | $\frac{q}{V}$ | $\frac{1}{2}qV^2$ | $\frac{V}{q}$
+Which way does a positive charge released from rest move? | Toward lower potential | Toward higher potential | Along an equipotential | It does not move
+If $V(x) = 5x^2$, what is $E_x$ at $x = 1$? | -10 | 10 | 5 | -5
+Where is the charge density highest on a conductor with a pointed end? | At the point | At the flattest part | At the center | It is equal everywhere
+What is the potential energy of two charges $q$ and $Q$ a distance $r$ apart? | $\frac{kqQ}{r}$ | $\frac{kqQ}{r^2}$ | $kqQr$ | $\frac{kq}{r}$
+What is true where equipotential lines are close together? | The field is strong | The field is weak | The potential is zero | There is no charge
+# Unit 3 Conductors and Capacitors
+Where does extra charge sit on a conductor? | On its outer surface | Spread through its volume | At its center | Only at its edges inside
+What is the definition of capacitance? | $C = \frac{Q}{V}$ | $C = QV$ | $C = \frac{V}{Q}$ | $C = \frac{1}{2}QV$
+What is the capacitance of parallel plates? | $\frac{\epsilon_0 A}{d}$ | $\frac{\epsilon_0 d}{A}$ | $\epsilon_0 Ad$ | $\frac{A}{\epsilon_0 d}$
+What does a dielectric do to capacitance? | Increases it | Decreases it | Leaves it the same | Makes it zero
+How much energy is stored in a capacitor? | $\frac{1}{2}CV^2$ | $CV^2$ | $\frac{1}{2}CV$ | $\frac{C}{V^2}$
+A charged capacitor is disconnected and its plates are pulled apart. What happens to the voltage? | It rises | It falls | It stays the same | It becomes zero
+The plates of a charged, disconnected capacitor are pulled apart. What happens to the charge on them? | It stays the same | It doubles | It halves | It drops to zero at once
+What is the total capacitance of 2 µF and 2 µF in parallel? | 4 µF | 1 µF | 2 µF | 0.5 µF
+What is the total capacitance of 2 µF and 2 µF in series? | 1 µF | 4 µF | 2 µF | 0.5 µF
+What is shared equally by capacitors in series? | Charge | Voltage | Energy | Capacitance
+What does electrostatic shielding mean? | A conductor's hollow inside has no field from outside charges | Insulators stop electric fields from passing through them | Charges vanish inside metal | The field is doubled inside
+What is the field between large parallel plates with surface charge density $\sigma$? | $\frac{\sigma}{\epsilon_0}$ | $\frac{\sigma}{2\epsilon_0}$ | $\sigma\epsilon_0$ | Zero
+# Unit 4 Circuits
+What is current in terms of charge? | $I = \frac{dQ}{dt}$ | $I = Qt$ | $I = \frac{dV}{dt}$ | $I = \int Q\,dt$
+What is the time constant of an RC circuit? | $RC$ | $\frac{R}{C}$ | $\frac{1}{RC}$ | $R + C$
+Just after the switch closes, how does an uncharged capacitor act? | Like a plain wire | Like a break in the circuit | Like a battery | Like a large resistor
+How does the charge on a discharging capacitor change? | $Q_0 e^{-t/RC}$ | $Q_0 - \frac{t}{RC}$ | $Q_0(1 - e^{-t/RC})$ | $Q_0 e^{t/RC}$
+After one time constant, a charging capacitor has about what share of its final charge? | 63% | 37% | 50% | 100%
+How is resistance related to a wire's shape? | $R = \frac{\rho L}{A}$ | $R = \frac{\rho A}{L}$ | $R = \rho LA$ | $R = \frac{L}{\rho A}$
+What is the terminal voltage of a battery supplying current $I$? | $\mathcal{E} - Ir$ | $\mathcal{E} + Ir$ | $\mathcal{E}$ always | $Ir$
+What are two forms of the power lost in a resistor? | $I^2R$ and $\frac{V^2}{R}$ | $IR$ and $VR$ | $\frac{I}{R}$ and $V^2R$ | $IR^2$ and $\frac{V}{R}$
+How should an ideal voltmeter be connected? | In parallel, with very high resistance | In series, with very low resistance | In series, with high resistance | In parallel, with zero resistance
+How should an ideal ammeter be connected? | In series, with very low resistance | In parallel, with very high resistance | In parallel, with low resistance | Across the battery
+Three identical bulbs are in parallel with a battery. One is removed. What happens to the others? | Their brightness stays the same | They flicker and then go out | They get brighter | They get dimmer
+What is the relationship between current density and field? | $\vec{E} = \rho\vec{J}$ | $\vec{J} = \rho\vec{E}$ | $\vec{J} = \frac{1}{\vec{E}}$ | $\vec{E} = \frac{\vec{J}}{\rho}$
+# Unit 5 Magnetic Fields
+What is the magnetic force on a moving charge? | $q\vec{v} \times \vec{B}$ | $q\vec{B}$ | $q\vec{v} \cdot \vec{B}$ | $\frac{qv}{B}$
+What is the radius of a charge's circular path in a magnetic field? | $\frac{mv}{qB}$ | $\frac{qB}{mv}$ | $mvqB$ | $\frac{qv}{mB}$
+What does Ampere's law relate? | The magnetic field around a loop and the current through it | Electric flux and charge | The electric field around a loop and the charge enclosed | Force and acceleration
+What is the field a distance $r$ from a long straight wire? | $\frac{\mu_0 I}{2\pi r}$ | $\frac{\mu_0 I}{2r}$ | $\frac{\mu_0 I}{r^2}$ | $\mu_0 Ir$
+What is the field inside a long solenoid with $n$ turns per meter? | $\mu_0 nI$ | $\frac{\mu_0 I}{n}$ | $\mu_0 I$ | Zero
+What does the Biot-Savart law let you find? | The field from a small piece of current | The voltage across a capacitor | The flux through a closed surface | The heat in a resistor
+What is the field at the center of a circular loop of radius $R$? | $\frac{\mu_0 I}{2R}$ | $\frac{\mu_0 I}{2\pi R}$ | $\mu_0 IR$ | Zero
+What is the net magnetic flux through any closed surface? | Zero | $\mu_0 I$ | $\frac{q}{\epsilon_0}$ | It depends on the magnet
+A velocity selector passes charges undeflected at what speed? | $\frac{E}{B}$ | $\frac{B}{E}$ | $EB$ | $\frac{E^2}{B}$
+What is the force on a wire of length $L$ at right angles to a field? | $BIL$ | $\frac{BI}{L}$ | $BL$ | $\frac{IL}{B}$
+What does a uniform magnetic field do to a current loop? | Exerts a torque but no net force | Exerts a net force but no torque | Nothing | Changes its resistance
+What does a magnetic force do to a charge's kinetic energy? | Leaves it unchanged | Increases it | Decreases it | Turns it into heat
+# Unit 6 Induction
+What does Faraday's law state? | $\mathcal{E} = -\frac{d\Phi_B}{dt}$ | $\mathcal{E} = \Phi_B t$ | $\mathcal{E} = IR$ | $\mathcal{E} = -\int \Phi_B\,dt$
+What is the emf across a rod of length $L$ moving at speed $v$ across a field $B$? | $BLv$ | $\frac{BL}{v}$ | $BL^2v$ | $\frac{v}{BL}$
+What does the minus sign in Faraday's law show? | The induced emf opposes the change in flux | The emf is always negative | The field points down | The induced current flows against the field
+What is the magnetic flux through a loop whose plane is parallel to the field? | Zero | $BA$ | $2BA$ | $\frac{B}{A}$
+What is the energy stored in an inductor? | $\frac{1}{2}LI^2$ | $LI^2$ | $\frac{1}{2}LI$ | $\frac{1}{2}\frac{I^2}{L}$
+What is the time constant of an RL circuit? | $\frac{L}{R}$ | $\frac{R}{L}$ | $LR$ | $\sqrt{LR}$
+Just after a switch closes, how does an inductor act? | Like a break in the circuit | Like a plain wire | Like a charged capacitor | Like a short circuit
+After a long time with steady current, how does an ideal inductor act? | Like a plain wire | Like a break in the circuit | Like a battery | Like a large resistor
+What is the angular frequency of an LC circuit? | $\frac{1}{\sqrt{LC}}$ | $\sqrt{LC}$ | $\frac{1}{LC}$ | $\frac{L}{C}$
+What is the emf across an inductor? | $-L\frac{dI}{dt}$ | $-LI$ | $\frac{I}{L}$ | $-L\int I\,dt$
+What did Maxwell add to Ampere's law? | A term for changing electric flux | A term for magnetic charge | A term for resistance | A term for moving magnetic poles
+A magnet falls through a copper pipe. Why does it fall slowly? | Induced currents push back against it | The pipe's weight pulls the magnet upward | Air is trapped in the pipe | The magnet loses mass

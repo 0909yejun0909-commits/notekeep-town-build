@@ -16,7 +16,7 @@ test('a question gives the meaning, and as many different terms as the skill ask
     assert.equal(qs.length, QUIZ_ME);
     for (const q of qs) {
       assert.equal(new Set(q.choices).size, l.choices);
-      assert.equal(cards.find((c) => c.front === q.choices[q.answer])!.back, q.meaning);
+      assert.equal(`What is this? ${cards.find((c) => c.front === q.choices[q.answer])!.back}`, q.line);
     }
   }
   // A meaning that names its own term, one too long to read out, and a heading's sentence aren't asked.

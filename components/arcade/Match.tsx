@@ -14,7 +14,9 @@ type Tile = { key: string; pair: string; text: string; side: 'term' | 'def' };
 export default function Match({ cards, best, onEnd }: GameProps) {
   const [tiles] = useState<Tile[]>(() =>
     shuffle(
+      // The shortest of them, when there's a choice: a tile is small.
       shuffle(cards)
+        .sort((a, b) => Number(a.front.length + a.back.length > 75) - Number(b.front.length + b.back.length > 75))
         .slice(0, PAIRS)
         .flatMap((c) => [
           { key: `${c.id}:t`, pair: c.id, text: c.front, side: 'term' as const },

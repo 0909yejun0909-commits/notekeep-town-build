@@ -1,0 +1,72 @@
+# Unit 1 The Season
+What should a team do first when a new game is revealed? | Read the rules carefully | Choose the wheels and the motors | Paint the robot | Pick a team song
+Why build a simple robot that works early? | It leaves time to practice and improve | Judges require it | Simple robots always win | It leaves more money for next season
+What is a prototype? | A quick test version of an idea | A drawing of the robot with every size marked | A spare battery | A scoring chart
+What does iteration mean in design? | Improving through repeated testing | Building once and stopping | Copying another team | Dividing the work between small groups
+What is a Gantt chart used for? | Planning tasks over time | Measuring voltage | Comparing the cost of parts | Counting points
+Why freeze the design before a competition? | To avoid breaking a working robot | To cool the motors | To give the judges time to read your notebook | To hide it from others
+What often improves match results most near the end of a season? | Driver practice | A new paint color | More sponsors | A heavier robot
+What is a subsystem? | One part of the robot with its own job | A smaller robot used for practice | A backup event | A kind of rule
+# Unit 2 Strategy
+What is a cycle in a robot game? | Getting, moving and scoring one game piece | The time between the start and end of a match | The time to charge a battery | A wheel turning once
+How can you score more without moving faster? | Waste less time lining up and picking up | Carry fewer game pieces on each trip | Skip the autonomous period | Use a smaller battery
+What does scouting give a team? | Data on other robots for choosing partners and plans | Ideas for a completely new design before the next match begins | Extra match time | A higher voltage
+What is a ranking point? | A point that affects standing, not the match score | A point that is added to your alliance's match score | A bonus for loud fans | The robot's weight
+What makes a good alliance partner? | Reliable skills that complete yours | The same robot as yours | A robot that is faster than yours | The most sponsors
+A robot scores 5 points every 10 seconds. How many points in 2 minutes? | 60 | 120 | 24 | 50
+What is a trade-off in design? | Giving up one benefit to gain another | Swapping parts with a team | Selling a robot | Testing two designs side by side
+Why weigh points against difficulty before building? | Easy, reliable points often beat hard ones | Hard tasks are never allowed | Points do not matter | Hard tasks are worth fewer points in most games
+# Unit 3 Drivetrains
+What is a tank drive? | Left and right wheels driven separately | A robot with four legs | Four wheels that can each turn on their own | A single driven wheel
+What can mecanum wheels do? | Move the robot sideways without turning | Climb ramps more easily than rubber tires | Grip better than any wheel | Work without motors
+What is a drawback of mecanum wheels? | They have less pushing power | They need a much larger battery | They need no motors | They only go forward
+What does a gear reduction do? | Lowers speed and raises torque | Raises speed and torque | Raises speed and lowers torque | Changes the voltage
+A 10-tooth gear drives a 40-tooth gear. What is the reduction? | 4:1 | 1:4 | 30:1 | 10:1
+What is traction? | Grip between the wheels and the floor | The robot's weight | The motor's speed | The force that the motors send to the wheels
+Why keep the center of mass low? | To stop the robot from tipping | To make it faster | To save battery | To pass inspection faster
+What does a swerve drive allow? | Each wheel to steer and drive on its own | Flying over obstacles | Driving without code | The robot to push harder than any other drivetrain
+# Unit 4 Mechanisms
+What does an intake do? | Picks up game pieces | Cools the motors | Measures distance | Charges the battery
+What is compression in an intake? | How much the rollers squeeze the game piece | How far the rollers can reach past the bumpers | The robot's height | The speed of a wheel
+Why use a flywheel on a shooter? | It stores energy for consistent shots | It steers the robot | It charges the battery | It lets the shooter change its angle quickly
+What does a counterbalance spring on an arm do? | Supports weight so the motor works less | Makes the arm heavier | Measures the angle | Keeps the arm from moving faster than it should
+What does a limit switch do? | Tells the robot when a mechanism reaches its end | Measures how fast a mechanism is moving at each moment | Changes the gear ratio | Stops the battery from charging
+When is a pneumatic cylinder a good choice? | For quick motion between two positions | For exact positions in between | For holding any exact angle under heavy load | For measuring speed
+What is backlash? | Loose play between gears | A rule violation | A battery fault | The force that pushes an arm backward
+An elevator lifts 10 kg by 1 m in 1 s. About what power is needed? ($g$ = 10 m/s²) | 100 W | 10 W | 1000 W | 1 W
+# Unit 5 Electrical
+What does a circuit breaker do? | Cuts power when current is too high | Raises the voltage | Stores energy | Turns the robot on when a match starts
+What is a brownout? | A drop in battery voltage that shuts parts down | A burned wire | A dirty connector | A short circuit caused by a loose strand of wire
+What does Ohm's law say? | Voltage equals current times resistance | Power equals voltage over time | Current equals voltage times resistance | Resistance equals power
+Why use thicker wire for motors? | It carries more current with less heat | It is easier to bend | It lets signals travel faster to the motor | It raises the voltage
+What should you check first when a motor does not run? | Power and connections | The paint | The gear teeth count | The match schedule
+What is a good habit with every crimped wire? | Give it a firm tug to test it | Wrap it in two layers of tape | Bend it in half | Leave it loose
+What does an encoder measure? | Rotation | Temperature | Light | Weight
+How much power does a motor use at 12 V and 20 A? | 240 W | 32 W | 1.7 W | 120 W
+# Unit 6 Programming
+What is the autonomous period? | When the robot runs on its own code | When drivers practice | When drivers control the robot without coaches | When the battery charges
+What does PID control do? | Adjusts output based on error from a target | Picks the best alliance | Protects passwords | Limits how much current a motor can draw
+What does the P term in PID respond to? | The current error | The sum of past errors | How fast the error changes | The battery level
+What can too much P gain cause? | Overshooting and shaking | A slower robot with no motion | A dead battery | Lost code
+What is feedforward? | Predicting the output needed to reach a target | Fixing errors after they happen | Saving old code | Measuring how far a mechanism is from its target
+Why use version control such as Git? | To track changes and go back if needed | To make code run faster | To charge the robot | To let two robots share the same settings
+What does a gyroscope sensor help with? | Knowing which way the robot faces | Measuring battery charge | Knowing how far the robot has driven | Counting game pieces
+What is the best way to find a bug? | Change one thing at a time and test | Rewrite everything | Change ten things at once | Ask each programmer to write a new version
+# Unit 7 Documentation
+What is an engineering notebook for? | Recording decisions, tests and reasons | Listing the rules the team must follow | Listing awards only | Keeping receipts only
+What should an entry about a failed test include? | What happened and what you will change | Nothing, it should be removed | The names of the people who built that part | A picture of the team
+What do judges want to see most? | A clear design process with evidence | The thickest notebook | A list of everything that went right | Only the final robot
+What is a decision matrix? | A table that scores options against goals | A list of team members | A wiring map | A schedule showing when each part is due
+What makes a good answer in a judge's interview? | A specific example and its result | A memorized slogan | A full history of the robot from the first day | A story about another team
+What is CAD used for? | Designing parts on a computer | Recording scores during a match | Charging batteries | Driving the robot
+Why document sources of ideas? | It is honest and shows your learning | It gives credit only if the judges ask for it | It is optional decoration | It hides copying
+Who should be able to explain the robot to judges? | Every team member | Only the mentor | Only the driver | Only the captain
+# Unit 8 Competition
+What happens at robot inspection? | Officials check that the robot follows the rules | Teams vote for the best robot | Judges interview the team about how the robot was designed | Batteries are sold
+What should you do before every match? | Run a checklist | Rebuild the robot | Change the code | Skip charging
+What is the drive coach's job? | Calling strategy and watching the clock | Repairing wires during a match | Driving the robot while others give advice | Talking to sponsors
+What is alliance selection? | Top teams choosing partners for playoffs | Judges giving out awards to alliances | Voting for a new captain | Choosing the referee
+What does gracious professionalism mean? | Competing hard while respecting and helping others | Following every rule in the manual without exception | Wearing formal clothes | Never asking for help
+Your robot breaks 10 minutes before a match. What comes first? | Find the fault and choose the fastest safe fix | Blame the builder | Start a redesign | Replace the whole mechanism with the spare one
+What should you discuss with partners before a match? | Who does what, and when | The next season | Their team's budget | The color of bumpers
+Why keep spare parts ready? | Repairs must happen quickly between matches | Other teams may ask to borrow them | Inspectors count them | They make the robot lighter

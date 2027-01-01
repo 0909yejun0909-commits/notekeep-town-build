@@ -25,9 +25,10 @@ export function normalizeAnswer(s: string): string {
 
 // Wrong options are other cards' definitions, from the same room first.
 function distractors(card: Card, pool: Card[], rng: () => number): string[] {
+  if (card.wrong) return card.wrong;
   const taken = new Set([card.back.toLowerCase()]);
   const out: string[] = [];
-  const others = shuffle(pool.filter((c) => c.kind === 'pair' && c !== card), rng);
+  const others = shuffle(pool.filter((c) => c.kind === 'pair' && c !== card && !c.wrong), rng);
   others.sort((a, b) => Number(!!a.loose) - Number(!!b.loose) || Number(b.roomId === card.roomId) - Number(a.roomId === card.roomId));
   for (const c of others) {
     const key = c.back.toLowerCase();

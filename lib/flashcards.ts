@@ -16,6 +16,10 @@ export type Card = {
   loose?: boolean;
   // Written as a term on purpose: in bold, or as "term :: meaning". The best thing to be quizzed on.
   term?: boolean;
+  // Written as a card on purpose: "term :: meaning", or Q: and A:.
+  typed?: boolean;
+  // A question from the world's own bank (lib/questionBank.ts): the answers that aren't right.
+  wrong?: string[];
 };
 
 export type CardSource = { id: string; title: string; roomId: string };
@@ -80,7 +84,7 @@ function pairOf(front: string, back: string): [string, string] | null {
 }
 
 // Labels in a list that aren't terms to learn.
-const LABEL = /^(answer|why|why it.?s remembered|works well|could be better|check|note|tip|hint|example|for example|start|end|after|before|then|first|second|third|next|finally|step \d+|part [a-d]|source|sources|remember|warning|common mistakes?|yes|no|true|false|so|up|down|inside|outside|[a-e]|\d+)$/i;
+const LABEL = /^(answer|why|why it.?s remembered|works well|could be better|check|note|tip|hint|example|for example|start|end|after|before|then|first|second|third|next|finally|step \d+|part [a-d]|source|sources|remember|warning|common mistakes?|yes|no|true|false|so|up|down|left|right|top|bottom|middle|here|there|inside|outside|[a-e]|\d+)$/i;
 
 // Headings that only say what part of a page this is.
 const PART = /^(solutions?|answers?( key)?|examples?|practice|warm.?up|(unit |mixed |practice )*(test|quiz)|(quiz|(unit |mixed )?(practice )?test|free response|multiple choice|short answer|long essay)\b.*\b(points?|questions?|minutes)|mixed practice( test)?|step \d.*|try (it|this|these).*)$/i;
@@ -111,7 +115,7 @@ function clozes(line: string): Array<[string, string]> {
 }
 
 export function extractCards(src: CardSource, md: string): Card[] {
-  const found: Array<['pair' | 'cloze', string, string, ('loose' | 'term')?]> = [];
+  const found: Array<['pair' | 'cloze', string, string, ('loose' | 'term')?, boolean?]> = [];
   math = [];
   const lines = body(md).map(setAside);
   let section: { heading: string; cards: number; para: string[]; paraDone: boolean } | null = null;
@@ -124,9 +128,9 @@ export function extractCards(src: CardSource, md: string): Card[] {
       if (pair) found.push(['pair', ...pair, 'loose']);
     }
   };
-  const add = (kind: 'pair' | 'cloze', pair: [string, string] | null, term = false) => {
+  const add = (kind: 'pair' | 'cloze', pair: [string, string] | null, term = false, typed = false) => {
     if (!pair) return false;
-    found.push([kind, ...pair, term ? 'term' : undefined]);
+    found.push([kind, ...pair, term ? 'term' : undefined, typed]);
     if (section) section.cards++;
     return true;
   };
@@ -148,11 +152,11 @@ export function extractCards(src: CardSource, md: string): Card[] {
     }
 
     const colon = line.replace(LIST, '').match(/^(.+?)\s*::\s*(.+)$/);
-    if (colon && add('pair', pairOf(colon[1], colon[2]), true)) continue;
+    if (colon && add('pair', pairOf(colon[1], colon[2]), true, true)) continue;
 
     const q = line.replace(LIST, '').match(/^Q:\s*(.+)$/i);
     const a = lines[i + 1]?.trim().replace(LIST, '').match(/^A:\s*(.+)$/i);
-    if (q && a && add('pair', pairOf(q[1], a[1]))) {
+    if (q && a && add('pair', pairOf(q[1], a[1]), false, true)) {
       i++;
       continue;
     }

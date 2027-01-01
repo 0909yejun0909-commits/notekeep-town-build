@@ -1,0 +1,104 @@
+# Unit 1 Chemistry of Life
+Why does water stick to other water molecules? | Hydrogen bonds form between them | They share electrons in covalent bonds | They are all positively charged | Ionic bonds lock them together
+Which monomers make up proteins? | Amino acids | Nucleotides | Monosaccharides | Fatty acids
+What happens in a dehydration reaction? | Two monomers join and water is released | Water splits a polymer apart | Water freezes around a molecule | A polymer takes in water and splits into monomers
+Which element is found in proteins and nucleic acids but not in simple sugars? | Nitrogen | Carbon | Oxygen | Hydrogen
+What determines a protein's primary structure? | The order of its amino acids | The number of its subunits | The pH around it | The shape of its active site
+Why are phospholipids able to form membranes? | They have a water-loving head and water-fearing tails | They are held together by strong covalent bonds in a sheet | They are made of amino acids | They store genetic information
+What is the main difference between starch and cellulose? | How their glucose units are linked | The type of atoms they contain | Only starch contains carbon | Cellulose is made of proteins
+Why does water heat up slowly? | Energy is used to break hydrogen bonds | It has no kinetic energy | Its molecules are nonpolar | Its covalent bonds store most of the heat
+What makes unsaturated fats liquid at room temperature? | Double bonds put kinks in their tails | They contain more hydrogen | They are shorter than all other fats | They carry an electric charge
+Which sugar is found in DNA? | Deoxyribose | Ribose | Glucose | Lactose
+What can happen to an enzyme when heat denatures it? | It loses its shape and stops working | It changes into a different and more active enzyme | It works faster forever | It breaks into single atoms
+In which direction is a new DNA strand built? | 5' to 3' | 3' to 5' | Both directions on one strand | From the center outward
+# Unit 2 Cells
+Why are most cells small? | A high surface area to volume ratio speeds exchange | Small cells contain more DNA | Large cells cannot hold water | Small cells need fewer kinds of organelles to survive
+Where are proteins made? | Ribosomes | Lysosomes | Vacuoles | Centrioles
+What does the Golgi apparatus do? | Modifies, sorts and ships proteins | Builds ribosomes from RNA and protein | Stores DNA | Digests worn-out organelles
+What happens to an animal cell placed in pure water? | It swells and may burst | It shrinks | It stays the same size | It builds a cell wall
+Which transport needs energy from the cell? | Active transport | Osmosis | Simple diffusion | Facilitated diffusion
+What supports the idea that mitochondria were once bacteria? | They have their own circular DNA and ribosomes | They are found only in plants | They are found only in cells that lack a nucleus | They are made by the nucleus
+Which molecule crosses a cell membrane most easily without help? | Oxygen | Glucose | Sodium ions | A protein
+What is the job of a lysosome? | Breaking down waste with enzymes | Building the cell wall | Copying DNA before the cell divides | Capturing light
+Water moves from an area of high water potential to what? | An area of low water potential | An area of equal water potential | The nucleus | The cell wall only
+What do aquaporins do? | Let water pass quickly through the membrane | Pump sodium out of the cell | Carry glucose into the nucleus | Use ATP to push water against its gradient
+Which structure is found in plant cells but not in animal cells? | Chloroplast | Mitochondrion | Ribosome | Golgi apparatus
+How does a cell take in a large particle? | By endocytosis | By osmosis | By simple diffusion | By exocytosis
+# Unit 3 Energy
+How do enzymes speed up reactions? | By lowering the activation energy | By raising the temperature | By adding energy to the products | By changing the overall free energy
+Where does a competitive inhibitor bind? | The active site | A site away from the active site | The product | The cell membrane
+What is the source of the oxygen released in photosynthesis? | Water | Carbon dioxide | Glucose | ATP
+Where does the Calvin cycle take place? | The stroma | The thylakoid membrane | The cytoplasm | The mitochondrial matrix
+Which stage of cellular respiration makes the most ATP? | Oxidative phosphorylation | The light-dependent reactions | The Krebs cycle | Fermentation
+What is the final electron acceptor in aerobic respiration? | Oxygen | Carbon dioxide | NADH | Water
+Why do cells carry out fermentation? | To recycle NAD+ so glycolysis can go on | To make extra ATP inside the mitochondria | To release oxygen | To store energy in fat
+What drives ATP synthase? | Protons flowing down their gradient | Electrons moving through water | Glucose crossing the membrane | Heat from the cell
+What do the light reactions supply to the Calvin cycle? | ATP and NADPH | Glucose and oxygen | Carbon dioxide and water | NADH and pyruvate
+Why do plants look green? | Chlorophyll reflects green light | Chlorophyll absorbs mostly green light | Leaves make green light | Green light heats the leaf
+Where does glycolysis happen? | The cytoplasm | The mitochondrial matrix | The nucleus | The chloroplast
+What happens to reaction rate when an enzyme is saturated with substrate? | It levels off at a maximum | It drops to zero | It keeps rising steadily | It reverses direction
+# Unit 4 Signals and Cell Division
+What are the three stages of cell signaling in order? | Reception, transduction, response | Response, reception, transduction | Transduction, response, reception | Reception, response, transduction
+What is the role of a second messenger such as cAMP? | It spreads a signal inside the cell | It carries oxygen | It carries the signal from one cell to the next | It blocks all receptors
+What does negative feedback do? | Brings a system back toward a set point | Pushes a change further in the same direction | Stops all signals for good | Makes cells divide faster
+Which is an example of positive feedback? | Contractions getting stronger during childbirth | Sweating to cool down | Insulin lowering blood sugar | Blood vessels widening when the body is too warm
+When is DNA copied? | S phase | G1 phase | Mitosis | Cytokinesis
+In which phase do chromosomes line up in the middle of the cell? | Metaphase | Prophase | Anaphase | Telophase
+What separates during anaphase of mitosis? | Sister chromatids | Homologous chromosomes | Nuclei | Cell membranes
+What is apoptosis? | Programmed cell death | Uncontrolled division | Copying of DNA | Fusion of two cells
+What often causes cancer? | Mutations in genes that control the cell cycle | Too few mitochondria | Cells that copy their DNA without any mistakes | Cells that never divide
+What is the job of a cell cycle checkpoint? | To stop division if something is wrong | To make sure every cell divides at the same time | To make new ribosomes | To destroy the nucleus
+Why can a steroid hormone enter a cell directly? | It is nonpolar and passes through the membrane | It is carried by DNA | It is broken into small pieces by enzymes outside the cell | It has a strong charge
+Mitosis of a cell with 46 chromosomes makes cells with how many? | 46 | 23 | 92 | 12
+# Unit 5 Heredity
+What does meiosis produce? | Four genetically different haploid cells | Two identical diploid cells | Four identical diploid cells | Two haploid cells identical to the parent
+When does crossing over take place? | Prophase I | Anaphase II | Metaphase of mitosis | Interphase
+What does the law of independent assortment describe? | Genes on different chromosomes separate independently | Alleles always stay together | Two alleles of one gene always end up in the same gamete | Dominant alleles are more common
+Two heterozygous parents (Aa) have a child. What is the chance the child shows the recessive trait? | 1 in 4 | 1 in 2 | 3 in 4 | None
+Why are X-linked recessive traits more common in males? | Males have only one X chromosome | Males have two Y chromosomes | The Y carries the same gene | Females lack the gene
+What is nondisjunction? | Chromosomes failing to separate in meiosis | Two genes swapping places | A gene being copied twice | Two chromosomes exchanging matching segments
+A red flower and a white flower produce pink offspring. What is this called? | Incomplete dominance | Codominance | Complete dominance | Sex linkage
+A person with blood type AB shows which pattern? | Codominance | Incomplete dominance | Recessive inheritance | X linkage
+What does a low recombination frequency between two genes suggest? | They are close together on a chromosome | They are on different chromosomes | They are both recessive | They have mutated
+What is a phenotype? | The observable traits of an organism | The set of alleles it carries | The number of its chromosomes | The complete set of genes in an organism
+What is a test cross used to find out? | The genotype of an individual showing the dominant trait | The number of genes in a species | The distance between two genes that sit on the same chromosome | The sequence of a protein
+What kind of trait is human height? | Polygenic | Controlled by one gene | X-linked only | Always recessive
+# Unit 6 Genes
+What does DNA polymerase do? | Adds nucleotides to a growing DNA strand | Unwinds the double helix | Joins two finished DNA fragments together | Cuts RNA into pieces
+Which enzyme joins Okazaki fragments? | DNA ligase | Helicase | RNA polymerase | Primase
+What is made during transcription? | RNA from a DNA template | Protein from mRNA | DNA from an RNA copy | Lipids from sugar
+Which base replaces thymine in RNA? | Uracil | Adenine | Guanine | Cytosine
+What happens to introns before translation in eukaryotes? | They are removed | They are translated first | They are copied twice | They become ribosomes
+What does a tRNA molecule carry? | An amino acid | A codon of mRNA | A lipid | A sugar
+Which mutation shifts every codon after it? | Inserting one nucleotide | Replacing one nucleotide with another | A silent mutation | Inserting three nucleotides
+In E. coli, when is the lac operon switched on? | When lactose is present | When lactose is absent | When the cell divides | When glucose is the only sugar
+How do cells with the same DNA become different tissues? | They express different genes | They lose the genes they do not need | They have different ribosomes | They mutate on purpose
+What is PCR used for? | Making many copies of a DNA segment | Separating proteins by color | Cutting DNA at one particular sequence | Joining cells together
+In gel electrophoresis, which DNA fragments travel farthest? | The shortest ones | The longest ones | The positive ones | The heaviest ones
+How does adding methyl groups to DNA usually affect a gene? | It turns expression down | It doubles the protein made | It changes the base sequence | It removes the gene
+# Unit 7 Evolution
+What must be true for natural selection to act on a trait? | It varies and can be inherited | Every individual has the same form | It is learned during life | It is always dominant
+What does evolutionary fitness measure? | How many surviving offspring an organism leaves | How well an organism can find food and avoid predators | How long it lives | How fast it runs
+What is genetic drift? | Random change in allele frequency | Movement of genes between populations | Selection by humans | Mutation caused by sunlight
+In which populations is genetic drift strongest? | Small ones | Large ones | Those with no mutations | Those that reproduce quickly
+What is the founder effect? | A few individuals start a population with limited variation | The first species on Earth spreads | A disaster kills most of a population regardless of their traits | A population returns to its old size
+Which is a homologous structure? | A human arm and a whale flipper | A bird wing and an insect wing | A shark fin and a dolphin fin | A cactus spine and a porcupine quill
+Hardy-Weinberg equilibrium requires which condition? | No natural selection | A very small population | Frequent migration | Choosing mates by appearance
+If the frequency of a recessive allele is 0.3 at Hardy-Weinberg equilibrium, what fraction shows the recessive trait? | 0.09 | 0.3 | 0.49 | 0.42
+What usually starts allopatric speciation? | A geographic barrier | A change in mating calls | An extra set of chromosomes | A shared predator
+Antibiotic resistance spreads because resistant bacteria do what? | Survive treatment and reproduce | Learn to avoid the drug | Mutate on purpose when they meet the drug | Turn into viruses
+What does a node on a phylogenetic tree represent? | A common ancestor | A living species | An extinction | A new continent
+Selection that favors both extremes of a trait is called what? | Disruptive selection | Stabilizing selection | Directional selection | Artificial selection
+# Unit 8 Ecology
+About how much energy passes from one trophic level to the next? | 10% | 50% | 90% | 1%
+What is carrying capacity? | The largest population an environment can support | The number of species in an area | The speed of population growth | The fastest rate at which a population can grow
+Which growth curve levels off as resources run short? | Logistic | Exponential | Linear | Random
+What is a keystone species? | One with an effect far larger than its numbers suggest | One that is found in every layer of a food web in an area | The largest predator anywhere | The first plant to grow in an area
+In which relationship do both species benefit? | Mutualism | Parasitism | Commensalism | Predation
+Which process moves carbon from the air into living things? | Photosynthesis | Respiration | Decomposition | Combustion
+What do nitrogen-fixing bacteria do? | Turn nitrogen gas into forms plants can use | Release nitrogen gas from soil | Turn the sugars in plant roots into nitrogen gas | Remove oxygen from water
+Which is a density-dependent limit on a population? | Disease | A hurricane | A volcanic eruption | A cold winter
+What often follows when fertilizer runs into a lake? | Algae bloom and oxygen drops | The water becomes pure | Fish numbers rise for good | Plants stop growing at once
+What does higher biodiversity usually give an ecosystem? | More resilience to change | Faster growth of one species | Lower productivity | More extinctions
+What do two species with the same niche in one place tend to do? | Compete until one is displaced or changes | Mate with each other and form a single new species | Share resources equally forever | Both go extinct at once
+What does an innate behavior mean? | It is present without learning | It is taught by parents | It is found only in mammals | It changes every day

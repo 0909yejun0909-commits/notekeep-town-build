@@ -4,7 +4,7 @@ import type { BattleLook, BattleMessage, BattlePlayer, BattleScore } from './pro
 // score. It never sees the network or the screen, only `tell` and `after`, so a whole battle can be tested.
 
 export type BattleQuestion = { prompt: string; options: string[]; answer: number };
-export const SECONDS = 20;
+export const SECONDS = 30;
 const GRACE_MS = 1500; // an answer picked in time can still be on its way
 export const REVEAL_MS = 4000;
 const RIGHT = 100;

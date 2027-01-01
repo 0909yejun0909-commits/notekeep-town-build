@@ -1,0 +1,104 @@
+# Unit 1 Motion
+What is the difference between distance and displacement? | Displacement has direction and depends only on start and end | Distance has direction, while displacement is only a number | Displacement is always larger | They are the same thing
+What does the slope of a position-time graph give? | Velocity | Acceleration | Distance | Force
+What does the area under a velocity-time graph give? | Displacement | Acceleration | Speed | Force
+A car speeds up from rest at 3 m/s² for 4 s. What is its final speed? | 12 m/s | 7 m/s | 24 m/s | 0.75 m/s
+Ignoring air resistance, which hits the ground first if dropped together? | They land at the same time | The heavier ball | The lighter ball | The one with the larger surface area
+What is a projectile's acceleration at the top of its path? | $g$, downward | Zero | $g$, upward | Equal to its speed
+What happens to a projectile's horizontal velocity without air resistance? | It stays constant | It increases | It decreases | It becomes zero at the top
+Starting from rest, if the time doubles at constant acceleration, how does distance change? | It becomes 4 times larger | It doubles | It stays the same | It becomes 8 times larger
+A ball is thrown straight up at 20 m/s. About how long until it stops rising? ($g$ = 10 m/s²) | 2 s | 4 s | 1 s | 20 s
+Which quantity is a vector? | Velocity | Speed | Time | Mass
+At what launch angle does a projectile travel farthest on level ground? | 45° | 30° | 60° | 90°
+A runner goes 30 m east, then 40 m north. What is the displacement? | 50 m | 70 m | 10 m | 35 m
+# Unit 2 Forces
+What does a zero net force mean for an object's motion? | Its velocity stays constant | It must be at rest | It slows down | Its velocity must slowly fall to zero
+A 2 kg object has a net force of 10 N. What is its acceleration? | 5 m/s² | 20 m/s² | 12 m/s² | 0.2 m/s²
+You push on a wall. What does Newton's third law say? | The wall pushes back with an equal force | The wall pushes back with less force | The wall does not push | The forces act on the same object
+What is the normal force on a book resting on a level table? | Equal to its weight | Zero | Twice its weight | Larger than its weight
+What direction does friction act? | Against the sliding or the tendency to slide | Always opposite to the force of gravity | In the direction of motion | Toward the center of Earth
+Which is usually larger for the same surfaces? | The maximum static friction | The kinetic friction while sliding | They are always equal | Neither exists at rest
+On a frictionless ramp at angle $\theta$, what is the acceleration? | $g\sin\theta$ | $g\cos\theta$ | $g$ | $g\tan\theta$
+For an object moving in a circle at constant speed, where does the net force point? | Toward the center | Away from the center | Along the motion | There is no net force
+If the distance between two masses doubles, what happens to the gravitational force? | It becomes one fourth | It becomes one half | It doubles | It stays the same
+In an elevator accelerating upward, how does a scale reading compare to your weight? | It is larger | It is smaller | It is the same | It is zero
+If speed doubles on the same circular path, how does the centripetal force change? | It becomes 4 times larger | It becomes half as large | It stays the same | It becomes half
+What is the difference between mass and weight? | Weight is a force that depends on gravity | Mass changes on the Moon | Weight is measured in kilograms | Weight is the amount of matter in an object
+# Unit 3 Energy
+What is the kinetic energy of a 2 kg object moving at 3 m/s? | 9 J | 6 J | 18 J | 3 J
+If an object's speed doubles, what happens to its kinetic energy? | It becomes 4 times larger | It doubles | It stays the same | It becomes 8 times larger
+When does a force do no work on a moving object? | When it is perpendicular to the motion | When it is constant | When it is larger than the weight | When it points along the motion
+What is power? | The rate of doing work | Force times time | The total energy stored | Mass times speed
+When is mechanical energy conserved? | When only conservative forces do work | When an object moves at a constant speed | When friction is large | When the object is at rest
+What does the work-energy theorem state? | Net work equals the change in kinetic energy | Work equals force times time | Energy is always lost | Net force equals the change in momentum
+A spring is stretched twice as far. How does its stored energy change? | It becomes 4 times larger | It becomes 8 times larger | It stays the same | It is halved
+A 1 kg ball falls 5 m from rest. About how fast is it going? ($g$ = 10 m/s²) | 10 m/s | 5 m/s | 50 m/s | 25 m/s
+What happens to energy "lost" to friction? | It becomes thermal energy | It disappears | It becomes mass | It becomes potential energy
+How much work does it take to lift 10 kg by 2 m? ($g$ = 10 m/s²) | 200 J | 20 J | 100 J | 5 J
+A 600 W motor runs for 10 s. How much work does it do? | 6000 J | 60 J | 610 J | 600 J
+What does the area under a force-position graph give? | Work | Power | Acceleration | Momentum
+# Unit 4 Momentum
+What is momentum? | Mass times velocity | Mass times acceleration | Force times distance | Half the mass times speed squared
+When is the total momentum of a system conserved? | When no net external force acts | Only when objects bounce | Only when energy is conserved | When objects are at rest
+What does impulse equal? | The change in momentum | The change in energy | Mass times speed squared | Force divided by time
+Why do airbags reduce injury? | They make the stop last longer, lowering the force | They lower the change in momentum | They absorb the driver's momentum before the crash | They remove all momentum
+What is conserved in a perfectly inelastic collision? | Momentum but not kinetic energy | Kinetic energy but not momentum | Both | Neither
+What is conserved in an elastic collision? | Both momentum and kinetic energy | Only momentum | Only kinetic energy | Momentum but not kinetic energy
+A 2 kg cart at 3 m/s sticks to a 1 kg cart at rest. What is their final speed? | 2 m/s | 3 m/s | 1 m/s | 6 m/s
+What does the area under a force-time graph give? | Impulse | Work | Power | Velocity
+A 0.5 kg ball moving at 4 m/s bounces straight back at 4 m/s. What is the size of its momentum change? | 4 kg·m/s | 0 | 2 kg·m/s | 8 kg·m/s
+Two skaters at rest push off. How do their momenta compare? | Equal in size and opposite in direction | The heavier skater has more | The lighter skater has more | The lighter skater has more because of the higher speed
+How does the center of mass of a system move with no external force? | At constant velocity | In a circle | It speeds up | It always stays at rest
+A force of 20 N acts for 3 s. What is the impulse? | 60 N·s | 6.7 N·s | 23 N·s | 17 N·s
+# Unit 5 Torque
+What does torque measure? | How strongly a force tends to rotate an object | How fast an object moves | How much energy a rotating object has stored | The energy of rotation
+A 10 N force acts at right angles to a wrench 0.3 m from the bolt. What is the torque? | 3 N·m | 33 N·m | 10.3 N·m | 0.03 N·m
+Why is a door handle far from the hinge? | The longer lever arm needs less force | It makes the door lighter | It increases friction | It lets the door swing through a larger angle
+What must be true for an object in rotational equilibrium? | The net torque is zero | It is not moving | The net force is large | Its mass is zero
+What does rotational inertia depend on? | Mass and how far it is from the axis | The torque applied and the angular speed | Only the speed | Only the torque
+Which has the larger rotational inertia for the same mass and radius? | A hoop | A solid disk | A solid sphere | They are all equal
+What is the rotational form of Newton's second law? | $\tau = I\alpha$ | $\tau = mv$ | $\tau = I\omega$ | $\tau = mgh$
+A child of 300 N sits 2 m from a seesaw's pivot. Where must a 400 N child sit to balance? | 1.5 m | 2 m | 2.7 m | 3 m
+What is the linear speed of a point 0.5 m from the axis of a wheel turning at 4 rad/s? | 2 m/s | 8 m/s | 4.5 m/s | 0.125 m/s
+If a force points straight at the pivot, what is its torque? | Zero | Maximum | Equal to the force | It depends on the mass
+All points on a turning merry-go-round share the same what? | Angular speed | Linear speed | Centripetal acceleration | Distance from the center
+A wheel speeds up from rest at 2 rad/s² for 5 s. What is its final angular speed? | 10 rad/s | 7 rad/s | 25 rad/s | 2.5 rad/s
+# Unit 6 Rotating Energy and Momentum
+What is the formula for rotational kinetic energy? | $\frac{1}{2}I\omega^2$ | $I\omega$ | $\frac{1}{2}m\omega^2$ | $I\alpha$
+What is angular momentum for a spinning object? | $I\omega$ | $\frac{1}{2}I\omega^2$ | $I\alpha$ | $mr$
+Why does a skater spin faster when pulling in the arms? | Rotational inertia drops and angular momentum is conserved | The skater's mass drops | A torque pushes the skater | Angular momentum rises because the arms do work on the ice
+When is angular momentum conserved? | When the net external torque is zero | When the net force is zero only | Always | When energy is conserved
+What kinds of kinetic energy does a rolling ball have? | Both translational and rotational | Only translational | Only rotational | Only rotational, since it is turning
+A hoop and a solid sphere roll down the same ramp from rest. Which arrives first? | The sphere | The hoop | They tie | The heavier one
+What is the condition for rolling without slipping? | $v = r\omega$ | $v = \omega$ | $v = \frac{\omega}{r}$ | $v = r\alpha$
+Why does a satellite in an elliptical orbit speed up as it nears the planet? | Its angular momentum stays constant as its distance shrinks | Its mass grows | Its engine fires | Its kinetic energy and potential energy both rise at the same time
+If rotational inertia is halved with no external torque, what happens to angular speed? | It doubles | It halves | It stays the same | It becomes 4 times larger
+What does angular impulse equal? | The change in angular momentum | The change in kinetic energy | The torque only | The moment of inertia
+How does static friction on a ball rolling without slipping affect its mechanical energy? | It does no work, so energy is conserved | It removes most of the energy | It turns rotational energy into heat | It stops the ball at once
+A lump of clay lands on a spinning disk and sticks. What happens to the disk? | It slows down | It speeds up | Its speed does not change | It reverses direction
+# Unit 7 Oscillations
+What makes motion simple harmonic? | A restoring force proportional to displacement | A constant force | A constant force toward the starting point | A force along the velocity
+How does the period of a mass on a spring change if the mass is 4 times larger? | It doubles | It halves | It becomes 4 times longer | It stays the same
+What does the period of a simple pendulum depend on? | Its length and $g$ | Its mass | Its color | Its starting angle only
+Where is an oscillating mass on a spring moving fastest? | At the equilibrium position | At maximum displacement | At the start only | Its speed never changes
+Where is the acceleration of a mass oscillating on a spring largest? | At maximum displacement | At the equilibrium position | Halfway between | It is constant
+If the amplitude of a mass on a spring doubles, what happens to its period? | It stays the same | It doubles | It halves | It becomes 4 times longer
+If the amplitude of a mass on a spring doubles, what happens to its total energy? | It becomes 4 times larger | It doubles | It stays the same | It becomes twice as large
+A pendulum completes 10 swings in 20 s. What is its period? | 2 s | 0.5 s | 10 s | 200 s
+What is the relationship between frequency and period? | $f = \frac{1}{T}$ | $f = T$ | $f = 2\pi T$ | $f = T^2$
+What happens to a pendulum's period on the Moon? | It gets longer | It gets shorter | It stays the same | It becomes zero
+A spring stretches 0.1 m when a 20 N weight hangs from it. What is the spring constant? | 200 N/m | 2 N/m | 20 N/m | 0.005 N/m
+At maximum displacement, what form is the energy of a spring and mass? | All potential | All kinetic | Half and half | There is none
+# Unit 8 Fluids
+What is density? | Mass divided by volume | Weight times volume | Volume divided by mass | Force divided by area
+How does pressure in a liquid change with depth? | It increases | It decreases | It stays the same | It depends on the container's width
+What does Archimedes' principle say about the buoyant force? | It equals the weight of the fluid displaced | It equals the object's weight always | It depends on the object's shape only | It equals the object's mass
+Will an object with density 800 kg/m³ float in water? | Yes, because it is less dense than water | No, because its density is above 500 kg/m³ | Only in deep water | Only if it is large
+What fraction of a floating object with density 600 kg/m³ is under water? | 60% | 40% | 100% | 6%
+A pipe narrows. What happens to the speed of the water? | It increases | It decreases | It stays the same | It becomes zero
+According to Bernoulli's principle, where is pressure lower along a level pipe? | Where the fluid moves faster | Where the fluid moves slower | At the widest point | It is equal everywhere
+What is the gauge pressure 10 m under water? (density 1000 kg/m³, $g$ = 10 m/s²) | 100,000 Pa | 10,000 Pa | 1,000 Pa | 100 Pa
+What is pressure? | Force divided by area | Force times area | Mass times gravity | Density times volume
+A pipe's area is cut in half. What happens to the flow speed? | It doubles | It halves | It stays the same | It becomes 4 times larger
+Two blocks of equal volume are fully under water. One is lead and one is wood. How do the buoyant forces compare? | They are equal | Lead has more | Wood has more | Neither has any
+An object weighs 50 N in air and seems to weigh 30 N in water. What is the buoyant force? | 20 N | 80 N | 30 N | 50 N

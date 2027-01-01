@@ -1,0 +1,54 @@
+# Unit 1 Getting Started
+Who has the burden of proof in a criminal case? | The prosecution | The defense | The judge | The jury
+What is the standard of proof in a criminal case? | Beyond a reasonable doubt | A preponderance of the evidence | A majority vote | Probable cause
+What is the standard of proof in most civil cases? | A preponderance of the evidence | Beyond a reasonable doubt | Clear and convincing proof of guilt | Reasonable suspicion
+What is the party that brings a civil case called? | The plaintiff | The defendant | The prosecutor | The bailiff
+What is an affidavit? | A written statement made under oath | A list of the exhibits used in a trial | A type of objection | The judge's ruling
+In what order do the main parts of a trial come? | Opening, witnesses, closing | Closing, witnesses, opening | Witnesses, opening, closing | Opening, closing, witnesses
+Who questions a witness first? | The side that called the witness | The other side | The judge | The side with the burden of proof
+What is a stipulation? | A fact both sides agree on | An argument about law | A surprise witness | A rule the judge sets before trial
+# Unit 2 Telling the Story
+What is a case theory? | A short explanation of what happened and why you should win | A list of all facts | A list of the witnesses you will call and the order they will speak in | The judge's opinion
+What is a theme in a trial? | A memorable phrase that sums up your case | The order of witnesses | A short summary of the other side's weakest argument | A piece of evidence
+What is the purpose of an opening statement? | To preview what the evidence will show | To argue about the law | To question witnesses | To explain why your side deserves to win
+What should an opening statement avoid? | Argument | Names | The theme | A story
+What phrase is common in openings? | "The evidence will show" | "I object" | "No further questions" | "We rest"
+What should you do about a weak fact in your case? | Address it first in your own words | Hope nobody notices | Wait for the other side to bring it up | Blame the judge
+What makes an opening easy to follow? | Telling events in order like a story | Reading the affidavits | Starting with the strongest legal rule | Using legal Latin
+What should an opening end with? | The verdict you will ask for | A new witness | A question to the jury | The name of your first witness
+# Unit 3 Witnesses
+What kind of question is used on direct examination? | Open questions such as "What happened next?" | Questions that suggest the answer | Only yes or no questions | Short questions that can only be answered yes or no
+What kind of question is used on cross-examination? | Leading questions | Open questions | Long stories | Questions you do not know the answer to
+What is a leading question? | One that suggests its answer | One that comes first | One asked by the judge | One that leads to a new topic
+Why avoid asking "why" on cross? | It lets the witness explain freely | It is against the law | It sounds rude to the witness and the jury | It repeats the direct
+What does impeaching a witness mean? | Showing reasons to doubt their testimony | Removing them from office | Asking the judge to strike their testimony | Asking them to leave
+How do you impeach with a prior statement? | Confirm the testimony, then show the earlier different statement | Read the whole statement aloud, then ask why it has changed | Ask the judge to read it | Change the affidavit
+What is redirect examination for? | Clearing up points raised on cross | Starting a new topic | Calling a new witness | Repeating the best points from direct
+What is the best advice for a witness on cross? | Answer only the question asked | Argue with the lawyer | Guess if unsure | Look at your attorney for help
+# Unit 4 Evidence
+What is hearsay? | An out-of-court statement offered to prove it is true | A statement made in court by a witness who is not sure | A witness speaking quietly | A question from the judge
+Which is an exception to the hearsay rule? | An excited utterance | A friend's opinion | A newspaper editorial | A guess
+What makes evidence relevant? | It makes a fact in the case more or less likely | It is interesting | It was seen or heard by more than one witness | It is written
+What objection fits "You drove home, didn't you?" on direct? | Leading | Hearsay | Relevance | Badgering
+What objection fits a question about what someone else was thinking? | Speculation | Leading | Asked and answered | Compound question
+What does "lack of personal knowledge" mean? | The witness did not see or hear it directly | The witness is not sure how certain they are | The witness forgot their name | The witness is an expert
+What does "laying a foundation" mean? | Showing that evidence is what you say it is | Giving an opening speech | Building a courtroom | Explaining the law that applies to the evidence
+What does it mean when a judge sustains an objection? | The judge agrees with it | The judge rejects it | The trial ends | The witness must leave
+# Unit 5 Closing
+What is the purpose of a closing argument? | To explain why the evidence means you should win | To introduce new evidence | To question the other lawyer | To introduce the strongest evidence one last time
+What may a closing argument not include? | Facts that were not in evidence | Your theme | Quotations from the witnesses' testimony | The legal standard
+How should you use the burden of proof in a defense closing? | Show where the prosecution failed to meet it | Say it does not matter | Explain that the defense has proved innocence | Ask the jury to guess
+What should a closing do with each element of the charge? | Match it to evidence | Skip the hard ones | Read it in Latin | Ask the judge to explain
+How should you treat the other side's best point? | Answer it directly | Ignore it | Laugh at it | Repeat it without comment
+What is a rebuttal closing? | The prosecution's or plaintiff's last reply | The defense's first speech | The judge's summary | The defense's answer to the other side's closing
+What makes a closing feel live and responsive? | Quoting what witnesses said that day | Reading it word for word | Using the same words as your opening statement | Adding statistics from home
+How should a closing end? | With a clear request for a verdict | With "that is all" | With a summary of every witness's testimony | With a question to the judge
+# Unit 6 Practice
+"Isn't it true that you were 50 feet away, in the dark, without your glasses?" What is wrong with this on cross? | It asks several things at once | It is hearsay | It is not leading | Nothing can be asked about distance
+A witness says, "My neighbor told me the defendant did it." Which objection fits? | Hearsay | Leading | Argumentative | Asked and answered
+A lawyer asks the same question a third time. Which objection fits? | Asked and answered | Hearsay | Speculation | Lack of foundation
+A lawyer shouts, "How can you expect anyone to believe that?" Which objection fits? | Argumentative | Hearsay | Relevance only | Leading
+A witness on the stand adds facts not in the affidavit that help their side. What is this called? | An unfair extrapolation | A stipulation | An excited utterance | A foundation
+In a theft trial, a lawyer asks about the witness's favorite movie. Which objection fits? | Relevance | Hearsay | Leading | Speculation
+A witness with no medical training says what caused a death. Which objection fits? | Improper opinion | Asked and answered | Compound question | Leading
+The judge overrules your objection. What should you do? | Continue politely | Argue again | Ask for a new judge | Sit down for the rest of the trial

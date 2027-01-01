@@ -209,7 +209,7 @@ function Flashcards({ cards, houseId, onDone }: { cards: Card[]; houseId: string
         <span className={styles.side}>{flipped ? 'answer' : card.kind === 'cloze' ? 'fill the blank' : 'question'}</span>
         <span className={styles.face}><MathText text={flipped ? card.back : card.front} /></span>
       </button>
-      <p className={styles.source}>from <SourceLink card={card} houseId={houseId} /></p>
+      {!card.wrong && <p className={styles.source}>from <SourceLink card={card} houseId={houseId} /></p>}
       {flipped ? (
         <div className={styles.row}>
           <button className={styles.button} onClick={again}>← Again</button>
@@ -330,7 +330,7 @@ function Quiz({ cards, houseId, onDone }: { cards: Card[]; houseId: string; onDo
           <p className={picked.right ? styles.good : styles.bad}>
             {picked.right ? 'Right!' : <>Answer: <MathText text={q.kind === 'choice' ? q.options[q.answer] : q.answer} /></>}
           </p>
-          <p className={styles.source}>from <SourceLink card={q.card} houseId={houseId} /></p>
+          {!q.card.wrong && <p className={styles.source}>from <SourceLink card={q.card} houseId={houseId} /></p>}
           <button className={styles.button} onClick={next}>
             {i + 1 < questions.length ? 'Next' : 'Finish'} ↵
           </button>

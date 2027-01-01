@@ -1,0 +1,78 @@
+# Unit 1 Foundations
+What does popular sovereignty mean? | Government power comes from the people | The states are above the national government | The king rules by divine right | Judges make the laws
+What did Federalist No. 10 argue about factions? | A large republic best controls them | They should be banned | Small democracies handle them best | They help tyrants stay in power
+What is federalism? | Power shared between national and state governments | A system in which judges settle fights between parties | One central government with all power | Courts controlling Congress
+Which clause makes federal law higher than state law? | The Supremacy Clause | The Commerce Clause | The Establishment Clause | The Full Faith and Credit Clause
+What did McCulloch v. Maryland decide? | Congress has implied powers and states cannot tax the bank | States may tax any federal office located within their borders | Congress cannot create a bank | The president may print money
+What did United States v. Lopez limit? | Congress's power under the Commerce Clause | The president's power to send troops abroad | State power over schools | The power of the courts
+What is the purpose of checks and balances? | Each branch can limit the others | The states check each other | Voters approve every law | The president leads all branches
+What are reserved powers? | Powers kept by the states under the 10th Amendment | Powers the Constitution gives to both Congress and the states | Powers shared by all branches | Powers given to foreign nations
+What is a categorical grant? | Federal money for a specific purpose | Money states may spend freely | A loan to a city | Federal money that states may use for any need
+How can an amendment be ratified? | By three fourths of the states | By a majority of voters | By the Supreme Court | By the president's signature
+What did Brutus No. 1 warn about? | A strong central government would swallow the states | A weak president would invite war | A bill of rights would make the states too powerful | Too many people would vote
+What compromise created a House by population and a Senate with equal votes? | The Great Compromise | The Three-Fifths Compromise | The Missouri Compromise | The Compromise of 1850
+# Unit 2 Branches
+What is a filibuster? | Extended debate to delay a vote in the Senate | A bill passed without debate | A secret vote in the House | A rule that sends every bill to two committees
+How many senators are needed to end a filibuster on most bills? | 60 | 51 | 67 | 100
+Which chamber starts all bills that raise revenue? | The House of Representatives | Either chamber, depending on the bill | The Supreme Court | The White House
+What is a pocket veto? | The president lets a bill die after Congress adjourns | Congress overrides the president | The Court strikes down a law | The president signs a bill but refuses to carry out part of it
+How can Congress override a veto? | With a two-thirds vote in both chambers | With a majority in the Senate | With a majority vote in three fourths of the states | With a vote of the states
+What is the main argument of Federalist No. 70? | A single energetic executive is needed | Congress should choose the president | There should be two presidents | The president needs no limits
+Why are federal judges appointed for life? | To keep them independent from politics | To save money on elections | To let them finish long and difficult trials | To help them write laws
+What is stare decisis? | Following earlier court decisions | Refusing to hear a case | Writing a new law | Deciding each case without using the past
+What is an executive order? | A presidential instruction to the executive branch | A law passed by Congress | A rule from Congress telling the president how to spend money | A treaty with another nation
+How does Congress oversee the bureaucracy? | Through hearings and control of budgets | By appointing every worker | By running each agency | Through elections of agency heads
+What is gerrymandering? | Drawing districts to favor a party or group | Changing votes after an election | Counting votes again when an election is close | Delaying a bill in committee
+What did Marbury v. Madison establish? | Judicial review | Executive privilege | The cabinet | The filibuster
+# Unit 3 Rights
+What is selective incorporation? | Applying the Bill of Rights to the states case by case | Choosing which laws to enforce | Allowing the states to decide which federal rights they will honor | Letting states pick federal laws
+What did Tinker v. Des Moines protect? | Students' symbolic speech that is not disruptive | Students' right to skip school in order to protest | School searches without cause | School newspapers from any control
+What did Engel v. Vitale rule against? | State-sponsored prayer in public schools | Religious clubs after school | Student religious clubs that meet after school hours | Prayer by individual students
+What right did Gideon v. Wainwright guarantee? | A lawyer for defendants who cannot afford one | A trial within a week | Silence during arrest | A new trial for anyone who was convicted by mistake
+What is the clear and present danger test about? | When speech may be limited | When police may search a car | When a state may tax a church | When a trial must be public
+What does the exclusionary rule do? | Keeps illegally obtained evidence out of court | Keeps the press out of trials | Bars some people from voting | Keeps witnesses from hearing each other testify
+What is prior restraint? | Government stopping publication in advance | Arrest before a crime | A limit on how much a newspaper can charge | A limit on donations
+Which clause was the basis of Brown v. Board of Education? | Equal Protection | Free Exercise | Necessary and Proper | Establishment
+What did McDonald v. Chicago apply to the states? | The right to bear arms | Freedom of the press | The right to privacy | Protection from double jeopardy
+What does due process require? | Fair procedures before taking life, liberty or property | Equal incomes for citizens | A vote on every law | A public trial in which the accused must prove their innocence
+What did the Voting Rights Act of 1965 target? | Practices that kept Black citizens from voting | Rules that kept young people from registering | Campaign spending | Absentee ballots
+What does Title IX forbid? | Sex discrimination in federally funded education | Religious tests for office | Unequal funding between rich and poor school districts | Age limits for jobs
+# Unit 4 Beliefs
+What is political socialization? | How people form their political beliefs | How parties raise money | How governments teach laws to new citizens | How candidates are chosen
+Which influence on political beliefs is usually strongest in childhood? | Family | The Supreme Court | News websites | Interest groups
+What makes a poll's sample reliable? | It is random and represents the population | It includes only voters from one party | It is as large as the country | It is taken online by volunteers
+What does a margin of error of plus or minus 3 mean? | The true value is likely within 3 points of the result | Three people gave wrong answers | The poll was repeated three times with different people each time | The result changes every 3 days
+Which view do conservatives generally support? | Less government regulation of business | Higher taxes on business | More federal programs | Government ownership of industry
+Which view do liberals generally support? | A larger government role in social welfare | Lower spending on health care | Fewer rules on pollution | Less federal involvement in education
+What do libertarians favor? | Little government in both economic and social life | Strong government in all areas | Strong government in the economy but not in private life | Government control of markets only
+What is Keynesian economics? | Using government spending to boost the economy | Leaving markets completely alone | Fixing the gold price | Keeping a fixed amount of gold for every dollar
+What does supply-side economics recommend? | Tax cuts to encourage investment | Higher taxes on savings | More government jobs | More spending on public programs
+Who controls monetary policy? | The Federal Reserve | The Department of the Treasury | The president | The Treasury
+What is a push poll? | A fake survey meant to spread negative information | A survey of undecided voters | A count of early votes | A poll that is repeated each week with the same voters
+What is a generational effect? | Shared events shape the views of people of the same age | People become poorer with age | People tend to become more conservative as they grow older and richer | Children reject their parents' views
+# Unit 5 Participation
+What did the 26th Amendment do? | Lowered the voting age to 18 | Ended poll taxes | Gave women the vote | Limited the president to two terms
+Which voting model looks back at a candidate's record? | Retrospective voting | Prospective voting | Party-line voting | Strategic voting
+What is an open primary? | Voters of any party may take part | Only the two leading candidates may take part | Delegates choose in private | Votes are cast by mail only
+Why does the winner-take-all system hurt third parties? | They rarely win any seats or electors | They are banned from debates by law | They must pay a fee to vote | They cannot raise money
+How many electoral votes are needed to win the presidency? | 270 | 538 | 218 | 300
+What did Citizens United v. FEC allow? | Unlimited independent spending by corporations and unions | Unlimited gifts to candidates | Unlimited gifts of money given directly to a candidate's campaign | Public funding of all campaigns
+What is a Super PAC not allowed to do? | Coordinate directly with a candidate | Spend more than one million dollars | Run ads on television | Accept corporate money
+What is the free rider problem? | People benefit from a group without joining it | Voters get free rides to the polls | Candidates use free news time | Members pay dues to a group that no longer exists
+What is an iron triangle? | Ties between an agency, a committee and an interest group | Three branches of government | Three parties in an election | The House, the Senate and the president agreeing on a budget
+What does horse-race journalism focus on? | Who is ahead rather than the issues | The cost of campaigns | The details of each candidate's policies | The rules of Congress
+What does a party realignment mean? | Groups of voters shift to another party for a long time | A party changes its name | A candidate loses a primary | Voters stop supporting any party and choose to stay at home
+Which factor best predicts whether a person votes? | Level of education | Height | Favorite news channel | Distance from the capital
+# Unit 6 Cards
+Which case said students may wear armbands to protest a war? | Tinker v. Des Moines | Schenck v. United States | Engel v. Vitale | New York Times v. United States
+Which case allowed limits on speech that created a danger in wartime? | Schenck v. United States | Tinker v. Des Moines | McDonald v. Chicago | Baker v. Carr
+Which case opened the federal courts to challenges over unequal districts? | Baker v. Carr | Shaw v. Reno | Marbury v. Madison | United States v. Lopez
+Which case ruled against districts drawn mainly by race? | Shaw v. Reno | Baker v. Carr | Brown v. Board of Education | Gideon v. Wainwright
+Which case let newspapers publish the Pentagon Papers? | New York Times v. United States | Schenck v. United States | Citizens United v. FEC | Near v. the State of Minnesota
+Which case let Amish families end schooling after eighth grade? | Wisconsin v. Yoder | Engel v. Vitale | Brown v. Board of Education | McDonald v. Chicago
+Which document argued for an independent judiciary? | Federalist No. 78 | Federalist No. 10 | Brutus No. 1 | The Articles of Confederation
+Which document explained how separate branches limit each other? | Federalist No. 51 | Federalist No. 70 | Brutus No. 1 | The Declaration of Independence
+Which document defended breaking unjust laws without violence? | Letter from a Birmingham Jail | Federalist No. 70 | The Articles of Confederation | Brutus No. 1
+Which document listed complaints against King George III? | The Declaration of Independence | The Constitution | Federalist No. 10 | The Articles of Confederation
+Which document created a national government with no power to tax? | The Articles of Confederation | Articles in the Federalist Papers | The Bill of Rights | Federalist No. 51
+Which case said carrying a gun near a school was not interstate commerce? | United States v. Lopez | McCulloch v. Maryland | McDonald v. Chicago | Shaw v. Reno

@@ -4,6 +4,7 @@ import { useSyncExternalStore } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { dayKey } from '@/lib/chill';
 import { MIX, loadCards } from '@/lib/houseCards';
+import { freshFirst, nowAsked } from '@/lib/questionBank';
 import { RIVALS, rivalAnswer, type LevelId } from '@/lib/rivals';
 import { saveOpenWork } from '@/lib/displayPrefs';
 import { buildQuiz, passed } from '@/lib/quiz';
@@ -74,9 +75,11 @@ export { MIX };
 // Questions with four choices from a house's notes, or from a few houses picked at random.
 export async function battleQuestions(vault: VaultHandle, houseId: string, count: number): Promise<BattleQuestion[]> {
   const cards = await loadCards(vault, houseId);
-  return buildQuiz(cards.filter((c) => c.kind === 'pair'), Math.random, 400)
-    .flatMap((q) => (q.kind === 'choice' && q.prompt.length <= 1000 && q.options.every((o) => o.length <= 1000) ? [{ prompt: q.prompt, options: q.options, answer: q.answer }] : []))
-    .slice(0, count);
+  const all = buildQuiz(cards.filter((c) => c.kind === 'pair'), Math.random, 400)
+    .flatMap((q) => (q.kind === 'choice' && q.prompt.length <= 1000 && q.options.every((o) => o.length <= 1000) ? [{ prompt: q.prompt, options: q.options, answer: q.answer }] : []));
+  const picked = freshFirst(all, (q) => q.prompt).slice(0, count);
+  nowAsked(picked.map((q) => q.prompt));
+  return picked;
 }
 
 export async function startBattle(title: string, questions: BattleQuestion[]) {

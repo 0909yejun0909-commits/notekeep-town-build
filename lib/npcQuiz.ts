@@ -1,9 +1,11 @@
 import type { Card } from './flashcards';
 import type { NpcPage } from './npcHelp';
+import { freshFirst, nowAsked } from './questionBank';
 import { shuffle } from './quiz';
 import { LEVELS, levelOf, type LevelId } from './rivals';
 
-// The townspeople of an AP town quiz you on its notes: they read out a meaning, and you say what it is.
+// The townspeople of an AP town quiz you: a question from the world's bank, or, made from notes, a meaning read
+// out for you to say what it is.
 
 export const QUIZ_ME = 5;
 const PASS = 4;
@@ -11,9 +13,19 @@ const PASS = 4;
 const ENOUGH = 12;
 const LONGEST = 220; // of a meaning, read in a text box
 
-export type TermQuestion = { meaning: string; choices: string[]; answer: number; from: string };
+// `from`: the note it came out of, when it came out of one.
+export type TermQuestion = { line: string; choices: string[]; answer: number; from?: string };
 
 export function termQuestions(cards: Card[], choices: number, n = QUIZ_ME, rng: () => number = Math.random): TermQuestion[] {
+  const bank = cards.filter((c) => c.wrong);
+  if (bank.length >= n) {
+    const picked = freshFirst(shuffle(bank, rng), (c) => c.front).slice(0, n);
+    nowAsked(picked.map((c) => c.front));
+    return picked.map((c) => {
+      const all = shuffle([c.back, ...shuffle(c.wrong!, rng).slice(0, choices - 1)], rng);
+      return { line: c.front, choices: all, answer: all.indexOf(c.back) };
+    });
+  }
   const named = cards.filter((c) => c.kind === 'pair' && c.term);
   const terms = named.length >= ENOUGH ? named : cards.filter((c) => c.kind === 'pair' && !c.loose);
   const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
@@ -26,7 +38,7 @@ export function termQuestions(cards: Card[], choices: number, n = QUIZ_ME, rng: 
     const wrong = [...new Set(others)].slice(0, choices - 1);
     if (wrong.length === 0) return [];
     const all = shuffle([c.front, ...wrong], rng);
-    return [{ meaning: c.back, choices: all, answer: all.indexOf(c.front), from: c.noteTitle }];
+    return [{ line: `What is this? ${c.back}`, choices: all, answer: all.indexOf(c.front), from: c.noteTitle }];
   });
 }
 const houseOf = (c: Card) => c.noteId.slice(0, c.noteId.lastIndexOf('/'));
@@ -90,11 +102,11 @@ export function courseConversation(talk: CourseTalk, say: (page: NpcPage) => voi
     }
     const q = questions[i];
     say({
-      line: `${i + 1} of ${questions.length}. What is this? ${q.meaning}`,
+      line: `${i + 1} of ${questions.length}. ${q.line}`,
       options: q.choices.map((choice, k) => ({
         label: choice,
         pick: () => say({
-          line: k === q.answer ? `Right! That's from "${q.from}".` : `Not quite, it's ${q.choices[q.answer]}. Look in "${q.from}".`,
+          line: k === q.answer ? (q.from ? `Right! That's from "${q.from}".` : 'Right!') : (q.from ? `Not quite, it's ${q.choices[q.answer]}. Look in "${q.from}".` : `Not quite. The answer: ${q.choices[q.answer]}`),
           next: () => ask(questions, i + 1, right + (k === q.answer ? 1 : 0)),
         }),
       })),
