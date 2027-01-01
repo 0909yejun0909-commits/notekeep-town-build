@@ -26,6 +26,7 @@ export type Travel = { phase: 'idle' | 'out' | 'tunnel' | 'in'; label: string; s
 const IDLE: Travel = { phase: 'idle', label: '' };
 const BEAM_MS = 220;
 const COVER_MS = 300;
+const ARRIVE_MS = 60_000;
 
 let state: Travel = IDLE;
 const listeners = new Set<() => void>();
@@ -244,16 +245,23 @@ export async function enterTown(code: string, onVault: (v: VaultHandle) => void,
 export async function arrive() {
   const game = (window as any).__game;
   if (!game?.scene?.isActive?.('OverworldScene')) game?.registry?.set('arriving', true);
-  // The town is drawn a moment after its world lands.
-  const until = performance.now() + 8000;
-  while (performance.now() < until && !(window as any).__game?.scene?.isActive?.('OverworldScene')) await wait(16);
+  // The town is drawn a moment after its world lands, or a good while if the art is slow to load: the tunnel stays
+  // shut until then.
+  const ready = () => (window as any).__game?.scene?.isActive?.('OverworldScene');
+  const until = performance.now() + ARRIVE_MS;
+  while (performance.now() < until && !ready()) await wait(16);
   await wait(50);
   set({ phase: 'in', label: '' });
   await wait(120);
-  bus.emit('teleport-in', undefined);
-  await wait(180);
-  set(IDLE);
+  // A town that's redrawing just then wouldn't hear this, and its player would stay out of sight: it's said until
+  // the town has taken it in.
+  do {
+    if (ready()) bus.emit('teleport-in', undefined);
+    await wait(180);
+    if (state.phase === 'in') set(IDLE);
+  } while (state.phase === 'idle' && registryOf()?.get('arriving'));
 }
+const registryOf = () => (window as any).__game?.registry;
 
 export function cancelTravel() {
   (window as any).__game?.registry?.remove('arriving');
