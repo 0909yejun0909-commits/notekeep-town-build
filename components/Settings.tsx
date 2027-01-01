@@ -13,6 +13,16 @@ import styles from './Settings.module.css';
 // 9x9 pixel gear.
 const GEAR = ['...O.O...', '..OOOOO..', '.OOO.OOO.', 'OOO...OOO', '.O.....O.', 'OOO...OOO', '.OOO.OOO.', '..OOOOO..', '...O.O...'];
 const STEP = 0.05;
+// Keys for playing with, and for the travel menu: pressed, they mean the town and not this panel.
+const WALK = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'KeyW', 'KeyA', 'KeyS', 'KeyD'];
+function isForTown(e: KeyboardEvent): boolean {
+  const el = e.target as HTMLElement;
+  if (el.closest?.('input, textarea, select, [contenteditable]')) return false;
+  if (e.ctrlKey || e.metaKey) return e.code === 'KeyK';
+  // Reached with Tab, a slider or a switch is worked from the keyboard.
+  if (el.closest?.('[role=slider], button')) return e.code.startsWith('Key') && WALK.includes(e.code);
+  return !e.altKey && (WALK.includes(e.code) || e.code === 'Space' || e.code === 'KeyT');
+}
 
 // A switch with a slider under it. `under`: switched off from above, so it can't be heard whatever it says.
 function Level({ name, on, level, under, title, onToggle, onLevel }: {
@@ -95,6 +105,8 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
       if (!box.current?.contains(e.target as Node)) setOpen(false);
     };
     const esc = (e: KeyboardEvent) => {
+      // Off to do something: the panel's gone, and the key goes on to the town.
+      if (!notebook.on && isForTown(e)) return setOpen(false);
       if (e.key !== 'Escape') return;
       e.stopPropagation();
       setOpen(false);
@@ -105,7 +117,7 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
       window.removeEventListener('pointerdown', away, true);
       window.removeEventListener('keydown', esc, true);
     };
-  }, [open]);
+  }, [open, notebook.on]);
 
   const flipNotebook = async () => {
     if (!notebook.available || switching) return;
@@ -118,7 +130,12 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   return (
     <div ref={box} className={`${styles.dock} ${open ? styles.raised : ''} ${notebook.on ? styles.plain : ''}`} data-hud>
       {open && (
-        <div className={styles.panel} role="dialog" aria-label="Settings" onKeyDown={(e) => e.stopPropagation()} onKeyUp={(e) => e.stopPropagation()}>
+        <div className={styles.panel} role="dialog" aria-label="Settings"
+          // Clicking a control doesn't take the keys from the town; only a box to type in does.
+          onMouseDown={(e) => { if (!(e.target as HTMLElement).closest('input, code')) e.preventDefault(); }}
+          onKeyDown={(e) => { if (!isForTown(e.nativeEvent)) e.stopPropagation(); }}
+          onKeyUp={(e) => { if (!isForTown(e.nativeEvent)) e.stopPropagation(); }}
+        >
           <div className={styles.title}>Settings</div>
           <div className={styles.tabs} role="tablist">
             {(['general', 'worlds'] as const).map((t) => (
