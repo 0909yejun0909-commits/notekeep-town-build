@@ -181,30 +181,6 @@ $\sin^{2} x + \cos^{2} x = 1$. $\sin2x = 2 \sin x \cos x$. $\cos2x = 1 - 2 \sin^
 | 6 | Mixed | One full practice exam, timed, **graded with the real rubric**. Fix only what you missed. |
 
 **The best practice there is:** real past free-response questions, free from the [College Board](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions), with scoring guides ([BC ones](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam) too). Grade yourself strictly. You'll learn exactly what earns a point.
-=== The Exam/Where Else to Study
-Nobody learns from ten sources at once. Pick **one to explain** and **one to practice**, and use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it's true, in moving pictures | before you start a unit |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind | you get the idea but not the problems |
-| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Every topic in small steps, with exercises on its site | you missed a lesson |
-| [Professor Leonard](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, patient lectures ([series and integration](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) for BC) | nothing else has worked |
-| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to one question | you're stuck on one step |
-| [Flipped Math](https://calculus.flippedmath.com) | Notes to fill in, a video and practice for each AP topic | you want a second class |
-| [Paul's Online Math Notes](https://tutorial.math.lamar.edu) | Clear written notes with full solutions | you'd rather read than watch |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Free-response practice with AP teachers | April and May |
-| [Desmos](https://www.desmos.com/calculator) | Graphing anything | always |
-| [OpenStax Calculus](https://openstax.org/details/books/calculus-volume-1) | A free textbook | you need more exercises |
-
-**The best source of all** is free: [real AB questions](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions) with the graders' own scoring sheets. BC has [its own page](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam).
-
-> [!why] Why does watching feel like learning, when it isn't?
-> When someone else does the work, every step looks obvious. The test is a blank page. So **pause before each step and do it yourself**. Ten minutes like that beats an hour of nodding.
-
-## A week that works
-
-Monday to Thursday: one topic a day, one video if you need it, ten problems. Friday: one free response, timed. Weekend: score it with the real sheet, and redo only what you missed.
 === The Exam/Mixed Practice Test (AB)
 Twelve questions, 25 minutes, no calculator. Open each **Check** when you've done them all.
 
@@ -6604,3 +6580,46 @@ A particle moves with $x'(t) = 2t - 4$ and $y'(t) = 3t^2$, and is at $(5, 1)$ wh
 > **(e)** $\frac{27}{2}$ **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Nobody learns from ten sources at once. Pick **one to explain** and **one to practice**, and use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [3Blue1Brown, Essence of Calculus](https://www.youtube.com/results?search_query=3Blue1Brown+essence+of+calculus) | *Seeing* why it's true, in moving pictures | before you start a unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+calculus) | Dozens of worked examples of one kind | you get the idea but not the problems |
+| [Khan Academy, AP Calculus](https://www.youtube.com/results?search_query=Khan+Academy+AP+Calculus+AB) | Every topic in small steps, with exercises on its site | you missed a lesson |
+| [Professor Leonard](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+1) | Full, patient lectures ([series and integration](https://www.youtube.com/results?search_query=Professor+Leonard+calculus+2) for BC) | nothing else has worked |
+| [Krista King](https://www.youtube.com/results?search_query=Krista+King+calculus) | Short answers to one question | you're stuck on one step |
+| [Flipped Math](https://calculus.flippedmath.com) | Notes to fill in, a video and practice for each AP topic | you want a second class |
+| [Paul's Online Math Notes](https://tutorial.math.lamar.edu) | Clear written notes with full solutions | you'd rather read than watch |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Calculus+AB+review+session) | Free-response practice with AP teachers | April and May |
+| [Desmos](https://www.desmos.com/calculator) | Graphing anything | always |
+| [OpenStax Calculus](https://openstax.org/details/books/calculus-volume-1) | A free textbook | you need more exercises |
+
+**The best source of all** is free: [real AB questions](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam/past-exam-questions) with the graders' own scoring sheets. BC has [its own page](https://apcentral.collegeboard.org/courses/ap-calculus-bc/exam).
+
+> [!why] Why does watching feel like learning, when it isn't?
+> When someone else does the work, every step looks obvious. The test is a blank page. So **pause before each step and do it yourself**. Ten minutes like that beats an hour of nodding.
+
+## A week that works
+
+Monday to Thursday: one topic a day, one video if you need it, ten problems. Friday: one free response, timed. Weekend: score it with the real sheet, and redo only what you missed.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-calculus-ab) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-calculus-ab-bc.pdf) | What real students lost points on. "What Loses Points" and the tips on writing answers lean on it. |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.

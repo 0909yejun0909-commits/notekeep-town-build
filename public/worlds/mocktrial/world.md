@@ -693,30 +693,51 @@ Use [[The Bakery Case]] for all of these. It's short enough that everyone can kn
 - [ ] Run the whole trial in 30 minutes: 2-minute openings, 4-minute witnesses, 2-minute closings
 - [ ] Then swap sides, straight away, with the same witnesses
 - [ ] Ask someone who hasn't read it to be the jury. **What do they remember?** That's what your theme really was.
-=== Unit 6 Practice/What to Watch and Read
-![[courtroom.jpg|A real courtroom in North Carolina]]
-
-## Watch
-
-- [National High School Mock Trial Championship finals](https://www.youtube.com/results?search_query=National+High+School+Mock+Trial+Championship+final+round): the best there is
-- [AMTA college finals](https://www.youtube.com/results?search_query=AMTA+national+championship+mock+trial+final): crosses that sound like conversation
-- [Real openings and closings](https://www.youtube.com/results?search_query=real+trial+opening+statement+court+tv)
-- [LegalEagle](https://www.youtube.com/results?search_query=LegalEagle+objection+real+lawyer+reacts): a lawyer spots good and bad objections in movies. Fun, and it sticks.
-
-Watch a cross with the sound on, then list the "chapters". Watch a direct and count leading questions.
+=== References/Best Places to Study
+Your own rulebook beats everything on this page. Read it three times.
 
 ## Read
 
-- **Your own rulebook.** Three times.
-- [Illinois State Bar mock trial handbook](https://www.isba.org/teachers/mocktrial): clear on objections and witness rules
-- [Massachusetts Bar mock trial guides](https://www.massbar.org/mock-trial): advice for witnesses and attorneys
-- [Federal Rules of Evidence](https://www.law.cornell.edu/rules/fre): most mock rules are a short version of these
+| Source | Best for | Use it when |
+|---|---|---|
+| [Illinois State Bar mock trial handbook](https://www.isba.org/teachers/mocktrial) | Objections and witness rules, clearly explained | you are new. Start here. |
+| [Massachusetts Bar mock trial guides](https://www.massbar.org/mock-trial) | Advice for witnesses and for attorneys | you know your role |
+| [Federal Rules of Evidence](https://www.law.cornell.edu/rules/fre) | The real rules. Most mock rules are a short version. | you want to win an argument about hearsay |
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [National High School Championship finals](https://www.youtube.com/results?search_query=National+High+School+Mock+Trial+Championship+final+round) | The best there is | you want a picture to copy |
+| [AMTA college finals](https://www.youtube.com/results?search_query=AMTA+national+championship+mock+trial+final) | Crosses that sound like conversation | your cross sounds like a list |
+| [Real openings and closings](https://www.youtube.com/results?search_query=real+trial+opening+statement+court+tv) | How working lawyers tell a story | writing your opening |
+| [LegalEagle](https://www.youtube.com/results?search_query=LegalEagle+objection+real+lawyer+reacts) | A lawyer spots good and bad objections in movies | you want it to stick |
+
+![[courtroom.jpg|A real courtroom in North Carolina]]
 
 ## Go and see
 
 Most real courtrooms are open to the public. Sit in the back for a morning. You'll notice how *slowly* and simply good lawyers speak.
-=== Unit 6 Practice/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [Illinois State Bar mock trial handbook](https://www.isba.org/teachers/mocktrial) | Objections, evidence, and how a trial runs |
+| [Massachusetts Bar mock trial guides](https://www.massbar.org/mock-trial) | What is hardest for witnesses and attorneys, and how to practice it |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about trials and objections. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your coach or your competition's rulebook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
 
 | Picture | By | License |
 |---|---|---|

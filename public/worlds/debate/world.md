@@ -812,28 +812,6 @@ After ten rounds, count the **kind of problem** column. That's what to practice 
 - Drop to one contention for a round and defend it perfectly
 - Sleep and eat. Round five is nearly always lost to tiredness, not to arguments.
 - Rounds you lose by a little against great teams teach the most. Ask them for their case afterwards. Most say yes.
-=== Unit 6 Tournament Day/What to Watch and Read
-## Watch
-
-- [NSDA National Tournament finals](https://www.youtube.com/results?search_query=NSDA+nationals+public+forum+final+round): watch once for fun, once with a flow
-- [Lincoln-Douglas final rounds](https://www.youtube.com/results?search_query=NSDA+nationals+lincoln+douglas+final+round)
-- [Tournament of Champions rounds](https://www.youtube.com/results?search_query=Tournament+of+Champions+public+forum+debate+round), for how fast, technical rounds sound
-- [Intelligence Squared / Open to Debate](https://www.youtube.com/results?search_query=Open+to+Debate+full+debate): experts arguing for a normal audience. Great for lay-judge style.
-- [World Schools finals](https://www.youtube.com/results?search_query=World+Schools+Debating+Championships+final): beautiful speaking
-
-## Read
-
-- [LearnPF](https://learnpf.github.io/): free, short lessons on every speech
-- [National Speech and Debate Association](https://www.speechanddebate.org/): topics, rules and starter files
-- [OpenCaselist](https://opencaselist.com/): free evidence files and real teams' cases, useful for ideas in any format
-- One newspaper and one magazine you disagree with, every week
-
-## How to watch a round so it helps
-
-1. Flow it for real, without pausing
-2. Stop after each summary and guess the winner. Write why.
-3. Watch the decision. Where did you and the judge disagree?
-4. Steal **one** phrase, and use it this week
 === Unit 6 Tournament Day/Practice, Which Judge, Which Speech
 ## Say it for each judge
 
@@ -866,3 +844,49 @@ After ten rounds, count the **kind of problem** column. That's what to practice 
 
 > [!why] Why write the ballot yourself?
 > It makes you listen like the person who decides. Most debaters have never asked, "what would I write down?" Once you have, you'll start *saying* that sentence at the end of every speech.
+=== References/Best Places to Study
+Watch rounds to see what good looks like, and read to have something to say.
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [NSDA national finals, Public Forum](https://www.youtube.com/results?search_query=NSDA+nationals+public+forum+final+round) | The best high school rounds there are | once for fun, once with a flow |
+| [NSDA national finals, Lincoln-Douglas](https://www.youtube.com/results?search_query=NSDA+nationals+lincoln+douglas+final+round) | Arguing about values | you debate LD |
+| [Tournament of Champions rounds](https://www.youtube.com/results?search_query=Tournament+of+Champions+public+forum+debate+round) | How fast, technical rounds sound | you want to move up a level |
+| [Open to Debate](https://www.youtube.com/results?search_query=Open+to+Debate+full+debate) | Experts arguing for a normal audience | you have parent judges |
+| [World Schools finals](https://www.youtube.com/results?search_query=World+Schools+Debating+Championships+final) | Beautiful speaking | your voice sounds flat |
+
+## Read
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [LearnPF](https://learnpf.github.io/) | Free, short lessons on every speech | you are new. Start here. |
+| [National Speech and Debate Association](https://www.speechanddebate.org/) | Topics, rules and starter files | a new topic comes out |
+| [OpenCaselist](https://opencaselist.com/) | Free evidence files and real teams' cases | you need ideas in any format |
+| A newspaper and a magazine you disagree with | Seeing the other side at its best | every week |
+
+## How to watch a round so it helps
+
+1. Flow it for real, without pausing
+2. Stop after each summary and guess the winner. Write why.
+3. Watch the decision. Where did you and the judge disagree?
+4. Steal **one** phrase, and use it this week
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [LearnPF](https://learnpf.github.io/) | Advice on speeches, blockfiles, cards, crossfire, weighing and judges |
+| Searches on how strong teams collapse, extend and weigh | Checking that the advice matches what coaches teach |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about how debate works. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your coach or your league's rules, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.

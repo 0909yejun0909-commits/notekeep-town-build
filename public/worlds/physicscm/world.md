@@ -234,26 +234,6 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Escape speed:** $v = \sqrt{\frac{2GM}{R}}$
 - **Energy in a circular orbit:** $E = -\frac{GMm}{2r}$
 - **Stable equilibrium:** $\frac{dU}{dx} = 0$ and $\frac{d^{2}U}{dx^{2}} > 0$
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [**Laufer Physics**, Physics C: Mechanics](https://sites.google.com/view/lauferphysics/ap-physics-c-mech) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
-| [Flipping Physics, Physics C](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+mechanics) | Topic reviews with calculus. More on [its site](https://www.flippingphysics.com/ap-physics-C-review.html). | every unit |
-| [Dan Fullerton, APlusPhysics](https://aplusphysics.com) | A full set of C lessons with guide sheets | you want a second course |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of short problems | rotation or inertia won't work |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+rotational+motion) | Worked examples, mostly without calculus | the basics are shaky |
-| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Famous MIT lectures with real demonstrations | you want to love it |
-| [MIT OpenCourseWare](https://ocw.mit.edu) | Problem sets with solutions, harder than AP | you're aiming for a 5 with room to spare |
-| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+differential+equations) | The calculus behind it, in pictures | the math feels like magic |
-| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Free-response practice with AP teachers | April and May |
-| [OpenStax University Physics 1](https://openstax.org/details/books/university-physics-volume-1) | A free textbook with calculus | you need more problems |
-
-**Do real ones:** the [College Board's Mechanics page](https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics/exam) has many years of past questions. The physics hasn't changed, so old ones are still excellent.
-
-**Try before you watch.** Pause, name the law, set up the integral, and only then press play.
 === The Exam/Mixed Practice Test
 Ten questions, 20 minutes. Do each on paper, then open it.
 
@@ -318,16 +298,6 @@ Ten questions, 20 minutes. Do each on paper, then open it.
 > $dv = F\,dt$/($m_{0}$ − ct) $\to$ **$v = \frac{F}{c} \ln$[$m_{0}$/($m_{0}$ − ct)]**. (Units 1 and 2)
 
 **Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
-
-Many of the diagrams in the example notes (20 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.
 === Unit 1 Kinematics/Notes 1, Motion with Calculus
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. We use $g = 10$ m/s² to keep the numbers simple, and so may you on the exam.
 
@@ -3314,3 +3284,53 @@ A uniform disk $(M, R)$ is hung from a pin at a distance $\frac{R}{2}$ from its 
 > **(d)** It grows without limit **[1]**, because gravity's torque goes to zero while $I$ doesn't **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [**Laufer Physics**, Physics C: Mechanics](https://sites.google.com/view/lauferphysics/ap-physics-c-mech) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
+| [Flipping Physics, Physics C](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+C+mechanics) | Topic reviews with calculus. More on [its site](https://www.flippingphysics.com/ap-physics-C-review.html). | every unit |
+| [Dan Fullerton, APlusPhysics](https://aplusphysics.com) | A full set of C lessons with guide sheets | you want a second course |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+mechanics+calculus) | Hundreds of short problems | rotation or inertia won't work |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+rotational+motion) | Worked examples, mostly without calculus | the basics are shaky |
+| [Walter Lewin, 8.01](https://www.youtube.com/results?search_query=Walter+Lewin+8.01+lectures) | Famous MIT lectures with real demonstrations | you want to love it |
+| [MIT OpenCourseWare](https://ocw.mit.edu) | Problem sets with solutions, harder than AP | you're aiming for a 5 with room to spare |
+| [3Blue1Brown](https://www.youtube.com/results?search_query=3Blue1Brown+differential+equations) | The calculus behind it, in pictures | the math feels like magic |
+| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+C+Mechanics+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax University Physics 1](https://openstax.org/details/books/university-physics-volume-1) | A free textbook with calculus | you need more problems |
+
+**Do real ones:** the [College Board's Mechanics page](https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics/exam) has many years of past questions. The physics hasn't changed, so old ones are still excellent.
+
+**Try before you watch.** Pause, name the law, set up the integral, and only then press play.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-physics-c-mechanics/exam) | Times, number of questions, weights, and the kinds of free response |
+| [The official equation sheet](https://apcentral.collegeboard.org/media/pdf/ap-physics-c-mechanics-equations-sheet.pdf) | The Formula Sheet note |
+| [Laufer Physics](https://sites.google.com/view/lauferphysics/home) | The style of the worked examples, and many of the diagrams, by Jeff Laufer and used with permission |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
+
+Many of the diagrams in the example notes (20 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.

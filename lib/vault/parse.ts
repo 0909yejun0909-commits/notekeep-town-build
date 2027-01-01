@@ -40,6 +40,9 @@ function comparePaths(a: string, b: string) {
 // The hidden file a house made in town carries, so its folder is a house while still empty.
 export const HOUSE_MARKER = '.notekeep-house';
 
+// A house of sources comes after the ones it's for.
+export const REFERENCES = 'References';
+
 export function isNotePath(path: string): boolean {
   if (!NOTE_EXT.test(path) || SKIP_NOTE.test(path)) return false;
   return !path.split('/').some((seg) => seg.startsWith('.'));
@@ -295,7 +298,8 @@ export async function parseVault(
   const world: WorldModel = { name, regions: [] };
   for (const r of regions.values()) {
     const houses: House[] = [];
-    for (const h of r.houses.values()) {
+    const inOrder = [...r.houses.values()].sort((a, b) => Number(a.name === REFERENCES) - Number(b.name === REFERENCES));
+    for (const h of inOrder) {
       const entrance = h.rooms.get(h.id) ?? { id: h.id, name: MAIN, notes: [] };
       const others = [...h.rooms.values()].filter((rm) => rm.id !== h.id).sort((a, b) => comparePaths(a.id, b.id));
       const rooms: Room[] = [entrance, ...others];

@@ -259,26 +259,6 @@ Say the answer before you look. These work at your study desk too.
 - **Double the speed, kinetic energy is:** four times as much
 - **Speed of an orbiting satellite farther out:** slower
 - **Work done by the normal force on a sliding block:** zero
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [**Laufer Physics**, AP Physics 1](https://sites.google.com/view/lauferphysics/ap-physics-1) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+1) | Made for AP, funny and careful. More on [its site](https://www.flippingphysics.com). | every unit |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+mechanics) | Yes, he does physics too: long lists of worked problems | you need practice, not theory |
-| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading with quick questions | you'd rather read |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+1) | Small steps with exercises | you missed a lesson |
-| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+physics+mechanics) | Hundreds of short problems | one kind of problem won't work |
-| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+1) | Compact AP lessons | review week |
-| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+physics+misconceptions) | Why your intuition is wrong | you're curious |
-| [PhET](https://phet.colorado.edu) | Ramps, springs and collisions to play with | you can't picture it |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+1+review) | Free-response practice with AP teachers | April and May |
-| [OpenStax for AP](https://openstax.org/details/books/college-physics-ap-courses-2e) | A free textbook | you need more exercises |
-
-**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions). Those from 2025 on match today's four kinds.
-
-**Try before you watch.** Pause as soon as the problem is on the screen. Draw it, name the law, and only then press play.
 === The Exam/Mixed Practice Test
 Twelve questions, 24 minutes. Use $g = 10$ m/s². Open each **Check** when you've done them all.
 
@@ -389,18 +369,6 @@ Twelve questions, 24 minutes. Use $g = 10$ m/s². Open each **Check** when you'v
 
 > [!answer]- Check
 > **c) 750 kg/m³.** $\frac{3}{4}$ of water's 1000.
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Pound-coin-floating-in-mercury](https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg) | Alby | CC BY-SA 3.0 |
-| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
-| [ParabolicWaterTrajectory](https://commons.wikimedia.org/wiki/File:ParabolicWaterTrajectory.jpg) | GuidoB | CC BY-SA 3.0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
-
-Many of the diagrams in the example notes (23 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.
 === Unit 1 Motion/Notes 1, Describing Motion
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. We use $g = 10$ m/s² to keep the numbers simple.
 
@@ -3690,3 +3658,56 @@ A 0.60 kg wooden block with a volume of $1.0 \times 10^{-3}$ m³ is held fully u
 > **(e)** **Smaller** **[1]**, because the same volume of oil weighs less, so the buoyant force is only 8.0 N **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [**Laufer Physics**, AP Physics 1](https://sites.google.com/view/lauferphysics/ap-physics-1) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+1) | Made for AP, funny and careful. More on [its site](https://www.flippingphysics.com). | every unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+physics+mechanics) | Yes, he does physics too: long lists of worked problems | you need practice, not theory |
+| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading with quick questions | you'd rather read |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+1) | Small steps with exercises | you missed a lesson |
+| [Michel van Biezen](https://www.youtube.com/results?search_query=Michel+van+Biezen+physics+mechanics) | Hundreds of short problems | one kind of problem won't work |
+| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+1) | Compact AP lessons | review week |
+| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+physics+misconceptions) | Why your intuition is wrong | you're curious |
+| [PhET](https://phet.colorado.edu) | Ramps, springs and collisions to play with | you can't picture it |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+1+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax for AP](https://openstax.org/details/books/college-physics-ap-courses-2e) | A free textbook | you need more exercises |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-physics-1/exam/past-exam-questions). Those from 2025 on match today's four kinds.
+
+**Try before you watch.** Pause as soon as the problem is on the screen. Draw it, name the law, and only then press play.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-physics-1) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-physics-1/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-physics-1.pdf) | What real students lost points on. "What Loses Points" and the tips on writing answers lean on it. |
+| [The official equation sheet](https://apcentral.collegeboard.org/media/pdf/ap-physics-1-equations-sheet.pdf) | The Formula Sheet note |
+| [Laufer Physics](https://sites.google.com/view/lauferphysics/home) | The style of the worked examples, and many of the diagrams, by Jeff Laufer and used with permission |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Pound-coin-floating-in-mercury](https://commons.wikimedia.org/wiki/File:Pound-coin-floating-in-mercury.jpg) | Alby | CC BY-SA 3.0 |
+| [Cup of Russia 2010 - Yuko Kawaguti (2)](https://commons.wikimedia.org/wiki/File:Cup_of_Russia_2010_-_Yuko_Kawaguti_%282%29.jpg) | deerstop | CC0 |
+| [ParabolicWaterTrajectory](https://commons.wikimedia.org/wiki/File:ParabolicWaterTrajectory.jpg) | GuidoB | CC BY-SA 3.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
+
+Many of the diagrams in the example notes (23 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.

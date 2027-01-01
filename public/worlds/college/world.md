@@ -1306,20 +1306,7 @@ Colleges do take back offers if grades collapse. Finish well.
 
 This year can get heavy. Agree on **one evening a week** when nobody in your family may say the word "college". If you feel low for more than a couple of weeks, talk to someone: a parent, a counselor, a doctor. In the US you can call or text **988** at any time.
 
-## Watch and read
-
-| | Good for |
-|---|---|
-| [College Essay Guy](https://www.youtube.com/results?search_query=College+Essay+Guy) | Finding a topic, essay examples, free worksheets |
-| [Khan Academy, college admissions](https://www.youtube.com/results?search_query=Khan+Academy+college+admissions) | The whole process, simply |
-| [Common App channel](https://www.youtube.com/results?search_query=Common+App+how+to+fill+out+application) | Filling in the form |
-| [Federal Student Aid](https://www.youtube.com/results?search_query=Federal+Student+Aid+FAFSA+how+to) | FAFSA, from the people who run it |
-| [Khan Academy, Digital SAT](https://www.youtube.com/results?search_query=Khan+Academy+digital+SAT) | Practice |
-
-- [College Scorecard](https://collegescorecard.ed.gov/), [BigFuture](https://bigfuture.collegeboard.org/), [Common App](https://www.commonapp.org/)
-- Book: *Who Gets In and Why* (Selingo)
-
-Be careful with videos titled "How I got into Harvard". One person's story isn't a method.
+For videos, tools and real essays to read, see [[Best Places to Study]].
 === Unit 9 Money and Deciding/Your First Semester
 Nobody tells you this part. Read it the summer before you go.
 
@@ -1426,3 +1413,59 @@ Made up, but laid out the way real letters are.
 
 > [!answer]- Check
 > Cost over four years. Then the *department* you'd be in, not the whole college. Then the rainy Tuesday. If two are still equal, both are right, so choose, and don't look back.
+=== References/Best Places to Study
+Go to the official page for facts, and to real essays for ideas.
+
+## Real essays, free to read
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Johns Hopkins, Essays That Worked](https://apply.jhu.edu/essays-that-worked/) | Whole essays by admitted students, with comments from the admissions committee | you want to see finished ones. Start here. |
+| [Tufts, Essays That Worked](https://admissions.tufts.edu/blogs/inside-admissions/post/essays-that-worked/) | Essays picked each year, and why they worked | you want a different voice |
+| [Connecticut College, Essays That Worked](https://support.conncoll.edu/admission/apply/essays-that-worked) | More of them, from a smaller college | you have read the first two |
+| *50 Successful Harvard Application Essays*, by the staff of *The Harvard Crimson* | The fourteen essays that Units 4 to 6 are about | reading the lessons. Libraries have it. |
+
+## Official pages
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Common App](https://www.commonapp.org/) | The application itself, and this year's prompts | August |
+| [Federal Student Aid](https://studentaid.gov/) | The FAFSA, and what aid is | October of senior year |
+| [College Scorecard](https://collegescorecard.ed.gov/) | Real costs, graduation rates and later pay | building your list |
+| [BigFuture](https://bigfuture.collegeboard.org/) | Searching for colleges and scholarships | building your list |
+
+## Watch and practice
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [College Essay Guy](https://www.youtube.com/results?search_query=College+Essay+Guy) | Finding a topic, with free worksheets | the page is blank |
+| [Khan Academy, college admissions](https://www.youtube.com/results?search_query=Khan+Academy+college+admissions) | The whole process, simply | you are just starting |
+| [Khan Academy, Digital SAT](https://www.youtube.com/results?search_query=Khan+Academy+digital+SAT) | Free, official practice | you take the SAT |
+| [Common App](https://www.youtube.com/results?search_query=Common+App+how+to+fill+out+application) | Filling in the form | a box confuses you |
+| [Federal Student Aid](https://www.youtube.com/results?search_query=Federal+Student+Aid+FAFSA+how+to) | The FAFSA, step by step | you sit down to do it |
+| *Who Gets In and Why*, Jeffrey Selingo | How admissions offices really decide | your family has questions |
+
+> [!why] Why read real essays, if you can't copy them?
+> You'll see how *small* the good ones are. Read five, then close the page for two days before you write. That way you keep the courage and lose the sentences.
+
+Be careful with videos titled "How I got into Harvard". One person's story isn't a method.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| *50 Successful Harvard Application Essays* | Units 4 to 6. Those notes explain fourteen of its essays in our own words. The essays themselves are in the book. |
+| [Common App](https://www.commonapp.org/) news on the 2026-27 application | The prompts, word limits and activities list |
+| [ACT](https://www.act.org/) on the new test | What changed, and the number of questions and minutes |
+| Federal notices on the 2027-28 FAFSA | When it opens, and how aid is worked out |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about deadlines, tests and aid. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your counselor or a college's own website, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.

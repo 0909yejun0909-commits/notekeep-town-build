@@ -193,27 +193,6 @@ Know these tools and why you'd choose them:
 Units 3 and 8 are among the biggest parts of the exam. Give them extra.
 
 Real questions with scoring guides: [AP Central](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions).
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Jeremy Krug](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam | the week before a unit test |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one kind | moles, equilibrium or buffers won't go in |
-| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The friendliest start from zero | you're lost |
-| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute ideas, topic by topic | you need the *idea*, not the numbers |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Chemistry) | Steps and quick exercises | you missed a lesson |
-| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | A fast overview | the first look at a topic |
-| [Professor Dave Explains](https://www.youtube.com/results?search_query=Professor+Dave+Explains+general+chemistry) | Short, tidy explanations | bonding and orbitals |
-| [Chemguide](https://www.chemguide.co.uk) | The clearest *written* explanations of why | you'd rather read |
-| [PhET](https://phet.colorado.edu) | Playing with molecules, gases and pH | you can't picture it |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Free-response practice with AP teachers | April and May |
-| [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) | A free textbook with problems | you need more exercises |
-
-**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions). Read the guide's exact words for "explain" questions. They repeat from year to year.
-
-> [!why] Why grade yourself with the real guide?
-> You'll find that your answer was "right" but earned nothing, because it left out one step. That surprise, in March, is worth ten videos.
 === The Exam/Mixed Practice Test
 Twelve questions, 20 minutes. Use a periodic table. Open each **Check** when you've done them all.
 
@@ -351,16 +330,6 @@ Cover the right side and say it aloud. These also work as flashcards. If you can
 - **Cell voltage:** $E^\circ_{\text{cathode}} - E^\circ_{\text{anode}}$
 - **Where oxidation happens:** the anode
 - **What catalysts change:** the activation energy, not ΔH or K
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Coloured flames of methanol solutions of metal salts and compounds](https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg) | Hegelrast | CC BY-SA 4.0 |
-| [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
-| [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Atoms/Notes 1, Moles and Composition
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. Keep a periodic table beside you, as you will on the exam.
 
@@ -4219,3 +4188,54 @@ A cell is made of Ag⁺/Ag ($+0.80$ V) and Ni²⁺/Ni ($-0.25$ V). (a) Write the
 > **(f)** **Bigger**, since $E^\circ > 0$ **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Jeremy Krug](https://www.youtube.com/results?search_query=Jeremy+Krug+AP+Chemistry) | Unit reviews made for *this* exam | the week before a unit test |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+general+chemistry) | Many worked problems of one kind | moles, equilibrium or buffers won't go in |
+| [Tyler DeWitt](https://www.youtube.com/results?search_query=Tyler+DeWitt+chemistry) | The friendliest start from zero | you're lost |
+| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Chemistry) | Ten-minute ideas, topic by topic | you need the *idea*, not the numbers |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Chemistry) | Steps and quick exercises | you missed a lesson |
+| [Crash Course Chemistry](https://www.youtube.com/results?search_query=Crash+Course+Chemistry) | A fast overview | the first look at a topic |
+| [Professor Dave Explains](https://www.youtube.com/results?search_query=Professor+Dave+Explains+general+chemistry) | Short, tidy explanations | bonding and orbitals |
+| [Chemguide](https://www.chemguide.co.uk) | The clearest *written* explanations of why | you'd rather read |
+| [PhET](https://phet.colorado.edu) | Playing with molecules, gases and pH | you can't picture it |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Chemistry+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax Chemistry](https://openstax.org/details/books/chemistry-2e) | A free textbook with problems | you need more exercises |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-chemistry/exam/past-exam-questions). Read the guide's exact words for "explain" questions. They repeat from year to year.
+
+> [!why] Why grade yourself with the real guide?
+> You'll find that your answer was "right" but earned nothing, because it left out one step. That surprise, in March, is worth ten videos.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-chemistry) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-chemistry/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-chemistry.pdf) | What real students lost points on. "What Loses Points" and the tips on writing answers lean on it. |
+| [The official equation sheet](https://apcentral.collegeboard.org/media/pdf/ap-chemistry-equations-sheet.pdf) | The Formula Sheet note |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Coloured flames of methanol solutions of metal salts and compounds](https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg) | Hegelrast | CC BY-SA 4.0 |
+| [Faint pink color of Phenolphthalein](https://commons.wikimedia.org/wiki/File:Faint_pink_color_of_Phenolphthalein.jpg) | Kengksn | CC BY-SA 4.0 |
+| [Acid and Base Titration](https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg) | Kengksn | CC BY-SA 4.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

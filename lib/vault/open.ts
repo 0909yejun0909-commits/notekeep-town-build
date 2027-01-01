@@ -13,7 +13,7 @@ import { bus } from '@/game/bus';
 import { HEAD_BYTES, STARTER_GRANT, TOWN_GRANT, biomeUnlockId, unlockId } from '@/lib/wallet';
 import { loadTownBiome, setBiomeWorld } from '@/lib/biome';
 import { saveExteriorOverride } from '@/lib/exteriorStore';
-import { forgetTownEdits, markUndecorated } from '@/lib/townEdits';
+import { markUndecorated } from '@/lib/townEdits';
 import { WORLDS_VERSION, isHomeCode, lookOf, notesOf, picturesOf, presetByCode, unitsOf, worldFile, type Preset } from '@/lib/presets/worlds';
 import { themedRoom } from '@/lib/presets/rooms';
 import { startAchievements, stopAchievements } from '@/lib/achievementStore';
@@ -420,9 +420,8 @@ export async function openPreset(preset: Preset, restart = false): Promise<Vault
           saveExteriorOverride(fingerprint, id, l.variant, l.material, l.wall, l.roof);
           saveLayout(fingerprint, id, themedRoom(preset.rooms[n % preset.rooms.length]));
         });
-        // New houses in an older copy: the streets are laid out again around them.
-        if (update) forgetTownEdits(fingerprint);
-        markUndecorated(fingerprint);
+        // New houses in an older copy find room in the town as it is (OverworldScene placeNewHouses).
+        if (!update) markUndecorated(fingerprint);
       },
       unlocks: [
         biomeUnlockId(preset.biome), unlockId('roomSize', 'medium'), unlockId('roomSize', 'large'),

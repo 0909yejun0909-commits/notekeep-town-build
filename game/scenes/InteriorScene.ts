@@ -5,6 +5,7 @@ import { GridMovement, TILE, tileToWorld, worldToTile, type Walkable } from '@/g
 import { dressPlayer } from '@/game/playerSprite';
 import { spawnPet } from '@/game/pet';
 import { trackMovement } from '@/game/achievementHooks';
+import { REFERENCES } from '@/lib/vault/parse';
 import { getEquipped } from '@/lib/achievementStore';
 import type { SkinId } from '@/lib/rewards';
 import { lie, sit } from '@/game/furniturePoses';
@@ -379,7 +380,7 @@ export default class InteriorScene extends Phaser.Scene {
     });
 
     // The house's flashcards and quiz, without having to know that a desk opens them.
-    if (noteCount > 0) {
+    if (noteCount > 0 && house.name !== REFERENCES) {
       this.label(3, h * TILE - 2, '', 0, 1, {
         bare: true,
         action: { text: 'STUDY', color: '#9fe08a', onClick: () => this.openMenu('Study this house', this.studyOptions()), tour: 'study' },

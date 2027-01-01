@@ -96,31 +96,6 @@ A thesis, one paragraph with one good example, and four sentences of explaining.
 | 6 | A full practice exam | Sleep |
 
 [Past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Read a 6 and a 3 on the same prompt side by side. It's the fastest way to improve.
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Every essay step by step, with live scoring of real student work | all year. Start here. |
-| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication | one skill at a time |
-| [Purdue OWL](https://owl.purdue.edu) | Grammar, commas, quoting, clearly explained | you're not sure of a rule |
-| [American Rhetoric](https://www.americanrhetoric.com) | Hundreds of speeches, as text and sound | practicing analysis |
-| [Famous speeches on video](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hearing the pauses | a passage feels flat |
-| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun | you wonder what "analysis" even is |
-| [Crash Course: how to argue](https://www.youtube.com/results?search_query=Crash+Course+Philosophy+how+to+argue) | How arguments hold together | your essays are lists |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official practice for each essay | April and May |
-
-**The best source is free and boring:** [past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Cover the score, guess it, then read the grader's reason. After ten of these you'll hear a grader in your head while you write.
-
-**Read one opinion column a day.** Any paper. Ask three things: *who's this for, what does the writer want them to do, and where does it turn?* Three minutes, every day, beats any review book.
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Lincolnatgettysburg](https://commons.wikimedia.org/wiki/File:Lincolnatgettysburg.jpg) | Photographer attributions vary from unidentified (William Frassanito)  | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Reading Like a Writer/The Rhetorical Situation
 **How to use these notes.** Read the explanation, then answer each question on paper *before* you open the line under it. In this course your own sentence is always worth more than ours.
 
@@ -1230,3 +1205,47 @@ About 80 seconds a question. Never leave a blank, since there's no penalty. Do t
 
 > [!answer]- Check
 > **b) An independent tree specialist found rot through half the trunk.** The only one supporting *hazard*. (d) helps the writer.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [The Garden of English](https://www.youtube.com/results?search_query=Garden+of+English+AP+Lang) | Every essay step by step, with live scoring of real student work | all year. Start here. |
+| [Coach Hall Writes](https://www.youtube.com/results?search_query=Coach+Hall+Writes+AP+Lang) | Short, practical: thesis, commentary, sophistication | one skill at a time |
+| [Purdue OWL](https://owl.purdue.edu) | Grammar, commas, quoting, clearly explained | you're not sure of a rule |
+| [American Rhetoric](https://www.americanrhetoric.com) | Hundreds of speeches, as text and sound | practicing analysis |
+| [Famous speeches on video](https://www.youtube.com/results?search_query=famous+American+speeches+full) | Hearing the pauses | a passage feels flat |
+| [Nerdwriter](https://www.youtube.com/results?search_query=Nerdwriter+rhetoric) | Close analysis made fun | you wonder what "analysis" even is |
+| [Crash Course: how to argue](https://www.youtube.com/results?search_query=Crash+Course+Philosophy+how+to+argue) | How arguments hold together | your essays are lists |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+English+Language+review) | Official practice for each essay | April and May |
+
+**The best source is free and boring:** [past prompts with real scored essays](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam/past-exam-questions). Cover the score, guess it, then read the grader's reason. After ten of these you'll hear a grader in your head while you write.
+
+**Read one opinion column a day.** Any paper. Ask three things: *who's this for, what does the writer want them to do, and where does it turn?* Three minutes, every day, beats any review book.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-english-language-set-1.pdf) | What real students lost points on, used for the advice on writing each answer |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Lincolnatgettysburg](https://commons.wikimedia.org/wiki/File:Lincolnatgettysburg.jpg) | Photographer attributions vary from unidentified (William Frassanito)  | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

@@ -738,7 +738,7 @@ Plenty of Best Delegates are. Their method: excellent clauses, one short sharp s
 ## If it's going badly
 
 You missed a session, lost an argument, fell out of a bloc. The best recovery is always the same: speak in the very next caucus, on something specific. Persistence is the most common thing award winners have in common.
-=== Unit 7 Winning/After, and What to Watch
+=== Unit 7 Winning/Afterwards, and Practice at Home
 ## Afterwards
 
 - [ ] Write down what worked within a day
@@ -746,26 +746,14 @@ You missed a session, lost an argument, fell out of a bloc. The best recovery is
 - [ ] Message three delegates you liked. You'll see them again.
 - [ ] Teach one new member one thing
 
-## Watch
-
-- [Best Delegate's channel and guides](https://www.youtube.com/results?search_query=Best+Delegate+Model+UN+tips): how to open, caucus and lead
-- [Real General Assembly speeches](https://www.youtube.com/results?search_query=UN+General+Assembly+general+debate+speech): find *your* country's
-- [Security Council meetings](https://www.youtube.com/results?search_query=UN+Security+Council+meeting+full): listen to how politely they disagree
-- [Model UN crisis committee examples](https://www.youtube.com/results?search_query=Model+UN+crisis+committee+how+to)
-
-## Read
-
-- [Best Delegate](https://bestdelegate.com/): hundreds of articles, from beginner to advanced
-- [MUNprep guides](https://www.munprep.org/): awards, caucusing, questions
-- [UN Digital Library](https://digitallibrary.un.org/): real resolutions and votes
-- [UN News](https://news.un.org/): short daily updates
-
 ## Practice at home
 
 1. **One-minute speeches.** Pull a topic and a country from two bowls. Two minutes to think, one to speak.
 2. **Clause doctor.** Take a weak clause and add who, how, pay and check in 90 seconds.
 3. **Silent caucus.** Bargain by notes only. You'll learn to be clear.
 4. **Copy a real resolution** by hand once. The format will never confuse you again.
+
+For videos and guides, see [[Best Places to Study]].
 === Unit 7 Winning/Practice, Judge the Delegates
 You're the chair. Four delegates, one award. Decide first, and then read.
 
@@ -793,8 +781,49 @@ You're the chair. Four delegates, one award. Decide first, and then read.
 | Do three people know my idea's *name*? | no | one or two | yes |
 
 **8 or more:** you're in the race. **4 to 7:** choose the lowest row, and work on only that in the next session. **Under 4:** speak in the very next caucus. That fixes more than you'd think.
-=== Unit 7 Winning/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+=== References/Best Places to Study
+Know the process from a guide, and know your country from the UN itself.
+
+## Read
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Best Delegate](https://bestdelegate.com/) | Hundreds of articles, from beginner to advanced | you are new. Start here. |
+| [MUNprep](https://www.munprep.org/) | Awards, caucusing and questions | you have done a few conferences |
+| [UN Digital Library](https://digitallibrary.un.org/) | Real resolutions, and how each country voted | writing your position paper |
+| [UN News](https://news.un.org/) | Short daily updates | the week before |
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Best Delegate](https://www.youtube.com/results?search_query=Best+Delegate+Model+UN+tips) | How to open, caucus and lead | before your first conference |
+| [General Assembly speeches](https://www.youtube.com/results?search_query=UN+General+Assembly+general+debate+speech) | Your own country's voice | you have your country |
+| [Security Council meetings](https://www.youtube.com/results?search_query=UN+Security+Council+meeting+full) | How politely they disagree | you are in a small committee |
+| [Crisis committee examples](https://www.youtube.com/results?search_query=Model+UN+crisis+committee+how+to) | Notes, directives and surprises | your committee is a crisis |
+
+> [!why] Why read real resolutions?
+> Yours will look right without trying. Copy one by hand once, and the format never confuses you again.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [How to win awards, MUNprep](https://www.munprep.org/how-to-win-awards-in-model-un/) | What chairs look for, and how strong delegates work a room |
+| Searches on bloc strategy, mergers and operative clauses | Checking that the advice matches what trainers teach |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about Model UN. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your advisor or the conference's own rules, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
 
 | Picture | By | License |
 |---|---|---|

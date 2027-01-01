@@ -193,29 +193,6 @@ That one paragraph uses the document, sources it, *and* argues.
 | 6 | All | A full practice exam |
 
 [Past questions and sample essays](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions)
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
-| [Freemanpedia](https://www.freeman-pedia.com) | Maps and one-page charts that show a whole period at a glance | you're lost in the details |
-| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Fast and funny overviews | the first look at a topic |
-| [Khan Academy, World History](https://www.youtube.com/results?search_query=Khan+Academy+AP+World+History) | Slower lessons, with articles and questions on its site | you missed a class |
-| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | Wars and revolutions as comedy. Check the facts elsewhere. | you need a reason to care |
-| [World History Encyclopedia](https://www.worldhistory.org) | Short, reliable articles on one person or place | you need *one good example* |
-| [OER Project](https://www.oerproject.com) | A whole free course with videos and readings | you want a second textbook |
-| [OpenStax World History 2](https://openstax.org/details/books/world-history-volume-2) | A free textbook | reading for real |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Writing practice with AP teachers | April and May |
-
-**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
-
-> [!why] Why not only watch videos?
-> 60% of this exam is **writing**. For every two videos, write one SAQ. It takes twelve minutes, and it shows you at once what you can't yet explain.
-
-**Make the chart yourself.** Before you look at Freemanpedia's, fill in the SPICE-T chart from memory. Then compare.
-
-Check a video's date. Those from before 2026 may describe the old choice of essays.
 === The Exam/Mixed Practice Test
 Quick checks, without sources. Twelve questions, 12 minutes. On the real exam each set starts with a text, map or image.
 
@@ -326,19 +303,6 @@ Quick checks, without sources. Twelve questions, 12 minutes. On the real exam ea
 
 > [!answer]- Check
 > **c) high-yield crops and fertilizers.**
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Berlin Wall 1961-11-20](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) | National Archives | Public domain |
-| [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
-| [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
-| [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
-| [SeidenstrasseGMT](https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG) | Kelvin Case | CC BY-SA 3.0 |
-| [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Global Tapestry 1200-1450/Big Questions, 1200-1450
 Period 1 is Units 1 and 2. If you can answer these three with named evidence, you're ready. Try each on paper: *a claim, and two pieces of evidence*.
 
@@ -3309,3 +3273,58 @@ Each row is one long-essay topic. Pick a row and argue *how much really changed*
 > **(c)** Both tied continents together, with some places supplying raw materials. But now goods, money and news move in hours or seconds, and companies matter as much as states **[1]**
 
 **8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+AP+World) | Every topic in the official order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
+| [Freemanpedia](https://www.freeman-pedia.com) | Maps and one-page charts that show a whole period at a glance | you're lost in the details |
+| [Crash Course World History](https://www.youtube.com/results?search_query=Crash+Course+World+History) | Fast and funny overviews | the first look at a topic |
+| [Khan Academy, World History](https://www.youtube.com/results?search_query=Khan+Academy+AP+World+History) | Slower lessons, with articles and questions on its site | you missed a class |
+| [OverSimplified](https://www.youtube.com/results?search_query=OverSimplified+history) | Wars and revolutions as comedy. Check the facts elsewhere. | you need a reason to care |
+| [World History Encyclopedia](https://www.worldhistory.org) | Short, reliable articles on one person or place | you need *one good example* |
+| [OER Project](https://www.oerproject.com) | A whole free course with videos and readings | you want a second textbook |
+| [OpenStax World History 2](https://openstax.org/details/books/world-history-volume-2) | A free textbook | reading for real |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+World+History+review) | Writing practice with AP teachers | April and May |
+
+**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-world-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
+
+> [!why] Why not only watch videos?
+> 60% of this exam is **writing**. For every two videos, write one SAQ. It takes twelve minutes, and it shows you at once what you can't yet explain.
+
+**Make the chart yourself.** Before you look at Freemanpedia's, fill in the SPICE-T chart from memory. Then compare.
+
+Check a video's date. Those from before 2026 may describe the old choice of essays.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-world-history) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-world-history/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-world-history-set-1.pdf) | What real students lost points on, used for the advice on writing each answer |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Berlin Wall 1961-11-20](https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg) | National Archives | Public domain |
+| [Machu Picchu, 2023 (012)](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg) | Draceane | CC BY-SA 4.0 |
+| [Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg) | attributed to Abraham Cresques | Public domain |
+| [Powerloom weaving in 1835](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg) | Illustrator T. Allom, Engraver J. Tingle | Public domain |
+| [SeidenstrasseGMT](https://commons.wikimedia.org/wiki/File:SeidenstrasseGMT.JPG) | Kelvin Case | CC BY-SA 3.0 |
+| [Bataille de Verdun 1916](https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg) | Collection DocAnciens/docpix.fr | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

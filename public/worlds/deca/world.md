@@ -842,21 +842,46 @@ Ten minutes of prep each. Use the PIs, or pick your own from the official list.
 - **PI roulette:** pick a PI and a company at random. Do D.E.C.A. in 45 seconds.
 - **60-second chart**
 - **Question storm:** a friend asks ten hard questions in a row. Three-second rule: start answering within three seconds.
-=== Unit 6 Practice/What to Watch and Read
-## Watch
-
-- [DECA role-play examples](https://www.youtube.com/results?search_query=DECA+role+play+example+ICDC+finalist): pause after the case and plan your own first
-- [DECA Inc. official channel](https://www.youtube.com/results?search_query=DECA+Inc+official+channel): event overviews and winners
-- [Crash Course Business](https://www.youtube.com/results?search_query=Crash+Course+Business+soft+skills+entrepreneurship): soft skills and starting a company
-- [Crash Course Economics](https://www.youtube.com/results?search_query=Crash+Course+Economics): for the economics questions
-- [Company case studies](https://www.youtube.com/results?search_query=CNBC+Make+It+small+business) such as CNBC's: great for real examples
+=== References/Best Places to Study
+DECA's own pages come first. They're free, and the judges use them too.
 
 ## Read
 
-- [DECA Direct](https://www.decadirect.org/): tips written by ICDC finalists. Start with "How to Nail Your PIs" and "Your Guide to Becoming a Finalist".
-- [DECA's event pages](https://www.deca.org/compete): guidelines, sample cases, sample tests, PI lists. Free, and the best thing there is.
-- One business news story a day. Write the lesson in one sentence. That's your example bank.
+| Source | Best for | Use it when |
+|---|---|---|
+| [DECA's event pages](https://www.deca.org/compete) | Guidelines, sample cases, sample tests and performance indicators | always. Start here. |
+| [DECA Direct](https://www.decadirect.org/) | Tips written by ICDC finalists | you know the basics |
+| One business news story a day | Your bank of real examples | every day: write its lesson in one sentence |
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Role-play examples](https://www.youtube.com/results?search_query=DECA+role+play+example+ICDC+finalist) | Hearing a strong role play | pause after the case and plan your own first |
+| [DECA Inc.](https://www.youtube.com/results?search_query=DECA+Inc+official+channel) | Event overviews and winners | choosing an event |
+| [Crash Course Business](https://www.youtube.com/results?search_query=Crash+Course+Business+soft+skills+entrepreneurship) | Soft skills and starting a company | the first look at a topic |
+| [Crash Course Economics](https://www.youtube.com/results?search_query=Crash+Course+Economics) | The economics questions | supply and demand feels shaky |
+| [CNBC Make It](https://www.youtube.com/results?search_query=CNBC+Make+It+small+business) | Short stories of real companies | you need an example |
 
 ## Use the world around you
 
 Next time you're in a store, ask: who's the target? What's at eye level? What's the loss leader? Why does this line form here? Four visits of this teaches more marketing than a chapter.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [How to nail your PIs, DECA Direct](https://www.decadirect.org/articles/in-deca-tors-of-success-how-to-nail-your-pis) | The advice on performance indicators |
+| [Your guide to becoming a finalist, DECA Direct](https://www.decadirect.org/articles/your-guide-to-becoming-a-finalist-in-deca) | How finalists plan and practice |
+| [Tips from ICDC qualifiers, DECA Direct](https://www.decadirect.org/articles/competition-tips-from-icdc-qualifiers) | Role-play and competition-day advice |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about DECA. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your advisor or this year's guidelines, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.

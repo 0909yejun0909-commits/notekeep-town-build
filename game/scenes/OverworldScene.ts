@@ -146,13 +146,7 @@ export default class OverworldScene extends Phaser.Scene {
     for (const r of this.grid.houses) this.town.houses[r.houseId] ??= [r.gx, r.gy];
     this.town.houses[houseId] = at;
     this.town.size = [...this.plotSize];
-    const [dx, dy] = HOUSE_DOOR[variant] ?? HOUSE_DOOR[0];
-    const under = (x: number, y: number) => (x >= at[0] && x < at[0] + w && y >= at[1] && y < at[1] + h) || (x === at[0] + dx && y === at[1] + dy + 2);
-    this.town.props = this.town.props.filter((p) => {
-      if (!propCells(p).some((k) => under(...(k.split(',').map(Number) as [number, number])))) return true;
-      this.town.bag[p.item] = (this.town.bag[p.item] ?? 0) + 1;
-      return false;
-    });
+    this.clearLot(at, variant);
     this.saveTown();
     return at;
   }
@@ -289,7 +283,12 @@ export default class OverworldScene extends Phaser.Scene {
       skinAnim: (k) => skinAnim(this, biome, k),
     };
 
-    world.regions.forEach((region, i) => {
+    // Houses new to a town that's already laid out: placed once it's been drawn without them (placeNewHouses).
+    const settled = Object.keys(this.town.houses).length > 0;
+    const added = settled && this.fingerprint && !isGuest ? world.regions.flatMap((r) => r.houses).filter((h) => !this.town.houses[h.id]) : [];
+
+    world.regions.forEach((whole, i) => {
+      const region = added.length ? { ...whole, houses: whole.houses.filter((h) => !added.includes(h)) } : whole;
       const [w, h] = sizes[i];
       const originGx = inset + (i % cols) * cellW + Math.floor(REGION_PAD / 2);
       const originGy = inset + Math.floor(i / cols) * cellH + Math.floor(REGION_PAD / 2);
@@ -447,7 +446,7 @@ export default class OverworldScene extends Phaser.Scene {
     this.game.registry.remove('resumeBuilding');
     this.game.registry.remove('resumeTool');
     this.grid = grid;
-    if (this.placeNewHouses(grid)) return;
+    if (this.placeNewHouses(grid, added)) return;
 
     // Coming back out of a house puts the player on the road in front of that door.
     const returnTile = this.game.registry.get('returnTile') as { gx: number; gy: number } | undefined;
@@ -864,6 +863,7 @@ export default class OverworldScene extends Phaser.Scene {
   private onPinHouses = ({ houseId, gx, gy }: { houseId: string; gx: number; gy: number }) => {
     for (const r of this.grid?.houses ?? []) this.town.houses[r.houseId] ??= [r.gx, r.gy];
     this.town.houses[houseId] = [gx, gy];
+    this.keepSquare();
     this.endPlacing();
     this.saveTown();
   };
@@ -879,48 +879,59 @@ export default class OverworldScene extends Phaser.Scene {
     this.saveTown();
   };
 
-  // A town's houses stay where they first stood: the layout would otherwise move them as the
-  // vault grows. A house that's new since (made in the notebook view, or a folder added on
-  // disk) keeps the layout's spot if that's clear of every other house, else takes the open
-  // ground nearest the middle of town. True when the town is redrawn with it.
-  private placeNewHouses(grid: WorldGrid): boolean {
+  // A town's houses stay where they first stood: the layout would otherwise move them as the vault grows.
+  // Houses new since (made in the notebook view, a folder added on disk, or come with new notes in a ready-made
+  // world) are left out while the town is drawn as it was, then given the open ground nearest the middle of it.
+  // True when the town is redrawn with them.
+  private placeNewHouses(grid: WorldGrid, added: House[]): boolean {
     if (!this.fingerprint || this.game.registry.get('role') === 'guest') return false;
-    const todo = grid.houses.filter((h) => !this.town.houses[h.houseId]);
-    if (todo.length === 0) return false;
-    if (todo.length === grid.houses.length) {
+    if (added.length === 0) {
+      if (grid.houses.every((h) => this.town.houses[h.houseId])) return false;
       for (const r of grid.houses) this.town.houses[r.houseId] = [r.gx, r.gy];
       this.saveTown();
       return false;
     }
-    for (const r of grid.houses) if (!todo.includes(r)) this.town.houses[r.houseId] ??= [r.gx, r.gy];
-    const water = Object.keys(this.town.ground).filter((k) => this.town.ground[k] === 'water');
-    const fixed = new Set([...this.town.props.flatMap(propCells), ...water]);
-    const taken = grid.houses.filter((h) => !todo.includes(h)).map((h) => ({ gx: h.gx, gy: h.gy, w: h.w, h: h.h }));
-    const clear = (gx: number, gy: number, w: number, h: number) =>
-      taken.every((o) => gx + w + 1 <= o.gx || o.gx + o.w + 1 <= gx || gy + h + 1 <= o.gy || o.gy + o.h + 1 <= gy);
-    for (const house of todo) {
-      let spot: [number, number] | null = clear(house.gx, house.gy, house.w, house.h) ? [house.gx, house.gy] : null;
-      const variant = Number(Object.keys(HOUSE_FOOTPRINT).find((v) => HOUSE_FOOTPRINT[+v][0] === house.w && HOUSE_FOOTPRINT[+v][1] === house.h) ?? STARTER_HOUSE_VARIANT);
-      const cx = Math.floor(grid.w / 2 - house.w / 2);
-      const cy = Math.floor(grid.h / 2 - house.h / 2);
-      for (let r = 0; !spot && r < Math.max(grid.w, grid.h); r++) {
-        for (let dy = -r; dy <= r && !spot; dy++) {
-          for (let dx = -r; dx <= r && !spot; dx++) {
-            if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
-            const gx = cx + dx;
-            const gy = cy + dy;
-            if (clear(gx, gy, house.w, house.h) && houseFits(grid, variant, gx, gy, fixed)) spot = [gx, gy];
-          }
-        }
+    this.keepSquare();
+    this.town.size = [...this.plotSize];
+    const water = this.paintedWater();
+    for (const house of added) {
+      const [w, h] = HOUSE_FOOTPRINT[house.variant] ?? HOUSE_FOOTPRINT[0];
+      const spots: [number, number][] = [];
+      for (let gy = 0; gy < grid.h; gy++) for (let gx = 0; gx < grid.w; gx++) spots.push([gx, gy]);
+      const off = ([gx, gy]: [number, number]) => Math.hypot(gx + w / 2 - grid.w / 2, gy + h / 2 - grid.h / 2);
+      spots.sort((a, b) => off(a) - off(b));
+      // Clear of decorations if there's room; else on top of some, which go back in the bag.
+      const kept = new Set([...this.town.props.flatMap(propCells), ...water]);
+      const spot = spots.find(([gx, gy]) => houseFits(grid, house.variant, gx, gy, kept)) ?? spots.find(([gx, gy]) => houseFits(grid, house.variant, gx, gy, water));
+      if (!spot) {
+        // No room at all: the town grows a row of plots, and it's tried again.
+        this.town.size[1] += 1;
+        break;
       }
-      spot ??= [house.gx, house.gy];
-      this.town.houses[house.houseId] = spot;
-      taken.push({ gx: spot[0], gy: spot[1], w: house.w, h: house.h });
+      this.town.houses[house.id] = spot;
+      this.clearLot(spot, house.variant);
+      const [dx, dy] = HOUSE_DOOR[house.variant] ?? HOUSE_DOOR[0];
+      const [ex, ey] = [spot[0] + dx, spot[1] + dy + 1];
+      grid.houses.push({ houseId: house.id, gx: spot[0], gy: spot[1], w, h, entryGx: ex, entryGy: ey });
+      grid.keepClear.add(key(ex, ey));
+      grid.keepClear.add(key(ex, ey + 1));
     }
     this.saveTown();
     this.game.registry.set('resumeBuilding', this.building);
     this.scene.restart();
     return true;
+  }
+
+  // Decorations where a house is going, back in the player's bag.
+  private clearLot(at: [number, number], variant: number) {
+    const [w, h] = HOUSE_FOOTPRINT[variant] ?? HOUSE_FOOTPRINT[0];
+    const [dx, dy] = HOUSE_DOOR[variant] ?? HOUSE_DOOR[0];
+    const under = (x: number, y: number) => (x >= at[0] && x < at[0] + w && y >= at[1] && y < at[1] + h) || (x === at[0] + dx && y === at[1] + dy + 2);
+    this.town.props = this.town.props.filter((p) => {
+      if (!propCells(p).some((k) => under(...(k.split(',').map(Number) as [number, number])))) return true;
+      this.town.bag[p.item] = (this.town.bag[p.item] ?? 0) + 1;
+      return false;
+    });
   }
 
   // ------------------------------------------------------------ land for sale

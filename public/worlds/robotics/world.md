@@ -1232,30 +1232,6 @@ Averages lie, so also write down the **worst** match. Eight good ones and two de
 Make it easy to choose you. Visit likely captains before Saturday with **one page**: photo, what you do, your real numbers, and the job you want on their alliance. Then go and do exactly that in your last matches while they watch.
 
 ![[ftc-robot.jpg|FTC robots from the 2024-25 season. Robots that fit together make a better alliance than two that do the same thing.]]
-=== Unit 8 Competition/What to Watch and Read
-## YouTube
-
-- [FIRST Robotics Competition](https://www.youtube.com/results?search_query=FIRST+Robotics+Competition): the game reveal and official matches. Watch old finals with the sound off and count cycles.
-- [FUN Robotics Network](https://www.youtube.com/results?search_query=FUN+Robotics+Network+Behind+the+Bumpers): "Behind the Bumpers" interviews, where teams explain how their robots really work. The fastest way to steal a good idea.
-- [RAMP by the Greybots (Team 973)](https://www.youtube.com/results?search_query=973+RAMP+Greybots): short lessons on motors, arms, elevators and drivetrains
-- [0 to Autonomous](https://www.youtube.com/results?search_query=0+to+Autonomous+FRC): FRC programming from the first line
-- [FTC](https://www.youtube.com/results?search_query=FIRST+Tech+Challenge) and [VEX Robotics](https://www.youtube.com/results?search_query=VEX+Robotics) official channels
-
-## Free things to read
-
-- [NASA's Robot Design Guide](https://robotics.nasa.gov/downloads/nasarap-rdc-v101.pdf): 300 pages from Team 118. Much of this world's mechanism advice comes from it. Start with intakes and arms.
-- [WPILib documentation](https://docs.wpilib.org/): wiring, tuning and code. The tuning pages have simulators you can play with.
-- [Game Manual 0](https://gm0.org/): the best FTC guide there is
-- Teams' **technical binders**. Search "FRC technical binder" and a top team's number.
-
-## How to watch a match so it helps
-
-1. Pick one robot. Time every cycle.
-2. Where does it lose time: getting, driving, lining up or scoring?
-3. Pause at each pickup. How was the piece touched? How wide's the intake?
-4. Write down one thing to try
-
-Ten matches watched like this teach more than a hundred watched for fun.
 === Unit 8 Competition/Practice, Eight Minutes in the Pit
 Your match ended with a hit. **You're on the field again in 20 minutes, and need 6 of those to queue.** The arm droops. The bumper hangs from one bolt. The driver says, "It pulled to the left."
 
@@ -1291,8 +1267,56 @@ You score 35 a match on the high shelf, and you're slow on the floor. It's your 
 
 > [!why] Why not simply take the highest average?
 > Points don't add up when two robots want the same place. An alliance is three *jobs*, not three scores. Ask "what are we missing?" before "who's best?"
-=== Unit 8 Competition/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
+=== References/Best Places to Study
+Other teams will tell you almost everything. Learn from the ones who won.
+
+## Read
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [NASA's Robot Design Guide](https://robotics.nasa.gov/downloads/nasarap-rdc-v101.pdf) | 300 pages on mechanisms, from Team 118 | designing anything. Start with intakes and arms. |
+| [WPILib documentation](https://docs.wpilib.org/en/stable/) | Wiring, tuning and code. The tuning pages have simulators to play with. | you program or wire an FRC robot |
+| [Game Manual 0](https://game-manual-0.readthedocs.io/) | The best FTC guide there is | you are in FTC. Start here. |
+| [The Blue Alliance](https://www.thebluealliance.com/) | Every FRC match, with scores and video | scouting, or studying a game |
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [FIRST Robotics Competition](https://www.youtube.com/results?search_query=FIRST+Robotics+Competition) | Game reveals and official matches | with the sound off, counting cycles |
+| [FUN Robotics Network](https://www.youtube.com/results?search_query=FUN+Robotics+Network+Behind+the+Bumpers) | Teams explaining how their robots really work | looking for an idea |
+| [RAMP, by Team 973](https://www.youtube.com/results?search_query=973+RAMP+Greybots) | Short lessons on motors, arms, elevators and drivetrains | you are learning to design |
+| [0 to Autonomous](https://www.youtube.com/results?search_query=0+to+Autonomous+FRC) | FRC programming from the first line | you are learning to code |
+| [FTC](https://www.youtube.com/results?search_query=FIRST+Tech+Challenge) and [VEX](https://www.youtube.com/results?search_query=VEX+Robotics) | The official channels | that is your program |
+
+## How to watch a match so it helps
+
+1. Pick one robot. Time every cycle.
+2. Where does it lose time: getting, driving, lining up or scoring?
+3. Pause at each pickup. How was the piece touched? How wide's the intake?
+4. Write down one thing to try
+
+Ten matches watched like this teach more than a hundred watched for fun.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [NASA's Robot Design Guide](https://robotics.nasa.gov/downloads/nasarap-rdc-v101.pdf) | Much of the advice on intakes, arms, elevators and drivetrains |
+| [WPILib: tuning a flywheel, arm and elevator](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/introduction/index.html) | The steps for tuning PID and feedforward |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about mechanisms and code. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your mentor or this year's game manual, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
 
 | Picture | By | License |
 |---|---|---|

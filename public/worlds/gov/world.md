@@ -120,25 +120,6 @@ They tell you about a new case, and give you everything you need. You bring the 
 ## Turn the news into practice
 
 Once a week, take one headline and answer in three sentences: *Which branch acted? Which power did it use? Who can check it?*
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case, and how to write each answer | all year. Start here. |
-| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents | the week before the exam |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Experts on both sides of each case | writing "the other view" |
-| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Fast overviews | the first look at a topic |
-| [Bill of Rights Institute, the required cases](https://billofrightsinstitute.org/playlists/ap-government-required-supreme-court-cases/) | One short video for each case | learning the fourteen |
-| [Oyez](https://www.oyez.org) | Plain summaries, and the real voices of the justices | you mix up the facts |
-| [Interactive Constitution](https://constitutioncenter.org/the-constitution) | Two scholars who disagree explain each clause | the argument essay |
-| [Pew Research Center](https://www.pewresearch.org) | Real charts on what Americans think | practicing question 2 |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Free-response practice with AP teachers | April and May |
-| [OpenStax American Government](https://openstax.org/details/books/american-government-3e) | A free textbook | you'd rather read |
-
-**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam/past-exam-questions).
-
-**Five minutes a day with the news.** One headline: *which branch acted, with which power, and who can stop it?* Read about it in two papers that lean different ways, and note what each one leaves out.
 === The Exam/Mixed Practice Test
 Twelve questions, 18 minutes. Open each **Check** when you've done them all.
 
@@ -249,18 +230,6 @@ Twelve questions, 18 minutes. Open each **Check** when you've done them all.
 
 > [!answer]- Check
 > **c) focus on swing states.**
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [US Capitol east side](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner (1978–) | CC BY-SA 3.0 |
-| [Bloody Sunday-officers await demonstrators](https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg) | U.S. Department of Justice | Public domain |
-| [Scene at the Signing of the Constitution of the United States](https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg) | Howard Chandler Christy (1873–1952) | Public domain |
-| [Panorama of United States Supreme Court Building at Dusk](https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg) | Joe Ravi | CC BY-SA 3.0 |
-| [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Foundations/Notes 1, Why We Have a Government at All
 **How to use these notes.** Every rule in this course was somebody's answer to a problem. Find the problem first, and the rule is easy to remember. Read, then answer each question *before* you open the line under it.
 
@@ -2240,3 +2209,53 @@ A small comic or one-line story for each case sticks better than the table.
 - **Horse-race journalism:** covering who's ahead and not the issues
 - **Federal Reserve:** sets monetary policy through interest rates
 - **Divided government:** different parties control the presidency and at least one house of Congress
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History, AP Gov](https://www.youtube.com/results?search_query=Heimlers+History+AP+Gov) | Every topic, document and case, and how to write each answer | all year. Start here. |
+| [Carey LaManna](https://www.youtube.com/results?search_query=Carey+LaManna+AP+Gov) | Calm reviews of cases and documents | the week before the exam |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+US+Government) | Experts on both sides of each case | writing "the other view" |
+| [Crash Course Government](https://www.youtube.com/results?search_query=Crash+Course+Government+and+Politics) | Fast overviews | the first look at a topic |
+| [Bill of Rights Institute, the required cases](https://billofrightsinstitute.org/playlists/ap-government-required-supreme-court-cases/) | One short video for each case | learning the fourteen |
+| [Oyez](https://www.oyez.org) | Plain summaries, and the real voices of the justices | you mix up the facts |
+| [Interactive Constitution](https://constitutioncenter.org/the-constitution) | Two scholars who disagree explain each clause | the argument essay |
+| [Pew Research Center](https://www.pewresearch.org) | Real charts on what Americans think | practicing question 2 |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Government+and+Politics+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax American Government](https://openstax.org/details/books/american-government-3e) | A free textbook | you'd rather read |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam/past-exam-questions).
+
+**Five minutes a day with the news.** One headline: *which branch acted, with which power, and who can stop it?* Read about it in two papers that lean different ways, and note what each one leaves out.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-us-gopo-set-1.pdf) | What real students lost points on, used for the advice on writing each answer |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [US Capitol east side](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner (1978–) | CC BY-SA 3.0 |
+| [Bloody Sunday-officers await demonstrators](https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg) | U.S. Department of Justice | Public domain |
+| [Scene at the Signing of the Constitution of the United States](https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg) | Howard Chandler Christy (1873–1952) | Public domain |
+| [Panorama of United States Supreme Court Building at Dusk](https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg) | Joe Ravi | CC BY-SA 3.0 |
+| [Constitution We the People](https://commons.wikimedia.org/wiki/File:Constitution_We_the_People.jpg) | Constitution_Pg1of4_AC.jpg: Constitutional Convention derivative work: | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

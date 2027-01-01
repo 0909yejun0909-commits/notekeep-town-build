@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { bus } from '@/game/bus';
 import { MIN_CARDS } from '@/lib/quiz';
 import { useVault } from '@/lib/vault/open';
+import { REFERENCES } from '@/lib/vault/parse';
 import {
   BATTLE_LENGTHS, MIX, PAID_WINS, battleQuestions, beginBattle, inBattle, joinBattle, leaveBattle, pickChoice, startBattle, startSoloBattle, useBattle, winCoins, type Battle,
 } from '@/lib/multiplayer/battle';
@@ -99,7 +100,7 @@ function Invitation({ battle }: { battle: Battle }) {
 function Setup({ rival, onClose }: { rival?: string; onClose: () => void }) {
   const { vault } = useVault();
   const session = useSession();
-  const houses = vault?.world.regions.flatMap((r) => r.houses).filter((h) => h.rooms.some((r) => r.notes.length > 0)) ?? [];
+  const houses = vault?.world.regions.flatMap((r) => r.houses).filter((h) => h.name !== REFERENCES && h.rooms.some((r) => r.notes.length > 0)) ?? [];
   const [houseId, setHouseId] = useState(() => houseHere(houses.map((h) => h.id)) ?? MIX);
   const [count, setCount] = useState(BATTLE_LENGTHS[1]);
   const [level, setLevel] = useState(rivalLevel);

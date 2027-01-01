@@ -245,26 +245,6 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Photoelectric effect:** $K_{\text{max}} = hf - \varphi$
 - **Wavelength of a particle:** $\lambda= \frac{h}{p}$
 - **Mass and energy:** $E = mc^{2}$
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [**Laufer Physics**, AP Physics 2](https://sites.google.com/view/lauferphysics/ap-physics-2) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
-| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Careful lessons made for AP | every unit |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+circuits+magnetism+optics) | Long lists of worked circuits, lenses and fields | you need practice |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Small steps with exercises | you missed a lesson |
-| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading on circuits, light and waves | you'd rather read |
-| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+2) | Compact AP lessons | review week |
-| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A fast overview | the first look |
-| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Experiments that surprise you | you're curious |
-| [PhET](https://phet.colorado.edu) | The circuit kit, lenses, gases and photons | you can't picture it |
-| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one formula |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Free-response practice with AP teachers | April and May |
-
-**Do real ones:** the [College Board's Physics 2 page](https://apcentral.collegeboard.org/courses/ap-physics-2/exam) has past questions with scoring guides.
-
-**Try before you watch.** Pause as soon as the problem is on the screen. Say what stays the same, and only then press play.
 === The Exam/Mixed Practice Test
 Ten questions, 20 minutes. Do each on paper, then open it.
 
@@ -329,10 +309,6 @@ Ten questions, 20 minutes. Do each on paper, then open it.
 > **They don't.** It only loses energy. (Unit 7)
 
 **Score:** 9 or 10, start on real free-response questions. 6 to 8, go back to the units beside your misses. Under 6, redo each unit's quiz first.
-=== The Exam/Picture Credits
-Many of the diagrams in the example notes (30 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.
-
-The other diagrams were drawn for this world.
 === Unit 1 Thermodynamics/Notes 1, Gases and Temperature
 **How to use these notes.** Fill in each gap on paper *before* you open the line under it. The first example of each kind is worked. The rest are yours. On the College Board's list, this course is Units 9 to 15. Here it starts at 1.
 
@@ -3217,3 +3193,47 @@ Light of different frequencies shines on a metal, and the stopping voltage is me
 > **(e)** In a wave, energy builds up over time **[1]**, so any frequency should work if it's bright enough or you wait. It doesn't, so light must arrive in packets **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [**Laufer Physics**, AP Physics 2](https://sites.google.com/view/lauferphysics/ap-physics-2) | Full notes with worked examples, the same notes with blanks to fill in, practice problems and tests with answers | every unit. Start here. |
+| [Flipping Physics](https://www.youtube.com/results?search_query=Flipping+Physics+AP+Physics+2) | Careful lessons made for AP | every unit |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+circuits+magnetism+optics) | Long lists of worked circuits, lenses and fields | you need practice |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Physics+2) | Small steps with exercises | you missed a lesson |
+| [The Physics Classroom](https://www.physicsclassroom.com) | Clear reading on circuits, light and waves | you'd rather read |
+| [Dan Fullerton, APlusPhysics](https://www.youtube.com/results?search_query=Dan+Fullerton+AP+Physics+2) | Compact AP lessons | review week |
+| [Crash Course Physics](https://www.youtube.com/results?search_query=Crash+Course+Physics+thermodynamics+optics) | A fast overview | the first look |
+| [Veritasium](https://www.youtube.com/results?search_query=Veritasium+electricity+light+experiments) | Experiments that surprise you | you're curious |
+| [PhET](https://phet.colorado.edu) | The circuit kit, lenses, gases and photons | you can't picture it |
+| [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu) | A map of formulas and ideas | you forgot one formula |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Physics+2+review) | Free-response practice with AP teachers | April and May |
+
+**Do real ones:** the [College Board's Physics 2 page](https://apcentral.collegeboard.org/courses/ap-physics-2/exam) has past questions with scoring guides.
+
+**Try before you watch.** Pause as soon as the problem is on the screen. Say what stays the same, and only then press play.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-physics-2) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-physics-2/exam) | Times, number of questions, weights, and the kinds of free response |
+| [The official equation sheet](https://apcentral.collegeboard.org/media/pdf/ap-physics-2-equations-sheet.pdf) | The Formula Sheet note |
+| [Laufer Physics](https://sites.google.com/view/lauferphysics/home) | The style of the worked examples, and many of the diagrams, by Jeff Laufer and used with permission |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+Many of the diagrams in the example notes (30 of them) are by **Jeff Laufer**, from the course notes on [Laufer Physics](https://sites.google.com/view/lauferphysics/home), and are used with permission. A few were cropped or corrected for this world. The words, the problems and any mistakes in them are ours. For the full notes, blank versions to fill in and practice tests, go to that site.
+
+The other diagrams were drawn for this world.

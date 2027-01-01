@@ -154,27 +154,6 @@ The three types, and their words:
 | 6 | All | A full practice exam |
 
 [Past questions with real student answers](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Reading a top-scoring essay is worth ten videos.
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic in order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
-| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter | the night before a unit test |
-| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | More detail, with humor | you want the whole story |
-| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | A fast overview | the first look at a period |
-| [Gilder Lehrman APUSH guide](https://ap.gilderlehrman.org) | Short videos, essays and real documents for each period | practicing documents |
-| [Bill of Rights Institute](https://billofrightsinstitute.org/apush-resources-for-teachers-and-students/) | Review videos and practice documents | DBQ practice |
-| [The American Yawp](https://www.americanyawp.com) | A free textbook by historians | reading for real |
-| [OpenStax US History](https://openstax.org/details/books/us-history) | Another free one, a bit simpler | you missed a chapter |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Writing practice with AP teachers | April and May |
-
-**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
-
-> [!why] Why not only watch videos?
-> 60% of this exam is **writing**. A video gives you the facts, but it can't write for you. For every two videos, write one SAQ. It takes twelve minutes.
-
-Check a video's date. Those from before 2026 may describe the old choice of essays.
 === The Exam/Mixed Practice Test
 Real exam questions come with a source. These are quicker, for checking what you know. Twelve questions, 12 minutes.
 
@@ -285,21 +264,6 @@ Real exam questions come with a source. These are quicker, for checking what you
 
 > [!answer]- Check
 > **a) stagflation and distrust of government.**
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [The able doctor, or America swallowing the bitter draught (NYPL Hades-](https://commons.wikimedia.org/wiki/File:The_able_doctor%2C_or_America_swallowing_the_bitter_draught_%28NYPL_Hades-248165-425086%29_%28cropped%29.jpg) | Scan by NYPL | Public domain |
-| [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
-| [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
-| [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
-| [Civil rights march on Washington, D.C. from Lincoln (cropped)](https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg) | This photograph was made by Rowland Scherman at the March on Washingto | Public domain |
-| [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
-| [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
-| [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Contact 1491-1607/Notes 1, Before Columbus
 **How to use these notes.** History isn't a list of dates. It's people making choices for reasons, and those choices causing the next thing. So after each part, try to say: *this happened because..., and it led to...* Then answer the question before you open the line under it.
 
@@ -3140,3 +3104,58 @@ The long essay covers about half of American history. So know a few stories from
 > **(c)** Arguments over health care are like those over the New Deal: is helping people the government's job, or does it take too much power? **[1]**
 
 **8 or more right:** you're ready for the next unit. **5 to 7:** redo the ones you missed in two days, without looking. **Under 5:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Heimler's History](https://www.youtube.com/results?search_query=Heimlers+History+APUSH) | Every topic in order, and the best how-to videos for SAQ, DBQ and LEQ | all year. Start here. |
+| [Adam Norris](https://www.youtube.com/results?search_query=Adam+Norris+APUSH+review) | Straight review, chapter by chapter | the night before a unit test |
+| [Jocz Productions](https://www.youtube.com/results?search_query=Jocz+Productions+APUSH) | More detail, with humor | you want the whole story |
+| [Crash Course US History](https://www.youtube.com/results?search_query=Crash+Course+US+History) | A fast overview | the first look at a period |
+| [Gilder Lehrman APUSH guide](https://ap.gilderlehrman.org) | Short videos, essays and real documents for each period | practicing documents |
+| [Bill of Rights Institute](https://billofrightsinstitute.org/apush-resources-for-teachers-and-students/) | Review videos and practice documents | DBQ practice |
+| [The American Yawp](https://www.americanyawp.com) | A free textbook by historians | reading for real |
+| [OpenStax US History](https://openstax.org/details/books/us-history) | Another free one, a bit simpler | you missed a chapter |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+US+History+review) | Writing practice with AP teachers | April and May |
+
+**Do real ones:** [past questions with student essays and scores](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions). Read one high and one low essay on the same prompt, and find the *three sentences* that made the difference.
+
+> [!why] Why not only watch videos?
+> 60% of this exam is **writing**. A video gives you the facts, but it can't write for you. For every two videos, write one SAQ. It takes twelve minutes.
+
+Check a video's date. Those from before 2026 may describe the old choice of essays.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-united-states-history) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-united-states-history/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-us-history-set-1.pdf) | What real students lost points on, used for the advice on writing each answer |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [The able doctor, or America swallowing the bitter draught (NYPL Hades-](https://commons.wikimedia.org/wiki/File:The_able_doctor%2C_or_America_swallowing_the_bitter_draught_%28NYPL_Hades-248165-425086%29_%28cropped%29.jpg) | Scan by NYPL | Public domain |
+| [Declaration of Independence (1819), by John Trumbull](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg) | John Trumbull (1756–1843) | Public domain |
+| [Dust storm approaching Stratford, Texas](https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford%2C_Texas.jpg) | George Everett Marsh Jr. (1877–1953) | Public domain |
+| [FreedmenVotingInNewOrleans1867](https://commons.wikimedia.org/wiki/File:FreedmenVotingInNewOrleans1867.jpeg) | Unknown | Public domain |
+| [Civil rights march on Washington, D.C. from Lincoln (cropped)](https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg) | This photograph was made by Rowland Scherman at the March on Washingto | Public domain |
+| [Lange-MigrantMother02](https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg) | Dorothea Lange (1895–1965) | Public domain |
+| [Boston Tea Party Currier colored](https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg) | Nathaniel Currier | Public domain |
+| [Trails of Tears en](https://commons.wikimedia.org/wiki/File:Trails_of_Tears_en.png) | Nikater | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

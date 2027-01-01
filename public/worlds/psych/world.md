@@ -141,23 +141,6 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Systematic desensitization:** facing a fear step by step while relaxed
 - **Random assignment:** chance puts people into groups, so you can speak of cause
 - **Operational definition:** exactly how something is measured
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the *new* course, and AAQ and EBQ tips | all year. Start here. |
-| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Fast and funny overviews | the first look at a topic |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain, senses and memory, slowly | biology isn't your thing |
-| [Mr. Duez's AP Psych site](https://appsych.mrduez.com) | Handouts, videos and review sheets by a teacher | April |
-| [Simply Psychology](https://www.simplypsychology.org) | Clear articles on the famous studies | you need to know *what they really did* |
-| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained | you're curious |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | The official walk-through of both questions | April and May |
-| [OpenStax Psychology](https://openstax.org/details/books/psychology-2e) | A free textbook | you'd rather read |
-
-**Careful with old material.** The course changed in 2024-25: the units and both written questions are new. Older videos are fine for *ideas*, but not for the exam.
-
-**The best practice is your own life.** For each new term, write one thing that happened to *you* this week. You'll never forget *negative reinforcement* once it's your seat belt.
 === The Exam/Mixed Practice Test
 Fourteen questions, 16 minutes. Open each **Check** when you've done them all.
 
@@ -286,16 +269,6 @@ Fourteen questions, 16 minutes. Open each **Check** when you've done them all.
 
 > [!answer]- Check
 > **b) make the groups similar at the start.** (a) is random *sampling*.
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Human brain](https://commons.wikimedia.org/wiki/File:Human_brain.jpg) | Erald Mecani | CC BY-SA 3.0 |
-| [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
-| [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Biological Bases/Notes 1, How a Neuron Works
 **How to use these notes.** Read each explanation until you could say it to a friend. Then answer the question *before* you open the line under it.
 
@@ -2832,3 +2805,49 @@ A researcher wants to know if sleep improves math scores. She asks 60 students h
 > **(f)** They may not represent students in general, so the results can't be generalized **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Mr. Sinn](https://www.youtube.com/results?search_query=Mr+Sinn+AP+Psychology) | Unit reviews for the *new* course, and AAQ and EBQ tips | all year. Start here. |
+| [Crash Course Psychology](https://www.youtube.com/results?search_query=Crash+Course+Psychology) | Fast and funny overviews | the first look at a topic |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+psychology+behavior) | Brain, senses and memory, slowly | biology isn't your thing |
+| [Mr. Duez's AP Psych site](https://appsych.mrduez.com) | Handouts, videos and review sheets by a teacher | April |
+| [Simply Psychology](https://www.simplypsychology.org) | Clear articles on the famous studies | you need to know *what they really did* |
+| [SciShow Psych](https://www.youtube.com/results?search_query=SciShow+Psych) | Real studies explained | you're curious |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Psychology+review) | The official walk-through of both questions | April and May |
+| [OpenStax Psychology](https://openstax.org/details/books/psychology-2e) | A free textbook | you'd rather read |
+
+**Careful with old material.** The course changed in 2024-25: the units and both written questions are new. Older videos are fine for *ideas*, but not for the exam.
+
+**The best practice is your own life.** For each new term, write one thing that happened to *you* this week. You'll never forget *negative reinforcement* once it's your seat belt.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-psychology) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-psychology/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-psychology-set-1.pdf) | What real students lost points on, used for the advice on writing each answer |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Human brain](https://commons.wikimedia.org/wiki/File:Human_brain.jpg) | Erald Mecani | CC BY-SA 3.0 |
+| [Gyrus Dentatus 40x](https://commons.wikimedia.org/wiki/File:Gyrus_Dentatus_40x.jpg) | MethoxyRoxy | CC BY-SA 2.5 |
+| [Skinner box photo 02](https://commons.wikimedia.org/wiki/File:Skinner_box_photo_02.jpg) | Bd008 | CC BY-SA 3.0 |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

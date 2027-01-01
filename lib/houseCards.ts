@@ -1,6 +1,7 @@
 import type { House, VaultHandle, WorldModel } from './types';
 import { extractCards, type Card } from './flashcards';
 import { shuffle } from './quiz';
+import { REFERENCES } from './vault/parse';
 import { getSession } from './multiplayer/session';
 
 export function findHouse(world: WorldModel, houseId: string): House | undefined {
@@ -39,7 +40,7 @@ const EXAM = /\/The Exam(\/|$)/;
 const ABOUT_THE_TEST = /^(how |what loses|mistakes|experiments and graphs|the lab question)/i;
 export async function loadCards(vault: VaultHandle, houseId: string): Promise<Card[]> {
   const houses = vault.world.regions.flatMap((r) => r.houses);
-  const mixed = shuffle(houses).sort((a, b) => Number(EXAM.test(b.id)) - Number(EXAM.test(a.id))).slice(0, getSession().role === 'guest' ? VISITOR_HOUSES : undefined);
+  const mixed = shuffle(houses.filter((h) => h.name !== REFERENCES)).sort((a, b) => Number(EXAM.test(b.id)) - Number(EXAM.test(a.id))).slice(0, getSession().role === 'guest' ? VISITOR_HOUSES : undefined);
   const from = houseId === MIX ? mixed.map((h) => h.id) : [houseId];
   const cards: Card[] = [];
   // One house at a time: a visitor's notes come from the host, who can only send so many at once.

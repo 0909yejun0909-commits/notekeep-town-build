@@ -236,25 +236,6 @@ Cover the right side and say it aloud. These also work as flashcards.
 - **Homologous structures:** the same plan from a shared ancestor, with different jobs
 - **Carrying capacity:** the most individuals a place can support
 - **Keystone species:** one with an effect far bigger than its numbers
-=== The Exam/Where Else to Study
-Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
-
-| Source | Best for | Use it when |
-|---|---|---|
-| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons that make it stick | the first look at any topic |
-| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by an AP teacher | you need AP depth |
-| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | A fast overview | reviewing a unit in ten minutes |
-| [AP Bio Penguins](https://apbiopenguins.weebly.com) | Review sheets and practice made for this exam | April |
-| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Small steps with exercises | you missed a lesson |
-| [Ninja Nerd](https://www.youtube.com/results?search_query=Ninja+Nerd+cellular+respiration) | Huge, detailed whiteboards | you want *more* than the exam needs |
-| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+genetics+punnett+squares) | Punnett squares, chi-square, Hardy-Weinberg | the math parts |
-| [HHMI BioInteractive](https://www.biointeractive.org) | Real experiments and data, as short films | practicing data questions |
-| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Free-response practice with AP teachers | April and May |
-| [OpenStax Biology for AP](https://openstax.org/details/books/biology-ap-courses) | A free textbook | you'd rather read |
-
-**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions). Do the *data* questions first: that skill is in every one of the six.
-
-**Draw it.** Take a blank page and draw respiration from memory, then photosynthesis, then translation. What you can't draw is what you don't know yet.
 === The Exam/Mixed Practice Test
 Twelve questions, 18 minutes. Open each **Check** when you've done them all.
 
@@ -365,17 +346,6 @@ Twelve questions, 18 minutes. Open each **Check** when you've done them all.
 
 > [!answer]- Check
 > **d) the bars overlap, so the difference may not be significant.** 12 to 16 and 9 to 13 overlap.
-=== The Exam/Picture Credits
-The photographs in this world come from Wikimedia Commons, shared by the people below under free licences. Thank you to all of them. The diagrams were drawn for this world.
-
-| Picture | By | License |
-|---|---|---|
-| [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
-| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann at en.wikipedia | Public domain |
-| [Lichte en zwarte versie berkenspanner crop](https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner_crop.jpg) | Martinowsky; Chiswick Chap | CC BY-SA 4.0 |
-| [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
-
-Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.
 === Unit 1 Chemistry of Life/Notes 1, Water
 **How to use these notes.** Read each explanation until you could say it to a friend. Then answer the question on paper *before* you open the line under it.
 
@@ -3891,3 +3861,53 @@ Deer were brought to an island in 1950. Numbers: 1950, 25. 1960, 200. 1970, 1,60
 > **(e)** Plants would increase, because wolves would lower the number of deer (or keep them moving) **[1]**
 
 **8 or more right:** you're ready for the next unit. **6 to 7:** redo the ones you missed in two days, without looking. **Under 6:** go back to the notes the misses came from, and take this again next week.
+=== References/Best Places to Study
+Pick **one to explain** and **one to practice**. Use the rest when you're stuck.
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Amoeba Sisters](https://www.youtube.com/results?search_query=Amoeba+Sisters+biology) | Friendly cartoons that make it stick | the first look at any topic |
+| [Bozeman Science](https://www.youtube.com/results?search_query=Bozeman+Science+AP+Biology) | Every topic and lab, by an AP teacher | you need AP depth |
+| [Crash Course Biology](https://www.youtube.com/results?search_query=Crash+Course+Biology) | A fast overview | reviewing a unit in ten minutes |
+| [AP Bio Penguins](https://apbiopenguins.weebly.com) | Review sheets and practice made for this exam | April |
+| [Khan Academy](https://www.youtube.com/results?search_query=Khan+Academy+AP+Biology) | Small steps with exercises | you missed a lesson |
+| [Ninja Nerd](https://www.youtube.com/results?search_query=Ninja+Nerd+cellular+respiration) | Huge, detailed whiteboards | you want *more* than the exam needs |
+| [The Organic Chemistry Tutor](https://www.youtube.com/results?search_query=Organic+Chemistry+Tutor+genetics+punnett+squares) | Punnett squares, chi-square, Hardy-Weinberg | the math parts |
+| [HHMI BioInteractive](https://www.biointeractive.org) | Real experiments and data, as short films | practicing data questions |
+| [AP Daily](https://www.youtube.com/results?search_query=AP+Daily+Biology+review) | Free-response practice with AP teachers | April and May |
+| [OpenStax Biology for AP](https://openstax.org/details/books/biology-ap-courses) | A free textbook | you'd rather read |
+
+**Do real ones:** [past questions with scoring guides](https://apcentral.collegeboard.org/courses/ap-biology/exam/past-exam-questions). Do the *data* questions first: that skill is in every one of the six.
+
+**Draw it.** Take a blank page and draw respiration from memory, then photosynthesis, then translation. What you can't draw is what you don't know yet.
+=== References/Sources Behind These Notes
+Here is where the notes in this world come from, so you can judge how far to trust them.
+
+| Source | What it was used for |
+|---|---|
+| [College Board: the course](https://apcentral.collegeboard.org/courses/ap-biology) | The list of units and topics, in their order |
+| [College Board: the exam](https://apcentral.collegeboard.org/courses/ap-biology/exam) | Times, number of questions, weights, and the kinds of free response |
+| [Chief Reader Report, 2025](https://apcentral.collegeboard.org/media/pdf/ap25-cr-report-biology.pdf) | What real students lost points on. "What Loses Points" and the tips on writing answers lean on it. |
+| [The official equation sheet](https://apcentral.collegeboard.org/media/pdf/ap-biology-equations-and-formulas-sheet.pdf) | The Formula Sheet note |
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. The sources above set the facts about the exam. The explanations, the examples and the practice problems came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your teacher or textbook, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+=== References/Picture Credits
+The photographs in this world come from Wikimedia Commons, shared by the people below under free licenses. Thank you to all of them. The diagrams were drawn for this world.
+
+| Picture | By | License |
+|---|---|---|
+| [Bryum capillare leaf cells showing chloroplasts](https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells_showing_chloroplasts.jpg) | Des_Callaghan | CC BY-SA 4.0 |
+| [MitochondrionCAM](https://commons.wikimedia.org/wiki/File:MitochondrionCAM.jpg) | Original uploader was Carmmann at en.wikipedia | Public domain |
+| [Lichte en zwarte versie berkenspanner crop](https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner_crop.jpg) | Martinowsky; Chiswick Chap | CC BY-SA 4.0 |
+| [Mitosis-fluorescent](https://commons.wikimedia.org/wiki/File:Mitosis-fluorescent.jpg) | US government | Public domain |
+
+Photographs were made smaller to fit the page. If you copy one into your own work, name its author and its license the same way.

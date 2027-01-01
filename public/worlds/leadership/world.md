@@ -691,3 +691,40 @@ Read one. Decide what you'd say, **aloud**, before you look below.
 ## Ask yourself on Friday
 
 *What did I do that only I could do? What did I do that somebody else would've liked to do?* Hand over the second list, a bit more every week.
+=== References/Best Places to Study
+You learn this by doing it. Use these to think about what you've just tried.
+
+## Watch
+
+| Source | Best for | Use it when |
+|---|---|---|
+| [Derek Sivers, How to Start a Movement](https://www.youtube.com/results?search_query=Derek+Sivers+how+to+start+a+movement) | Why the *first follower* matters | you have three minutes. Start here. |
+| [Simon Sinek, How Great Leaders Inspire Action](https://www.youtube.com/results?search_query=Simon+Sinek+How+great+leaders+inspire+action) | Starting with why | nobody seems to care about your plan |
+| [Brené Brown, The Power of Vulnerability](https://www.youtube.com/results?search_query=Brene+Brown+power+of+vulnerability) | Trust | being in charge feels like pretending |
+| [Julian Treasure, How to Speak So That People Want to Listen](https://www.youtube.com/results?search_query=Julian+Treasure+how+to+speak+so+that+people+want+to+listen) | Your voice | before a speech |
+
+## Read
+
+| Source | Best for | Use it when |
+|---|---|---|
+| *How to Win Friends and Influence People*, Dale Carnegie | Getting along with people. Old, and still good. | you have one weekend |
+| *The Making of a Manager*, Julie Zhuo | Running meetings and giving feedback | you lead a team for the first time |
+| *Dare to Lead*, Brené Brown | Hard conversations | you are avoiding one |
+| *Quiet*, Susan Cain | Leading without being loud | you think you're too shy for this |
+
+Most libraries have all four books. Pick **one**, and try one idea from it *this week*.
+=== References/Sources Behind These Notes
+These notes have no list of web pages behind them, and you should know that.
+
+## Who wrote the rest
+
+An AI assistant wrote these notes for the game. They're about working with people, where there's no official syllabus to follow. The advice, the examples and the practice came from the AI's own general knowledge, in its own words. None of it is copied from a textbook.
+
+> [!key] So check it
+> An AI can sound sure and still be wrong. If a note disagrees with your club advisor, or with what works for your own team, **trust them**, and fix the note: press Edit, and the change is yours to keep.
+
+## Using these in your own work
+
+Cite the *original* source, not this game. Open the link, read the part you need, and name that page.
+
+The talks and books in [[Best Places to Study]] are where many of these ideas are explained best, by the people who made them known.
