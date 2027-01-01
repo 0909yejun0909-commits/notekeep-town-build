@@ -2,7 +2,7 @@ import type { Region, TownBiome } from '@/lib/types';
 import { HOUSE_FOOTPRINT, HOUSE_DOOR, houseTextureKey } from '@/lib/houseCatalog';
 import { skin } from '@/game/biomeArt';
 import { WREATH } from '@/game/winterArt';
-import { artWings, paintsTile } from '@/game/artCoverage';
+import { artWings, isHouseBase, paintsTile } from '@/game/artCoverage';
 
 const TILE = 16;
 
@@ -10,9 +10,12 @@ export type Entry = { gx: number; gy: number; houseId: string };
 
 export type TilemapResult = {
   blocked: Set<string>;
-  // Tiles inside a house's footprint its art leaves empty (a roof's corners). They stay in
-  // blocked while the town is laid out, so nothing is placed there, and open up afterwards.
+  // Tiles inside a house's footprint its walls don't stand on: a roof's empty corners, and the ground behind.
+  // They stay in blocked while the town is laid out, so nothing is placed there, and open up afterwards.
   open: Set<string>;
+  // Of those, the ones its roof hides, and whose: `parts` are all the pictures that make up each house.
+  behind: Map<string, string>;
+  parts: Map<string, Phaser.GameObjects.Image[]>;
   doors: Map<string, string>;
   entries: Entry[];
   houseImages: Map<string, Phaser.GameObjects.Image>;
@@ -29,6 +32,8 @@ export function buildHouses(
 ): TilemapResult {
   const blocked = new Set<string>();
   const open = new Set<string>();
+  const behind = new Map<string, string>();
+  const houseParts = new Map<string, Phaser.GameObjects.Image[]>();
   const doors = new Map<string, string>();
   const entries: Entry[] = [];
   const houseImages = new Map<string, Phaser.GameObjects.Image>();
@@ -45,6 +50,8 @@ export function buildHouses(
       .setOrigin(0, 0)
       .setDepth((gy + h) * TILE);
     houseImages.set(house.id, img);
+    const pieces = [img];
+    houseParts.set(house.id, pieces);
     // A wing set back from the front of the house is its own piece, as deep as it stands: someone in the
     // corner in front of it was drawn behind it, all but their legs.
     const parts = artWings(scene, img.texture.key);
@@ -53,20 +60,28 @@ export function buildHouses(
     if (parts.length > 1) {
       for (const p of parts) {
         const piece = p === main ? img : scene.add.image(img.x, img.y, img.texture.key).setOrigin(0, 0);
+        if (piece !== img) pieces.push(piece);
         piece.setCrop(p.x, 0, p.w, img.height).setDepth(p.bottom === front ? img.depth : gy * TILE + p.bottom - 1);
       }
     }
     if (biome === 'snow') {
       // Hung on the upper of the two door tiles.
-      scene.add
-        .image((gx + doorX) * TILE + TILE / 2, (gy + doorY - 1) * TILE + TILE / 2, WREATH)
-        .setDepth((gy + h) * TILE + 1);
+      pieces.push(
+        scene.add
+          .image((gx + doorX) * TILE + TILE / 2, (gy + doorY - 1) * TILE + TILE / 2, WREATH)
+          .setDepth((gy + h) * TILE + 1),
+      );
     }
 
     for (let y = 0; y < h - 1; y++) {
       for (let x = 0; x < w; x++) {
-        blocked.add(key(gx + x, gy + y));
-        if (!paintsTile(scene, img.texture.key, undefined, gx * TILE, gy * TILE, gx + x, gy + y)) open.add(key(gx + x, gy + y));
+        const k = key(gx + x, gy + y);
+        blocked.add(k);
+        if (!paintsTile(scene, img.texture.key, undefined, gx * TILE, gy * TILE, gx + x, gy + y)) open.add(k);
+        else if (!isHouseBase(parts, x, y)) {
+          open.add(k);
+          behind.set(k, house.id);
+        }
       }
     }
 
@@ -77,7 +92,7 @@ export function buildHouses(
     entries.push({ gx: entryX, gy: entryY, houseId: house.id });
   }
 
-  return { blocked, open, doors, entries, houseImages };
+  return { blocked, open, behind, parts: houseParts, doors, entries, houseImages };
 }
 
 class MinHeap {

@@ -60,6 +60,10 @@ export default class OverworldScene extends Phaser.Scene {
   private player: Phaser.GameObjects.Sprite | null = null;
   private doors = new Map<string, string>();
   private lastDoorKey: string | null = null;
+  // Ground hidden by a house's roof, and whose; that house is see-through while the player is back there.
+  private behind = new Map<string, string>();
+  private houseParts = new Map<string, Phaser.GameObjects.Image[]>();
+  private seeThrough: string | null = null;
   private fingerprint: string | undefined;
   private examBoard: ExamBoard | null = null;
   private npcPrompt: (() => SceneLabel[]) | null = null;
@@ -255,6 +259,9 @@ export default class OverworldScene extends Phaser.Scene {
 
     const blocked = new Set<string>();
     const houseGaps = new Set<string>();
+    this.behind = new Map();
+    this.houseParts = new Map();
+    this.seeThrough = null;
     const houseCells = new Set<string>();
     const entries: Entry[] = [];
     const areas: NpcSpawnArea[] = [];
@@ -305,6 +312,8 @@ export default class OverworldScene extends Phaser.Scene {
       result.blocked.forEach((k) => blocked.add(k));
       result.blocked.forEach((k) => houseCells.add(k));
       result.open.forEach((k) => houseGaps.add(k));
+      result.behind.forEach((houseId, k) => this.behind.set(k, houseId));
+      result.parts.forEach((parts, houseId) => this.houseParts.set(houseId, parts));
       result.doors.forEach((houseId, key) => this.doors.set(key, houseId));
       entries.push(...result.entries);
       for (const e of result.entries) {
@@ -494,7 +503,8 @@ export default class OverworldScene extends Phaser.Scene {
     this.game.registry.set('player', player);
     // Travelled here from another world: out of sight until the beam sets them down.
     if (this.game.registry.get('arriving')) player.setVisible(false);
-    this.game.registry.set('isWalkable', isWalkable);
+    // For the townspeople, who keep out from behind houses: nobody could find them there.
+    this.game.registry.set('isWalkable', (gx: number, gy: number) => isWalkable(gx, gy) && !this.behind.has(key(gx, gy)));
 
     // NPCs read isWalkable from the registry, so they spawn only after it is published.
     world.regions.forEach((region, i) => spawnNpcs(this, region, areas[i]));
@@ -1318,12 +1328,25 @@ export default class OverworldScene extends Phaser.Scene {
 
     const { gx, gy } = worldToTile(player.x, player.y);
     const key = `${gx},${gy}`;
+    this.seeBehind(this.behind.get(key) ?? null);
 
     // While building you can walk the town, but not through a door.
     if (this.building) return;
 
     if (!this.doors.has(key)) this.lastDoorKey = null;
     else if (!this.movement.isMoving()) this.enterAt({ gx, gy });
+  }
+
+  // Fades the house the player has gone behind, and brings back the one they've come out from.
+  private seeBehind(houseId: string | null) {
+    if (houseId === this.seeThrough) return;
+    for (const [id, alpha] of [[this.seeThrough, 1], [houseId, 0.45]] as const) {
+      const parts = id === null ? undefined : this.houseParts.get(id);
+      if (!parts) continue;
+      this.tweens.killTweensOf(parts);
+      this.tweens.add({ targets: parts, alpha, duration: 160 });
+    }
+    this.seeThrough = houseId;
   }
 
   private enterAt({ gx, gy }: { gx: number; gy: number }): boolean {

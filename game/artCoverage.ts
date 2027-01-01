@@ -71,6 +71,20 @@ export function wingsOf(alpha: Uint8ClampedArray, w: number, h: number): Wing[] 
   return out;
 }
 
+// How far back a house goes, in tiles from the foot of its front wall. Above that the drawing is its roof, up in
+// the air: the ground behind it is open to walk on.
+export const HOUSE_DEPTH = 3;
+
+// Whether tile (tx, ty) of a house's drawing is the house itself, not roof over the ground behind. A wing set
+// back goes as deep from its own front; a strip thinner than a tile is only the eaves.
+export function isHouseBase(parts: Wing[], tx: number, ty: number): boolean {
+  if (parts.length === 0) return true;
+  const over = (p: Wing) => Math.min(p.x + p.w, (tx + 1) * TILE) - Math.max(p.x, tx * TILE);
+  const at = parts.filter((p) => p.w >= TILE && over(p) > 0).sort((a, b) => over(b) - over(a))[0];
+  const bottom = (at?.bottom ?? Math.max(...parts.map((p) => p.bottom))) / TILE;
+  return ty >= bottom - HOUSE_DEPTH;
+}
+
 const wings = new Map<string, Wing[]>();
 export function artWings(scene: Phaser.Scene, key: string): Wing[] {
   let out = wings.get(key);
