@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
-/* The "Pixel" setting's letters: square, chunky pixel letters like the art, but with letters
-   and digits that can't be mistaken for each other (5 vs S, C vs O). Tiny5, SIL Open Font
-   License (public/fonts). It draws a little small for its size, so it's scaled up once here
-   and every font-size in the UI stays as it was. */
+/* Stands in for any character VT323 (below) doesn't have: square, chunky pixel letters. Tiny5,
+   SIL Open Font License (public/fonts). It draws a little small for its size, so it's scaled up
+   once here. */
 @font-face {
   font-family: 'Tiny5';
   src: url('/fonts/Tiny5.ttf') format('truetype');
@@ -28,7 +27,7 @@
   font-display: block;
 }
 
-/* The "Smooth" setting's type: Notion's, the computer's own interface font (San Francisco on a
+/* The notebook view's type: Notion's, the computer's own interface font (San Francisco on a
    Mac, Segoe UI on Windows). */
 :root {
   --smooth-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Helvetica,
@@ -37,20 +36,6 @@
   --label-font: 'VT323', 'Tiny5', monospace;
   --background: #ffffff;
   --foreground: #171717;
-}
-
-/* The font setting (lib/displayPrefs.ts): Pixel is the chunky Tiny5 everywhere, notes too;
-   Smooth is Notion's type everywhere; Mixed (no change here) is terminal letters with book type
-   for notes. */
-:root[data-font='pixel'] {
-  --pixel-font: 'Tiny5', 'VT323', monospace;
-  --label-font: 'Tiny5', 'VT323', monospace;
-  --note-font: 'Tiny5', 'VT323', monospace;
-}
-:root[data-font='smooth'] {
-  --pixel-font: var(--smooth-font);
-  --label-font: var(--smooth-font);
-  --note-font: var(--smooth-font);
 }
 
 @theme inline {

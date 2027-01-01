@@ -1,17 +1,13 @@
 // Opened with ?test in the address (a shortcut for testing), the app starts from nothing every
 // time: the town kept in this browser, its notes, coins, bought land and saved looks are wiped
-// as the page loads, so nothing from one run is there the next. Only the text style is kept. A
-// folder of notes from the computer is never touched: what's wiped is the browser's own copy.
+// as the page loads, so nothing from one run is there the next. A folder of notes from the
+// computer is never touched: what's wiped is the browser's own copy.
 
 export const TEST_MODE = typeof window !== 'undefined' && new URLSearchParams(window.location?.search ?? '').has('test');
 
-const KEEP = ['notekeep-town:font'];
-
 async function wipe() {
   try {
-    const kept = KEEP.map((k) => [k, localStorage.getItem(k)] as const);
     localStorage.clear();
-    for (const [k, v] of kept) if (v !== null) localStorage.setItem(k, v);
     sessionStorage.clear();
   } catch {
     // Storage unavailable: there's nothing kept to wipe.

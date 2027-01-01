@@ -2,19 +2,14 @@
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { MINIMAP_LAND, MINIMAP_TILE, getMinimapSource, type MinimapLayout } from '@/game/minimap';
-import { useFontStyle } from '@/lib/displayPrefs';
 import type { RoofColor, TownBiome } from '@/lib/types';
 import styles from './Minimap.module.css';
 
 // Longest side of the little map in CSS px.
 const SIZE = 260;
-// Labels in CSS px, by text style (lib/displayPrefs.ts): CuteFantasy is drawn on a 9px grid,
-// the softer letters need a little more room to read.
-const LABEL_FONTS: Record<string, [number, string]> = {
-  pixel: [9, 'CuteFantasy, Tiny5, monospace'],
-  mixed: [15, 'VT323, CuteFantasy, monospace'],
-  smooth: [11, 'ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'],
-};
+// Labels, in CSS px.
+const LABEL_SIZE = 15;
+const LABEL_FONT = 'VT323, CuteFantasy, monospace';
 const LABEL_MAX = 72;
 const STORE_KEY = 'notekeep.minimapOpen';
 
@@ -173,9 +168,7 @@ function drawLabels(ctx: CanvasRenderingContext2D, layout: MinimapLayout, k: num
   };
 
   const pad = 2 * dpr;
-  const [small, family] = LABEL_FONTS[document.documentElement.dataset.font ?? ''] ?? LABEL_FONTS.mixed;
-  // The pixel letters only scale by whole numbers.
-  const size = big ? (family.startsWith('CuteFantasy') ? small * 2 : Math.round(small * 1.35)) : small;
+  const size = big ? Math.round(LABEL_SIZE * 1.35) : LABEL_SIZE;
   const bh = Math.ceil(size * dpr + pad);
 
   // spots(bw): [left, top] in backing px, tried in order.
@@ -195,7 +188,7 @@ function drawLabels(ctx: CanvasRenderingContext2D, layout: MinimapLayout, k: num
     }
   };
 
-  ctx.font = `${size * dpr}px ${family}`;
+  ctx.font = `${size * dpr}px ${LABEL_FONT}`;
   ctx.textBaseline = 'middle';
   ctx.lineJoin = 'round';
   ctx.lineWidth = 3 * dpr;
@@ -236,7 +229,6 @@ function MapCanvas({ view, onHover }: { view: MapView; onHover: (house: string |
   const canvas = useRef<HTMLCanvasElement>(null);
   const backdrop = useRef<HTMLCanvasElement | null>(null);
   const [fontsReady, setFontsReady] = useState(0);
-  const fontStyle = useFontStyle();
 
   useEffect(() => {
     document.fonts?.ready.then(() => setFontsReady((n) => n + 1));
@@ -248,7 +240,7 @@ function MapCanvas({ view, onHover }: { view: MapView; onHover: (house: string |
     el.width = Math.round(w * dpr);
     el.height = Math.round(h * dpr);
     backdrop.current = drawLayout(layout, el.width / layout.w, dpr, el.width, el.height, big);
-  }, [layout, w, h, big, fontsReady, fontStyle]);
+  }, [layout, w, h, big, fontsReady]);
 
   useEffect(() => {
     let raf = 0;

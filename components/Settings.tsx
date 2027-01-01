@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { getVolume, isMuted, setVolume, subscribeMute, toggleMute } from '@/game/audio/engine';
-import { FONT_STYLES, setFontStyle, setViewMode, useFontStyle } from '@/lib/displayPrefs';
+import { setViewMode } from '@/lib/displayPrefs';
 import { useNotebook } from './NotebookMode';
 import WorldSettings from './WorldSettings';
 import { useTravel } from '@/lib/multiplayer/travel';
@@ -12,12 +12,11 @@ import styles from './Settings.module.css';
 const GEAR = ['...O.O...', '..OOOOO..', '.OOO.OOO.', 'OOO...OOO', '.O.....O.', 'OOO...OOO', '.OOO.OOO.', '..OOOOO..', '...O.O...'];
 const STEP = 0.05;
 
-// The gear in the bottom right: sound, the text style, the notebook view and shared worlds, in one panel.
+// The gear in the bottom right: sound, the notebook view and shared worlds, in one panel.
 // The same gear sits over the notebook view, drawn to match it.
 export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   const muted = useSyncExternalStore(subscribeMute, isMuted, () => false);
   const volume = useSyncExternalStore(subscribeMute, getVolume, () => 1);
-  const font = useFontStyle();
   const notebook = useNotebook();
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<'general' | 'worlds'>('general');
@@ -133,27 +132,6 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
               <span className={styles.value}>{muted ? 'Off' : pct}</span>
             </div>
           </div>
-
-          {/* The notebook view has one typeface of its own, so there's nothing to pick there. */}
-          {!notebook.on && <div className={styles.section}>
-            <div className={styles.head}>Text style</div>
-            <div className={styles.fonts} role="radiogroup" aria-label="Text style">
-              {FONT_STYLES.map((f) => (
-                <button
-                  key={f.id}
-                  role="radio"
-                  aria-checked={font === f.id}
-                  data-font-option={f.id}
-                  className={`${styles.font} ${font === f.id ? styles.picked : ''}`}
-                  title={f.hint}
-                  onClick={() => setFontStyle(f.id)}
-                >
-                  <span className={styles[`sample_${f.id}`]}>{f.label}</span>
-                </button>
-              ))}
-            </div>
-            <div className={styles.hint}>{FONT_STYLES.find((f) => f.id === font)?.hint}</div>
-          </div>}
 
           <div className={styles.section}>
             <div className={styles.head}>

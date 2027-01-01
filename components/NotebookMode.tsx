@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { applyFont, useViewMode } from '@/lib/displayPrefs';
+import { useViewMode } from '@/lib/displayPrefs';
 import { useVault } from '@/lib/vault/open';
 import { useTutorialStep } from '@/lib/tutorial';
 import { useWallet } from '@/lib/walletStore';
@@ -24,8 +24,6 @@ export function useNotebook(): { available: boolean; on: boolean } {
 
 export default function NotebookMode() {
   const { on } = useNotebook();
-
-  useEffect(() => applyFont(), []);
 
   useEffect(() => {
     if (!on) return;

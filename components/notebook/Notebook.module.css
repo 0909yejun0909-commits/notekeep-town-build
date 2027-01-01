@@ -1,5 +1,5 @@
 .shell {
-  /* One plain, professional typeface for all of it, whatever the town's text style is. */
+  /* One plain, professional typeface for all of it, in place of the town's letters. */
   --pixel-font: var(--smooth-font);
   --label-font: var(--smooth-font);
   --note-font: var(--smooth-font);

@@ -87,7 +87,7 @@ const INK = '#3b2a20';
 const INK_SOFT = 'rgba(59, 42, 32, 0.6)';
 const INK_LINE = 'rgba(59, 42, 32, 0.3)';
 const INK_WASH = 'rgba(59, 42, 32, 0.08)';
-// Note text: book type, or whatever the font setting picked (lib/displayPrefs.ts, app/globals.css).
+// Note text: book type.
 const BODY_FONT = "var(--note-font, Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif)";
 const PIXEL_FONT = 'var(--pixel-font)';
 
@@ -249,7 +249,6 @@ const READER_CSS = `
   }
   .note-frame { overflow: clip; }
   .note-prose { font-family: ${BODY_FONT}; font-size: var(--note-size, 15px); line-height: 1.5; color: ${INK}; word-wrap: break-word; font-variant-numeric: lining-nums; }
-  :root[data-font='pixel'] .note-prose { font-size: 16px; }
   .note-prose > :first-child { margin-top: 0; }
   /* A line break in the text is a line break on the page, as in Obsidian. */
   .note-prose p { margin: 0 0 9px; white-space: pre-line; }
