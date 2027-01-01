@@ -51,8 +51,8 @@ const REWARD_ROWS: { kind: RewardKind; label: string; about: string }[] = [
 ];
 const NAMES: Record<string, string> = { hairStyle: 'Hair style', hairColor: 'hair', shirtColor: 'shirt', pantsColor: 'pants', shoesColor: 'shoes' };
 
-// Costumes and pets are extra art that a checkout may not have (scripts/install-rewards.mts): the first
-// picture of each says whether they're there.
+// Costumes are licensed art that a checkout may not have (scripts/install-rewards.mts): the first picture of
+// each kind says whether it's there.
 const SAMPLE: Record<RewardKind, string> = { skin: `/${outfitAssetPath('knight-iron', 1)}`, pet: `/${petAssetPath('cat')}` };
 function useRewardArt(): Record<RewardKind, boolean | null> {
   const [art, setArt] = useState<Record<RewardKind, boolean | null>>({ skin: null, pet: null });
@@ -358,7 +358,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                           {'layers' in e ? (
                             <Figure layers={['/assets/character/base.png', ...outfitLayerUrls(e.id, appearance)]} crop={OUTFIT_SLOT} scale={2} />
                           ) : (
-                            <Portrait src={`/assets/pets/${e.id}.png`} scale={2} />
+                            <Portrait src={`/${petAssetPath(e.id)}`} scale={2} />
                           )}
                         </span>
                       </button>
@@ -370,7 +370,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
           })}
           {uninstalled.length > 0 && (
             <p className={styles.uninstalled}>
-              {uninstalled.map(({ label }, i) => `${i ? label.toLowerCase() : label}s`).join(' and ')} aren&apos;t installed on this computer yet. In the project folder, run <code>npm run install-rewards</code>.
+              {uninstalled.map(({ label }, i) => `${i ? label.toLowerCase() : label}s`).join(' and ')} need the Cute Fantasy art. Put the pack, or its zip, in your Downloads folder and start the game again.
             </p>
           )}
         </div>

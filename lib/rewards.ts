@@ -11,7 +11,7 @@ export const SKIN_CLASS_LABEL: Record<SkinClass, string> = {
 // An outfit is a stack of Kenmi layers drawn over the player base, bottom to top, exactly like the
 // hair/shirt/pants/shoes pickers do. Layers are paths inside the pack's Cute_Fantasy/Player folder,
 // plus two markers: HAIR_LAYER (the player's own hair goes here) and '@gen/<name>' (a sheet made by
-// scripts/make-wizard-hats.py). Kenmi ships "Royal_Pantst_1_Red.png" with that typo.
+// scripts/wizardHats.mts). Kenmi ships "Royal_Pantst_1_Red.png" with that typo.
 export const HAIR_LAYER = '@hair';
 
 const shoes = 'Feet/Shoes_1_Brown.png';
@@ -67,16 +67,16 @@ export const SKINS = [
   },
 ] as const;
 
-// Ninja Adventure Actor/Animal folders whose SpriteSheet.png is 32x16: two 16x16 frames.
+// Drawn by scripts/draw-pets.py: 32x16, two 16x16 frames of a walk.
 export const PETS = [
-  { id: 'cat', folder: 'Cat', name: 'Tabby Cat' },
-  { id: 'cat-black', folder: 'CatBlack', name: 'Black Cat' },
-  { id: 'cat-cyclop', folder: 'CatCyclop', name: 'Cyclops Cat' },
-  { id: 'dog', folder: 'Dog', name: 'Dog' },
-  { id: 'dog2', folder: 'Dog2', name: 'Pup' },
-  { id: 'frog', folder: 'Frog', name: 'Frog' },
-  { id: 'lion-cub', folder: 'LionCub', name: 'Lion Cub' },
-  { id: 'racoon', folder: 'Racoon', name: 'Racoon' },
+  { id: 'cat', name: 'Tabby Cat' },
+  { id: 'cat-black', name: 'Black Cat' },
+  { id: 'cat-cyclop', name: 'Cyclops Cat' },
+  { id: 'dog', name: 'Dog' },
+  { id: 'dog2', name: 'Pup' },
+  { id: 'frog', name: 'Frog' },
+  { id: 'lion-cub', name: 'Lion Cub' },
+  { id: 'racoon', name: 'Racoon' },
 ] as const;
 
 export type SkinId = (typeof SKINS)[number]['id'];
@@ -84,7 +84,7 @@ export type PetId = (typeof PETS)[number]['id'];
 
 export const outfitAssetPath = (id: SkinId, layer: number) => `assets/outfits/${id}/${layer}.png`;
 export const outfitTextureKey = (id: SkinId, layer: number) => `outfit-${id}-${layer}`;
-export const petAssetPath = (id: PetId) => `assets/pets/${id}.png`;
+export const petAssetPath = (id: PetId) => `art/pets/${id}.png`;
 export const petTextureKey = (id: PetId) => `pet-${id}`;
 
 export function rewardName(kind: 'skin' | 'pet', id: string): string {

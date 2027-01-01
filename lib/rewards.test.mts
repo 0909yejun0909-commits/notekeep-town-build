@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import {
   HAIR_LAYER, PETS, SKINS, SKIN_CLASSES, outfitAssetPath, outfitTextureKey, petAssetPath, rewardName,
 } from './rewards.ts';
@@ -30,7 +31,11 @@ test('every outfit layer is the player hair marker, a generated hat, or a Kenmi 
 test('asset paths and keys are derived from the id and layer index', () => {
   assert.equal(outfitAssetPath('knight-iron', 2), 'assets/outfits/knight-iron/2.png');
   assert.equal(outfitTextureKey('knight-iron', 2), 'outfit-knight-iron-2');
-  assert.equal(petAssetPath('cat'), 'assets/pets/cat.png');
+  assert.equal(petAssetPath('cat'), 'art/pets/cat.png');
+});
+
+test('every pet is drawn and comes with the game', () => {
+  for (const p of PETS) assert.ok(existsSync(new URL(`../public/${petAssetPath(p.id)}`, import.meta.url)), p.id);
 });
 
 test('rewardName looks up display names and tolerates unknown ids', () => {

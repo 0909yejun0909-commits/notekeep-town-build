@@ -1,54 +1,130 @@
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
-import { homedir } from 'node:os';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { homedir, tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { HAIR_LAYER, PETS, SKINS } from '../lib/rewards.ts';
+import { HAIR_LAYER, SKINS } from '../lib/rewards.ts';
+import { decodePng, encodePng } from './png.mts';
+import { HATS, wizardHat } from './wizardHats.mts';
 
-// Outfits are stacks of layers from the Kenmi player kit (the same pack scripts/install-assets.sh
-// uses), plus wizard hats generated from its Farmer hat by scripts/make-wizard-hats.py (needs
-// Python 3 with Pillow). Pets come from the Ninja Adventure pack (CC0). Everything lands in
-// public/assets, which is gitignored. Re-run after changing the catalog in lib/rewards.ts.
-const kenmi = process.env.KENMI ?? `${homedir()}/kenmi-art`;
-const player = `${kenmi}/Cute_Fantasy/Player`;
-const ninja = process.env.NINJA ?? `${homedir()}/ninja-adventure/Ninja Adventure - Asset Pack`;
-const dest = fileURLToPath(new URL('../public/assets', import.meta.url));
+// Installs the hero's costumes: stacks of layers from the Kenmi player kit (the pack scripts/install-assets.sh
+// uses too), with the wizards' hats drawn from its Farmer hat. They go in public/assets, which is gitignored.
+// `npm run dev` and `npm run build` run this with --auto: it does nothing once they're in, and never stops the
+// game from starting. Run it by hand after changing the costumes in lib/rewards.ts.
 
-if (!existsSync(`${player}/Player_Base`)) throw new Error(`Kenmi player kit not found at ${player}. Set KENMI=<folder containing Cute_Fantasy/>.`);
+const auto = process.argv.includes('--auto');
+const project = fileURLToPath(new URL('..', import.meta.url));
+const dest = join(project, 'public', 'assets', 'outfits');
 
-rmSync(`${dest}/outfits`, { recursive: true, force: true });
-rmSync(`${dest}/skins`, { recursive: true, force: true });
-const generated = `${dest}/outfits/_generated`;
-mkdirSync(generated, { recursive: true });
-// Only the wizards need their hats drawn, so without Python or Pillow the rest still go in.
-const drawHats = (python: string) => {
+const isPack = (dir: string) => existsSync(join(dir, 'Player', 'Player_Base'));
+const SKIP = /^(\.|node_modules$|AppData$|Library$|Windows$|Program Files|\$)/i;
+const list = (dir: string) => {
   try {
-    execFileSync(python, [fileURLToPath(new URL('./make-wizard-hats.py', import.meta.url)), `${player}/Accessories/Farmer_Hat_1.png`, generated], { stdio: 'pipe' });
-    return true;
+    return readdirSync(dir, { withFileTypes: true });
   } catch {
-    return false;
+    return [];
   }
 };
-const hats = drawHats('python3') || drawHats('python');
-if (!hats) console.log("No wizard hats: they're drawn with Python 3 and Pillow (pip install Pillow). Everything else goes in.");
 
-let layers = 0;
-for (const outfit of SKINS) {
-  mkdirSync(`${dest}/outfits/${outfit.id}`, { recursive: true });
-  outfit.layers.forEach((layer, i) => {
-    if (layer === HAIR_LAYER || (layer.startsWith('@gen/') && !hats)) return;
-    const source = layer.startsWith('@gen/') ? `${generated}/${layer.slice(5)}.png` : `${player}/${layer}`;
-    copyFileSync(source, `${dest}/outfits/${outfit.id}/${i}.png`);
-    layers += 1;
-  });
+// The "Cute_Fantasy" folder somewhere under here, a few folders down at most.
+function packIn(root: string, depth: number): string | null {
+  if (isPack(root)) return root;
+  if (depth === 0) return null;
+  const folders = list(root).filter((e) => e.isDirectory() && !SKIP.test(e.name));
+  // Anything that sounds like it first, so the right place is usually the first one looked in.
+  const likely = (name: string) => Number(/kenmi|cute.?fantasy/i.test(name));
+  for (const f of folders.sort((a, b) => likely(b.name) - likely(a.name))) {
+    const found = packIn(join(root, f.name), depth - 1);
+    if (found) return found;
+  }
+  return null;
 }
 
-console.log(`Installed ${SKINS.length} costumes (${layers} layers) into ${dest}`);
-
-// Pets are another pack, free from pixel-boy.itch.io: without it there are just no pets.
-if (existsSync(`${ninja}/Actor`)) {
-  mkdirSync(`${dest}/pets`, { recursive: true });
-  for (const p of PETS) copyFileSync(`${ninja}/Actor/Animal/${p.folder}/SpriteSheet.png`, `${dest}/pets/${p.id}.png`);
-  console.log(`Installed ${PETS.length} pets into ${dest}`);
-} else {
-  console.log(`No pets: the Ninja Adventure pack isn't at ${ninja}. Unzip it there (or set NINJA=<folder containing Actor/>) and run this again.`);
+// Where people keep a downloaded pack, unzipped or not.
+function places(): string[] {
+  const home = homedir();
+  const names = ['Downloads', 'Desktop', 'Documents'];
+  return [join(home, 'kenmi-art'), project, ...names.map((n) => join(home, n)), ...names.map((n) => join(home, 'OneDrive', n)), dirname(project), home];
 }
+
+function findPack(): { pack: string; done: () => void } | null {
+  const keep = () => undefined;
+  if (process.env.KENMI) {
+    const pack = packIn(process.env.KENMI, 2);
+    return pack ? { pack, done: keep } : null;
+  }
+  for (const place of places()) {
+    const pack = packIn(place, place === homedir() ? 2 : 3);
+    if (pack) return { pack, done: keep };
+  }
+  // Still zipped: taken out into a temporary folder just long enough to copy from. (tar opens zips on Windows
+  // and macOS, unzip does elsewhere.)
+  for (const place of places()) {
+    for (const f of list(place).filter((e) => e.isFile() && /kenmi|cute.?fantasy/i.test(e.name) && /\.zip$/i.test(e.name))) {
+      const out = mkdtempSync(join(tmpdir(), 'notekeep-'));
+      const done = () => rmSync(out, { recursive: true, force: true });
+      const zip = join(place, f.name);
+      for (const [tool, args] of [['tar', ['-xf', zip, '-C', out]], ['unzip', ['-q', zip, '-d', out]]] as const) {
+        try {
+          execFileSync(tool, args, { stdio: 'ignore' });
+          break;
+        } catch {
+          // Not there, or not one it can open: the next.
+        }
+      }
+      const pack = packIn(out, 3);
+      if (pack) return { pack, done };
+      done();
+    }
+  }
+  return null;
+}
+
+const installed = () => SKINS.every((s) => s.layers.every((l, i) => l === HAIR_LAYER || existsSync(join(dest, s.id, `${i}.png`))));
+
+function install(pack: string) {
+  const player = join(pack, 'Player');
+  rmSync(dest, { recursive: true, force: true });
+  let hat: ReturnType<typeof decodePng> | null = null;
+  const missing = new Set<string>();
+  for (const outfit of SKINS) {
+    mkdirSync(join(dest, outfit.id), { recursive: true });
+    outfit.layers.forEach((layer, i) => {
+      if (layer === HAIR_LAYER) return;
+      const to = join(dest, outfit.id, `${i}.png`);
+      try {
+        if (layer.startsWith('@gen/')) {
+          hat ??= decodePng(readFileSync(join(player, 'Accessories', 'Farmer_Hat_1.png')));
+          writeFileSync(to, encodePng(wizardHat(hat, HATS[layer.slice(layer.lastIndexOf('-') + 1)])));
+        } else copyFileSync(join(player, layer), to);
+      } catch {
+        missing.add(layer);
+      }
+    });
+  }
+  console.log(`Costumes installed from ${pack}.`);
+  if (missing.size) console.log(`Not in that pack, so the costumes using them show your own clothes: ${[...missing].join(', ')}`);
+}
+
+function main() {
+  if (auto && installed()) return;
+  const found = findPack();
+  if (!found) {
+    const message = "No costumes yet: couldn't find the Cute Fantasy pack. Put it (or its zip) in Downloads, or set KENMI to its folder.";
+    if (!auto) throw new Error(message);
+    return console.log(message);
+  }
+  try {
+    install(found.pack);
+  } finally {
+    found.done();
+  }
+}
+
+if (auto) {
+  try {
+    main();
+  } catch (e) {
+    console.log(`Costumes weren't installed: ${e instanceof Error ? e.message : e}`);
+  }
+} else main();

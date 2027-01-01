@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node --import ./scripts/test-alias.mjs --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/install-rewards.mts --auto",
     "dev": "next dev",
+    "prebuild": "node --import ./scripts/test-alias.mjs --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/install-rewards.mts --auto",
     "build": "next build",
     "start": "next start",
     "relay": "node relay/server.mts",
