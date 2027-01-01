@@ -109,7 +109,13 @@ const fresh = (id: string, title: string, count: number, master: string, phase: 
 export function startSoloBattle(title: string, questions: BattleQuestion[], rivals: string[], level: LevelId) {
   if (inBattle() || rivals.length === 0) return;
   const id = `solo-${Date.now()}`;
-  const thinking = new Set<ReturnType<typeof setTimeout>>();
+  // Who's still thinking, and when they'd be done.
+  const thinking = new Map<string, { timer: ReturnType<typeof setTimeout>; due: number; answer: () => void }>();
+  const think = (r: string, ms: number, answer: () => void) => {
+    clearTimeout(thinking.get(r)?.timer);
+    thinking.set(r, { timer: setTimeout(() => { thinking.delete(r); answer(); }, ms), due: performance.now() + ms, answer });
+  };
+  let hurried = -1;
   const master = new Quizmaster(id, questions, {
     tell: (_, m) => {
       // The battle this belongs to was left: nothing more is thought about or shown.
@@ -117,14 +123,16 @@ export function startSoloBattle(title: string, questions: BattleQuestion[], riva
       if (m.k === 'ask') {
         for (const r of rivals) {
           const { choice, ms } = rivalAnswer(r, level, questions[m.n]);
-          const t = setTimeout(() => {
-            thinking.delete(t);
+          think(r, ms, () => {
             if (quizmaster === master) master.pick(r, m.n, choice, ms);
-          }, ms);
-          thinking.add(t);
+          });
         }
+      } else if (m.k === 'picked' && m.who.includes(YOU) && hurried !== m.n) {
+        // You've answered: nobody makes you wait. They still score as if they'd taken the time they needed.
+        hurried = m.n;
+        for (const [r, { due, answer }] of [...thinking]) think(r, Math.min(Math.max(0, due - performance.now()), 400 + Math.random() * 600), answer);
       } else if (m.k === 'reveal' || m.k === 'end') {
-        thinking.forEach(clearTimeout);
+        thinking.forEach((t) => clearTimeout(t.timer));
         thinking.clear();
       }
       heard(YOU, m);
