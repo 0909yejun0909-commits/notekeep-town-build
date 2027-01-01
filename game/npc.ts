@@ -25,6 +25,7 @@ const DESERT_DIALOGUE: Record<string, string> = {
 const NPC_IDS = ['farmer_bob', 'bartender_katy'] as const;
 const TILE = 16;
 const TALK_RANGE = TILE * 1.5;
+const STEP_MS = 400;
 type Dir = 'down' | 'right' | 'up' | 'left';
 const DIRS: Dir[] = ['down', 'right', 'up', 'left'];
 const DELTA: Record<Dir, [number, number]> = { down: [0, 1], up: [0, -1], left: [-1, 0], right: [1, 0] };
@@ -32,7 +33,15 @@ const DELTA: Record<Dir, [number, number]> = { down: [0, 1], up: [0, -1], left: 
 /** The rectangle of world tiles a region occupies. NPCs spawn inside it and never leave it. */
 export type NpcSpawnArea = { originGx: number; originGy: number; width: number; height: number };
 
-type LiveNpc = { npcId: string; sprite: Phaser.GameObjects.Sprite; gx: number; gy: number };
+// `gx`, `gy`: the tile they're on, or stepping onto.
+type LiveNpc = { npcId: string; region: string; sprite: Phaser.GameObjects.Sprite; gx: number; gy: number; facing: Dir };
+
+// Where everyone was when the town was last taken down, so they're still there when it's drawn again (something
+// was built, or the player went indoors). `town` says which one: a place in another means nothing here.
+type Place = Pick<LiveNpc, 'gx' | 'gy' | 'facing'> & { x: number; y: number };
+type Places = { town: string | undefined; at: Record<string, Place> };
+const townOf = (scene: Phaser.Scene) => scene.game.registry.get('vaultFingerprint') as string | undefined;
+const placeKey = (region: string, npcId: string) => `${region}|${npcId}`;
 
 // One list of live NPCs per scene, so a single Space handler can pick the nearest one.
 // Per-NPC listeners each calling JustDown() on the shared Space key meant the first
@@ -73,6 +82,7 @@ function ensureTalkHandler(scene: Phaser.Scene): LiveNpc[] {
   if (existing) return existing;
 
   const list: LiveNpc[] = [];
+  const town = townOf(scene);
   liveNpcs.set(scene, list);
 
   const keyboard = scene.input.keyboard;
@@ -128,6 +138,8 @@ function ensureTalkHandler(scene: Phaser.Scene): LiveNpc[] {
     keyboard?.off('keydown-SPACE', onSpace);
     if (getLabelSource() === prompt) setLabelSource(null);
     liveNpcs.delete(scene);
+    const at = Object.fromEntries(list.map((n) => [placeKey(n.region, n.npcId), { gx: n.gx, gy: n.gy, facing: n.facing, x: n.sprite.x, y: n.sprite.y }]));
+    scene.game.registry.set('npcPlaces', { town, at } satisfies Places);
   });
   return list;
 }
@@ -158,14 +170,30 @@ function findSpawnTile(
   return null;
 }
 
+// The free tile nearest to where they were: that one, unless something's been built on it.
+function nearestTile(scene: Phaser.Scene, area: NpcSpawnArea, taken: LiveNpc[], from: Place): { gx: number; gy: number } | null {
+  let best: { gx: number; gy: number } | null = null;
+  let least = Infinity;
+  for (let gy = area.originGy; gy < area.originGy + area.height; gy++) {
+    for (let gx = area.originGx; gx < area.originGx + area.width; gx++) {
+      const d = (gx - from.gx) ** 2 + (gy - from.gy) ** 2;
+      if (d >= least || !isWalkable(scene, gx, gy) || taken.some((t) => t.gx === gx && t.gy === gy)) continue;
+      least = d;
+      best = { gx, gy };
+    }
+  }
+  return best;
+}
+
 /**
  * Spawn the demo pair inside `area` (the region's tile rectangle in world grid coordinates).
  * Call after OverworldScene has published `isWalkable` to the registry so NPCs neither spawn
  * inside a house nor walk through one. Without an area, the region is assumed to start at 0,0.
  */
-export function spawnNpcs(scene: Phaser.Scene, _region: Region, area?: NpcSpawnArea) {
+export function spawnNpcs(scene: Phaser.Scene, region: Region, area?: NpcSpawnArea) {
   const rect: NpcSpawnArea = area ?? { originGx: 0, originGy: 0, width: 10, height: 10 };
   const list = ensureTalkHandler(scene);
+  const places = scene.game.registry.get('npcPlaces') as Places | undefined;
 
   const biome = (scene.game.registry.get('townBiome') as TownBiome | undefined) ?? DEFAULT_TOWN_BIOME;
 
@@ -173,19 +201,46 @@ export function spawnNpcs(scene: Phaser.Scene, _region: Region, area?: NpcSpawnA
     const tex = npcTexture(scene, biome, npcId);
     ensureNpcAnimations(scene, tex);
 
-    const tile = findSpawnTile(scene, rect, list, rect.originGx + 3 + i * 3, rect.originGy + 3);
+    const was = places && places.town === townOf(scene) ? places.at[placeKey(region.id, npcId)] : undefined;
+    const tile = was ? nearestTile(scene, rect, list, was) : findSpawnTile(scene, rect, list, rect.originGx + 3 + i * 3, rect.originGy + 3);
     if (!tile) return; // region is solid; nowhere to stand
 
     const spawnPos = tileToWorld(tile.gx, tile.gy);
     const sprite = scene.add.sprite(spawnPos.x, spawnPos.y, tex);
     sprite.setOrigin(0.5, 0.64);
     sprite.setDepth(sprite.y);
-    sprite.play(`${tex}-idle-down`);
 
-    const npc: LiveNpc = { npcId, sprite, gx: tile.gx, gy: tile.gy };
+    const npc: LiveNpc = { npcId, region: region.id, sprite, gx: tile.gx, gy: tile.gy, facing: was?.facing ?? 'down' };
     list.push(npc);
 
     let moving = false;
+    const play = (what: 'idle' | 'walk') => {
+      sprite.flipX = npc.facing === 'left';
+      sprite.play(`${tex}-${what}-${npc.facing === 'left' ? 'right' : npc.facing}`);
+    };
+    const walkTo = (x: number, y: number, duration: number) => {
+      moving = true;
+      play('walk');
+      scene.tweens.add({
+        targets: sprite,
+        x,
+        y,
+        duration,
+        onUpdate: () => sprite.setDepth(sprite.y),
+        onComplete: () => {
+          moving = false;
+          sprite.setDepth(sprite.y);
+          play('idle');
+        },
+      });
+    };
+    play('idle');
+    // Caught between two tiles: they finish the step.
+    const left = was && tile.gx === was.gx && tile.gy === was.gy ? Math.abs(was.x - spawnPos.x) + Math.abs(was.y - spawnPos.y) : 0;
+    if (was && left > 0 && left <= TILE) {
+      sprite.setPosition(was.x, was.y).setDepth(was.y);
+      walkTo(spawnPos.x, spawnPos.y, (STEP_MS * left) / TILE);
+    }
 
     scene.time.addEvent({
       delay: 1500,
@@ -199,26 +254,11 @@ export function spawnNpcs(scene: Phaser.Scene, _region: Region, area?: NpcSpawnA
         if (!inArea(rect, nx, ny) || !isWalkable(scene, nx, ny)) return;
         if (list.some((o) => o !== npc && o.gx === nx && o.gy === ny)) return;
 
-        moving = true;
         npc.gx = nx; // claim the tile immediately so two NPCs never target the same one
         npc.gy = ny;
-        sprite.flipX = dir === 'left';
-        const animDir = dir === 'left' ? 'right' : dir;
-        sprite.play(`${tex}-walk-${animDir}`);
-
+        npc.facing = dir;
         const target = tileToWorld(nx, ny);
-        scene.tweens.add({
-          targets: sprite,
-          x: target.x,
-          y: target.y,
-          duration: 400,
-          onUpdate: () => sprite.setDepth(sprite.y),
-          onComplete: () => {
-            moving = false;
-            sprite.setDepth(sprite.y);
-            sprite.play(`${tex}-idle-${animDir}`);
-          },
-        });
+        walkTo(target.x, target.y, STEP_MS);
       },
     });
   });

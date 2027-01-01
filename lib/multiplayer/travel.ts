@@ -57,7 +57,7 @@ export function onTownChange(show: ((v: VaultHandle | null) => void) | null) {
 }
 
 // What the old town left where every scene can see it.
-const TOWN_KEYS = ['world', 'vaultFingerprint', 'player', 'isWalkable', 'houseDoors', 'returnTile', 'resumeBuilding', 'revealPlot', 'role', 'sessionLayouts', 'sessionTown'];
+const TOWN_KEYS = ['world', 'vaultFingerprint', 'player', 'isWalkable', 'houseDoors', 'returnTile', 'resumeBuilding', 'revealPlot', 'npcPlaces', 'role', 'sessionLayouts', 'sessionTown'];
 
 async function changeTown(town: NonNullable<ReturnType<typeof townWithCode>>, restart: boolean): Promise<boolean> {
   const game = (window as any).__game;
