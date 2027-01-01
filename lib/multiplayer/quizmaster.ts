@@ -1,4 +1,4 @@
-import type { BattleMessage, BattlePlayer, BattleScore } from './protocol.ts';
+import type { BattleLook, BattleMessage, BattlePlayer, BattleScore } from './protocol.ts';
 
 // The one who started a quiz battle runs it: asks each question, waits for everyone (or the clock), and keeps
 // score. It never sees the network or the screen, only `tell` and `after`, so a whole battle can be tested.
@@ -26,6 +26,7 @@ export class Quizmaster {
   private questions: BattleQuestion[];
   private hooks: Hooks;
   private scores = new Map<string, BattleScore>();
+  private looks = new Map<string, BattleLook>();
   private picks = new Map<string, { choice: number; ms: number }>();
   private n = -1;
   private open = false;
@@ -42,13 +43,14 @@ export class Quizmaster {
     return this.n >= 0;
   }
   get players(): BattlePlayer[] {
-    return [...this.scores.values()].map(({ id, name }) => ({ id, name }));
+    return [...this.scores.values()].map(({ id, name }) => ({ id, name, ...(this.looks.has(id) ? { look: this.looks.get(id) } : {}) }));
   }
 
   // Joining is only before the first question.
-  join(id: string, name: string): boolean {
+  join(id: string, name: string, look?: BattleLook): boolean {
     if (this.started || this.over || this.scores.size >= 16) return false;
     this.scores.set(id, { id, name, score: 0, right: 0, gain: 0 });
+    if (look) this.looks.set(id, look);
     this.hooks.tell('all', { k: 'lobby', id: this.id, players: this.players });
     return true;
   }
@@ -91,12 +93,17 @@ export class Quizmaster {
     return [...this.scores.values()].sort((a, b) => b.score - a.score || b.right - a.right || a.name.localeCompare(b.name));
   }
 
+  // The last question is worth twice as much, so nobody is out of it until the end.
+  private double(n: number) {
+    return n === this.questions.length - 1;
+  }
+
   private ask(n: number) {
     const q = this.questions[n];
     this.n = n;
     this.open = true;
     this.picks.clear();
-    this.hooks.tell('all', { k: 'ask', id: this.id, n, of: this.questions.length, seconds: SECONDS, prompt: q.prompt, options: q.options });
+    this.hooks.tell('all', { k: 'ask', id: this.id, n, of: this.questions.length, seconds: SECONDS, prompt: q.prompt, options: q.options, ...(this.double(n) ? { double: true } : {}) });
     this.callOff = this.hooks.after(SECONDS * 1000 + GRACE_MS, () => this.reveal());
   }
 
@@ -108,7 +115,7 @@ export class Quizmaster {
     for (const s of this.scores.values()) {
       const p = this.picks.get(s.id);
       const right = p?.choice === answer;
-      s.gain = right ? points(p!.ms) : 0;
+      s.gain = right ? points(p!.ms) * (this.double(this.n) ? 2 : 1) : 0;
       s.score += s.gain;
       if (right) s.right++;
     }

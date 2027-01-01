@@ -9,7 +9,9 @@ import { saveOpenWork } from '@/lib/displayPrefs';
 import { buildQuiz, passed } from '@/lib/quiz';
 import { reward, studyPassed } from '@/lib/walletStore';
 import type { VaultHandle } from '@/lib/types';
-import type { BattleMessage, BattlePlayer, BattleScore } from './protocol.ts';
+import { loadAppearance } from '@/lib/appearance';
+import { getEquipped } from '@/lib/achievementStore';
+import type { BattleLook, BattleMessage, BattlePlayer, BattleScore } from './protocol.ts';
 import { Quizmaster, type BattleQuestion } from './quizmaster.ts';
 import { getSession, onBattle, playerName, sendBattle, subscribeSession } from './session.ts';
 
@@ -24,7 +26,7 @@ export type Battle = {
   masterName: string;
   phase: 'invited' | 'lobby' | 'ask' | 'reveal' | 'end';
   players: BattlePlayer[];
-  question: { n: number; of: number; seconds: number; prompt: string; options: string[]; at: number } | null;
+  question: { n: number; of: number; seconds: number; prompt: string; options: string[]; double: boolean; at: number } | null;
   picked: string[];
   choice: number | null;
   answer: number | null;
@@ -61,6 +63,7 @@ export function useBattle(): Battle | null {
 const YOU = 'you';
 const me = () => (battle?.solo ? YOU : getSession().selfId ?? '');
 const nameOf = (id: string) => (id === me() ? getSession().name : getSession().peers.find((p) => p.id === id)?.name ?? 'Someone');
+const myLook = (): BattleLook => ({ ...loadAppearance(), skin: getEquipped().skin });
 export const inBattle = () => !!battle && ['lobby', 'ask', 'reveal'].includes(battle.phase);
 
 // ---- Starting one ----
@@ -91,7 +94,7 @@ export async function startBattle(title: string, questions: BattleQuestion[]) {
     },
   });
   set(fresh(id, title, questions.length, me(), 'lobby'));
-  quizmaster.join(me(), getSession().name);
+  quizmaster.join(me(), getSession().name, myLook());
   sendBattle('all', { k: 'invite', id, title, count: questions.length });
 }
 
@@ -130,7 +133,7 @@ export function startSoloBattle(title: string, questions: BattleQuestion[], riva
   });
   quizmaster = master;
   set({ ...fresh(id, title, questions.length, YOU, 'lobby'), solo: { rivals, level } });
-  master.join(YOU, playerName());
+  master.join(YOU, playerName(), myLook());
   for (const r of rivals) master.join(r, RIVALS[r]?.name ?? r);
   master.start();
 }
@@ -150,7 +153,7 @@ export async function joinBattle() {
   // A note being written is saved and closed first: the battle covers the screen.
   if (!(await saveOpenWork()) || battle !== b) return;
   patch({ phase: 'lobby' });
-  sendBattle(b.master, { k: 'join', id: b.id });
+  sendBattle(b.master, { k: 'join', id: b.id, look: myLook() });
 }
 
 export function pickChoice(choice: number) {
@@ -197,7 +200,7 @@ function heard(from: string, m: BattleMessage) {
   if (!battle || battle.id !== m.id) return;
   if (battle.master === me()) {
     if (m.k === 'join') {
-      if (!quizmaster?.join(from, nameOf(from))) sendBattle(from, { k: 'cancel', id: m.id });
+      if (!quizmaster?.join(from, nameOf(from), m.look)) sendBattle(from, { k: 'cancel', id: m.id });
     }
     else if (m.k === 'leave') quizmaster?.leave(from);
     else if (m.k === 'pick') quizmaster?.pick(from, m.n, m.choice, m.ms);
@@ -209,7 +212,7 @@ function heard(from: string, m: BattleMessage) {
       break;
     case 'ask':
       if (battle.phase === 'invited') return set(null);
-      patch({ phase: 'ask', question: { n: m.n, of: m.of, seconds: m.seconds, prompt: m.prompt, options: m.options, at: performance.now() }, picked: [], choice: null, answer: null });
+      patch({ phase: 'ask', question: { n: m.n, of: m.of, seconds: m.seconds, prompt: m.prompt, options: m.options, double: !!m.double, at: performance.now() }, picked: [], choice: null, answer: null });
       sfx('open');
       break;
     case 'picked':

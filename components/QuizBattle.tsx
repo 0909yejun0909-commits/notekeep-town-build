@@ -10,6 +10,7 @@ import {
 } from '@/lib/multiplayer/battle';
 import { useSession } from '@/lib/multiplayer/session';
 import { LEVELS, RIVALS, levelOf, rivalLevel, setRivalLevel } from '@/lib/rivals';
+import BattleArena from './BattleArena';
 import Coin from './Coin';
 import MathText from './MathText';
 import styles from './QuizBattle.module.css';
@@ -69,12 +70,14 @@ export default function QuizBattle() {
   if (setup && !inBattle()) return <Setup key={setup.rival ?? ''} rival={setup.rival} onClose={() => setSetup(null)} />;
   if (!battle || battle.phase === 'invited') return null;
 
+  const me = battle.solo ? battle.master : session.selfId;
   return (
     <div className={styles.screen}>
       <div className={`${pixel.parchment} ${styles.panel}`} data-panel="quiz-battle" role="dialog" aria-label="Quiz battle">
+        {battle.phase !== 'lobby' && battle.players.length > 0 && <BattleArena battle={battle} me={me} />}
         {battle.phase === 'lobby' ? <Lobby battle={battle} me={session.selfId} alone={session.peers.length === 0} />
-          : battle.phase === 'end' ? <Results battle={battle} me={battle.solo ? battle.master : session.selfId} />
-          : <Round battle={battle} me={battle.solo ? battle.master : session.selfId} />}
+          : battle.phase === 'end' ? <Results battle={battle} me={me} />
+          : <Round battle={battle} me={me} />}
       </div>
     </div>
   );
@@ -135,7 +138,7 @@ function Setup({ rival, onClose }: { rival?: string; onClose: () => void }) {
     <div className={styles.screen} onClick={onClose}>
       <div className={`${pixel.parchment} ${styles.panel} ${styles.narrow}`} data-panel="quiz-battle" role="dialog" aria-label="Start a quiz battle" onClick={(e) => e.stopPropagation()}>
         <h2 className={styles.title}>Quiz battle</h2>
-        <p className={styles.soft}>Everyone gets the same questions. Right answers score, and quick ones score more.</p>
+        <p className={styles.soft}>Everyone gets the same questions. Each right answer is a blow, and quick ones hit harder. The last question counts double.</p>
         {shut ? (
           <p className={styles.error}>{session.hostName || 'The owner'} hasn&apos;t let you read the notes here,{rival ? ' so there is nothing to battle on.' : ' so ask them to start the battle.'}</p>
         ) : (
@@ -238,7 +241,7 @@ function Round({ battle, me }: { battle: Battle; me: string | null }) {
   return (
     <>
       <div className={styles.top}>
-        <span>Question {q.n + 1} of {q.of}</span>
+        <span>Question {q.n + 1} of {q.of}{q.double && <b className={styles.double}>Double points</b>}</span>
         <button className={styles.quit} onClick={leaveBattle}>Leave</button>
       </div>
       <div className={styles.bar} aria-hidden="true">

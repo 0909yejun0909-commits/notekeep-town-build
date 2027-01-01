@@ -36,6 +36,28 @@ const chop: Play = (e, d, t) => {
   tone(e, d, t + 0.4, { wave: 'triangle', freq: 110, to: 55, dur: 0.18, gain: 0.4 });
 };
 
+// A quiz battle's blows (components/BattleArena.tsx): an arrow let go, a blade swung, one landing, and the
+// giant sword that comes down for the double question.
+const bowShot: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'triangle', freq: 520, to: 180, dur: 0.07, gain: 0.3 });
+  noise(e, d, t + 0.02, { filter: 'bandpass', freq: 2600, to: 1200, q: 2, dur: 0.16, gain: 0.25 });
+};
+const slash: Play = (e, d, t) => {
+  noise(e, d, t, { filter: 'bandpass', freq: 1400, to: 5200, q: 1.5, dur: 0.14, gain: 0.45 });
+  tone(e, d, t + 0.04, { wave: 'sine', freq: 2400, to: 2100, dur: 0.12, gain: 0.1 });
+};
+const hit: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'triangle', freq: 210, to: 70, dur: 0.12, gain: 0.55 });
+  noise(e, d, t, { filter: 'lowpass', freq: 1600, dur: 0.07, gain: 0.45 });
+};
+const smite: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'triangle', freq: 130, to: 38, dur: 0.5, gain: 0.7 });
+  noise(e, d, t, { filter: 'lowpass', freq: 900, dur: 0.4, gain: 0.6 });
+  tone(e, d, t, { wave: 'sine', freq: 1568, to: 1560, dur: 0.6, gain: 0.12 });
+};
+// The winner's tune, a little flourish up.
+const fanfare: Play = (e, d, t) => [60, 64, 67, 72].forEach((n, i) => tone(e, d, t + i * 0.11, { wave: 'square', freq: 440 * 2 ** ((n - 69) / 12), dur: i === 3 ? 0.4 : 0.1, gain: 0.12 }));
+
 const cushion: Play = (e, d, t) => {
   noise(e, d, t, { filter: 'lowpass', freq: 500, dur: 0.14, gain: 0.45 });
   tone(e, d, t, { wave: 'triangle', freq: 110, to: 75, dur: 0.12, gain: 0.3 });
@@ -82,6 +104,11 @@ const SOUNDS = {
   buy: both(phrase(PHRASES.buy), file(['coins'], 0.5)),
   error: phrase(PHRASES.error),
   place: thump,
+  bowShot,
+  slash,
+  hit,
+  smite,
+  fanfare,
   chop,
   sit: both(cushion, file(['creak-1', 'creak-2'], 0.5)),
   lie: both(cushion, file(['cloth'], 0.5, 0.05)),

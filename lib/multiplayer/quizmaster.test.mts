@@ -49,9 +49,9 @@ test('a battle from lobby to winner', () => {
   m.pick('you', 1, 3, SECONDS * 500);
   pass(SECONDS * 1000 + 2000);
   pass(REVEAL_MS);
-  const end = last();
+  const end = last(); // the last question counted double, so Bo came from behind
   assert.ok(end.k === 'end');
-  assert.deepEqual(end.scores.map((s) => [s.name, s.score, s.right]), [['Ada', 200, 1], ['Bo', 150, 1]]);
+  assert.deepEqual(end.scores.map((s) => [s.name, s.score, s.right]), [['Bo', 300, 1], ['Ada', 200, 1]]);
 });
 
 test('nobody is waited for once they have left, and the last one standing finishes', () => {
@@ -77,6 +77,10 @@ test('battle messages survive the trip, and bad ones are dropped', () => {
   const round = (m: object) => parseAppMessage(JSON.stringify({ t: 'battle', ...m }));
   const ask = { k: 'ask', id: 'x', n: 0, of: 2, seconds: 20, prompt: 'p', options: ['a', 'b'] };
   assert.deepEqual(round(ask), { t: 'battle', ...ask });
+  const look = { hairStyle: 2, hairColor: 'black', shirtColor: 'blue', pantsColor: 'red', shoesColor: 'green', skin: null };
+  assert.deepEqual(round({ k: 'join', id: 'x', look }), { t: 'battle', k: 'join', id: 'x', look });
+  assert.deepEqual(round({ k: 'join', id: 'x', look: { ...look, shirtColor: '../x' } }), { t: 'battle', k: 'join', id: 'x' });
+  assert.deepEqual(round({ ...ask, double: true }), { t: 'battle', ...ask, double: true });
   for (const bad of [{ ...ask, options: 'ab' }, { ...ask, options: ['a'] }, { ...ask, seconds: 0 }, { ...ask, id: '' }, { k: 'pick', id: 'x', n: 0, choice: 9, ms: 1 },
     { k: 'pick', id: 'x', n: 0, choice: 1, ms: -1 }, { k: 'end', id: 'x', scores: [{ id: 'a', name: 'A' }] }, { k: 'what', id: 'x' }]) assert.equal(round(bad), null);
 });

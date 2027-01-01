@@ -1,9 +1,11 @@
 import type { Direction } from '@/game/gridMovement';
-import type { InteriorLayout, MaterialId, RoofColor, TownBiome, WallColor, WorldModel } from '@/lib/types';
+import type { Appearance, InteriorLayout, MaterialId, RoofColor, TownBiome, WallColor, WorldModel } from '@/lib/types';
 import { TOWN_BIOMES } from '@/lib/biome';
 import { parseTownEdits, type TownEdits } from '@/lib/townEdits';
 import { HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, WALL_COLORS } from '@/lib/houseCatalog';
 import { BOARD_ID } from '@/lib/coinLedger';
+import { CLOTH_COLORS, HAIR_COLORS, HAIR_STYLES } from '@/lib/characterCatalog';
+import { SKINS, type SkinId } from '@/lib/rewards';
 
 // Everything peers say to each other, inside the encryption. Every inbound message goes
 // through parseAppMessage, because other players' clients are not ours.
@@ -64,16 +66,18 @@ export type HostResult = { ok: true; noteId?: string } | { ok: false; error: str
 // A player's place on another's leaderboard (lib/coinLedger.ts). Absent from an older game.
 export type Standing = { id: string; total: number };
 
-export type BattlePlayer = { id: string; name: string };
-export type BattleScore = BattlePlayer & { score: number; right: number; gain: number };
+// What a player has on, for the fight. Absent from an older game.
+export type BattleLook = Appearance & { skin: SkinId | null };
+export type BattlePlayer = { id: string; name: string; look?: BattleLook };
+export type BattleScore = { id: string; name: string; score: number; right: number; gain: number };
 // A quiz battle (lib/multiplayer/battle.ts). Whoever starts it is its quizmaster: they hold the answers, ask
 // each question, and keep the score. The others only ever say which choice they picked.
 export type BattleMessage =
   | { k: 'invite'; id: string; title: string; count: number }
-  | { k: 'join'; id: string }
+  | { k: 'join'; id: string; look?: BattleLook }
   | { k: 'leave'; id: string }
   | { k: 'lobby'; id: string; players: BattlePlayer[] }
-  | { k: 'ask'; id: string; n: number; of: number; seconds: number; prompt: string; options: string[] }
+  | { k: 'ask'; id: string; n: number; of: number; seconds: number; prompt: string; options: string[]; double?: true }
   | { k: 'pick'; id: string; n: number; choice: number; ms: number }
   | { k: 'picked'; id: string; n: number; who: string[] }
   | { k: 'reveal'; id: string; n: number; answer: number; scores: BattleScore[] }
@@ -177,13 +181,19 @@ const short = (v: unknown, max: number): v is string => typeof v === 'string' &&
 
 function parsePlayers(v: unknown): BattlePlayer[] | null {
   if (!Array.isArray(v) || v.length > MAX_PLAYERS || !v.every((p) => p && short(p.id, 40) && typeof p.name === 'string')) return null;
-  return v.map((p) => ({ id: p.id, name: cleanName(p.name) }));
+  return v.map((p) => ({ id: p.id, name: cleanName(p.name), ...parseLook(p.look) }));
 }
 
 function parseScores(v: unknown): BattleScore[] | null {
   const players = parsePlayers(v);
   if (!players || !(v as any[]).every((p) => whole(p.score, 1e6) && whole(p.right, 100) && whole(p.gain, 1000))) return null;
   return players.map((p, i) => ({ ...p, score: (v as any[])[i].score, right: (v as any[])[i].right, gain: (v as any[])[i].gain }));
+}
+
+function parseLook(l: any): { look?: BattleLook } {
+  if (!l || !HAIR_STYLES.includes(l.hairStyle) || !HAIR_COLORS.includes(l.hairColor) || ![l.shirtColor, l.pantsColor, l.shoesColor].every((c) => CLOTH_COLORS.includes(c))) return {};
+  const { hairStyle, hairColor, shirtColor, pantsColor, shoesColor } = l;
+  return { look: { hairStyle, hairColor, shirtColor, pantsColor, shoesColor, skin: SKINS.find((s) => s.id === l.skin)?.id ?? null } };
 }
 
 function parseBattle(m: Record<string, any>): BattleMessage | null {
@@ -193,6 +203,7 @@ function parseBattle(m: Record<string, any>): BattleMessage | null {
     case 'invite':
       return short(m.title, 200) && whole(m.count, 50) ? { k: 'invite', id, title: m.title, count: m.count } : null;
     case 'join':
+      return { k: 'join', id, ...parseLook(m.look) };
     case 'leave':
     case 'cancel':
       return { k: m.k, id };
@@ -203,7 +214,7 @@ function parseBattle(m: Record<string, any>): BattleMessage | null {
     case 'ask':
       return whole(n, 50) && whole(m.of, 50) && whole(m.seconds, 120) && m.seconds > 0 && short(m.prompt, 1000) &&
         Array.isArray(m.options) && m.options.length >= 2 && m.options.length <= 6 && m.options.every((o: unknown) => short(o, 1000))
-        ? { k: 'ask', id, n, of: m.of, seconds: m.seconds, prompt: m.prompt, options: m.options }
+        ? { k: 'ask', id, n, of: m.of, seconds: m.seconds, prompt: m.prompt, options: m.options, ...(m.double === true ? { double: true as const } : {}) }
         : null;
     case 'pick':
       return whole(n, 50) && whole(m.choice, 5) && whole(m.ms, 600_000) ? { k: 'pick', id, n, choice: m.choice, ms: m.ms } : null;

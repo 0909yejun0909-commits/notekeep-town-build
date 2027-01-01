@@ -1,35 +1,11 @@
 import Phaser from 'phaser';
 import type { Appearance } from '@/lib/types';
-import {
-  DEFAULT_APPEARANCE,
-  hairTextureKey,
-  pantsTextureKey,
-  shirtTextureKey,
-  shoesTextureKey,
-} from '@/lib/characterCatalog';
-import { outfitLayerKeys } from '@/lib/outfitLayers';
+import { DEFAULT_APPEARANCE } from '@/lib/characterCatalog';
+import { wornLayerKeys } from '@/lib/outfitLayers';
 import type { SkinId } from '@/lib/rewards';
 
-// Bottom to top, drawn over the 'player' base texture.
-export function outfitTextureKeys(appearance: Appearance): string[] {
-  return [
-    shoesTextureKey(appearance.shoesColor),
-    pantsTextureKey(appearance.pantsColor),
-    shirtTextureKey(appearance.shirtColor),
-    hairTextureKey(appearance.hairStyle, appearance.hairColor),
-  ];
-}
-
-// What gets drawn over the base: an equipped outfit's stack, or the picked clothes. If any texture
-// of an outfit failed to load (reward art not installed) the picked look is used instead, rather
-// than drawing a half-dressed player.
-export function layerKeys(scene: Phaser.Scene, appearance: Appearance, skin: SkinId | null): string[] {
-  if (skin) {
-    const keys = outfitLayerKeys(skin, appearance);
-    if (keys.length > 0 && keys.every((key) => scene.textures.exists(key))) return keys;
-  }
-  return outfitTextureKeys(appearance);
-}
+export const layerKeys = (scene: Phaser.Scene, appearance: Appearance, skin: SkinId | null): string[] =>
+  wornLayerKeys((key) => scene.textures.exists(key), appearance, skin);
 
 // Layers share the base's grid and frame indices, so they animate for free — never call
 // .play() on them. `appearance` defaults to the original fixed outfit for callers that don't

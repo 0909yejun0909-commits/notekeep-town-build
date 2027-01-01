@@ -1,0 +1,198 @@
+.arena {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  background: #63c0ea;
+  outline: 3px solid #3f2832;
+  color: #fff7e6;
+  font-family: var(--pixel-font);
+}
+.arena canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.plate {
+  position: absolute;
+  top: 8px;
+  width: min(42%, 340px);
+  padding: 2px 8px 7px;
+  background: #3f2832;
+  box-shadow: inset 0 3px 0 #6d483b;
+}
+.left {
+  left: 8px;
+}
+.rightSide {
+  right: 8px;
+}
+.who {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 19px;
+  line-height: 24px;
+}
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.health {
+  position: relative;
+  display: block;
+  height: 10px;
+  background: #1f1418;
+  border: 2px solid #1f1418;
+}
+.health i,
+.health em {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+}
+/* What was just lost stays white a moment, then drains. */
+.health i {
+  background: #fff7e6;
+  transition: width 500ms 350ms ease-out;
+}
+.health em {
+  background: #63c74d;
+  box-shadow: inset 0 -2px 0 #3e8948;
+  transition: width 80ms linear;
+}
+.low em {
+  background: #e43b44;
+  box-shadow: inset 0 -2px 0 #a22633;
+}
+.rightSide .health i,
+.rightSide .health em {
+  left: auto;
+  right: 0;
+}
+
+/* With more than one foe, each has a little bar overhead. */
+.tag {
+  position: absolute;
+  width: 74px;
+  transform: translate(-50%, -100%);
+  font-size: 15px;
+  line-height: 16px;
+  text-align: center;
+  text-shadow: 1px 1px 0 #1f1418, -1px 1px 0 #1f1418, 1px -1px 0 #1f1418, -1px -1px 0 #1f1418;
+}
+.tag .name {
+  display: block;
+}
+.tag .health {
+  height: 7px;
+}
+.more {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  font-size: 16px;
+}
+
+.hurt,
+.miss,
+.shout,
+.ko {
+  position: absolute;
+  font-weight: inherit;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 2px 2px 0 #1f1418, -2px 2px 0 #1f1418, 2px -2px 0 #1f1418, -2px -2px 0 #1f1418, 0 3px 0 #1f1418;
+}
+.hurt {
+  color: #ff5b5b;
+  font-size: 38px;
+  line-height: 38px;
+  animation: float 1300ms ease-out forwards;
+}
+.gold {
+  color: #ffe066;
+  font-size: 50px;
+  line-height: 50px;
+}
+.small {
+  font-size: 28px;
+  line-height: 28px;
+}
+.small.gold {
+  font-size: 36px;
+  line-height: 36px;
+}
+.miss {
+  color: #d7dbe6;
+  font-size: 24px;
+  line-height: 24px;
+  animation: float 1100ms ease-out forwards;
+}
+@keyframes float {
+  0% {
+    transform: translate(-50%, -10%) scale(0.5);
+  }
+  14% {
+    transform: translate(-50%, -50%) scale(1.25);
+  }
+  28% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  75% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -80%) scale(1);
+  }
+}
+.shout,
+.ko {
+  left: 50%;
+  top: 56%;
+  color: #ffe066;
+  font-size: 44px;
+  line-height: 44px;
+  transform: translate(-50%, -50%);
+}
+.shout {
+  animation: shout 2200ms ease-out forwards;
+}
+.ko {
+  color: #ff5b5b;
+  font-size: 56px;
+  animation: slam 260ms ease-out;
+}
+@keyframes shout {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+  12% {
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+  20%,
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+@keyframes slam {
+  from {
+    transform: translate(-50%, -50%) scale(2.4);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hurt,
+  .miss,
+  .shout,
+  .ko {
+    animation: none;
+  }
+}
