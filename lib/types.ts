@@ -59,6 +59,9 @@ export type VaultHandle = {
   readBinary: (path: string) => Promise<Blob>;
   // Optional: the world read again, for when houses were put away or back (lib/storedHouses.ts).
   reload?: () => Promise<WorldModel>;
+  // Optional: absent means photos can't be added (read-only vault, multiplayer guest). Saves one beside note
+  // `noteId`, named `title` (or near it, if that's taken), and returns the file's name for ![[name]].
+  addPicture?: (noteId: string, title: string, ext: string, data: Blob) => Promise<string>;
   // Optional: absent means the vault is read-only.
   writeNote?: (id: string, content: string) => Promise<void>;
   // Optional: absent means notes can't be added (read-only vault, multiplayer guest). Creates

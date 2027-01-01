@@ -39,6 +39,16 @@ export function renamedNotePath(id: string, title: string, paths: string[]): str
   return path;
 }
 
+// Path for a photo added to a note in `folder`. Its name is one no file in the vault has, so ![[name]] can only
+// mean this one.
+export function newPicturePath(folder: string, title: string, ext: string, paths: string[]): string {
+  const clean = cleanName(title).replace(/^\.+/, '').slice(0, 60).trim() || 'Photo';
+  const names = new Set(paths.map((p) => p.slice(p.lastIndexOf('/') + 1).toLowerCase()));
+  let name = `${clean}.${ext}`;
+  for (let n = 2; names.has(name.toLowerCase()); n++) name = `${clean} ${n}.${ext}`;
+  return folder ? `${folder}/${name}` : name;
+}
+
 // Folder path for a new room in `houseId`. Any existing folder or file of that name is taken:
 // reusing an attachments folder would make a "room" the parser never shows.
 export function newRoomPath(houseId: string, name: string, paths: string[], folders: string[]): string {

@@ -799,6 +799,7 @@ export class NoteEditor {
           this.backspaceAtStart(sel.from);
           return;
         }
+        if (this.deleteAtom(sel.from, -1)) return e.preventDefault();
       }
       if (t.startsWith('deleteContentForward') || t.startsWith('deleteWordForward')) {
         if (sel.from.offset >= len) {
@@ -806,6 +807,7 @@ export class NoteEditor {
           this.deleteAtEnd(sel.from);
           return;
         }
+        if (this.deleteAtom(sel.from, 1)) return e.preventDefault();
       }
     }
     if ((t === 'insertText' || t === 'insertReplacementText') && this.stored && sel.collapsed && b.kind !== 'code') {
@@ -1112,6 +1114,55 @@ export class NoteEditor {
       this.remove(last);
       this.place(from);
     }
+    this.changed();
+  }
+
+  // Takes out the photo, formula or link right before (-1) or after (1) the caret: browsers won't, when it's all
+  // there is on its line.
+  private deleteAtom(pos: Pos, dir: 1 | -1): boolean {
+    const runs = this.runsAt(pos);
+    let at = 0;
+    for (let i = 0; i < runs.length; i++) {
+      const end = at + runsLength([runs[i]]);
+      if (isAtom(runs[i]) && pos.offset === (dir < 0 ? end : at)) {
+        this.remember(false);
+        this.setRuns(pos, normalize(runs.filter((_, k) => k !== i)), true);
+        this.place({ ...pos, offset: at });
+        this.changed();
+        return true;
+      }
+      at = end;
+    }
+    return false;
+  }
+
+  // Where a photo would go: the block the caret's in, or the one it was dropped on.
+  photoSpot(at: { x: number; y: number } | null = null): number | null {
+    if (!at) return this.caret()?.id ?? null;
+    const on = document.elementFromPoint(at.x, at.y)?.closest<HTMLElement>('.rn-b');
+    return on && this.root.contains(on) ? Number(on.dataset.id) : this.caret()?.id ?? null;
+  }
+
+  // Photos already saved beside the note, each on a line of its own after block `spot` (the last one, if that's
+  // gone by now), with an empty line under them to carry on writing.
+  insertPhotos(names: string[], spot: number | null) {
+    if (names.length === 0) return;
+    this.remember(false);
+    const at = this.note.blocks.find((b) => b.id === spot) ?? this.note.blocks[this.note.blocks.length - 1] ?? null;
+    let after = at;
+    for (const name of names) {
+      const b = this.newBlock({ kind: 'p', runs: parseInline(`![[${name}]]`) ?? [] });
+      this.insertAfter(after, b);
+      after = b;
+    }
+    const empty = (b: Block | undefined) => b?.kind === 'p' && runsLength(b.runs) === 0;
+    let next: Block | undefined = this.note.blocks[this.index(after!.id) + 1];
+    if (!empty(next)) {
+      next = this.newBlock({ kind: 'p', runs: [] });
+      this.insertAfter(after, next);
+    }
+    if (at && empty(at)) this.remove(at);
+    this.place({ id: next!.id, offset: 0 });
     this.changed();
   }
 

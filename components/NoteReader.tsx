@@ -36,6 +36,7 @@ import {
 import { BOOK_SRC, paperBookUrl } from '@/lib/paperBook';
 import Coin from './Coin';
 import MarkTools from './MarkTools';
+import { usePhotoInput, usePhotoSaver } from '@/lib/notePhotos';
 import { onBeforeViewSwitch, setFocusNote } from '@/lib/displayPrefs';
 import { renameNote } from '@/lib/noteRename';
 import { makeTitleEditable } from './richNote/titleEdit';
@@ -379,6 +380,9 @@ const READER_CSS = `
   .rn-atom-wikilink, .rn-atom-embed { color: #8a3b12; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
   .rn-atom-other { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: ${INK_SOFT}; }
   .rn-atom img { display: inline-block; vertical-align: bottom; max-height: 160px; margin: 2px 0; }
+  /* A picture on its own line is the size it is when read. */
+  .rn-atom:only-child img { display: block; max-height: calc(var(--page-h, 580px) * 0.52); margin: 4px 0; }
+  [data-scroll] .rn-root { --page-h: 860px; }
 
   .note-editor {
     width: 100%; height: 100%; resize: none; outline: none; border: 0; background: transparent;
@@ -455,6 +459,10 @@ const READER_CSS = `
   .note-tool-text { font-family: ${PIXEL_FONT}; font-size: 14px; font-weight: 400; padding: 0 6px; white-space: nowrap; }
   .note-tools-label { font-family: ${PIXEL_FONT}; font-size: 14px; color: ${INK_SOFT}; padding: 0 4px; cursor: help; }
   .note-prose li.task-list-item input[type=checkbox]:not(:disabled) { cursor: pointer; }
+  .note-say {
+    position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 5; max-width: 80%; padding: 6px 12px;
+    background: #3f2832; color: #f4e4c1; border: 3px solid #1f1418; font-family: ${PIXEL_FONT}; font-size: 16px; line-height: 20px; text-align: center;
+  }
   .note-float { position: absolute; z-index: 60; transform: translate(-50%, calc(-100% - 8px)); }
   .note-float.below { transform: translate(-50%, 8px); }
 `;
@@ -486,6 +494,8 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
   const contentMapRef = useRef<SourceMap | null>(null);
   const [status, setStatus] = useState<'idle' | 'loading' | 'error'>('idle');
   const [errorText, setErrorText] = useState<string | null>(null);
+  const photos = usePhotoSaver(vault, note);
+  const waitingPhotos = useRef<File[] | null>(null);
   const urlsRef = useRef<string[]>([]);
 
   const [editing, setEditing] = useState(false);
@@ -1097,6 +1107,32 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
     },
   };
 
+  // Photos go where the caret is. Dropped or pasted on a note being read, they open it for editing first.
+  const addPhotos = async (files: File[]) => {
+    if (!editing) {
+      if (!canWrite || raw === null) return void photos.save(files);
+      waitingPhotos.current = files;
+      return startEdit();
+    }
+    if (editorMode === 'page') return void richRef.current?.addPhotos(files);
+    const names = await photos.save(files);
+    const t = textareaRef.current;
+    if (!t || names.length === 0) return;
+    const at = t.selectionEnd;
+    const before = t.value.slice(0, at);
+    const lead = !before || before.endsWith('\n\n') ? '' : before.endsWith('\n') ? '\n' : '\n\n';
+    const ins = `${lead}${names.map((n) => `![[${n}]]`).join('\n\n')}\n\n`;
+    t.focus({ preventScroll: true });
+    replaceText(before + ins + t.value.slice(at).replace(/^\n+/, ''), at + ins.length);
+  };
+  // The page editor takes them itself, to put them where they're dropped.
+  usePhotoInput(note && !(editing && editorMode === 'page') ? (files) => void addPhotos(files) : null);
+  useEffect(() => {
+    const files = waitingPhotos.current;
+    waitingPhotos.current = null;
+    if (editing && files) void richRef.current?.addPhotos(files);
+  }, [editing]);
+
   if (!note) return <style>{READER_CSS}</style>;
 
   const progress = editing && canWrite ? noteProgress(note.id, draft) : null;
@@ -1229,6 +1265,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                   if (url) urlsRef.current.push(url);
                   return url;
                 }}
+                savePhotos={photos.save}
                 pagesWidth={book.pagesW}
                 spineGap={book.gap}
                 onTitle={vault?.renameNote ? renameTo : undefined}
@@ -1426,6 +1463,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                   onBold={() => richRef.current?.format('b')}
                   onUnderline={() => richRef.current?.format('u')}
                   onClear={() => richRef.current?.clearFormatting()}
+                  onPhotos={vault?.addPicture ? addPhotos : undefined}
                 />
               ) : (
                 <MarkTools
@@ -1433,6 +1471,7 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
                   onBold={() => markWhileEditing(boldOp)}
                   onUnderline={() => markWhileEditing(toggleUnderline)}
                   onClear={() => markWhileEditing(clearMarks)}
+                  onPhotos={vault?.addPicture ? addPhotos : undefined}
                 />
               )}
             </div>
@@ -1465,6 +1504,8 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
               </div>
             </div>
           )}
+
+          {photos.say && <div className="note-say" role="status">{photos.say}</div>}
 
           {/* Controls: a plank under the book, off the art */}
           <div

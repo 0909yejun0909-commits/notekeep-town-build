@@ -4,7 +4,7 @@ import { testReset } from '@/lib/testMode';
 import { createContext, createElement, useContext, useState, type ReactNode } from 'react';
 import type { InteriorLayout, NoteRef, Room, TownBiome, VaultHandle, WorldModel } from '@/lib/types';
 import { HOUSE_MARKER, isNotePath, makeLinkResolver, parseVault, ROOT_ID } from '@/lib/vault/parse';
-import { foldersOf, movedPath, newHousePath, newNotePath, newRoomPath, renamedNotePath } from '@/lib/vault/paths';
+import { foldersOf, movedPath, newHousePath, newNotePath, newPicturePath, newRoomPath, renamedNotePath } from '@/lib/vault/paths';
 import { DEMO_FILES, DEMO_VAULT_NAME } from '@/lib/vault/demo';
 import { saveLayout, vaultFingerprint } from '@/lib/interiorStore';
 import { loadAppearance } from '@/lib/appearance';
@@ -649,6 +649,25 @@ async function openFolder(
       const path = resolve(id);
       if (path) heads.set(path, content.slice(0, HEAD_BYTES));
     },
+    addPicture: async (noteId, title, ext, data) => {
+      const note = resolve(noteId);
+      if (!note) throw new Error(`No such file in vault: ${noteId}`);
+      const folder = parentOf(note);
+      const path = newPicturePath(folder, title, ext, paths);
+      await ensureWritable(dir);
+      const target = await dirAt(folder);
+      const handle = await target.getFileHandle(baseName(path), { create: true });
+      try {
+        await writeFile(handle, data);
+      } catch (err) {
+        await target.removeEntry(baseName(path)).catch(() => {});
+        throw err;
+      }
+      files.set(path, handle);
+      paths.push(path);
+      resolve = makeLinkResolver(paths);
+      return baseName(path);
+    },
     createNote: async (folder, title) => {
       const path = newNotePath(folder, title, paths);
       await ensureWritable(dir);
@@ -786,6 +805,8 @@ export async function openDemoVault(): Promise<VaultHandle | null> {
   // Own copy so edits made in the book stick for this session without touching the module constant.
   const files: Record<string, string> = { ...DEMO_FILES };
   const paths = Object.keys(files);
+  // Photos added to notes, for as long as the town's open.
+  const pictures = new Map<string, Blob>();
   const folders = foldersOf(paths);
   let resolve = makeLinkResolver(paths);
   const getPath = (link: string) => {
@@ -822,7 +843,14 @@ export async function openDemoVault(): Promise<VaultHandle | null> {
   return {
     world,
     readNote: async (id) => getText(id),
-    readBinary: async (path) => new Blob([getText(path)], { type: 'text/markdown' }),
+    readBinary: async (path) => pictures.get(resolve(path) ?? '') ?? new Blob([getText(path)], { type: 'text/markdown' }),
+    addPicture: async (noteId, title, ext, data) => {
+      const path = newPicturePath(parentOf(getPath(noteId)), title, ext, paths);
+      pictures.set(path, data);
+      paths.push(path);
+      resolve = makeLinkResolver(paths);
+      return baseName(path);
+    },
     writeNote: async (id, content) => {
       files[getPath(id)] = content;
     },
@@ -874,6 +902,12 @@ export async function openDemoVault(): Promise<VaultHandle | null> {
       const move = (p: string) => movedPath(p, houseId, to);
       for (const p of paths) {
         if (move(p) === p) continue;
+        const picture = pictures.get(p);
+        if (picture) {
+          pictures.delete(p);
+          pictures.set(move(p), picture);
+          continue;
+        }
         files[move(p)] = files[p];
         delete files[p];
       }

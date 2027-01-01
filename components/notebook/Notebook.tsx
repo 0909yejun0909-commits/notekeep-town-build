@@ -15,6 +15,7 @@ import RichNoteEditor, { type RichNoteApi } from '../richNote/RichNoteEditor';
 import type { EditorState } from '../richNote/editor';
 import { resolveBinary } from '../NoteReader';
 import MarkTools from '../MarkTools';
+import { usePhotoSaver } from '@/lib/notePhotos';
 import Coin from '../Coin';
 import styles from './Notebook.module.css';
 
@@ -60,6 +61,7 @@ export default function Notebook() {
   const [actionError, setActionError] = useState<string | null>(null);
   const [richState, setRichState] = useState<EditorState>({ kind: null, inTable: false, page: 0, pages: 1 });
   const [toast, setToast] = useState<string | null>(null);
+  const photos = usePhotoSaver(vault, open?.note ?? null);
   const [draftWords, setDraftWords] = useState<ReturnType<typeof noteProgress>>(null);
   const richRef = useRef<RichNoteApi>(null);
   const urls = useRef<string[]>([]);
@@ -472,6 +474,7 @@ export default function Notebook() {
                   onBold={() => richRef.current?.format('b')}
                   onUnderline={() => richRef.current?.format('u')}
                   onClear={() => richRef.current?.clearFormatting()}
+                  onPhotos={vault.addPicture ? (files) => void richRef.current?.addPhotos(files) : undefined}
                 />
               )}
               {canWrite && richState.inTable && (
@@ -507,6 +510,7 @@ export default function Notebook() {
                     if (url) urls.current.push(url);
                     return url;
                   }}
+                  savePhotos={photos.save}
                   pagesWidth={PAGE_W}
                   spineGap={0}
                 />
@@ -525,7 +529,8 @@ export default function Notebook() {
           <div className={styles.blank}>{loadError ?? 'Pick a note on the left, or add one with +.'}</div>
         )}
         {loadError && open && <div className={styles.loadError}>{loadError}</div>}
-        {toast && (
+        {photos.say && <div className={styles.toast}>{photos.say}</div>}
+        {toast && !photos.say && (
           <div className={styles.toast} onClick={() => setToast(null)}>
             {toast.startsWith('+') && <Coin size={16} />} {toast}
           </div>

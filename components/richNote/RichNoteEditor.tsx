@@ -10,6 +10,7 @@ import '@/lib/katex/katex.css';
 import '@/lib/choiceMarks.css';
 import { watchChoices } from '@/lib/choiceMarks';
 import { fitPage } from '@/lib/fitPage';
+import { usePhotoInput } from '@/lib/notePhotos';
 import { remarkMarks } from '@/lib/noteMarks';
 import { safeUrl } from '@/lib/safeUrl';
 import { matchCommands, type SlashCommand } from '@/lib/slashCommands';
@@ -24,6 +25,7 @@ export type RichNoteApi = {
   insertTable: () => void;
   turnPage: (delta: number) => void;
   undo: (redo?: boolean) => void;
+  addPhotos: (files: File[], at?: { x: number; y: number } | null) => Promise<void>;
 };
 
 type Props = {
@@ -35,6 +37,8 @@ type Props = {
   onState: (s: EditorState) => void;
   onSlashOpen: (open: boolean) => void;
   resolveImage: (target: string) => Promise<string | null>;
+  // Saves photos beside the note and gives their names (lib/notePhotos.ts).
+  savePhotos: (files: File[]) => Promise<string[]>;
   pagesWidth: number;
   spineGap: number;
   // 'book': the book's two-page spreads. 'scroll': one long page in a [data-scroll] parent.
@@ -59,7 +63,18 @@ const RichNoteEditor = forwardRef<RichNoteApi, Props>(function RichNoteEditor(pr
   matchesRef.current = matches;
   const menuRef = useRef<HTMLDivElement>(null);
 
+  const addPhotos = async (files: File[], at: { x: number; y: number } | null = null) => {
+    const editor = editorRef.current;
+    if (!editor) return;
+    const spot = editor.photoSpot(at);
+    const names = await live.current.savePhotos(files);
+    // Closed meanwhile: there's no page to put them on.
+    if (editorRef.current === editor) editor.insertPhotos(names, spot);
+  };
+  usePhotoInput((files, e) => void addPhotos(files, e && { x: e.clientX, y: e.clientY }));
+
   useImperativeHandle(ref, () => ({
+    addPhotos,
     format: (m) => editorRef.current?.format(m),
     highlight: (c) => editorRef.current?.highlight(c),
     clearFormatting: () => editorRef.current?.clearFormatting(),
