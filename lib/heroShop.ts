@@ -1,5 +1,6 @@
 import { isUnlocked } from './achievementStore';
 import { DEFAULT_APPEARANCE } from './characterCatalog';
+import { LIMITED_PET } from './rewards';
 import { giveHero, heroOwned, savedUnder, takeFromHero } from './heroOwned';
 import { townKeys } from './ownWorlds';
 import { unlockPrice } from './wallet';
@@ -21,7 +22,7 @@ export function heroClothes(): Set<string> {
 
 export function heroCost(id: string, owned = heroClothes()): number {
   const [kind, value] = id.split(':');
-  if (kind === 'skin' || kind === 'pet') return isUnlocked(kind, value) ? 0 : CHARACTER_PRICE[kind];
+  if (kind === 'skin' || kind === 'pet') return isUnlocked(kind, value) ? 0 : value === LIMITED_PET ? Infinity : CHARACTER_PRICE[kind];
   return owned.has(id) ? 0 : unlockPrice(id, DEFAULT_APPEARANCE);
 }
 

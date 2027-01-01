@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { ACHIEVEMENTS, achievementFor } from './achievements.ts';
 import { STAT_KEYS } from './achievementState.ts';
-import { PETS, SKINS } from './rewards.ts';
+import { LIMITED_PET, PETS, SKINS } from './rewards.ts';
 
 test('achievement ids are unique and targets are positive integers', () => {
   assert.equal(new Set(ACHIEVEMENTS.map((a) => a.id)).size, ACHIEVEMENTS.length);
@@ -12,14 +12,16 @@ test('achievement ids are unique and targets are positive integers', () => {
   }
 });
 
-test('every skin and every pet is granted by exactly one achievement', () => {
+test('every skin and every pet but the limited one is granted by exactly one achievement', () => {
   for (const [kind, list] of [['skin', SKINS], ['pet', PETS]] as const) {
     for (const e of list) {
+      if (e.id === LIMITED_PET) continue;
       const owners = ACHIEVEMENTS.filter((a) => a.reward.kind === kind && a.reward.id === e.id);
       assert.equal(owners.length, 1, `${kind} ${e.id}`);
     }
   }
-  assert.equal(ACHIEVEMENTS.length, SKINS.length + PETS.length);
+  assert.equal(ACHIEVEMENTS.length, SKINS.length + PETS.length - 1);
+  assert.equal(achievementFor('pet', LIMITED_PET), undefined);
 });
 
 test('achievementFor finds the owner of a reward', () => {

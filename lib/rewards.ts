@@ -77,10 +77,18 @@ export const PETS = [
   { id: 'frog', name: 'Frog' },
   { id: 'lion-cub', name: 'Lion Cub' },
   { id: 'racoon', name: 'Racoon' },
+  // The developer's limited edition: never sold, never earned, and only listed for whoever has it.
+  { id: 'dragon', name: 'Lucky Dragon' },
 ] as const;
 
 export type SkinId = (typeof SKINS)[number]['id'];
 export type PetId = (typeof PETS)[number]['id'];
+
+export const LIMITED_PET: PetId = 'dragon';
+// Each pet's picture: the size of a frame, how many there are, and where its portrait is cut from the first.
+export type PetSheet = { w: number; h: number; frames: number; flies: boolean; face: [number, number] };
+export const petSheet = (id: PetId): PetSheet =>
+  id === 'dragon' ? { w: 44, h: 30, frames: 8, flies: true, face: [18, 5] } : { w: 16, h: 16, frames: 2, flies: false, face: [0, 0] };
 
 export const outfitAssetPath = (id: SkinId, layer: number) => `assets/outfits/${id}/${layer}.png`;
 export const outfitTextureKey = (id: SkinId, layer: number) => `outfit-${id}-${layer}`;

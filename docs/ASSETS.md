@@ -530,4 +530,4 @@ installed by `npm run install-rewards`, which `npm run dev` and `npm run build` 
 `~/kenmi-art`, `Downloads` and the like, zipped or not, or where `KENMI` says.
 
 **Pets** are our own art, drawn by `scripts/draw-pets.py` into `public/art/pets` and committed: 32x16, two 16x16
-frames. No other downloaded pack is used.
+frames, but for the developer's limited edition dragon: eight 44x30 frames, owned only under `npm run dev`. No other downloaded pack is used.

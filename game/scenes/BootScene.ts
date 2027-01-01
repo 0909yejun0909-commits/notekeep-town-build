@@ -1,4 +1,4 @@
-import { HAIR_LAYER, PETS, SKINS, outfitAssetPath, outfitTextureKey, petAssetPath, petTextureKey } from '@/lib/rewards';
+import { HAIR_LAYER, PETS, SKINS, outfitAssetPath, outfitTextureKey, petAssetPath, petSheet, petTextureKey } from '@/lib/rewards';
 import Phaser from 'phaser';
 import { CATALOG, EXTRA_SHEETS, FURNITURE_SHEETS, SHELF_RECT, SHELF_SHEET, furnitureSheetUrl, furnitureTextureKey } from '@/lib/catalog';
 import { HOUSE_VARIANTS, MATERIALS, ROOF_COLORS, availableWallColors, houseTextureKey } from '@/lib/houseCatalog';
@@ -108,7 +108,7 @@ export default class BootScene extends Phaser.Scene {
         }
       }),
     );
-    for (const p of PETS) this.load.spritesheet(petTextureKey(p.id), petAssetPath(p.id), { frameWidth: 16, frameHeight: 16 });
+    for (const p of PETS) this.load.spritesheet(petTextureKey(p.id), petAssetPath(p.id), { frameWidth: petSheet(p.id).w, frameHeight: petSheet(p.id).h });
 
     preloadScenery(this);
 

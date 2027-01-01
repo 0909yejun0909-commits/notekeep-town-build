@@ -37,6 +37,21 @@ test('with no town open, clothes and characters are bought and kept', () => {
   assert.equal(left(HOME), 35);
 });
 
+test('the developer\'s dragon can\'t be bought by anyone else', () => {
+  put(HOME, 100_000);
+  assert.equal(buyForHero(['pet:dragon']), false);
+  assert.equal(left(HOME), 100_000);
+  equip({ pet: 'dragon' });
+  assert.equal(getEquipped().pet, null);
+  const env = process.env as Record<string, string | undefined>;
+  const was = env.NODE_ENV;
+  env.NODE_ENV = 'development';
+  assert.equal(heroCost('pet:dragon'), 0);
+  assert.equal(getEquipped().pet, 'dragon');
+  env.NODE_ENV = was;
+  if (was === undefined) delete env.NODE_ENV;
+});
+
 test('too few coins: nothing is bought and nothing is taken', () => {
   put(HOME, 100);
   assert.equal(buyForHero(['shirtColor:blue', 'skin:knight-iron']), false);

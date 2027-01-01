@@ -5,7 +5,7 @@ import {
   type Achievement, type AchievementState, type Change, type StatKey,
 } from './achievementState';
 import { heroOwned, savedUnder } from './heroOwned';
-import { PETS, SKINS, type PetId, type SkinId } from './rewards';
+import { LIMITED_PET, PETS, SKINS, type PetId, type SkinId } from './rewards';
 
 export type Equipped = { skin: SkinId | null; pet: PetId | null };
 export type Toast = { id: number; achievement: Achievement };
@@ -142,6 +142,8 @@ function unlockAll(): boolean {
 // (lib/heroShop.ts).
 export function isUnlocked(kind: 'skin' | 'pet', id: string): boolean {
   if (unlockAll() || heroOwned().has(`${kind}:${id}`)) return true;
+  // The developer's own: theirs wherever the game runs from its source (npm run dev).
+  if (kind === 'pet' && id === LIMITED_PET) return process.env.NODE_ENV === 'development';
   const a = ACHIEVEMENTS.find((x) => x.reward.kind === kind && x.reward.id === id);
   if (!a) return false;
   if (session?.state.unlocked[a.id] !== undefined) return true;

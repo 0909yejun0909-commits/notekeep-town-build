@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Draws public/art/pets/<id>.png: the hero's pets, each two 16x16 frames of a walk, facing right.
+"""Draws public/art/pets/<id>.png: the hero's pets, each two 16x16 frames of a walk, facing right, and the
+developer's dragon, eight 44x30 frames of flying.
 
 Our own art, so unlike the licensed packs under public/assets it is committed. Run from the repo
 root: python3 scripts/draw-pets.py
 """
+import math
 from pathlib import Path
 from PIL import Image
 
@@ -171,6 +173,110 @@ def frame(name, kind, colors, step):
     return img
 
 
+# The developer's limited edition: a Chinese dragon, red and gold, with antlers, a mane, whiskers and a pearl.
+DRAGON = (44, 30)
+DRAGON_FRAMES = 8
+DRAGON_COLORS = {k: rgb(v) for k, v in dict(
+    o='#3a0f1c', r='#d8333f', d='#a11f33', l='#f2664f', g='#f2b632', G='#c27a1e', y='#ffe48a', w='#ffffff', m='#ff9a2e', M='#e0641f', e='#1b0d14').items()}
+DRAGON_HEAD = [
+    '..g.g...g.g......',
+    '..ggg...ggg......',
+    '.m.gg.m..gg......',
+    'mmm.gGoomgGo.....',
+    '.mMmoGlllGlloo...',
+    'mmmmorrgggrrrGoo.',
+    '.mMmorgrrrrrrGgo.',
+    'mmmMorreewrrrrrro',
+    '.mmmorreeerrrrero',
+    'mmMmorreeellrrrro',
+    '.mmMolrrrroooooo.',
+    'mmMMolllrowyywo..',
+    '.mmMMoyyyyyyyo...',
+    '..mmMMooooogyo...',
+    '...m.m..gygyy....',
+    '.........gyg.....',
+]
+
+
+def dragon(step):
+    w, h = DRAGON
+    img = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    px = img.load()
+    c = DRAGON_COLORS
+    turn = 2 * math.pi * step / DRAGON_FRAMES
+
+    def dot(x, y, k):
+        x, y = round(x), round(y)
+        if 0 <= x < w and 0 <= y < h:
+            px[x, y] = c[k]
+
+    def disc(x, y, r, k):
+        for j in range(-4, 5):
+            for i in range(-4, 5):
+                if i * i + j * j <= r * r + 0.3:
+                    dot(x + i, y + j, k)
+
+    # The body is a wave running back from the head to the tail.
+    hy = 14 + math.sin(turn) * 1.5
+    path = []
+    for i in range(60):
+        t = i / 59
+        x = 24 - t * 21.5
+        y = hy + 3 + math.sin(turn - t * 7.2) * 5.2 * min(1, t * 2.4) * (1 - t * 0.25)
+        path.append((x, y, 3.0 - 2.0 * t ** 1.6))
+    # Legs under it, paddling.
+    for at, lag in ((16, 0), (38, 2)):
+        x, y, r = path[at]
+        kick = math.sin(turn * 2 + lag)
+        for k in range(4):
+            dot(x - k * 0.5 * kick, y + r + k, 'o')
+            dot(x + 1 - k * 0.5 * kick, y + r + k, 'r' if k < 3 else 'g')
+            dot(x + 2 - k * 0.5 * kick, y + r + k, 'o')
+        dot(x + 2 - 2 * kick, y + r + 4, 'g')
+        dot(x - 2 * kick, y + r + 4, 'g')
+    for x, y, r in path:
+        disc(x, y, r + 1, 'o')
+    # A crest of flame along its back.
+    for i in range(6, 54, 5):
+        x, y, r = path[i]
+        dot(x, y - r - 1, 'm')
+        dot(x - 1, y - r - 2, 'g')
+        dot(x - 1, y - r - 1, 'M')
+    for i, (x, y, r) in reversed(list(enumerate(path))):
+        disc(x, y, r, 'd' if i % 6 == 0 else 'r')
+    for i, (x, y, r) in enumerate(path):
+        if r > 1.4:
+            dot(x, y + r, 'y' if i % 4 < 2 else 'g')
+            dot(x, y - r + 1, 'l')
+    # The tail ends in a flame.
+    x, y, _ = path[-1]
+    for i, j, k in ((0, 0, 'g'), (-1, -1, 'm'), (-1, 0, 'g'), (-1, 1, 'm'), (-2, -2, 'M'), (-2, 1, 'M'), (-2, 0, 'y'), (0, -1, 'm'), (0, 1, 'm')):
+        dot(x + i, y + j, k)
+    ox, oy = 18, round(hy) - 9
+    put2(px, DRAGON_HEAD, c, ox, oy, w, h)
+    # Whiskers, streaming back under the chin and out in front.
+    for k in range(7):
+        dot(ox + 15 + min(k, 2) - max(0, k - 4), oy + 9 + k + math.sin(turn + k * 0.7) * 0.6, 'g' if k < 5 else 'y')
+    # The pearl it's always after, in a little flame.
+    bx, by = 39, hy - 4 + math.sin(turn + 1) * 1.5
+    for i, j in ((-2, -3), (0, -4), (2, -3), (3, -1)):
+        dot(bx + i + (step % 2) * 0.6, by + j, 'm')
+    for j, half in ((-2, 1), (-1, 2), (0, 2), (1, 2), (2, 1)):
+        for i in range(-half, half + 1):
+            dot(bx + i, round(by) + j, 'G' if j == 2 or i == half else 'y')
+    dot(bx - 1, round(by) - 1, 'w')
+    dot(bx, round(by) - 1, 'w')
+    dot(bx - 1, round(by), 'w')
+    return img
+
+
+def put2(px, rows, colors, dx, dy, w, h):
+    for y, row in enumerate(rows):
+        for x, c in enumerate(row):
+            if c in colors and 0 <= x + dx < w and 0 <= y + dy < h:
+                px[x + dx, y + dy] = colors[c]
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, (kind, colors) in PETS.items():
@@ -179,7 +285,11 @@ def main():
         for step in (0, 1):
             sheet.paste(frame(name, kind, palette, step), (16 * step, 0))
         sheet.save(OUT / f'{name}.png')
-    print(f'drew {len(PETS)} pets into {OUT}')
+    sheet = Image.new('RGBA', (DRAGON[0] * DRAGON_FRAMES, DRAGON[1]), (0, 0, 0, 0))
+    for step in range(DRAGON_FRAMES):
+        sheet.paste(dragon(step), (DRAGON[0] * step, 0))
+    sheet.save(OUT / 'dragon.png')
+    print(f'drew {len(PETS) + 1} pets into {OUT}')
 
 
 if __name__ == '__main__':

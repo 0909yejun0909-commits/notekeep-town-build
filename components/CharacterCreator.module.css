@@ -195,6 +195,26 @@
   image-rendering: pixelated;
 }
 .none { width: 38px; height: 38px; font: inherit; font-size: 21px; color: inherit; }
+/* The developer's limited edition: a slot that glints. */
+.limited {
+  background: linear-gradient(115deg, #a11f33 0 38%, #ffe48a 50%, #a11f33 62% 100%) 120% 0 / 300% 100%;
+  border-color: #f2b632;
+  animation: glint 3.2s ease-in-out infinite;
+}
+@keyframes glint {
+  0%,
+  55% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -20% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .limited {
+    animation: none;
+  }
+}
 /* Not bought yet: faded, but plain to see. */
 .locked { opacity: 0.6; }
 

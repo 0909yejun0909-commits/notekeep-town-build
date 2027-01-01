@@ -6,7 +6,7 @@ import pixel from './pixelUi.module.css';
 import { CLOTH_COLORS, HAIR_COLORS, HAIR_STYLES } from '@/lib/characterCatalog';
 import { loadAppearance, saveAppearance } from '@/lib/appearance';
 import type { Appearance, ClothColor, HairColor } from '@/lib/types';
-import { SKINS, PETS, SKIN_CLASS_LABEL, outfitAssetPath, petAssetPath } from '@/lib/rewards';
+import { SKINS, PETS, SKIN_CLASS_LABEL, LIMITED_PET, outfitAssetPath, petAssetPath, petSheet } from '@/lib/rewards';
 import { outfitLayerUrls } from '@/lib/outfitLayers';
 import { achievementFor } from '@/lib/achievements';
 import { equip, getEquipped, type Equipped } from '@/lib/achievementStore';
@@ -67,10 +67,10 @@ function useRewardArt(): Record<RewardKind, boolean | null> {
   return art;
 }
 
-function Portrait({ src, scale }: { src: string; scale: number }) {
+function Portrait({ src, scale, face: [x, y] }: { src: string; scale: number; face: [number, number] }) {
   return (
     <div style={{ width: 16 * scale, height: 16 * scale }}>
-      <div className={styles.portrait} style={{ backgroundImage: `url('${src}')`, transform: `scale(${scale})` }} />
+      <div className={styles.portrait} style={{ backgroundImage: `url('${src}')`, backgroundPosition: `${-x}px ${-y}px`, transform: `scale(${scale})` }} />
     </div>
   );
 }
@@ -151,10 +151,14 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
   const clothesCost = (a: Appearance) => ROWS.reduce((n, { key }) => n + costOf(key, a[key]), 0);
   const total = appearance ? clothesCost(appearance) + REWARD_ROWS.reduce((n, { kind }) => n + costOfCharacter(kind, equipped[kind]), 0) : 0;
 
+  // The limited edition is only there for whoever has it.
+  const pets = PETS.filter((p) => p.id !== LIMITED_PET || costOfCharacter('pet', p.id) === 0);
+
   function describe(kind: RewardKind, id: string): string {
     const price = costOfCharacter(kind, id);
     const a = price > 0 ? achievementFor(kind, id) : undefined;
     const name = (kind === 'skin' ? SKINS : PETS).find((e) => e.id === id)?.name;
+    if (id === LIMITED_PET) return `${name}: the developer's limited edition. There is no other way to get one.`;
     return price > 0 ? `${name}: ${price} coins${a ? (a.secret ? ', or free for a secret achievement.' : `, or free for "${a.name}": ${a.description}`) : '.'}` : `${name}: yours.`;
   }
   const describePiece = (key: keyof Appearance, value: string | number) => {
@@ -172,7 +176,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
   }
 
   function cycle(kind: RewardKind, dir: 1 | -1) {
-    const ids = [null, ...(kind === 'skin' ? SKINS : PETS).map((e) => e.id)];
+    const ids = [null, ...(kind === 'skin' ? SKINS : pets).map((e) => e.id)];
     choose(kind, ids[(ids.indexOf(equipped[kind] as never) + dir + ids.length) % ids.length] as string | null);
   }
 
@@ -320,7 +324,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
         <div className={`${styles.rows} ${styles.characters}`}>
           {rewardRows.map(({ kind, label, about: what }, i) => {
             const index = ROWS.length + i;
-            const entries = kind === 'skin' ? SKINS : PETS;
+            const entries = kind === 'skin' ? SKINS : pets;
             return (
               <div key={kind} className={styles.row} onMouseEnter={() => setRow(index)}>
                 <span className={cursor(index)} />
@@ -345,7 +349,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                     return (
                       <button
                         key={e.id}
-                        className={`${styles.slot} ${equipped[kind] === e.id ? styles.selected : ''}`}
+                        className={`${styles.slot} ${e.id === LIMITED_PET ? styles.limited : ''} ${equipped[kind] === e.id ? styles.selected : ''}`}
                         aria-label={price ? `${title}, ${price} coins` : title}
                         title={price ? `${title}: ${price} coins` : title}
                         onMouseDown={(ev) => ev.preventDefault()}
@@ -358,7 +362,7 @@ export default function CharacterCreator({ onDone, tip }: { onDone: () => void; 
                           {'layers' in e ? (
                             <Figure layers={['/assets/character/base.png', ...outfitLayerUrls(e.id, appearance)]} crop={OUTFIT_SLOT} scale={2} />
                           ) : (
-                            <Portrait src={`/${petAssetPath(e.id)}`} scale={2} />
+                            <Portrait src={`/${petAssetPath(e.id)}`} scale={2} face={petSheet(e.id).face} />
                           )}
                         </span>
                       </button>
