@@ -55,6 +55,34 @@ const smite: Play = (e, d, t) => {
   noise(e, d, t, { filter: 'lowpass', freq: 900, dur: 0.4, gain: 0.6 });
   tone(e, d, t, { wave: 'sine', freq: 1568, to: 1560, dur: 0.6, gain: 0.12 });
 };
+// The fancier moves: a beam, power gathering, something blowing up, the ground shaking, a lightning strike,
+// ice setting, wind, and a wooden knock.
+const zap: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'sawtooth', freq: 1900, to: 320, dur: 0.38, gain: 0.16 });
+  tone(e, d, t, { wave: 'square', freq: 950, to: 160, dur: 0.38, gain: 0.08 });
+};
+const charge: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'triangle', freq: 180, to: 1100, dur: 0.5, gain: 0.22 });
+  noise(e, d, t, { filter: 'bandpass', freq: 500, to: 3200, q: 3, dur: 0.5, gain: 0.12, attack: 0.3 });
+};
+const boom: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'triangle', freq: 120, to: 32, dur: 0.45, gain: 0.7 });
+  noise(e, d, t, { filter: 'lowpass', freq: 1800, to: 200, dur: 0.45, gain: 0.65 });
+};
+const rumble: Play = (e, d, t) => {
+  noise(e, d, t, { filter: 'lowpass', freq: 260, dur: 0.6, gain: 0.8 });
+  [0, 0.09, 0.18, 0.27].forEach((at) => tone(e, d, t + at, { wave: 'triangle', freq: 80 - at * 90, to: 34, dur: 0.12, gain: 0.5 }));
+};
+const thunder: Play = (e, d, t) => {
+  noise(e, d, t, { filter: 'highpass', freq: 2400, dur: 0.09, gain: 0.5 });
+  noise(e, d, t + 0.05, { filter: 'lowpass', freq: 700, to: 120, dur: 0.7, gain: 0.7 });
+};
+const freeze: Play = (e, d, t) => [2093, 2637, 3136, 3951].forEach((freq, i) => tone(e, d, t + i * 0.045, { wave: 'sine', freq, dur: 0.22, gain: 0.1 }));
+const whoosh: Play = (e, d, t) => noise(e, d, t, { filter: 'bandpass', freq: 400, to: 1500, q: 1.2, dur: 0.5, gain: 0.4, attack: 0.15 });
+const bonk: Play = (e, d, t) => {
+  tone(e, d, t, { wave: 'square', freq: 340, to: 150, dur: 0.09, gain: 0.18 });
+  tone(e, d, t, { wave: 'triangle', freq: 170, to: 70, dur: 0.14, gain: 0.5 });
+};
 // The winner's tune, a little flourish up.
 const fanfare: Play = (e, d, t) => [60, 64, 67, 72].forEach((n, i) => tone(e, d, t + i * 0.11, { wave: 'square', freq: 440 * 2 ** ((n - 69) / 12), dur: i === 3 ? 0.4 : 0.1, gain: 0.12 }));
 
@@ -108,6 +136,14 @@ const SOUNDS = {
   slash,
   hit,
   smite,
+  zap,
+  charge,
+  boom,
+  rumble,
+  thunder,
+  freeze,
+  whoosh,
+  bonk,
   fanfare,
   chop,
   sit: both(cushion, file(['creak-1', 'creak-2'], 0.5)),

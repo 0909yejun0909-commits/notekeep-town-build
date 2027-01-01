@@ -66,6 +66,15 @@ test('nobody is waited for once they have left, and the last one standing finish
   assert.equal(last().k, 'end');
 });
 
+test('everyone hears what the others have on', () => {
+  const { m, last } = battle();
+  const look = { hairStyle: 3, hairColor: 'blonde', shirtColor: 'green', pantsColor: 'blue', shoesColor: 'black', skin: null } as const;
+  m.join('me', 'Ada');
+  m.join('you', 'Bo', look);
+  const sent = parseAppMessage(JSON.stringify({ t: 'battle', ...last() }));
+  assert.deepEqual(sent, { t: 'battle', k: 'lobby', id: 'x', players: [{ id: 'me', name: 'Ada' }, { id: 'you', name: 'Bo', look }] });
+});
+
 test('quicker is worth more, and never more than double', () => {
   assert.equal(points(0), 200);
   assert.equal(points(SECONDS * 1000), 100);

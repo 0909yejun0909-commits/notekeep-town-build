@@ -4,7 +4,7 @@ import { useSyncExternalStore } from 'react';
 import { sfx } from '@/game/audio/sfx';
 import { dayKey } from '@/lib/chill';
 import { MIX, loadCards } from '@/lib/houseCards';
-import { RIVALS, levelOf, rivalAnswer, type LevelId } from '@/lib/rivals';
+import { RIVALS, rivalAnswer, type LevelId } from '@/lib/rivals';
 import { saveOpenWork } from '@/lib/displayPrefs';
 import { buildQuiz, passed } from '@/lib/quiz';
 import { reward, studyPassed } from '@/lib/walletStore';
@@ -242,18 +242,16 @@ function finish(scores: BattleScore[], why: string | null) {
     // Seven in ten right is studying, the same as at a desk: once a day, and it keeps the streak.
     if (passed(mine.right, battle.count)) coins += studyPassed();
     const won = scores.length > 1 && mine.score > 0 && scores.every((s) => s === mine || s.score < mine.score);
-    if (won) coins += payWin(winCoins(battle));
+    if (won) coins += payWin();
   }
   patch({ phase: 'end', scores, coins, why });
 }
 
 // Coins for winning, a few times a day at most.
-export const WIN_COINS = 10;
+export const WIN_COINS = 20;
 export const PAID_WINS = 3;
 const WINS_KEY = 'notekeep-town:battle-wins';
-// Beating the townspeople pays by how good they were.
-export const winCoins = (b: Battle) => (b.solo ? levelOf(b.solo.level).coins : WIN_COINS);
-function payWin(coins: number): number {
+function payWin(): number {
   const today = dayKey(new Date());
   let used = 0;
   try {
@@ -264,8 +262,8 @@ function payWin(coins: number): number {
   } catch {
     // Storage unavailable: today's limit just won't be remembered.
   }
-  reward(coins, 'You won a quiz battle!');
-  return coins;
+  reward(WIN_COINS, 'You won a quiz battle!');
+  return WIN_COINS;
 }
 
 // ---- People coming and going ----

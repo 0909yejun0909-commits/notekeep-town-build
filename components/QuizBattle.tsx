@@ -6,7 +6,7 @@ import { MIN_CARDS } from '@/lib/quiz';
 import { useVault } from '@/lib/vault/open';
 import { REFERENCES } from '@/lib/vault/parse';
 import {
-  BATTLE_LENGTHS, MIX, PAID_WINS, battleQuestions, beginBattle, inBattle, joinBattle, leaveBattle, pickChoice, startBattle, startSoloBattle, useBattle, winCoins, type Battle,
+  BATTLE_LENGTHS, MIX, PAID_WINS, WIN_COINS, battleQuestions, beginBattle, inBattle, joinBattle, leaveBattle, pickChoice, startBattle, startSoloBattle, useBattle, type Battle,
 } from '@/lib/multiplayer/battle';
 import { useSession } from '@/lib/multiplayer/session';
 import { LEVELS, RIVALS, levelOf, rivalLevel, setRivalLevel } from '@/lib/rivals';
@@ -186,7 +186,7 @@ function Setup({ rival, onClose }: { rival?: string; onClose: () => void }) {
                   </span>
                 </div>
                 <p className={styles.small}>
-                  {levelOf(level).label}: {levelOf(level).about}. Winning pays {levelOf(level).coins} coins.
+                  {levelOf(level).label}: {levelOf(level).about}. Winning pays {WIN_COINS} coins.
                 </p>
               </>
             )}
@@ -313,7 +313,7 @@ function Results({ battle, me }: { battle: Battle; me: string | null }) {
           <Coin size={18} /> +{battle.coins} coins
         </p>
       )}
-      <p className={styles.small}>Winning pays {winCoins(battle)} coins, up to {PAID_WINS} times a day. Getting 7 in 10 right counts as studying today.</p>
+      <p className={styles.small}>Winning pays {WIN_COINS} coins, up to {PAID_WINS} times a day. Getting 7 in 10 right counts as studying today.</p>
       <div className={styles.buttons}>
         <button className={styles.main} onClick={() => { leaveBattle(); bus.emit('open-quiz-battle', battle.solo ? { rival: battle.solo.rivals[0] } : undefined); }}>Play again</button>
         <button className={styles.plain} onClick={leaveBattle}>Close</button>

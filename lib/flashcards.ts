@@ -82,6 +82,9 @@ function pairOf(front: string, back: string): [string, string] | null {
 // Labels in a list that aren't terms to learn.
 const LABEL = /^(answer|why|why it.?s remembered|works well|could be better|check|note|tip|hint|example|for example|start|end|after|before|then|first|second|third|next|finally|step \d+|part [a-d]|source|sources|remember|warning|common mistakes?|yes|no|true|false|so|up|down|inside|outside|[a-e]|\d+)$/i;
 
+// Headings that only say what part of a page this is.
+const PART = /^(solutions?|answers?( key)?|examples?|practice|warm.?up|(unit |mixed |practice )*(test|quiz)|(quiz|(unit |mixed )?(practice )?test|free response|multiple choice|short answer|long essay)\b.*\b(points?|questions?|minutes)|mixed practice( test)?|step \d.*|try (it|this|these).*)$/i;
+
 const BOLD_TERM = /^(\*\*|__)[^*_]+(:\1|\1:)\s/;
 
 function bulletPair(line: string): [string, string] | null {
@@ -114,7 +117,7 @@ export function extractCards(src: CardSource, md: string): Card[] {
   let section: { heading: string; cards: number; para: string[]; paraDone: boolean } | null = null;
 
   const closeSection = () => {
-    if (section && section.cards === 0 && section.para.length > 0) {
+    if (section && section.cards === 0 && section.para.length > 0 && !PART.test(clean(section.heading))) {
       const sentence = firstSentence(clean(section.para.join(' ')));
       // "Order of tests to try:" only introduces the list below it.
       const pair = sentence.endsWith(':') || sentence.length < 8 ? null : pairOf(section.heading, sentence);

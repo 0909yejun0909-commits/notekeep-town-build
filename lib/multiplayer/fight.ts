@@ -12,39 +12,64 @@ const left = (scores: BattleScore[], id: string, questions: number, of: (s: Batt
 export const healthAfter = (scores: BattleScore[], id: string, questions: number) => Math.max(0, left(scores, id, questions, (s) => s.score));
 export const healthBefore = (scores: BattleScore[], id: string, questions: number) => Math.max(0, left(scores, id, questions, (s) => s.score - s.gain));
 
-// Quicker answers hit harder, and look it.
-export type Blow = 'miss' | 'arrow' | 'volley' | 'sword' | 'smite';
-export function blowFor(gain: number, double: boolean): Blow {
+// Quicker answers hit harder, and look it. Each strength has its own moves (drawn by components/battleMoves.ts).
+export const MOVES_BY_STRENGTH = {
+  miss: ['flop', 'fizzle', 'trip'],
+  light: ['arrow', 'slingshot', 'boomerang', 'book'],
+  medium: ['volley', 'bomb', 'spear', 'fireball', 'ice', 'hammer'],
+  heavy: ['sword', 'laser', 'quake', 'lightning', 'tornado', 'vines'],
+  grand: ['smite', 'meteor', 'beam', 'dragon'],
+} as const;
+export type Strength = keyof typeof MOVES_BY_STRENGTH;
+export type Move = (typeof MOVES_BY_STRENGTH)[Strength][number];
+
+export function strengthOf(gain: number, double: boolean): Strength {
   if (gain <= 0) return 'miss';
-  if (double) return 'smite';
-  return gain < 130 ? 'arrow' : gain < 165 ? 'volley' : 'sword';
+  if (double) return 'grand';
+  return gain < 130 ? 'light' : gain < 165 ? 'medium' : 'heavy';
 }
 
-export type Strike = { from: string; to: string[]; blow: Blow; at: number; lands: number };
-export const LANDS = 650; // from starting a blow to it landing
-const FIRST = 300;
-const SECOND = 1550;
+// The same moves on everybody's screen: each player a different one, and a new one every question. `turn` is
+// their place among the players, by id.
+function moveFor(strength: Strength, turn: number, battle: string, n: number): Move {
+  let h = 5381;
+  for (const c of battle) h = (h * 33 + c.charCodeAt(0)) >>> 0;
+  const moves = MOVES_BY_STRENGTH[strength];
+  return moves[(h + turn + n) % moves.length];
+}
+// What the winner ends it with.
+export const finisher = (battle: string): Move => moveFor('heavy', 0, battle, 0);
+
+export type Strike = { from: string; to: string[]; move: Move; at: number; lands: number };
+export const LANDS = 800; // from starting a move to it landing
+const FIRST = 250;
+const SECOND = 1700;
 const STAGGER = 110;
 
 // Who strikes whom once the answer is out: you (on the left) and the rest take turns, whoever scored most first.
-export function strikes(scores: BattleScore[], me: string, double: boolean): Strike[] {
+export function strikes(scores: BattleScore[], me: string, q: { battle: string; n: number; double: boolean }): Strike[] {
   const mine = scores.find((s) => s.id === me);
-  const foes = scores.filter((s) => s.id !== me);
+  // By id, so it's the same on every screen.
+  const order = scores.map((s) => s.id).sort();
+  const foes = order.filter((id) => id !== me).map((id) => scores.find((s) => s.id === id)!);
   const best = Math.max(0, ...foes.map((s) => s.gain));
   const meFirst = !mine || mine.gain >= best;
-  const strike = (s: BattleScore, at: number, to: string[]): Strike => ({ from: s.id, to, blow: blowFor(s.gain, double), at, lands: at + LANDS });
+  const gap = Math.min(STAGGER, 900 / Math.max(1, foes.length));
+  const strike = (s: BattleScore, at: number, to: string[]): Strike => ({ from: s.id, to, move: moveFor(strengthOf(s.gain, q.double), order.indexOf(s.id), q.battle, q.n), at, lands: at + LANDS });
   return [
     ...(mine ? [strike(mine, meFirst ? FIRST : SECOND, foes.map((s) => s.id))] : []),
-    ...foes.map((s, i) => strike(s, (meFirst && mine ? SECOND : FIRST) + i * STAGGER, mine ? [me] : [])),
+    ...foes.map((s, i) => strike(s, (meFirst && mine ? SECOND : FIRST) + i * gap, mine ? [me] : [])),
   ];
 }
 
-// When each player is hurt, and by how much: all of it at once, as the last blow against them lands.
-export function wounds(scores: BattleScore[], plan: Strike[], questions: number): { id: string; at: number; amount: number }[] {
+// When each player is hurt, by how much and by what: all of it at once, as the last blow against them lands.
+export type Wound = { id: string; at: number; amount: number; by: Move };
+export function wounds(scores: BattleScore[], plan: Strike[], questions: number): Wound[] {
+  const scored = new Set(scores.filter((s) => s.gain > 0).map((s) => s.id));
   return scores.flatMap((s) => {
     const amount = healthBefore(scores, s.id, questions) - healthAfter(scores, s.id, questions);
-    const at = Math.max(0, ...plan.filter((p) => p.from !== s.id && p.blow !== 'miss').map((p) => p.lands));
-    return amount > 0 ? [{ id: s.id, at, amount }] : [];
+    const last = plan.filter((p) => p.from !== s.id && scored.has(p.from)).sort((a, b) => b.lands - a.lands)[0];
+    return amount > 0 && last ? [{ id: s.id, at: last.lands, amount, by: last.move }] : [];
   });
 }
 

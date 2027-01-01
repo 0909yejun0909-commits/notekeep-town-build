@@ -1,10 +1,10 @@
 // The townspeople as quiz rivals: how good each one is, and what they'd answer.
 
 export const LEVELS = [
-  { id: 'easy', label: 'Easy', about: 'gets about half right, and takes a while', right: 0.45, ms: [9000, 16000], choices: 2, coins: 3 },
-  { id: 'medium', label: 'Medium', about: 'knows most of it', right: 0.65, ms: [6000, 12000], choices: 3, coins: 5 },
-  { id: 'hard', label: 'Hard', about: 'rarely slips, and answers quickly', right: 0.82, ms: [4000, 8500], choices: 4, coins: 8 },
-  { id: 'expert', label: 'Expert', about: 'almost never wrong, and very fast', right: 0.95, ms: [2500, 5500], choices: 5, coins: 10 },
+  { id: 'easy', label: 'Easy', about: 'gets about half right, and takes a while', right: 0.45, ms: [9000, 16000], choices: 2 },
+  { id: 'medium', label: 'Medium', about: 'knows most of it', right: 0.65, ms: [6000, 12000], choices: 3 },
+  { id: 'hard', label: 'Hard', about: 'rarely slips, and answers quickly', right: 0.82, ms: [4000, 8500], choices: 4 },
+  { id: 'expert', label: 'Expert', about: 'almost never wrong, and very fast', right: 0.95, ms: [2500, 5500], choices: 5 },
 ] as const;
 export type Level = (typeof LEVELS)[number];
 export type LevelId = Level['id'];

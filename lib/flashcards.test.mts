@@ -82,3 +82,13 @@ test('a term in bold with its colon inside is a card, and formulas and labels ar
     ['Slope, $1 - x$', 'falls as $x$ grows'],
   ]);
 });
+
+test('headings that name a part of the page are not terms', () => {
+  const src = { id: 'a', title: 'A', roomId: 'r' };
+  for (const h of ['Solution', 'Quiz, 12 Points', 'Free response, 5 points', 'Unit Test, 10 Questions', 'Mixed Practice Test', 'Practice']) {
+    assert.deepEqual(extractCards(src, `## ${h}\nThis explains what happens here in a sentence.`), [], h);
+  }
+  for (const h of ['Solutions and solubility', 'The Practice Effect', 'Quiz show scandal', 'Free response curves']) {
+    assert.equal(extractCards(src, `## ${h}\nThis explains what happens here in a sentence.`).length, 1, h);
+  }
+});
