@@ -16,6 +16,9 @@ export type Sample = { buffer: AudioBuffer; norm: number };
 
 const MUTE_KEY = 'notekeep-town:muted';
 const VOLUME_KEY = 'notekeep-town:volume';
+// The music's own switch and level, under the ones for everything.
+const MUSIC_MUTE_KEY = 'notekeep-town:music-muted';
+const MUSIC_VOLUME_KEY = 'notekeep-town:music-volume';
 const MASTER = 0.8;
 const MUSIC = 0.5;
 const SFX = 0.6;
@@ -26,15 +29,17 @@ const PEAK = 0.5;
 let engine: Engine | null = null;
 let master: GainNode | null = null;
 let installed = false;
-let muted = loadMuted();
-let volume = loadVolume();
+let muted = loadMuted(MUTE_KEY);
+let volume = loadVolume(VOLUME_KEY);
+let musicMuted = loadMuted(MUSIC_MUTE_KEY);
+let musicVolume = loadVolume(MUSIC_VOLUME_KEY);
 const waiting: Array<(e: Engine) => void> = [];
 const muteListeners = new Set<() => void>();
 
 // The player's volume, 0 to 1, on top of the mix below.
-function loadVolume(): number {
+function loadVolume(key: string): number {
   try {
-    const v = typeof window === 'undefined' ? null : localStorage.getItem(VOLUME_KEY);
+    const v = typeof window === 'undefined' ? null : localStorage.getItem(key);
     const n = v === null ? 1 : Number(v);
     return Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : 1;
   } catch {
@@ -42,11 +47,19 @@ function loadVolume(): number {
   }
 }
 
-function loadMuted(): boolean {
+function loadMuted(key: string): boolean {
   try {
-    return typeof window !== 'undefined' && localStorage.getItem(MUTE_KEY) === '1';
+    return typeof window !== 'undefined' && localStorage.getItem(key) === '1';
   } catch {
     return false;
+  }
+}
+
+function save(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Storage unavailable (private browsing): the choice just won't be remembered.
   }
 }
 
@@ -67,7 +80,7 @@ function create(): Engine {
   master.gain.value = MASTER * volume;
   master.connect(ctx.destination);
   const music = ctx.createGain();
-  music.gain.value = MUSIC;
+  music.gain.value = musicLevel();
   music.connect(master);
   const reverb = ctx.createConvolver();
   reverb.buffer = impulse(ctx);
@@ -144,11 +157,7 @@ export function isMuted(): boolean {
 
 export function toggleMute() {
   muted = !muted;
-  try {
-    localStorage.setItem(MUTE_KEY, muted ? '1' : '0');
-  } catch {
-    // Storage unavailable (private browsing): the choice just won't be remembered.
-  }
+  save(MUTE_KEY, muted ? '1' : '0');
   sync();
   muteListeners.forEach((l) => l());
 }
@@ -160,17 +169,37 @@ export function getVolume(): number {
 // Turning the volume up also unmutes, so dragging the slider is always heard.
 export function setVolume(v: number) {
   volume = Math.min(1, Math.max(0, Math.round(v * 100) / 100));
-  try {
-    localStorage.setItem(VOLUME_KEY, String(volume));
-  } catch {
-    // Storage unavailable (private browsing): the level just won't be remembered.
-  }
+  save(VOLUME_KEY, String(volume));
   if (master && engine) master.gain.setTargetAtTime(MASTER * volume, engine.ctx.currentTime, 0.02);
   if (muted && volume > 0) toggleMute();
   else muteListeners.forEach((l) => l());
 }
 
-// Fires on mute and volume changes alike.
+// The music alone: doors, books and the rest carry on without it.
+const musicLevel = () => (musicMuted ? 0 : MUSIC * musicVolume);
+function applyMusic() {
+  engine?.music.gain.setTargetAtTime(musicLevel(), engine.ctx.currentTime, 0.02);
+  muteListeners.forEach((l) => l());
+}
+
+export const isMusicMuted = () => musicMuted;
+export const getMusicVolume = () => musicVolume;
+
+export function toggleMusic() {
+  musicMuted = !musicMuted;
+  save(MUSIC_MUTE_KEY, musicMuted ? '1' : '0');
+  applyMusic();
+}
+
+// Turning it up also switches it on.
+export function setMusicVolume(v: number) {
+  musicVolume = Math.min(1, Math.max(0, Math.round(v * 100) / 100));
+  save(MUSIC_VOLUME_KEY, String(musicVolume));
+  if (musicMuted && musicVolume > 0) toggleMusic();
+  else applyMusic();
+}
+
+// Fires on mute and volume changes alike, the music's too.
 export function subscribeMute(cb: () => void) {
   install();
   muteListeners.add(cb);

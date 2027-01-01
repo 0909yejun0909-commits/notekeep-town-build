@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { AMBIENCES, PLAYLIST, nextTrack, type PlayerTab } from '@/lib/chill';
-import { isMuted, subscribeMute } from '@/game/audio/engine';
+import { isMusicMuted, isMuted, subscribeMute } from '@/game/audio/engine';
 import { likedLevel, setLevel, setTrack, toggleAmbience, useChill } from '@/game/audio/chill';
 import { bus } from '@/game/bus';
 import pixel from './pixelUi.module.css';
@@ -18,6 +18,7 @@ export default function SoundPlayer() {
   const [cursor, setCursor] = useState(0);
   const chill = useChill();
   const muted = useSyncExternalStore(subscribeMute, isMuted, () => false);
+  const musicMuted = useSyncExternalStore(subscribeMute, isMusicMuted, () => false);
 
   useEffect(() => {
     const onOpen = (e: { device: string; tab: PlayerTab }) => {
@@ -102,6 +103,7 @@ export default function SoundPlayer() {
           ))}
         </div>
         {muted && <p className={styles.muted}>Sound is off. Press M to turn it on.</p>}
+        {!muted && musicMuted && tab === 'music' && <p className={styles.muted}>Music is off. Turn it on in Settings.</p>}
 
         {tab === 'music' ? (
           <ul className={styles.list} role="menu">

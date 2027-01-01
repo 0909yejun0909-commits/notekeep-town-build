@@ -529,6 +529,5 @@ each frame's brim). The layer lists live in `lib/rewards.ts`; kenmi ships `Royal
 installed by `npm run install-rewards`, which `npm run dev` and `npm run build` also run: it finds the pack in
 `~/kenmi-art`, `Downloads` and the like, zipped or not, or where `KENMI` says.
 
-**Pets** are our own art, drawn by `scripts/draw-pets.py` into `public/art/pets` and committed. Three rows of two 16x16
-frames: going right (flipped for left), coming towards you, going away. The developer's limited edition dragon, owned
-only under `npm run dev`, has eight 44x38 frames to a row. No other downloaded pack is used.
+**Pets** are our own art, drawn by `scripts/draw-pets.py` into `public/art/pets` and committed: 32x16, two 16x16
+frames, but for the developer's limited edition dragon: eight 44x30 frames, owned only under `npm run dev`. No other downloaded pack is used.

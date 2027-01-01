@@ -1,7 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { getVolume, isMuted, setVolume, subscribeMute, toggleMute } from '@/game/audio/engine';
+import {
+  getMusicVolume, getVolume, isMusicMuted, isMuted, setMusicVolume, setVolume, subscribeMute, toggleMusic, toggleMute,
+} from '@/game/audio/engine';
 import { setViewMode } from '@/lib/displayPrefs';
 import { useNotebook } from './NotebookMode';
 import WorldSettings from './WorldSettings';
@@ -12,11 +14,69 @@ import styles from './Settings.module.css';
 const GEAR = ['...O.O...', '..OOOOO..', '.OOO.OOO.', 'OOO...OOO', '.O.....O.', 'OOO...OOO', '.OOO.OOO.', '..OOOOO..', '...O.O...'];
 const STEP = 0.05;
 
-// The gear in the bottom right: sound, the notebook view and shared worlds, in one panel.
+// A switch with a slider under it. `under`: switched off from above, so it can't be heard whatever it says.
+function Level({ name, on, level, under, title, onToggle, onLevel }: {
+  name: string; on: boolean; level: number; under?: boolean; title: string; onToggle: () => void; onLevel: (v: number) => void;
+}) {
+  const [dragging, setDragging] = useState(false);
+  const track = useRef<HTMLDivElement>(null);
+  const pct = Math.round(level * 100);
+  const heard = on && !under;
+  const setFrom = (clientX: number) => {
+    const r = track.current?.getBoundingClientRect();
+    if (r) onLevel(Math.round((clientX - r.left) / r.width / STEP) * STEP);
+  };
+  return (
+    <div className={styles.section}>
+      <div className={styles.head}>
+        <span>{name}</span>
+        <button role="switch" aria-checked={on} aria-label={name} className={`${styles.switch} ${on ? styles.on : ''} ${under ? styles.under : ''}`} title={title} onClick={onToggle}>
+          <span className={styles.knobDot} />
+        </button>
+      </div>
+      <div className={styles.volume}>
+        <div
+          ref={track}
+          className={`${styles.track} ${heard ? '' : styles.dim}`}
+          role="slider"
+          tabIndex={0}
+          aria-label={`${name} volume`}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={pct}
+          aria-valuetext={heard ? `${pct}%` : `${pct}%, off`}
+          onPointerDown={(e) => {
+            e.preventDefault();
+            e.currentTarget.setPointerCapture(e.pointerId);
+            setDragging(true);
+            setFrom(e.clientX);
+          }}
+          onPointerMove={(e) => dragging && setFrom(e.clientX)}
+          onPointerUp={() => setDragging(false)}
+          onPointerCancel={() => setDragging(false)}
+          onKeyDown={(e) => {
+            const d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? STEP : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -STEP : 0;
+            if (!d) return;
+            e.preventDefault();
+            onLevel(level + d);
+          }}
+        >
+          <span className={styles.fill} style={{ width: `${pct}%` }} />
+          <span className={styles.knob} style={{ left: `${pct}%` }} />
+        </div>
+        <span className={styles.value}>{on ? pct : 'Off'}</span>
+      </div>
+    </div>
+  );
+}
+
+// The gear in the bottom right: sound, music, the notebook view and shared worlds, in one panel.
 // The same gear sits over the notebook view, drawn to match it.
 export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   const muted = useSyncExternalStore(subscribeMute, isMuted, () => false);
   const volume = useSyncExternalStore(subscribeMute, getVolume, () => 1);
+  const musicMuted = useSyncExternalStore(subscribeMute, isMusicMuted, () => false);
+  const musicVolume = useSyncExternalStore(subscribeMute, getMusicVolume, () => 1);
   const notebook = useNotebook();
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<'general' | 'worlds'>('general');
@@ -25,12 +85,9 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
   useEffect(() => {
     if (travelling) setOpen(false);
   }, [travelling]);
-  const [dragging, setDragging] = useState(false);
   const [switching, setSwitching] = useState(false);
   const [failed, setFailed] = useState(false);
   const box = useRef<HTMLDivElement>(null);
-  const track = useRef<HTMLDivElement>(null);
-  const pct = Math.round(volume * 100);
 
   useEffect(() => {
     if (!open) return;
@@ -49,11 +106,6 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
       window.removeEventListener('keydown', esc, true);
     };
   }, [open]);
-
-  const setFrom = (clientX: number) => {
-    const r = track.current?.getBoundingClientRect();
-    if (r) setVolume(Math.round((clientX - r.left) / r.width / STEP) * STEP);
-  };
 
   const flipNotebook = async () => {
     if (!notebook.available || switching) return;
@@ -86,52 +138,9 @@ export default function Settings({ onVisitors }: { onVisitors: () => void }) {
           )}
 
           {tab === 'general' && <>
-          <div className={styles.section}>
-            <div className={styles.head}>
-              <span>Sound</span>
-              <button
-                role="switch"
-                aria-checked={!muted}
-                className={`${styles.switch} ${!muted ? styles.on : ''}`}
-                title="Sound on or off (M)"
-                onClick={toggleMute}
-              >
-                <span className={styles.knobDot} />
-              </button>
-            </div>
-            <div className={styles.volume}>
-              <div
-                ref={track}
-                className={`${styles.track} ${muted ? styles.dim : ''}`}
-                role="slider"
-                tabIndex={0}
-                aria-label="Volume"
-                aria-valuemin={0}
-                aria-valuemax={100}
-                aria-valuenow={pct}
-                aria-valuetext={muted ? `${pct}%, muted` : `${pct}%`}
-                onPointerDown={(e) => {
-                  e.preventDefault();
-                  e.currentTarget.setPointerCapture(e.pointerId);
-                  setDragging(true);
-                  setFrom(e.clientX);
-                }}
-                onPointerMove={(e) => dragging && setFrom(e.clientX)}
-                onPointerUp={() => setDragging(false)}
-                onPointerCancel={() => setDragging(false)}
-                onKeyDown={(e) => {
-                  const d = e.key === 'ArrowRight' || e.key === 'ArrowUp' ? STEP : e.key === 'ArrowLeft' || e.key === 'ArrowDown' ? -STEP : 0;
-                  if (!d) return;
-                  e.preventDefault();
-                  setVolume(volume + d);
-                }}
-              >
-                <span className={styles.fill} style={{ width: `${pct}%` }} />
-                <span className={styles.knob} style={{ left: `${pct}%` }} />
-              </div>
-              <span className={styles.value}>{muted ? 'Off' : pct}</span>
-            </div>
-          </div>
+          <Level name="Sound" on={!muted} level={volume} title="Everything on or off (M)" onToggle={toggleMute} onLevel={setVolume} />
+          <Level name="Music" on={!musicMuted} level={musicVolume} under={muted} title="Only the music on or off" onToggle={toggleMusic} onLevel={setMusicVolume} />
+          <div className={styles.hint}>Sound is everything you hear. Music is only the tunes: doors, books and the rest stay on without it.</div>
 
           <div className={styles.section}>
             <div className={styles.head}>
