@@ -36,6 +36,7 @@ import {
 import { BOOK_SRC, paperBookUrl } from '@/lib/paperBook';
 import Coin from './Coin';
 import MarkTools from './MarkTools';
+import { splitSize } from '@/lib/photoSize';
 import { usePhotoInput, usePhotoSaver } from '@/lib/notePhotos';
 import { onBeforeViewSwitch, setFocusNote } from '@/lib/displayPrefs';
 import { renameNote } from '@/lib/noteRename';
@@ -383,6 +384,23 @@ const READER_CSS = `
   /* A picture on its own line is the size it is when read. */
   .rn-atom:only-child img { display: block; max-height: calc(var(--page-h, 580px) * 0.52); margin: 4px 0; }
   [data-scroll] .rn-root { --page-h: 860px; }
+  /* One given a width keeps it, short of the page's own width and height. */
+  .note-prose .note-sized { width: min(var(--w), 100%, calc(var(--page-h, 580px) * 0.92 * var(--ar, 1))); }
+  [data-scroll] .note-prose .note-sized, [data-scroll].note-prose .note-sized { width: min(var(--w), 100%); }
+  .note-prose img.note-sized { height: auto; max-height: none; }
+  .note-prose .rn-pic { position: relative; display: inline-block; max-width: 100%; vertical-align: bottom; }
+  .note-prose .rn-atom:only-child .rn-pic { display: block; width: fit-content; margin: 4px 0; }
+  .note-prose .rn-atom:only-child .rn-pic.note-sized { width: min(var(--w), 100%, calc(var(--page-h, 580px) * 0.92 * var(--ar, 1))); }
+  [data-scroll] .note-prose .rn-atom:only-child .rn-pic.note-sized { width: min(var(--w), 100%); }
+  .note-prose .rn-pic img { margin: 0; }
+  .note-prose .rn-pic.note-sized img { width: 100%; height: auto; max-height: none; }
+  .rn-grip {
+    position: absolute; right: -5px; bottom: -5px; width: 18px; height: 18px; display: none; cursor: nwse-resize; touch-action: none;
+    background: #f7c948; border: 3px solid #1f1418; box-shadow: 0 1px 3px rgba(0,0,0,0.35);
+  }
+  .rn-root[contenteditable="true"] .rn-pic:hover .rn-grip, .rn-sizing .rn-grip { display: block; }
+  .rn-root table .rn-grip { display: none !important; }
+  @media (hover: none) { .rn-root[contenteditable="true"] .rn-grip { display: block; } }
 
   .note-editor {
     width: 100%; height: 100%; resize: none; outline: none; border: 0; background: transparent;
@@ -1097,10 +1115,19 @@ export default function NoteReader({ note }: { note: NoteRef | null }) {
       const ext = extOf(title || alt || '');
       if (VIDEO_EXT.includes(ext)) return <video controls src={url} />;
       // An embed's own name isn't a caption: `![[plan.png]]` shows none, `![[plan.png|The plan]]` does.
-      const caption = alt && title && alt !== title ? alt : '';
+      const { caption: words, width } = splitSize(alt === title ? '' : alt);
+      const caption = title ? words : '';
       return (
         <span className="note-fig">
-          <img src={url} alt={alt} data-caption={caption} title="Click to enlarge" />
+          <img
+            src={url}
+            alt={words || alt}
+            data-caption={caption}
+            title="Click to enlarge"
+            className={width ? 'note-sized' : undefined}
+            style={width ? ({ '--w': `${width}px` } as React.CSSProperties) : undefined}
+            onLoad={(e) => e.currentTarget.style.setProperty('--ar', String(e.currentTarget.naturalWidth / (e.currentTarget.naturalHeight || 1)))}
+          />
           {caption && <span className="note-cap">{caption}</span>}
         </span>
       );

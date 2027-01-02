@@ -1,3 +1,4 @@
+import { MIN_PHOTO, pictureOf, resized } from '@/lib/photoSize';
 import { isBlockMath, mathHtml } from '@/lib/noteMath';
 import { isAtom, normalize, parseInline, serializeInline, type AtomKind, type Marks, type Run } from '@/lib/richNote/inline';
 import { makeTitleEditable } from './titleEdit';
@@ -86,6 +87,12 @@ function mathNode(src: string): HTMLElement {
   return span;
 }
 
+function setWidth(pic: HTMLElement, width: number | null) {
+  pic.classList.toggle('note-sized', width !== null);
+  if (width === null) pic.style.removeProperty('--w');
+  else pic.style.setProperty('--w', `${width}px`);
+}
+
 function atomNode(r: Extract<Run, { atom: string }>, resolve: EditorHooks['resolveImage']): HTMLElement {
   const span = el('span', `rn-atom rn-atom-${r.kind}`);
   span.contentEditable = 'false';
@@ -94,15 +101,22 @@ function atomNode(r: Extract<Run, { atom: string }>, resolve: EditorHooks['resol
   span.dataset.text = r.text;
   const target = r.kind === 'embed' ? r.atom.slice(3, -2).split('|')[0] : r.kind === 'image' ? /\]\(([^)\s]+)/.exec(r.atom)?.[1] ?? '' : '';
   if ((r.kind === 'embed' || r.kind === 'image') && IMAGE.test(target.split('#')[0])) {
+    const { caption, width } = pictureOf(r.atom) ?? { caption: '', width: null };
+    const pic = el('span', 'rn-pic');
     const img = el('img');
     img.alt = r.text;
-    span.appendChild(img);
+    img.addEventListener('load', () => pic.style.setProperty('--ar', String(img.naturalWidth / (img.naturalHeight || 1))));
+    const grip = el('span', 'rn-grip');
+    grip.title = 'Drag to resize. Double-click for its usual size.';
+    pic.append(img, grip);
+    setWidth(pic, width);
+    span.appendChild(pic);
     // The words after the bar in ![[picture|caption]].
-    if (r.kind === 'embed' && r.atom.includes('|')) {
-      img.dataset.caption = r.text;
+    if (r.kind === 'embed' && caption) {
+      img.dataset.caption = caption;
       const cap = el('span');
       cap.className = 'note-cap';
-      cap.textContent = r.text;
+      cap.textContent = caption;
       span.appendChild(cap);
     }
     if (/^(https?:|data:|blob:)/.test(target)) img.src = target;
@@ -317,6 +331,7 @@ export class NoteEditor {
       this.sync();
     });
     on('mousedown', (e) => this.onMouseDown(e));
+    on('pointerdown', (e) => this.onGrip(e));
     on('click', (e) => this.onClick(e));
     on('dblclick', (e) => this.onDoubleClick(e));
     on('dragstart', (e) => e.preventDefault());
@@ -1300,9 +1315,61 @@ export class NoteEditor {
     }
   }
 
+  // A picture's corner, dragged: it follows the pointer, and its new width is written in the note when let go.
+  private onGrip(e: PointerEvent) {
+    const grip = (e.target as HTMLElement).closest<HTMLElement>('.rn-grip');
+    if (!grip || e.button !== 0 || this.root.contentEditable !== 'true') return;
+    e.preventDefault();
+    const pic = grip.parentElement!;
+    const from = pic.getBoundingClientRect().width;
+    const before = pic.style.getPropertyValue('--w');
+    const most = pic.closest<HTMLElement>('.rn-b')!.clientWidth;
+    let width: number | null = null;
+    grip.setPointerCapture(e.pointerId);
+    pic.classList.add('rn-sizing');
+    const move = (m: PointerEvent) => {
+      if (width === null && Math.abs(m.clientX - e.clientX) < 3) return;
+      width = Math.round(Math.max(MIN_PHOTO, Math.min(most, from + m.clientX - e.clientX)));
+      setWidth(pic, width);
+      // It may stop growing first, where it's as tall as a page.
+      width = Math.min(width, Math.ceil(pic.getBoundingClientRect().width));
+    };
+    const end = (u: PointerEvent) => {
+      grip.removeEventListener('pointermove', move);
+      grip.removeEventListener('pointerup', end);
+      grip.removeEventListener('pointercancel', end);
+      pic.classList.remove('rn-sizing');
+      if (width === null) return;
+      if (u.type === 'pointercancel') setWidth(pic, before ? parseInt(before, 10) : null);
+      else this.resizePhoto(pic, width);
+    };
+    grip.addEventListener('pointermove', move);
+    grip.addEventListener('pointerup', end);
+    grip.addEventListener('pointercancel', end);
+  }
+
+  private resizePhoto(pic: HTMLElement, width: number | null) {
+    const atom = pic.closest<HTMLElement>('.rn-atom')!;
+    const c = this.containerOf(atom);
+    const block = atom.closest<HTMLElement>('.rn-b');
+    if (!c || !block || c.dataset.r !== undefined) return;
+    const nth = [...c.querySelectorAll('.rn-atom')].indexOf(atom);
+    const pos: Pos = { id: Number(block.dataset.id), offset: 0 };
+    const runs = this.runsAt(pos);
+    const at = runs.findIndex((r, i) => isAtom(r) && runs.slice(0, i).filter(isAtom).length === nth);
+    const run = runs[at];
+    if (!run || !isAtom(run) || resized(run.atom, width) === run.atom) return;
+    this.remember(false);
+    this.setRuns(pos, runs.map((r, i) => (i === at ? { ...run, atom: resized(run.atom, width) } : r)), false);
+    atom.dataset.atom = resized(run.atom, width);
+    setWidth(pic, width);
+    this.place({ ...pos, offset: runsLength(runs.slice(0, at + 1)) });
+    this.changed();
+  }
+
   private onMouseDown(e: MouseEvent) {
     // Ticking a box keeps the caret where it is.
-    if ((e.target as HTMLElement).closest('.rn-box')) e.preventDefault();
+    if ((e.target as HTMLElement).closest('.rn-box, .rn-grip')) e.preventDefault();
   }
 
   private onClick(e: MouseEvent) {
@@ -1319,6 +1386,8 @@ export class NoteEditor {
 
   // A raw block edited as Markdown, in place: Enter with ⌘ or leaving it puts it back.
   private onDoubleClick(e: MouseEvent) {
+    const grip = (e.target as HTMLElement).closest<HTMLElement>('.rn-grip');
+    if (grip && this.root.contentEditable === 'true') return this.resizePhoto(grip.parentElement!, null);
     const node = (e.target as HTMLElement).closest<HTMLElement>('.rn-raw');
     if (!node) return;
     const b = this.block(Number(node.dataset.id));

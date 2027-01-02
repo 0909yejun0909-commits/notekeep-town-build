@@ -1,3 +1,4 @@
+import { splitSize } from '../photoSize.ts';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
@@ -36,7 +37,8 @@ function atomOf(src: string, kind: AtomKind, m: Marks): Run {
     const inner = src.replace(/^!?\[\[|\]\]$/g, '');
     const [target, alias] = inner.split('|');
     const name = target.split('#')[0].split('/').pop()!.replace(/\.md$/i, '');
-    return { atom: src, kind, text: alias ?? (name || target), m };
+    const words = kind === 'embed' ? splitSize(inner.slice(target.length + 1)).caption : alias;
+    return { atom: src, kind, text: words || name || target, m };
   }
   return { atom: src, kind, text: src, m };
 }
